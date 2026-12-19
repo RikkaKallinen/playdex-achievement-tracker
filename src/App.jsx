@@ -117,15 +117,15 @@ function App() {
     }, [hiddenPlatforms, storage]);
 
     const [accentColor, setAccentColor] = useState(() => {
-        return localStorage.getItem("playdex-accent") || "purple";
+        return localStorage.getItem("playdex-accent") || "green";
     });
 
     useEffect(() => {
         if (storage === "browser") {
             localStorage.setItem("playdex-accent", accentColor);
         }
-        // The welcome page (nobody signed in) always uses Playdex's own purple
-        document.documentElement.dataset.accent = storage === "browser" ? "purple" : accentColor;
+        // The welcome page (nobody signed in) always uses Playdex's own green
+        document.documentElement.dataset.accent = storage === "browser" ? "green" : accentColor;
     }, [accentColor, storage]);
 
 
@@ -159,7 +159,7 @@ function App() {
         setJournalEntries(saved.journalEntries || []);
         const settings = saved.settings || {};
         setHiddenPlatforms(settings.hiddenPlatforms || []);
-        setAccentColor(settings.accentColor || "purple");
+        setAccentColor(settings.accentColor || "green");
         setProfile(settings.profile ? { ...settings.profile, steamId: me.steamId } : freshProfile(me));
         setGamesLoaded(true);
     }
@@ -254,7 +254,7 @@ function App() {
         applySavedParts({}, me);
         setStorage("server");
         // Saving settings marks the account as set up, so this question isn't asked again next time
-        saveAllParts({ settings: { hiddenPlatforms: [], accentColor: "purple", profile: freshProfile(me) } })
+        saveAllParts({ settings: { hiddenPlatforms: [], accentColor: "green", profile: freshProfile(me) } })
             .catch((error) => console.error("Couldn't save your settings", error));
     }
 
