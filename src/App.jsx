@@ -15,13 +15,17 @@ import Sidebar from "./Sidebar";
 import ScrollToTop from "./ScrollToTop";
 import WelcomePage from "./WelcomePage";
 import { useServerSave, saveAllParts } from "./useServerSave";
+import DemoBar from "./DemoBar";
+import { isDemo } from "./demoMode";
+import { createDemoData } from "./demoData";
 
 function App() {
     // Where your data lives:
     // "checking" until we know whether you're signed in, "browser" when signed out (the welcome page shows; this browser's
     // old copy is only kept for the one-time move), "error" when signed in but the account couldn't be loaded,
     // "choosing" when you've signed in to an empty account and we're asking whether to move this browser's data up,
-    // "server" when signed in (loaded from and saved to your account)
+    // "server" when signed in (loaded from and saved to your account),
+    // "demo" for the sample data. Saving only happens in "browser" and "server", so nothing in the demo is kept
     const [storage, setStorage] = useState("checking");
     // Set once your account's data arrives, so the slower browser copy can't overwrite it if it finishes loading later
     const loadedFromServer = useRef(false);
@@ -30,6 +34,11 @@ function App() {
     const [gamesLoaded, setGamesLoaded] = useState(false);
 
     useEffect(() => {
+        // The demo never looks at this browser's games
+        if (isDemo) {
+            return;
+        }
+
         get("playdex-games").then((savedGames) => {
             if (loadedFromServer.current) {
                 return;
@@ -169,6 +178,13 @@ function App() {
     }
 
     useEffect(() => {
+        // The demo never asks who's signed in, so it can't load or change anyone's account
+        if (isDemo) {
+            applySavedParts(createDemoData(), { steamId: "" });
+            setStorage("demo");
+            return;
+        }
+
         // Time limits, so a slow or stuck server can never leave you on "Loading your games…" forever
         fetch("/api/auth/me", { signal: AbortSignal.timeout(8000) })
             .then((response) => (response.ok ? response.json() : { signedIn: false }))
@@ -270,6 +286,10 @@ function App() {
     const [syncStatus, setSyncStatus] = useState("");
 
     async function syncSteam() {
+        if (isDemo) {
+            return;
+        }
+
         setIsSyncing(true);
         setSyncStatus("Getting your Steam games...");
 
@@ -749,8 +769,10 @@ function App() {
     }
 
     return (
+        <>
+        {isDemo && <DemoBar />}
         <div className="app-layout">
-            <Sidebar games={activeGames} profile={profile} goals={goals} activeSession={activeSession} steamAvatarUrl={account && account.avatarUrl} />
+            <Sidebar games={activeGames} profile={profile} goals={goals} activeSession={activeSession} steamAvatarUrl={account && account.avatarUrl} isDemo={isDemo} />
 
             <main>
                 <ScrollToTop />
@@ -856,6 +878,7 @@ function App() {
                         element={
                             <SettingsPage
                                 key={profile.steamId || "no-steam-id"}
+                                isDemo={isDemo}
                                 account={account}
                                 onSignOut={signOut}
                                 games={activeGames}
@@ -876,6 +899,7 @@ function App() {
                 </Routes>
             </main>
         </div>
+        </>
     );
 }
 

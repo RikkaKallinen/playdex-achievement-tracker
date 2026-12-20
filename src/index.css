@@ -755,6 +755,7 @@ main {
     flex-direction: column;
     gap: 6px;
     max-width: 360px;
+    min-width: 0;
     margin-bottom: 8px;
 }
 
@@ -769,7 +770,7 @@ main {
 /* Phones */
 @media (max-width: 900px) {
     .app-layout {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         grid-template-rows: auto 1fr;
     }
 
@@ -1872,6 +1873,71 @@ details summary {
     color: var(--accent);
 }
 
+/* PlayStation trophy counts on a game card: their own height, lined up with the rest of the card */
+.game-info > .trophy-counts {
+    align-self: center;
+    margin-left: 14px;
+}
+
+/* Demo: a slim bar that stays at the top, with the sidebar fitting underneath it */
+.demo-bar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px 20px;
+    height: 44px;
+    padding: 0 16px;
+    box-sizing: border-box;
+    font-size: 0.85rem;
+    background: color-mix(in srgb, var(--accent) 16%, var(--surface));
+    border-bottom: 1px solid var(--accent);
+}
+
+.demo-bar p {
+    margin: 0;
+    font-weight: 600;
+}
+
+.demo-bar-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.demo-bar button {
+    padding: 3px 12px;
+}
+
+.demo-bar .button-quiet {
+    color: var(--text);
+    border-color: var(--text-muted);
+}
+
+.demo-bar + .app-layout {
+    min-height: calc(100vh - 44px);
+}
+
+.demo-bar + .app-layout .sidebar {
+    top: 44px;
+    height: calc(100vh - 44px);
+}
+
+@media (max-width: 900px) {
+    .demo-bar + .app-layout .sidebar {
+        height: auto;
+    }
+}
+
+@media (max-width: 560px) {
+    .demo-bar {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 8px 12px;
+    }
+}
+
 /* Welcome page (signed out): sign-in on the left, rolling feature clips on the right */
 .welcome {
     max-width: 1200px;
@@ -1886,6 +1952,11 @@ details summary {
     justify-content: space-between;
     gap: 16px;
     margin-bottom: 56px;
+}
+
+.welcome-header-actions {
+    display: flex;
+    gap: 8px;
 }
 
 .welcome-hero {
@@ -2235,36 +2306,6 @@ details summary {
     background: color-mix(in srgb, var(--accent-text) 15%, transparent);
 }
 
-.goal-pick-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 8px;
-}
-
-.goal-pick {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 12px;
-    cursor: pointer;
-    background: var(--surface-raised);
-    border: 2px solid transparent;
-    border-radius: 10px;
-}
-
-.goal-pick span:first-of-type {
-    flex: 1;
-}
-
-.goal-pick .stat-detail {
-    margin: 0;
-}
-
-.goal-pick.picked {
-    border-color: var(--accent);
-    background: color-mix(in srgb, var(--accent) 12%, var(--surface-raised));
-}
-
 /* Three columns: the outer two share leftover space equally, so the timer stays put when the label changes */
 .session-live-header {
     display: grid;
@@ -2357,6 +2398,11 @@ details summary {
 
 .session-goals-header .label {
     margin-right: auto;
+}
+
+.session-goals-header select {
+    min-width: 0;
+    max-width: 100%;
 }
 
 .wrap-row {
@@ -2573,17 +2619,27 @@ details summary {
     margin-top: 0;
 }
 
-.goal-pick-group + .goal-pick-group {
-    margin-top: 14px;
+.session-start-row .game-picker + .goal-pick-selects {
+    margin-top: 10px;
 }
 
-.goal-pick-game {
-    margin: 0 0 6px;
-    font-size: 0.8rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    color: var(--text-muted);
+/* Game first, then that game's goals; stacked on phones */
+.goal-pick-selects {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    max-width: 560px;
+}
+
+.goal-pick-selects select:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 560px) {
+    .goal-pick-selects {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }
 
 .session-start-button {

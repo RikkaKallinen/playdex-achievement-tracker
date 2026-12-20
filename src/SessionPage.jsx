@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Gamepad2, Pause, Play, Target, Zap } from "lucide-react";
+import { Gamepad2, Pause, Play, Target, X, Zap } from "lucide-react";
 import GoalCard from "./GoalCard";
 import AddGoalForm from "./AddGoalForm";
 import GamePicker from "./GamePicker";
@@ -32,6 +32,7 @@ function SessionPage({
     const [droppedGoalIds, setDroppedGoalIds] = useState([]);
     const [summaries, setSummaries] = useState({});
     const [justStarted, setJustStarted] = useState(false);
+    const [goalGameKey, setGoalGameKey] = useState("");
 
     const activeGames = games.filter((game) => !game.deleted);
     const unfinishedGoals = goals.filter((goal) => !getGoalStatus(goal, games).completed);
@@ -106,6 +107,9 @@ function SessionPage({
 
     if (!activeSession) {
         const goalGroups = groupGoalsByGame(unfinishedGoals, games);
+        const pickedGoals = unfinishedGoals.filter((goal) => pickedGoalIds.includes(goal.id));
+        const openGroups = groupGoalsByGame(unfinishedGoals.filter((goal) => !pickedGoalIds.includes(goal.id)), games);
+        const chosenGroup = openGroups.find((group) => group.key === goalGameKey);
 
         return (
             <section>
@@ -136,29 +140,50 @@ function SessionPage({
                             {goalGroups.length === 0 && (
                                 <p className="stat-detail">No goals waiting. You can write one once you start.</p>
                             )}
-                            {goalGroups.map((group) => (
-                                <div key={group.key} className="goal-pick-group">
-                                    <p className="goal-pick-game">{group.title}</p>
-                                    <div className="goal-pick-list">
-                                        {group.goals.map((goal) => (
-                                            <label
-                                                key={goal.id}
-                                                className={pickedGoalIds.includes(goal.id) ? "goal-pick picked" : "goal-pick"}
+                            {pickedGoals.length > 0 && (
+                                <div className="game-picker">
+                                    {pickedGoals.map((goal) => (
+                                        <span key={goal.id} className="badge badge-game game-picker-pill">
+                                            {goal.text}
+                                            <button
+                                                type="button"
+                                                className="game-picker-remove"
+                                                onClick={() => toggleIn(pickedGoalIds, setPickedGoalIds, goal.id)}
+                                                aria-label={"Remove " + goal.text}
                                             >
-                                                <input
-                                                    type="checkbox"
-                                                    checked={pickedGoalIds.includes(goal.id)}
-                                                    onChange={() => toggleIn(pickedGoalIds, setPickedGoalIds, goal.id)}
-                                                />
-                                                <span>{goal.text}</span>
-                                                {goal.target && (
-                                                    <span className="stat-detail">{goal.progress} / {goal.target}</span>
-                                                )}
-                                            </label>
-                                        ))}
-                                    </div>
+                                                <X size={12} aria-hidden="true" />
+                                            </button>
+                                        </span>
+                                    ))}
                                 </div>
-                            ))}
+                            )}
+                            {openGroups.length > 0 && (
+                                <div className="goal-pick-selects">
+                                    <select
+                                        aria-label="Game"
+                                        value={chosenGroup ? goalGameKey : ""}
+                                        onChange={(event) => setGoalGameKey(event.target.value)}
+                                    >
+                                        <option value="">Pick a game</option>
+                                        {openGroups.map((group) => (
+                                            <option key={group.key} value={group.key}>{group.title} ({group.goals.length})</option>
+                                        ))}
+                                    </select>
+                                    <select
+                                        aria-label="Goal"
+                                        value=""
+                                        disabled={!chosenGroup}
+                                        onChange={(event) => setPickedGoalIds([...pickedGoalIds, event.target.value])}
+                                    >
+                                        <option value="">Pick a goal</option>
+                                        {chosenGroup && chosenGroup.goals.map((goal) => (
+                                            <option key={goal.id} value={goal.id}>
+                                                {goal.text}{goal.target ? " · " + goal.progress + " / " + goal.target : ""}
+                                            </option>
+                                        ))}
+                                    </select>
+                                </div>
+                            )}
                         </div>
                     </div>
 

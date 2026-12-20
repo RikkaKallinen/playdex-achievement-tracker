@@ -16,7 +16,7 @@ const navLinks = [
 ];
 
 // steamAvatarUrl: the signed-in Steam account's picture, shown whenever you haven't set your own
-function Sidebar({ games, profile, goals, activeSession, steamAvatarUrl }) {
+function Sidebar({ games, profile, goals, activeSession, steamAvatarUrl, isDemo }) {
     const avatarUrl = profile.avatarUrl || steamAvatarUrl;
 
     const navigate = useNavigate();
@@ -157,7 +157,7 @@ function Sidebar({ games, profile, goals, activeSession, steamAvatarUrl }) {
                     </div>
                 </div>
 
-                <p className="label sidebar-footer">Saved to your Steam account</p>
+                <p className="label sidebar-footer">{isDemo ? "Demo: nothing is saved" : "Saved to your Steam account"}</p>
             </div>
         </aside>
     );

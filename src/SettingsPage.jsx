@@ -6,7 +6,7 @@ import AvatarCropper from "./AvatarCropper";
 import { downloadBackup, readBackupFile } from "./backup";
 import { formatDate } from "./formatDate";
 
-function SettingsPage({ account, onSignOut, games, hiddenPlatforms, onTogglePlatform, accentColor, onChangeAccent, profile, onUpdateProfile, onSyncSteam, isSyncing, syncStatus, onBuildBackup, onRestoreBackup }) {
+function SettingsPage({ isDemo, account, onSignOut, games, hiddenPlatforms, onTogglePlatform, accentColor, onChangeAccent, profile, onUpdateProfile, onSyncSteam, isSyncing, syncStatus, onBuildBackup, onRestoreBackup }) {
     const [draft, setDraft] = useState(profile);
     // Steam sends people back to /settings?signin=ok (or =failed)
     const [searchParams] = useSearchParams();
@@ -209,51 +209,65 @@ function SettingsPage({ account, onSignOut, games, hiddenPlatforms, onTogglePlat
             </p>
 
             <h3>Steam</h3>
-            {signInResult === "failed" && (
-                <p className="field-hint">Steam sign-in didn't work. Try again.</p>
-            )}
-            {account && account.signedIn ? (
-                <div className="steam-account">
-                    {account.avatarUrl && <img src={account.avatarUrl} alt="" className="steam-account-avatar" />}
-                    <div>
-                        <p className="steam-account-name">Signed in as {account.name || "your Steam account"}</p>
-                        <p className="stat-detail">Steam ID {account.steamId}</p>
+            {isDemo ? (
+                <>
+                    <div className="button-row">
+                        <button type="button" disabled>Sync with Steam</button>
+                        <button type="button" className="button-quiet" disabled>Sign out</button>
                     </div>
-                    <button type="button" className="button-quiet" onClick={onSignOut}>Sign out</button>
-                </div>
+                    <p className="stat-detail sync-note">
+                        Off in the demo, because there's no real Steam account behind it.
+                    </p>
+                </>
             ) : (
                 <>
-                    <p>
-                        {/* A full page change, not a React route: Steam's login page is a different website */}
-                        <button type="button" onClick={() => window.location.assign("/api/auth/steam")}>
-                            Sign in through Steam
-                        </button>
-                    </p>
-                    <details className="steam-id-details">
-                        <summary>Or type your Steam ID</summary>
-                        <div className="settings-fields">
-                            <label htmlFor="steam-id">Steam ID</label>
-                            <input
-                                type="text"
-                                id="steam-id"
-                                inputMode="numeric"
-                                placeholder="7656119..."
-                                value={draft.steamId || ""}
-                                onChange={(event) => updateDraft({ steamId: event.target.value.trim() })}
-                            />
+                    {signInResult === "failed" && (
+                        <p className="field-hint">Steam sign-in didn't work. Try again.</p>
+                    )}
+                    {account && account.signedIn ? (
+                        <div className="steam-account">
+                            {account.avatarUrl && <img src={account.avatarUrl} alt="" className="steam-account-avatar" />}
+                            <div>
+                                <p className="steam-account-name">Signed in as {account.name || "your Steam account"}</p>
+                                <p className="stat-detail">Steam ID {account.steamId}</p>
+                            </div>
+                            <button type="button" className="button-quiet" onClick={onSignOut}>Sign out</button>
                         </div>
-                    </details>
+                    ) : (
+                        <>
+                            <p>
+                                {/* A full page change, not a React route: Steam's login page is a different website */}
+                                <button type="button" onClick={() => window.location.assign("/api/auth/steam")}>
+                                    Sign in through Steam
+                                </button>
+                            </p>
+                            <details className="steam-id-details">
+                                <summary>Or type your Steam ID</summary>
+                                <div className="settings-fields">
+                                    <label htmlFor="steam-id">Steam ID</label>
+                                    <input
+                                        type="text"
+                                        id="steam-id"
+                                        inputMode="numeric"
+                                        placeholder="7656119..."
+                                        value={draft.steamId || ""}
+                                        onChange={(event) => updateDraft({ steamId: event.target.value.trim() })}
+                                    />
+                                </div>
+                            </details>
+                        </>
+                    )}
+                    <div className="button-row">
+                        <button type="button" onClick={onSyncSteam} disabled={!profile.steamId || hasChanges || isSyncing}>
+                            Sync with Steam
+                        </button>
+                        {syncStatus && <span>{syncStatus}</span>}
+                    </div>
+                    <p className="stat-detail sync-note">
+                        Needs Steam <strong>Game details</strong> set to <strong>Public</strong> (Edit Profile → Privacy Settings).
+                    </p>
                 </>
             )}
-            <div className="button-row">
-                <button type="button" onClick={onSyncSteam} disabled={!profile.steamId || hasChanges || isSyncing}>
-                    Sync with Steam
-                </button>
-                {syncStatus && <span>{syncStatus}</span>}
-            </div>
-            <p className="stat-detail sync-note">
-                Needs Steam <strong>Game details</strong> set to <strong>Public</strong> (Edit Profile → Privacy Settings).
-            </p>
 
             <div className="button-row save-bar">
                 <button type="button" onClick={() => onUpdateProfile(draft)} disabled={!hasChanges}>
@@ -301,26 +315,32 @@ function SettingsPage({ account, onSignOut, games, hiddenPlatforms, onTogglePlat
             })}
 
             <h3>Backup</h3>
-            <p>
-                Your games, goals, sessions, journal and settings are only saved in this browser.
-                Download a backup before testing things out or clearing your browser data.
-            </p>
-            <div className="button-row">
-                <button type="button" onClick={() => downloadBackup(onBuildBackup())}>
-                    Download backup
-                </button>
-                <button type="button" className="button-quiet" onClick={() => restoreInputRef.current.click()}>
-                    Restore from a backup
-                </button>
-                <input
-                    ref={restoreInputRef}
-                    type="file"
-                    accept=".json,application/json"
-                    hidden
-                    onChange={handleRestoreFile}
-                />
-            </div>
-            {restoreStatus && <p className="stat-detail">{restoreStatus}</p>}
+            {isDemo ? (
+                <p className="stat-detail">Off in the demo, so sample data never gets mixed up with a real backup.</p>
+            ) : (
+                <>
+                    <p>
+                        Your games, goals, sessions, journal and settings are only saved in this browser.
+                        Download a backup before testing things out or clearing your browser data.
+                    </p>
+                    <div className="button-row">
+                        <button type="button" onClick={() => downloadBackup(onBuildBackup())}>
+                            Download backup
+                        </button>
+                        <button type="button" className="button-quiet" onClick={() => restoreInputRef.current.click()}>
+                            Restore from a backup
+                        </button>
+                        <input
+                            ref={restoreInputRef}
+                            type="file"
+                            accept=".json,application/json"
+                            hidden
+                            onChange={handleRestoreFile}
+                        />
+                    </div>
+                    {restoreStatus && <p className="stat-detail">{restoreStatus}</p>}
+                </>
+            )}
         </section>
     );
 }

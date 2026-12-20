@@ -6,6 +6,7 @@ import SessionTimer from "./SessionTimer";
 import CountUp from "./CountUp";
 import SlidingHighlight from "./SlidingHighlight";
 import { formatDate } from "./formatDate";
+import { startDemo } from "./demoMode";
 
 const clipLength = 6000;
 
@@ -240,7 +241,10 @@ function WelcomePage({ signInFailed }) {
                         <p>Track it. Log it. Beat it.</p>
                     </div>
                 </div>
-                <button type="button" className="button-quiet" onClick={signIn}>Sign in</button>
+                <div className="welcome-header-actions">
+                    <button type="button" className="button-quiet" onClick={startDemo}>Try the demo</button>
+                    <button type="button" className="button-quiet" onClick={signIn}>Sign in</button>
+                </div>
             </header>
 
             <section className="welcome-hero">
@@ -256,6 +260,7 @@ function WelcomePage({ signInFailed }) {
                     {signInFailed && <p className="field-hint">Steam sign-in didn't work. Try again.</p>}
                     <div className="welcome-actions">
                         <button type="button" className="welcome-signin" onClick={signIn}>Sign in through Steam</button>
+                        <button type="button" className="welcome-signin button-quiet" onClick={startDemo}>Try the demo</button>
                         <a href="#how-it-works" className="welcome-more">See how it works ↓</a>
                     </div>
                 </div>
@@ -319,6 +324,7 @@ function WelcomePage({ signInFailed }) {
                 </div>
                 <div className="welcome-actions welcome-bottom-cta">
                     <button type="button" className="welcome-signin" onClick={signIn}>Sign in through Steam</button>
+                    <button type="button" className="welcome-signin button-quiet" onClick={startDemo}>Try the demo</button>
                 </div>
             </section>
 
