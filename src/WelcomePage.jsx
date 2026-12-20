@@ -241,10 +241,6 @@ function WelcomePage({ signInFailed }) {
                         <p>Track it. Log it. Beat it.</p>
                     </div>
                 </div>
-                <div className="welcome-header-actions">
-                    <button type="button" className="button-quiet" onClick={startDemo}>Try the demo</button>
-                    <button type="button" className="button-quiet" onClick={signIn}>Sign in</button>
-                </div>
             </header>
 
             <section className="welcome-hero">

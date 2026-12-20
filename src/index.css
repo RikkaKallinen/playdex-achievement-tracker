@@ -1985,11 +1985,6 @@ details summary {
     margin-bottom: 56px;
 }
 
-.welcome-header-actions {
-    display: flex;
-    gap: 8px;
-}
-
 .welcome-hero {
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
