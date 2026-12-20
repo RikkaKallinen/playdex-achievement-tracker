@@ -21,7 +21,7 @@ function Sidebar({ games, profile, goals, activeSession, steamAvatarUrl, isDemo 
 
     const navigate = useNavigate();
     // Re-render on every page change so the nav highlight can follow the active link
-    useLocation();
+    const location = useLocation();
     const [search, setSearch] = useState("");
 
     function openGame(game) {
@@ -59,7 +59,7 @@ function Sidebar({ games, profile, goals, activeSession, steamAvatarUrl, isDemo 
     const sessionGoalsDone = sessionGoals.filter((goal) => getGoalStatus(goal, games).completed).length;
 
     return (
-        <aside className="sidebar">
+        <aside className={location.pathname === "/session" ? "sidebar on-session-page" : "sidebar"}>
             <div className="brand">
                 <span className="brand-icon" aria-hidden="true">
                     <Gamepad2 size={26} />

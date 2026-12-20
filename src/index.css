@@ -767,53 +767,6 @@ main {
     margin-bottom: 8px;
 }
 
-/* Phones */
-@media (max-width: 900px) {
-    .app-layout {
-        grid-template-columns: minmax(0, 1fr);
-        grid-template-rows: auto 1fr;
-    }
-
-    .sidebar {
-        position: static;
-        height: auto;
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: center;
-        gap: 12px 24px;
-        padding: 12px 16px;
-        border-right: none;
-        border-bottom: 2px solid var(--border);
-    }
-
-    .sidebar-bottom,
-    .session-card {
-        display: none;
-    }
-
-    .sidebar nav {
-        flex-direction: row;
-        flex-wrap: wrap;
-    }
-
-    .sidebar nav a {
-        padding: 6px 10px;
-        border-left: none;
-        border-bottom: 3px solid transparent;
-        border-radius: 6px 6px 0 0;
-    }
-
-    .nav-highlight {
-        border-left: none;
-        border-bottom: 3px solid var(--accent);
-        border-radius: 6px 6px 0 0;
-    }
-
-    main {
-        padding: 16px;
-    }
-}
-
 /* Cards */
 .achievement-card,
 .goal-card {
@@ -1739,6 +1692,12 @@ details summary {
 .game-header.with-banner .progress-ring {
     position: relative;
     margin-top: -48px;
+}
+
+/* A regular cover used as the banner usually has the game's name printed near the bottom, so the title doesn't overlap it */
+.game-header.with-banner:has(.from-cover) .game-header-info,
+.game-header.with-banner:has(.from-cover) .progress-ring {
+    margin-top: 0;
 }
 
 .game-header-cover {
@@ -2703,6 +2662,11 @@ details summary {
 }
 
 /* Game page tabs */
+/* Room between a game's Achievements / Journal tabs and what's under them */
+section:has(> .section-tabs) + section {
+    margin-top: 16px;
+}
+
 .section-tabs {
     position: relative;
     display: flex;
@@ -3241,4 +3205,249 @@ button,
 .sync-note {
     max-width: 60ch;
     margin: 8px 0 16px;
+}
+
+/* Phones and iPads held upright (900px wide or less). Kept at the end of the file so it wins over the desktop rules.
+   The sidebar becomes a slim bar at the top (logo + game search) and the page links move to a tab bar fixed to
+   the bottom of the screen, where thumbs reach. A live session shows as a strip just above the tab bar */
+@media (max-width: 900px) {
+    :root {
+        /* Height of the bottom tab bar, plus the iPhone's home-indicator area when there is one */
+        --tab-bar-height: calc(58px + env(safe-area-inset-bottom));
+    }
+
+    .app-layout {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto 1fr;
+    }
+
+    .sidebar {
+        position: static;
+        height: auto;
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 16px;
+        padding-top: max(10px, env(safe-area-inset-top));
+        overflow: visible;
+        border-right: none;
+        border-bottom: 2px solid var(--border);
+    }
+
+    .sidebar .brand-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+    }
+
+    .sidebar .brand-icon svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .sidebar .brand h1 {
+        font-size: 1.15rem;
+    }
+
+    .sidebar .brand p {
+        display: none;
+    }
+
+    .sidebar .game-search {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .sidebar-bottom,
+    .session-card {
+        display: none;
+    }
+
+    .sidebar nav {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 25;
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 0;
+        /* On an iPad the six tabs stay together in the middle instead of spreading across the whole width */
+        padding: 4px max(4px, calc((100% - 600px) / 2)) env(safe-area-inset-bottom);
+        background: var(--surface);
+        border-top: 2px solid var(--border);
+    }
+
+    .sidebar nav a {
+        position: relative;
+        flex-direction: column;
+        justify-content: center;
+        gap: 3px;
+        height: 50px;
+        padding: 0 2px;
+        border-left: none;
+        border-radius: 10px;
+        font-size: 0.68rem;
+        white-space: nowrap;
+    }
+
+    .sidebar nav a svg {
+        width: 21px;
+        height: 21px;
+    }
+
+    .sidebar nav a:hover {
+        background: none;
+    }
+
+    .nav-highlight {
+        border-left: none;
+        border-radius: 10px;
+    }
+
+    /* The goal count and the live dot sit on the corner of their icon */
+    .nav-badge {
+        position: absolute;
+        top: 2px;
+        left: calc(50% + 6px);
+        margin: 0;
+        padding: 0 5px;
+        font-size: 0.65rem;
+        line-height: 1.4;
+    }
+
+    .live-dot {
+        position: absolute;
+        top: 6px;
+        left: calc(50% + 10px);
+        margin: 0;
+    }
+
+    /* A session in progress: a strip above the tab bar, on every page except the Session page itself */
+    .session-card.live {
+        position: fixed;
+        left: 8px;
+        right: 8px;
+        bottom: calc(var(--tab-bar-height) + 8px);
+        z-index: 24;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: 0 12px;
+        padding: 8px 14px;
+    }
+
+    .session-card.live .session-card-text {
+        grid-row: 2;
+        font-size: 0.85rem;
+    }
+
+    .session-card.live .session-card-link {
+        grid-row: 1 / span 2;
+        grid-column: 2;
+    }
+
+    .sidebar.on-session-page .session-card.live {
+        display: none;
+    }
+
+    main {
+        padding: 16px 16px calc(var(--tab-bar-height) + 24px);
+    }
+
+    .app-layout:has(.sidebar:not(.on-session-page) .session-card.live) main {
+        padding-bottom: calc(var(--tab-bar-height) + 88px);
+    }
+
+    /* Save problems and the refresh box sit above the tab bar instead of behind it */
+    .notices {
+        bottom: calc(var(--tab-bar-height) + 12px);
+    }
+
+    .app-layout:has(.sidebar:not(.on-session-page) .session-card.live) ~ .notices,
+    .notices:has(~ .app-layout .sidebar:not(.on-session-page) .session-card.live) {
+        bottom: calc(var(--tab-bar-height) + 76px);
+    }
+}
+
+/* Phones (560px wide or less): small layout fixes so nothing gets squeezed */
+@media (max-width: 560px) {
+    /* Goal cards: title and the edit/delete buttons on one row, tags underneath, so long titles get the full width */
+    .goal-header {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto auto;
+        align-items: start;
+        gap: 6px 4px;
+    }
+
+    .goal-header h3 {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .goal-header .goal-pills {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+
+    /* Game page: the banner is short on a phone, so the title only just overlaps it and doesn't cover the art */
+    .game-header.with-banner:not(:has(.from-cover)) .game-header-info,
+    .game-header.with-banner:not(:has(.from-cover)) .progress-ring {
+        margin-top: -12px;
+    }
+
+    .game-header h2 {
+        font-size: 1.6rem;
+    }
+
+    /* Games page: the three filters share one row, the short "A-Z" one getting the least room */
+    .game-controls {
+        display: grid;
+        grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.2fr) minmax(0, 1fr);
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .game-controls select {
+        width: 100%;
+        min-width: 0;
+        padding-left: 6px;
+        padding-right: 2px;
+        font-size: 0.8rem;
+    }
+
+    /* Journal: the delete button sits in the corner instead of taking a column, and the thumbnail is smaller,
+       so notes get the card's full width */
+    .journal-item {
+        position: relative;
+    }
+
+    .journal-delete {
+        position: absolute;
+        top: 8px;
+        right: 8px;
+    }
+
+    .journal-item:has(.journal-delete) .journal-games {
+        padding-right: 28px;
+    }
+
+    .journal-thumb {
+        width: 72px;
+    }
+}
+
+/* Words that depend on the screen: "Tap" on phones and tablets, "Hover" with a mouse */
+.on-touch {
+    display: none;
+}
+
+@media (hover: none) {
+    .on-touch {
+        display: inline;
+    }
+
+    .on-mouse {
+        display: none;
+    }
 }

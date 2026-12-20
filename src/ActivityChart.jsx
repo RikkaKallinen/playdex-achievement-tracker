@@ -58,6 +58,7 @@ function ActivityChart({ buckets, period }) {
                             onMouseEnter={() => setActiveKey(bucket.key)}
                             onMouseLeave={() => setActiveKey(null)}
                             onFocus={() => setActiveKey(bucket.key)}
+                            onClick={() => setActiveKey(bucket.key)}
                             onBlur={() => setActiveKey(null)}
                         >
                             <div className="activity-bar-area">
@@ -94,7 +95,9 @@ function ActivityChart({ buckets, period }) {
                 })}
             </div>
 
-            <p className="stat-detail activity-hint">Hover a bar to see which games.</p>
+            <p className="stat-detail activity-hint">
+                <span className="on-touch">Tap</span><span className="on-mouse">Hover</span> a bar to see which games.
+            </p>
         </div>
     );
 }
