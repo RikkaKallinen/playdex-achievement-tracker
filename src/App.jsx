@@ -17,6 +17,8 @@ import WelcomePage from "./WelcomePage";
 import { useServerSave, saveAllParts, createSync, recordPart } from "./useServerSave";
 import { mergeValues } from "./mergeParts";
 import SaveStatusBar from "./SaveStatusBar";
+import UpdateNotice from "./UpdateNotice";
+import { useNewVersion } from "./useNewVersion";
 import DemoBar from "./DemoBar";
 import { isDemo } from "./demoMode";
 import { createDemoData } from "./demoData";
@@ -364,6 +366,9 @@ function App() {
             window.removeEventListener("online", checkForNewerData);
         };
     }, [storage]);
+
+    // A newer Playdex went live while this tab was open: offer a refresh (on the welcome page and in the demo too)
+    const isNewVersionReady = useNewVersion();
 
     // Leaving while a save is stuck would lose those changes, so the browser asks first
     const hasSaveProblem = Object.keys(saveProblems).length > 0;
@@ -851,7 +856,12 @@ function App() {
 
     // Signed out: the welcome page. Steam sends failed sign-ins back with ?signin=failed
     if (storage === "browser") {
-        return <WelcomePage signInFailed={new URLSearchParams(window.location.search).get("signin") === "failed"} />;
+        return (
+            <>
+                <WelcomePage signInFailed={new URLSearchParams(window.location.search).get("signin") === "failed"} />
+                {isNewVersionReady && <div className="notices"><UpdateNotice /></div>}
+            </>
+        );
     }
 
     if (!gamesLoaded || storage === "checking") {
@@ -903,7 +913,12 @@ function App() {
     return (
         <>
         {isDemo && <DemoBar />}
-        {hasSaveProblem && <SaveStatusBar problems={saveProblems} />}
+        {(hasSaveProblem || isNewVersionReady) && (
+            <div className="notices">
+                {hasSaveProblem && <SaveStatusBar problems={saveProblems} />}
+                {isNewVersionReady && <UpdateNotice isDemo={isDemo} />}
+            </div>
+        )}
         <div className="app-layout">
             <Sidebar games={activeGames} profile={profile} goals={goals} activeSession={activeSession} steamAvatarUrl={account && account.avatarUrl} isDemo={isDemo} />
 

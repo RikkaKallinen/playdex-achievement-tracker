@@ -1938,20 +1938,28 @@ details summary {
     }
 }
 
-/* A save is stuck: a box at the bottom of the screen, above everything, until it sorts itself out */
-.save-status {
+/* Boxes at the bottom of the screen, above everything: a stuck save, or a newer Playdex being ready */
+.notices {
     position: fixed;
     bottom: 16px;
     left: 50%;
     z-index: 30;
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 12px;
+    gap: 8px;
     width: max-content;
     max-width: calc(100vw - 32px);
+    transform: translateX(-50%);
+}
+
+.save-status,
+.update-notice {
+    display: flex;
+    align-items: center;
+    gap: 12px;
     padding: 10px 16px;
     box-sizing: border-box;
-    transform: translateX(-50%);
     font-size: 0.85rem;
     background: var(--surface-raised);
     border: 1px solid #f59e0b;
@@ -1959,12 +1967,18 @@ details summary {
     box-shadow: 0 8px 24px rgb(0 0 0 / 40%);
 }
 
-.save-status p {
+.update-notice {
+    border-color: var(--accent);
+}
+
+.save-status p,
+.update-notice p {
     margin: 0;
     font-weight: 600;
 }
 
-.save-status button {
+.save-status button,
+.update-notice button {
     flex-shrink: 0;
     padding: 3px 12px;
 }
