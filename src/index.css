@@ -1938,6 +1938,37 @@ details summary {
     }
 }
 
+/* A save is stuck: a box at the bottom of the screen, above everything, until it sorts itself out */
+.save-status {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: max-content;
+    max-width: calc(100vw - 32px);
+    padding: 10px 16px;
+    box-sizing: border-box;
+    transform: translateX(-50%);
+    font-size: 0.85rem;
+    background: var(--surface-raised);
+    border: 1px solid #f59e0b;
+    border-radius: var(--radius);
+    box-shadow: 0 8px 24px rgb(0 0 0 / 40%);
+}
+
+.save-status p {
+    margin: 0;
+    font-weight: 600;
+}
+
+.save-status button {
+    flex-shrink: 0;
+    padding: 3px 12px;
+}
+
 /* Welcome page (signed out): sign-in on the left, rolling feature clips on the right */
 .welcome {
     max-width: 1200px;

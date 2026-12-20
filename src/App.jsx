@@ -14,7 +14,9 @@ import SettingsPage from "./SettingsPage";
 import Sidebar from "./Sidebar";
 import ScrollToTop from "./ScrollToTop";
 import WelcomePage from "./WelcomePage";
-import { useServerSave, saveAllParts } from "./useServerSave";
+import { useServerSave, saveAllParts, createSync, recordPart } from "./useServerSave";
+import { mergeValues } from "./mergeParts";
+import SaveStatusBar from "./SaveStatusBar";
 import DemoBar from "./DemoBar";
 import { isDemo } from "./demoMode";
 import { createDemoData } from "./demoData";
@@ -29,6 +31,10 @@ function App() {
     const [storage, setStorage] = useState("checking");
     // Set once your account's data arrives, so the slower browser copy can't overwrite it if it finishes loading later
     const loadedFromServer = useRef(false);
+    // Which version of each part the account has, as far as this device knows (see useServerSave.js)
+    const syncRef = useRef(createSync());
+    // Saves that are stuck, by part, e.g. { goals: "offline" }. Empty when everything is saved
+    const [saveProblems, setSaveProblems] = useState({});
 
     const [games, setGames] = useState([]);
     const [gamesLoaded, setGamesLoaded] = useState(false);
@@ -201,9 +207,12 @@ function App() {
                     if (!response.ok) {
                         throw new Error("Status " + response.status);
                     }
-                    const saved = await response.json();
+                    const { parts: saved, versions } = await response.json();
 
                     if (Object.keys(saved).length > 0) {
+                        for (const [part, data] of Object.entries(saved)) {
+                            recordPart(syncRef.current, part, data, versions[part]);
+                        }
                         applySavedParts(saved, me);
                         setStorage("server");
                         return;
@@ -241,11 +250,134 @@ function App() {
         [hiddenPlatforms, accentColor, profile]
     );
     const savingToServer = storage === "server";
-    useServerSave("games", games, savingToServer);
-    useServerSave("goals", goals, savingToServer);
-    useServerSave("sessions", sessions, savingToServer);
-    useServerSave("journalEntries", journalEntries, savingToServer);
-    useServerSave("settings", settingsPart, savingToServer);
+    useServerSave("games", games, savingToServer, syncRef, handleSaveResult);
+    useServerSave("goals", goals, savingToServer, syncRef, handleSaveResult);
+    useServerSave("sessions", sessions, savingToServer, syncRef, handleSaveResult);
+    useServerSave("journalEntries", journalEntries, savingToServer, syncRef, handleSaveResult);
+    useServerSave("settings", settingsPart, savingToServer, syncRef, handleSaveResult);
+
+    // Another device saved this part since this device last loaded or saved it. Both sets of changes are combined
+    // (see mergeParts.js), and the combined copy then saves on its own because it differs from the account's
+    function mergeIn(part, remote, version) {
+        const record = syncRef.current.parts[part];
+        if (remote === null) {
+            // The account has no copy any more, so the next save creates it again
+            syncRef.current.parts[part] = { version: null, json: undefined };
+            return;
+        }
+
+        const base = record && record.json ? JSON.parse(record.json) : undefined;
+        recordPart(syncRef.current, part, remote, version);
+
+        if (part === "settings") {
+            setHiddenPlatforms((current) => mergeValues(base?.hiddenPlatforms, current, remote.hiddenPlatforms) || []);
+            setAccentColor((current) => mergeValues(base?.accentColor, current, remote.accentColor) || "green");
+            // The Steam ID always stays the signed-in account's
+            setProfile((current) => ({
+                name: "", avatarUrl: "", gamertags: [],
+                ...mergeValues(base?.profile, current, remote.profile),
+                steamId: current.steamId
+            }));
+            return;
+        }
+
+        const setPart = { games: setGames, goals: setGoals, sessions: setSessions, journalEntries: setJournalEntries }[part];
+        setPart((current) => mergeValues(base, current, remote) || []);
+    }
+
+    function handleSaveResult(part, outcome) {
+        if (outcome.result === "conflict") {
+            mergeIn(part, outcome.data, outcome.version);
+        }
+
+        const problem = outcome.result === "saved" || outcome.result === "conflict" ? null : outcome.result;
+        setSaveProblems((current) => {
+            if ((current[part] || null) === problem) {
+                return current;
+            }
+            const next = { ...current };
+            if (problem) {
+                next[part] = problem;
+            } else {
+                delete next[part];
+            }
+            return next;
+        });
+    }
+
+    // Coming back to Playdex (switching tabs, unlocking your phone, reconnecting), and once a minute while it's open:
+    // ask which parts another device has changed, and bring those in before you edit an old copy
+    const isChecking = useRef(false);
+    const mergeInRef = useRef(mergeIn);
+    useEffect(() => {
+        mergeInRef.current = mergeIn;
+    });
+
+    useEffect(() => {
+        if (storage !== "server") {
+            return;
+        }
+
+        async function checkForNewerData() {
+            if (document.visibilityState !== "visible" || isChecking.current) {
+                return;
+            }
+
+            isChecking.current = true;
+            try {
+                const response = await fetch("/api/data/versions", { signal: AbortSignal.timeout(10000) });
+                if (!response.ok) {
+                    return;
+                }
+
+                const versions = await response.json();
+                for (const [part, version] of Object.entries(versions)) {
+                    // Already up to date, or one of this device's own saves is on its way and will sort it out
+                    if (syncRef.current.parts[part]?.version === version || syncRef.current.saving[part]) {
+                        continue;
+                    }
+
+                    const partResponse = await fetch("/api/data/" + part, { signal: AbortSignal.timeout(20000) });
+                    if (!partResponse.ok) {
+                        continue;
+                    }
+                    const newer = await partResponse.json();
+                    // Checked again: a save from this device may have landed while that downloaded
+                    if (syncRef.current.parts[part]?.version === newer.version || syncRef.current.saving[part]) {
+                        continue;
+                    }
+                    mergeInRef.current(part, newer.data, newer.version);
+                }
+            } catch (error) {
+                console.error("Couldn't check for changes from your other devices", error);
+            } finally {
+                isChecking.current = false;
+            }
+        }
+
+        const timer = setInterval(checkForNewerData, 60000);
+        document.addEventListener("visibilitychange", checkForNewerData);
+        window.addEventListener("online", checkForNewerData);
+        return () => {
+            clearInterval(timer);
+            document.removeEventListener("visibilitychange", checkForNewerData);
+            window.removeEventListener("online", checkForNewerData);
+        };
+    }, [storage]);
+
+    // Leaving while a save is stuck would lose those changes, so the browser asks first
+    const hasSaveProblem = Object.keys(saveProblems).length > 0;
+    useEffect(() => {
+        if (!hasSaveProblem) {
+            return;
+        }
+
+        function warn(event) {
+            event.preventDefault();
+        }
+        window.addEventListener("beforeunload", warn);
+        return () => window.removeEventListener("beforeunload", warn);
+    }, [hasSaveProblem]);
 
     // First sign-in to an empty account: copy everything in this browser up to it
     const [isMovingData, setIsMovingData] = useState(false);
@@ -256,7 +388,7 @@ function App() {
         setMoveError("");
         try {
             const movedProfile = { ...profile, steamId: account.steamId };
-            await saveAllParts({ games, goals, sessions, journalEntries, settings: { ...settingsPart, profile: movedProfile } });
+            await saveAllParts(syncRef.current, { games, goals, sessions, journalEntries, settings: { ...settingsPart, profile: movedProfile } });
             // Remember which account this browser's copy went to, so it's never offered to anyone else
             localStorage.setItem("playdex-moved-to", account.steamId);
             loadedFromServer.current = true;
@@ -274,7 +406,7 @@ function App() {
         applySavedParts({}, me);
         setStorage("server");
         // Saving settings marks the account as set up, so this question isn't asked again next time
-        saveAllParts({ settings: { hiddenPlatforms: [], accentColor: "green", profile: freshProfile(me) } })
+        saveAllParts(syncRef.current, { settings: { hiddenPlatforms: [], accentColor: "green", profile: freshProfile(me) } })
             .catch((error) => console.error("Couldn't save your settings", error));
     }
 
@@ -696,7 +828,7 @@ function App() {
         };
     }
 
-    // Replaces everything with the backup's copy. The save effects above then write it to the browser as usual
+    // Replaces everything with the backup's copy. The save effects above then save it as usual
     function restoreBackup(backup) {
         setGames(backup.games);
         setGoals(backup.goals);
@@ -771,6 +903,7 @@ function App() {
     return (
         <>
         {isDemo && <DemoBar />}
+        {hasSaveProblem && <SaveStatusBar problems={saveProblems} />}
         <div className="app-layout">
             <Sidebar games={activeGames} profile={profile} goals={goals} activeSession={activeSession} steamAvatarUrl={account && account.avatarUrl} isDemo={isDemo} />
 

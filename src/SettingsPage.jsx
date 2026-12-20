@@ -320,8 +320,8 @@ function SettingsPage({ isDemo, account, onSignOut, games, hiddenPlatforms, onTo
             ) : (
                 <>
                     <p>
-                        Your games, goals, sessions, journal and settings are only saved in this browser.
-                        Download a backup before testing things out or clearing your browser data.
+                        Your games, goals, sessions, journal and settings are saved to your Steam account here.
+                        A backup is a copy on your computer, to keep or to bring things back from.
                     </p>
                     <div className="button-row">
                         <button type="button" onClick={() => downloadBackup(onBuildBackup())}>

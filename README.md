@@ -77,4 +77,4 @@ prisma/    the database setup
 
 ---
 
-© 2026 Rikka Kallinen. All rights reserved.
+© 2026 Rikka Kallinen. All rights reserved. This code is shared so people can see my work. Please don't copy or reuse it without asking.
