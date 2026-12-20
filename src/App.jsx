@@ -128,7 +128,7 @@ function App() {
         const shownAccent = storage === "browser" ? "green" : accentColor;
         document.documentElement.dataset.accent = shownAccent;
         // The browser tab icon and the home screen icon match it
-        document.querySelector('link[rel="icon"]').href = "/icons/" + shownAccent + ".svg";
+        document.querySelector('link[rel="icon"]').href = "/icons/" + shownAccent + ".png";
         document.querySelector('link[rel="apple-touch-icon"]').href = "/icons/" + shownAccent + ".png";
     }, [accentColor, storage]);
 
