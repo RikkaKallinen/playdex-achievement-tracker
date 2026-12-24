@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#134e4a"/></linearGradient><linearGradient id="fall" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#bae6fd"/><stop offset="1" stop-color="#e0f2fe" stop-opacity=".6"/></linearGradient><radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop stop-color="#facc15"/><stop offset="1" stop-color="#facc15" stop-opacity="0"/></radialGradient></defs>
-<rect width="1600" height="900" fill="url(#bg)"/>
-<g fill="#fff" opacity=".7"><circle cx="200" cy="90" r="2"/><circle cx="420" cy="160" r="1.5"/><circle cx="1240" cy="70" r="2"/><circle cx="1420" cy="190" r="1.5"/><circle cx="980" cy="120" r="1.5"/></g>
-<path d="M0 900 V300 L250 220 L520 330 L560 900Z" fill="#1f3b3a"/><path d="M1600 900 V260 L1350 200 L1040 320 L1000 900Z" fill="#1f3b3a"/>
-<rect x="560" y="300" width="440" height="520" fill="url(#fall)"/><g stroke="#fff" stroke-width="6" opacity=".5"><path d="M620 320 V780"/><path d="M720 300 V800"/><path d="M840 310 V790"/><path d="M940 320 V780"/></g>
-<ellipse cx="780" cy="830" rx="520" ry="70" fill="#0e7490" opacity=".8"/><ellipse cx="780" cy="810" rx="300" ry="30" fill="#fff" opacity=".35"/>
-<circle cx="780" cy="560" r="150" fill="url(#glow)" opacity=".8"/><path d="M780 510 L815 560 L780 610 L745 560Z" fill="#fde047"/>
-<g fill="#0b1f1f"><path d="M0 900 V640 L70 520 L140 660 L210 560 L280 900Z"/><path d="M1600 900 V620 L1530 500 L1460 650 L1390 540 L1320 900Z"/></g>
-<g font-family="Verdana, sans-serif" fill="#fff"><rect x="520" y="60" width="560" height="74" rx="16" fill="#000" opacity=".5"/><text x="800" y="108" font-size="32" text-anchor="middle">Something glints behind the water…</text></g></svg>

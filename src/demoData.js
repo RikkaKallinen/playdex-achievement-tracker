@@ -93,7 +93,7 @@ function session(id, daysAgo, minutes, gameIds, goalIds, summaries = [], keptGoa
     };
 }
 
-// One of the demo's sample screenshots: a made-up game capture in public/demo/shots, e.g. demoShot("cinderwatch-wave-30")
+// One of the demo's sample screenshots: a made-up game capture in public/demo/shots, e.g. demoShot("square-one-night-30")
 function demoShot(name) {
     return { id: name, width: 1600, height: 900 };
 }
@@ -106,82 +106,82 @@ function journalEntry(id, daysAgo, gameId, text) {
 export function createDemoData() {
     const games = [
         {
-            id: "skyward-arena",
-            title: "Skyward Arena",
+            id: "lawn-order",
+            title: "Lawn Order",
             platform: "steam",
             otherPlatform: "",
-            coverUrl: "/demo/skyward-arena.svg",
-            genres: ["Action"],
+            coverUrl: "/demo/lawn-order.svg",
+            genres: ["Survival", "Adventure"],
             playtimeMinutes: 8520,
             lastPlayed: dateString(0),
             achievements: [
-                steamAchievement("Cloudbreaker", "Win a match without touching the ground.", 0, 4.1),
-                steamAchievement("Team Player", "Assist teammates 100 times.", 2, 38.5),
-                steamAchievement("Photo Finish", "Win a round in the last second.", 9, 12.7),
-                steamAchievement("Ranked Up", "Reach Silver rank.", 41, 44.2),
-                steamAchievement("Warm Welcome", "Win your first match.", 204, 88.9),
-                steamAchievement("First Flight", "Finish the training course.", 204, 96.3),
-                steamAchievement("Century Club", "Win 100 matches.", null, 9.8, [73, 100]),
-                steamAchievement("Untouchable", "Win 5 matches in a row.", null, 6.2),
-                steamAchievement("Golden Wings", "Reach Gold rank.", null, 11.4)
+                steamAchievement("Eight Legs, Zero Chill", "Defeat the garden spider without taking a hit.", 0, 4.1),
+                steamAchievement("Juice Box Hero", "Drink from 100 dew drops.", 2, 38.5),
+                steamAchievement("Mow Problems", "Survive the lawnmower passing overhead.", 9, 12.7),
+                steamAchievement("Table for One", "Build a base on the picnic table.", 41, 44.2),
+                steamAchievement("Ant Venture", "Befriend your first ant.", 204, 88.9),
+                steamAchievement("Tiny Beginnings", "Wake up shrunk in the grass.", 204, 96.3),
+                steamAchievement("Pebble Hoarder", "Collect 100 pebbles.", null, 9.8, [73, 100]),
+                steamAchievement("Sting Operation", "Clear out a wasp nest.", null, 6.2),
+                steamAchievement("Yard Sale", "Explore every corner of the backyard.", null, 11.4)
             ]
         },
         {
-            id: "hollow-pines",
-            title: "Hollow Pines",
+            id: "reel-bad-idea",
+            title: "Reel Bad Idea",
             platform: "steam",
             otherPlatform: "",
-            coverUrl: "/demo/hollow-pines.svg",
-            genres: ["Adventure"],
+            coverUrl: "/demo/reel-bad-idea.svg",
+            genres: ["Horror", "Adventure"],
             playtimeMinutes: 2310,
             lastPlayed: dateString(1),
             achievements: [
-                steamAchievement("Night Owl", "Survive until sunrise.", 1, 21.6),
-                steamAchievement("Old Friends", "Finish the ranger's story.", 4, 17.3),
-                steamAchievement("Cartographer", "Uncover the whole map.", 12, 14.9),
-                steamAchievement("Campfire Stories", "Rest at 10 campfires.", 34, 52.4),
-                steamAchievement("Lost and Found", "Find your first relic.", 34, 79.1),
-                steamAchievement("Into the Woods", "Leave the village.", 34, 94.7),
-                steamAchievement("Relic Hunter", "Find 20 hidden relics.", null, 8.4, [17, 20]),
+                steamAchievement("Dawn Patrol", "Survive a whole night out on the water.", 1, 21.6),
+                steamAchievement("Keeper of the Light", "Finish the lighthouse keeper's story.", 4, 17.3),
+                steamAchievement("Uncharted Waters", "Chart the whole bay.", 12, 14.9),
+                steamAchievement("Running on Fumes", "Refill your lantern 10 times.", 34, 52.4),
+                steamAchievement("That's Not a Fish", "Reel in your first cursed catch.", 34, 79.1),
+                steamAchievement("Cast Off", "Leave the harbor.", 34, 94.7),
+                steamAchievement("Strange Catches", "Reel in 20 cursed catches.", null, 8.4, [17, 20]),
                 // Hidden on Steam: shows as "Hidden achievement. Show description" until it's unlocked
-                { ...steamAchievement("What the Trees Know", "See the true ending.", null, 5.5), hidden: true }
+                { ...steamAchievement("What Lies Beneath", "See the true ending.", null, 5.5), hidden: true }
             ]
         },
         {
-            id: "tidewater-acres",
-            title: "Tidewater Acres",
+            id: "turnip-for-what",
+            title: "Turnip for What",
             platform: "steam",
             otherPlatform: "",
-            coverUrl: "/demo/tidewater-acres.svg",
+            coverUrl: "/demo/turnip-for-what.svg",
             genres: ["Simulation", "Casual"],
             playtimeMinutes: 11940,
             lastPlayed: dateString(16),
             achievements: [
                 steamAchievement("Full Harvest", "Grow every crop at least once.", 16, 7.6),
                 steamAchievement("Pillar of the Community", "Befriend everyone in town.", 57, 10.2),
-                steamAchievement("Gone Fishing", "Catch 50 fish.", 118, 41.8),
-                steamAchievement("Barn Raising", "Build your first barn.", 236, 63.5),
+                steamAchievement("Fishing for Compliments", "Catch 50 fish.", 118, 41.8),
+                steamAchievement("Barn to Be Wild", "Build your first barn.", 236, 63.5),
                 steamAchievement("Salt of the Earth", "Finish your first year.", 301, 35.9),
                 steamAchievement("Green Thumb", "Harvest your first crop.", 412, 91.2)
             ]
         },
         {
-            id: "cinderwatch-keep",
-            title: "Cinderwatch Keep",
+            id: "square-one",
+            title: "Square One",
             platform: "steam",
             otherPlatform: "",
-            coverUrl: "/demo/cinderwatch-keep.svg",
-            genres: ["Strategy"],
+            coverUrl: "/demo/square-one.svg",
+            genres: ["Sandbox", "Survival"],
             playtimeMinutes: 5280,
             lastPlayed: dateString(5),
             achievements: [
-                steamAchievement("Hold the Line", "Survive a siege with one wall standing.", 5, 3.2),
-                steamAchievement("Master Builder", "Fully upgrade the keep.", 71, 18.8),
-                steamAchievement("Peace Treaty", "Win a campaign without attacking first.", 152, 6.9),
-                steamAchievement("First Watch", "Survive your first night.", 498, 90.4),
-                steamAchievement("Stone by Stone", "Build 500 walls.", null, 15.3, [340, 500]),
-                steamAchievement("Long Winter", "Finish a campaign on Hard.", null, 4.7),
-                steamAchievement("No One Left Behind", "Win a campaign without losing a villager.", null, 2.1)
+                steamAchievement("Thirty Nights", "Survive 30 nights in a row.", 5, 3.2),
+                steamAchievement("Head in the Clouds", "Build higher than the clouds.", 71, 18.8),
+                steamAchievement("Pacifist Mode", "Survive a night without hitting anything.", 152, 6.9),
+                steamAchievement("Back to Square One", "Craft your first tool.", 498, 90.4),
+                steamAchievement("Block Party", "Place 500 blocks.", null, 15.3, [340, 500]),
+                steamAchievement("Rock Bottom", "Dig to the bottom of the world.", null, 4.7),
+                steamAchievement("Petting Zoo", "Tame one of every animal.", null, 2.1)
             ]
         },
         {
@@ -203,33 +203,33 @@ export function createDemoData() {
             ]
         },
         {
-            id: "neon-switchback",
-            title: "Neon Switchback",
+            id: "partly-smitten",
+            title: "Partly Smitten",
             platform: "xbox",
             otherPlatform: "",
-            coverUrl: "/demo/neon-switchback.svg",
-            genres: ["Racing"],
+            coverUrl: "/demo/partly-smitten.svg",
+            genres: ["Simulation"],
             achievements: [
-                xboxAchievement("Perfect Line", "Finish a race without hitting a wall.", 3, 50),
-                xboxAchievement("Night Shift", "Win 10 night races.", 44, 25),
-                xboxAchievement("Tuned In", "Fully upgrade a car.", 176, 25),
-                xboxAchievement("Green Light", "Finish your first race.", 623, 10),
-                xboxAchievement("King of the Hill", "Win every mountain race.", null, 75),
-                xboxAchievement("Ghost Rider", "Beat a developer's ghost time.", null, 100)
+                xboxAchievement("Smooth Talker", "Finish a date without one awkward answer.", 3, 50),
+                xboxAchievement("Mist Opportunities", "Go on 10 dates with Fog.", 44, 25),
+                xboxAchievement("Heat Wave", "Max out your bond with Summer.", 176, 25),
+                xboxAchievement("First Forecast", "Say hello to your first weather.", 623, 10),
+                xboxAchievement("Four Seasons", "Go on a date with every season.", null, 75),
+                xboxAchievement("Eye of the Storm", "Get the happy ending with Hurricane.", null, 100)
             ]
         },
         {
-            id: "moonlit-noodles",
-            title: "Moonlit Noodles",
+            id: "loan-shark-island",
+            title: "Loan Shark Island",
             platform: "other",
             otherPlatform: "Switch",
-            coverUrl: "/demo/moonlit-noodles.svg",
+            coverUrl: "/demo/loan-shark-island.svg",
             genres: ["Casual"],
             achievements: [
-                achievement("Five-Star Broth", "Earn a perfect review.", 23, { notes: "Extra ginger. It was always the ginger." }),
-                achievement("Regulars", "Serve the same customer 10 times.", 133),
-                achievement("Opening Night", "Serve your first bowl.", 760),
-                achievement("Secret Menu", "Discover every hidden recipe.", null)
+                achievement("Five-Star Island", "Earn a perfect island rating.", 23, { notes: "It was the flowers. It was always the flowers." }),
+                achievement("Good Neighbors", "Have the same neighbor visit 10 times.", 133),
+                achievement("Moving Day", "Move into your tent.", 760),
+                achievement("Debt Free", "Pay back every single loan.", null)
             ]
         },
         {
@@ -250,44 +250,44 @@ export function createDemoData() {
     ];
 
     const goals = [
-        openGoal("goal-ranked", "Win 50 ranked matches", "skyward-arena", ["Challenge"], { target: 50, progress: 38 }),
-        achievementGoal("goal-relics", "Relic Hunter", "hollow-pines", ["Exploration"]),
-        openGoal("goal-ending", "See every ending", "hollow-pines", ["Story"], { target: 4, progress: 2 }),
-        achievementGoal("goal-mountain", "King of the Hill", "neon-switchback", ["Challenge"]),
-        openGoal("goal-hard", "Finish a campaign on Hard", "cinderwatch-keep", ["Challenge"]),
+        openGoal("goal-bugs", "Catalog 50 bugs", "lawn-order", ["Collection"], { target: 50, progress: 38 }),
+        achievementGoal("goal-catches", "Strange Catches", "reel-bad-idea", ["Exploration"]),
+        openGoal("goal-ending", "See every ending", "reel-bad-idea", ["Story"], { target: 4, progress: 2 }),
+        achievementGoal("goal-seasons", "Four Seasons", "partly-smitten", ["Story"]),
+        openGoal("goal-hard", "Survive a night on Hard", "square-one", ["Challenge"]),
         openGoal("goal-backlog", "Start one game from the backlog", "", ["Backlog"]),
         openGoal("goal-weapon", "Forge a legendary weapon", "starfall-covenant", ["Story"], { completedDaysAgo: 19 }),
-        openGoal("goal-walls", "Reach wave 30", "cinderwatch-keep", ["Challenge"], { target: 30, progress: 30, completedDaysAgo: 5 }),
-        openGoal("goal-orchard", "Plant a full orchard", "tidewater-acres", ["Cozy"], { target: 24, progress: 24, completedDaysAgo: 18 })
+        openGoal("goal-nights", "Survive 30 nights", "square-one", ["Challenge"], { target: 30, progress: 30, completedDaysAgo: 5 }),
+        openGoal("goal-orchard", "Plant a full orchard", "turnip-for-what", ["Cozy"], { target: 24, progress: 24, completedDaysAgo: 18 })
     ];
 
     const sessions = [
-        session("session-8", 1, 125, ["hollow-pines"], ["goal-relics", "goal-ending"], [
-            { gameId: "hollow-pines", text: "Made it to sunrise with one match left. Three relics to go, and I think one is behind the waterfall." }
-        ], ["goal-relics", "goal-ending"], [demoShot("hollow-pines-sunrise"), demoShot("hollow-pines-waterfall")]),
-        session("session-7", 3, 55, ["neon-switchback"], ["goal-mountain"], [
-            { gameId: "neon-switchback", text: "Finally a clean run. Braking earlier on the second hairpin made all the difference." }
+        session("session-8", 1, 125, ["reel-bad-idea"], ["goal-catches", "goal-ending"], [
+            { gameId: "reel-bad-idea", text: "Made it to dawn on the last drop of lantern oil. Three cursed catches to go, and I swear something followed the boat home." }
+        ], ["goal-catches", "goal-ending"], [demoShot("reel-bad-idea-dawn"), demoShot("reel-bad-idea-circling")]),
+        session("session-7", 3, 55, ["partly-smitten"], ["goal-seasons"], [
+            { gameId: "partly-smitten", text: "Fog finally opened up about why it's always so distant. I didn't pick the joke answer. Growth." }
         ]),
-        session("session-6", 5, 160, ["cinderwatch-keep"], ["goal-walls"], [
-            { gameId: "cinderwatch-keep", text: "Wave 30 with a single wall standing. My hands were shaking." }
-        ], [], [demoShot("cinderwatch-wave-30")]),
+        session("session-6", 5, 160, ["square-one"], ["goal-nights"], [
+            { gameId: "square-one", text: "Night 30. The house is mostly holes now, but it's my holes." }
+        ], [], [demoShot("square-one-night-30")]),
         session("session-5", 8, 190, ["starfall-covenant"], [], [
             { gameId: "starfall-covenant", text: "Finished the story. I'm not ready to talk about the ending." }
         ]),
-        session("session-4", 12, 95, ["hollow-pines", "skyward-arena"], ["goal-ranked"]),
+        session("session-4", 12, 95, ["reel-bad-idea", "lawn-order"], ["goal-bugs"]),
         session("session-3", 19, 140, ["starfall-covenant"], ["goal-weapon"], [
             { gameId: "starfall-covenant", text: "Spent the whole evening hunting star iron. Worth it." }
         ]),
-        session("session-2", 41, 110, ["skyward-arena"], ["goal-ranked"]),
-        session("session-1", 71, 150, ["cinderwatch-keep"], [])
+        session("session-2", 41, 110, ["lawn-order"], ["goal-bugs"]),
+        session("session-1", 71, 150, ["square-one"], [])
     ];
 
     const journalEntries = [
-        { ...journalEntry("entry-6", 0, "skyward-arena", "Won a whole match from the air. Nobody is going to believe me."), screenshots: [demoShot("skyward-arena-air-win")] },
-        journalEntry("entry-5", 6, "hollow-pines", "The ranger has been leaving the lanterns on for me this whole time. I only just noticed."),
-        journalEntry("entry-4", 14, "tidewater-acres", "Rainy day in town, so I reorganised every single chest. Very satisfying."),
-        journalEntry("entry-3", 23, "moonlit-noodles", "A perfect review from the grumpiest customer in the game."),
-        journalEntry("entry-2", 48, "neon-switchback", "Repainted the car teal. It's faster now. That's just science."),
+        { ...journalEntry("entry-6", 0, "lawn-order", "Beat the garden spider without getting hit once. Screamed the entire time."), screenshots: [demoShot("lawn-order-spider-win")] },
+        journalEntry("entry-5", 6, "reel-bad-idea", "The lighthouse keeper has been leaving the light on for me this whole time. I only just noticed."),
+        journalEntry("entry-4", 14, "turnip-for-what", "Rainy day in town, so I reorganised every single chest. Very satisfying."),
+        journalEntry("entry-3", 23, "loan-shark-island", "Perfect island rating. Even the grumpy frog next door said it was \"fine\"."),
+        journalEntry("entry-2", 48, "partly-smitten", "Told Drizzle I liked its new look. It's the same rain. That's just love."),
         journalEntry("entry-1", 97, "starfall-covenant", "Started this one on a whim. The music in the first town is lovely.")
     ];
 

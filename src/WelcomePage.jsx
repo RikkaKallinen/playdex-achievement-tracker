@@ -49,12 +49,12 @@ function AchievementsClip() {
         <div className="welcome-clip-stack">
             <AchievementCard
                 achievement={{
-                    name: "Relic Hunter",
-                    description: "Find 20 hidden relics.",
+                    name: "Strange Catches",
+                    description: "Reel in 20 cursed catches.",
                     source: "steam",
                     earned: unlocked,
                     earnedDate: unlocked ? today() : null,
-                    progressStat: "relics",
+                    progressStat: "cursed_catches",
                     progressValue: progress,
                     progressTarget: 20,
                     rarity: 8.4
@@ -75,8 +75,8 @@ function AchievementsClip() {
 }
 
 const sampleGames = [
-    { id: "arena", title: "Skyward Arena", achievements: [] },
-    { id: "pines", title: "Hollow Pines", achievements: [] }
+    { id: "lawn", title: "Lawn Order", achievements: [] },
+    { id: "reel", title: "Reel Bad Idea", achievements: [] }
 ];
 
 function GoalsClip() {
@@ -93,13 +93,13 @@ function GoalsClip() {
                 goal={{
                     id: "demo-goal",
                     type: "open",
-                    text: "Win 50 ranked matches",
-                    gameId: "arena",
+                    text: "Catalog 50 bugs",
+                    gameId: "lawn",
                     target: 50,
                     progress: progress,
                     completed: completed,
                     completedDate: completed ? today() : null,
-                    tags: ["Challenge"]
+                    tags: ["Collection"]
                 }}
             />
             <GoalCard
@@ -108,8 +108,8 @@ function GoalsClip() {
                 goal={{
                     id: "demo-goal-2",
                     type: "open",
-                    text: "Find every secret area",
-                    gameId: "pines",
+                    text: "Chart the whole bay",
+                    gameId: "reel",
                     target: null,
                     progress: 0,
                     completed: false,
@@ -137,8 +137,8 @@ function SessionClip() {
                 <span className="stat-detail">of 3 goals done</span>
             </div>
             <div className="welcome-session-games">
-                <span className="badge badge-game">Skyward Arena</span>
-                <span className="badge badge-game">Hollow Pines</span>
+                <span className="badge badge-game">Lawn Order</span>
+                <span className="badge badge-game">Reel Bad Idea</span>
             </div>
         </div>
     );
@@ -164,7 +164,7 @@ function SummaryClip() {
     );
 }
 
-const journalText = "Found the last relic behind the waterfall. Two weeks of searching and it was right there the whole time.";
+const journalText = "Reeled in the last cursed catch at dawn. Two weeks of fishing and it was under the dock the whole time.";
 
 function JournalClip() {
     const elapsed = useClipTime();
@@ -174,9 +174,9 @@ function JournalClip() {
     return (
         <article className="journal-item welcome-journal">
             <div className="journal-body">
-                <p className="label">{formatDate(today())} · Hollow Pines</p>
+                <p className="label">{formatDate(today())} · Reel Bad Idea</p>
                 <blockquote className="journal-quote">
-                    <span className="journal-quote-game">Relic Hunter</span>
+                    <span className="journal-quote-game">Strange Catches</span>
                     {shownText}
                     <span className="welcome-caret" aria-hidden="true" />
                 </blockquote>
