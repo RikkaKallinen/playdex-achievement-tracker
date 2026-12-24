@@ -1,3 +1,5 @@
+const recentDays = 3;
+
 // How much a game had been played when its achievements were last fetched, e.g. { playtimeMinutes: 1260, lastPlayed: "2026-12-19" }
 function playAt(steamGame) {
     return { playtimeMinutes: steamGame.playtimeMinutes, lastPlayed: steamGame.lastPlayed };
@@ -8,6 +10,12 @@ function playAt(steamGame) {
 export function needsAchievementCheck(games, steamGame) {
     const saved = games.find((game) => isSameGame(game, steamGame));
     if (!saved) {
+        return true;
+    }
+
+    // Played in the last 3 days (lastPlayed is e.g. "2026-12-23"): always checked, whatever the play time says. An older
+    // sync may have saved its hours without getting its achievements, and Steam can be slow to update hours
+    if (steamGame.lastPlayed && Date.now() - new Date(steamGame.lastPlayed).getTime() < recentDays * 24 * 60 * 60 * 1000) {
         return true;
     }
 

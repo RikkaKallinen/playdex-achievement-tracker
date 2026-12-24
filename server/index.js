@@ -178,6 +178,10 @@ app.get("/api/steam/achievements", async (request, response) => {
         appid: request.query.appId
     });
 
+    // Asked for at the same time rather than one after another: these don't depend on each other.
+    // The schema request can't fail out loud (null instead), since nothing may be waiting on it if the player one fails
+    const schemaRequest = fetch("https://api.steampowered.com/ISteamUserStats/GetSchemaForGame/v2/?" + params).catch(() => null);
+    const rarityRequest = getRarity(request.query.appId);
     const playerResponse = await fetch("https://api.steampowered.com/ISteamUserStats/GetPlayerAchievements/v1/?" + params);
 
     // Only "Requested app has no stats" really means the game has no achievements. Anything else (Steam blocking us
@@ -195,21 +199,23 @@ app.get("/api/steam/achievements", async (request, response) => {
         return;
     }
 
-    const schemaResponse = await fetch("https://api.steampowered.com/ISteamUserStats/GetSchemaForGame/v2/?" + params);
-    if (!schemaResponse.ok) {
+    const schemaResponse = await schemaRequest;
+    if (!schemaResponse || !schemaResponse.ok) {
         response.status(502).json({ error: "busy" });
         return;
     }
     const playerData = await playerResponse.json();
     const schemaData = await schemaResponse.json();
-    const stats = await getStats(params, schemaData);
-
-    const rarity = await getRarity(request.query.appId);
     const playerAchievements = playerData.playerstats.achievements || [];
     const schemaAchievements = schemaData.game.availableGameStats?.achievements || [];
-    const hiddenDescriptions = schemaAchievements.some((achievement) => achievement.hidden === 1 && !achievement.description)
-        ? await getHiddenDescriptions(request.query.appId)
-        : {};
+    // These two need the schema first, so they go together once it's in
+    const [stats, hiddenDescriptions, rarity] = await Promise.all([
+        getStats(params, schemaData),
+        schemaAchievements.some((achievement) => achievement.hidden === 1 && !achievement.description)
+            ? getHiddenDescriptions(request.query.appId)
+            : {},
+        rarityRequest
+    ]);
 
     const achievements = schemaAchievements.map((schemaAchievement) => {
         const playerAchievement = playerAchievements.find((achievement) => achievement.apiname === schemaAchievement.name);

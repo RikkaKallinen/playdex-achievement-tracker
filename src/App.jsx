@@ -476,31 +476,37 @@ function App() {
         let failedInARow = 0;
         let achievementProblem = null;
         const gamesToCheck = quick ? steamGames.filter((steamGame) => needsAchievementCheck(games, steamGame)) : steamGames;
+        let nextIndex = 0;
+        let doneCount = 0;
 
-        for (let index = 0; index < gamesToCheck.length; index++) {
-            const steamGame = gamesToCheck[index];
-            setSyncStatus("Getting achievements " + (index + 1) + " of " + gamesToCheck.length + ": " + steamGame.title);
+        // Three games are checked at a time: faster than one by one, and still gentle enough that Steam doesn't refuse
+        async function checkGames() {
+            while (nextIndex < gamesToCheck.length && !achievementProblem) {
+                const steamGame = gamesToCheck[nextIndex];
+                nextIndex++;
 
-            const achievementsResponse = await fetch("/api/steam/achievements?steamId=" + profile.steamId + "&appId=" + steamGame.steamAppId);
-            if (achievementsResponse.ok) {
-                failedInARow = 0;
-                const achievementData = await achievementsResponse.json();
-                steamGame.achievements = achievementData.achievements;
-                steamGame.stats = achievementData.stats;
-                continue;
-            }
+                const achievementsResponse = await fetch("/api/steam/achievements?steamId=" + profile.steamId + "&appId=" + steamGame.steamAppId);
+                doneCount++;
+                setSyncStatus("Getting achievements " + doneCount + " of " + gamesToCheck.length + ": " + steamGame.title);
+                if (achievementsResponse.ok) {
+                    failedInARow = 0;
+                    const achievementData = await achievementsResponse.json();
+                    steamGame.achievements = achievementData.achievements;
+                    steamGame.stats = achievementData.stats;
+                    continue;
+                }
 
-            failedInARow++;
-            const { error } = await achievementsResponse.json().catch(() => ({}));
-            if (error === "private") {
-                achievementProblem = "private";
-                break;
-            }
-            if (failedInARow >= 5) {
-                achievementProblem = "busy";
-                break;
+                failedInARow++;
+                const { error } = await achievementsResponse.json().catch(() => ({}));
+                if (error === "private") {
+                    achievementProblem = "private";
+                } else if (failedInARow >= 5) {
+                    achievementProblem = "busy";
+                }
             }
         }
+
+        await Promise.all([checkGames(), checkGames(), checkGames()]);
 
         const gamesNeedingGenres = steamGames.filter((steamGame) => {
             const playdexGame = games.find((game) => game.steamAppId === steamGame.steamAppId);
