@@ -181,11 +181,11 @@ export function SessionNoteForm({ games, sessionGames, onAdd, onCancel }) {
                 </>
             )}
 
-            <label htmlFor="note-text">Note</label>
+            <label htmlFor="note-text">Story</label>
             <textarea id="note-text" rows="3" value={text} onChange={(event) => setText(event.target.value)} required />
 
             <div className="button-row">
-                <button type="submit" disabled={!gameId}>Add note</button>
+                <button type="submit" disabled={!gameId}>Save story</button>
                 <button type="button" className="button-quiet" onClick={onCancel}>Cancel</button>
             </div>
         </form>

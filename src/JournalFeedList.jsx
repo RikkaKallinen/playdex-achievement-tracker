@@ -127,7 +127,7 @@ function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntr
                             <EditWritingForm
                                 fields={item.summaries.map((summary, index) => ({
                                     key: index,
-                                    label: summary.game ? summary.game.title : "Note",
+                                    label: summary.game ? summary.game.title : "Story",
                                     text: summary.text
                                 }))}
                                 onSave={(texts) => {
@@ -158,11 +158,11 @@ function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntr
                     ) : !isEditing && (
                         <div className="journal-actions">
                             <button type="button" className="button-quiet journal-add-note" onClick={() => setIsAddingNote(true)}>
-                                + Add a note
+                                + Add a story
                             </button>
                             {item.summaries.length > 0 && (
                                 <EditButton
-                                    label={item.summaries.length === 1 ? "note" : "notes"}
+                                    label={item.summaries.length === 1 ? "story" : "stories"}
                                     onClick={() => setIsEditing(true)}
                                 />
                             )}

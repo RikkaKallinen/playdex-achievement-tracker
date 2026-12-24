@@ -1,9 +1,13 @@
+import { useState } from "react";
 import { trophyTiers } from "./data";
 import { formatDate } from "./formatDate";
 import { cleanDescription, formatRarity } from "./summaryStats";
 
 function AchievementCard({ achievement, highlighted, onToggle, onDelete, onUpdate }) {
     const isSynced = achievement.source === "steam";
+    const [showSpoiler, setShowSpoiler] = useState(false);
+    // Steam marks some achievements as spoilers: their description stays covered until they're unlocked or asked for
+    const isCovered = achievement.hidden && !achievement.earned && !showSpoiler;
     const showProgress = !achievement.earned && achievement.progressStat && achievement.progressTarget > 0;
     const progressPercent = showProgress
         ? Math.min(100, Math.round((achievement.progressValue / achievement.progressTarget) * 100))
@@ -43,7 +47,15 @@ function AchievementCard({ achievement, highlighted, onToggle, onDelete, onUpdat
                     )}
                 </div>
 
-                {achievement.description && (
+                {isCovered && achievement.description && (
+                    <p className="achievement-description achievement-hidden">
+                        Hidden achievement.{" "}
+                        <button type="button" className="link-button" onClick={() => setShowSpoiler(true)}>
+                            Show description
+                        </button>
+                    </p>
+                )}
+                {!isCovered && achievement.description && (
                     <p className="achievement-description">{cleanDescription(achievement.description)}</p>
                 )}
 

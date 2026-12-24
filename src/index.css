@@ -1301,6 +1301,22 @@ main {
     color: var(--text-muted);
 }
 
+.achievement-hidden {
+    font-style: italic;
+}
+
+.link-button {
+    padding: 0;
+    border: none;
+    background: none;
+    color: var(--accent);
+    font: inherit;
+    font-style: normal;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    cursor: pointer;
+}
+
 .achievement-date {
     margin: 6px 0 0;
     font-size: 0.85rem;

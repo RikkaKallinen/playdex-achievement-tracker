@@ -148,6 +148,29 @@ async function getStats(params, schemaData) {
     });
 }
 
+// Steam's game schema leaves out the description of hidden (spoiler) achievements, e.g. BURG.L Flipper in Grounded.
+// This other Steam list has them: { NEW_ACHIEVEMENT_1_0: "Save BURG.L after the Oak Tree Lab explosion", ... }.
+// Only extra text, so if Steam doesn't answer the sync carries on without it
+async function getHiddenDescriptions(appId) {
+    try {
+        const params = new URLSearchParams({ key: process.env.STEAM_API_KEY, appid: appId, language: "english" });
+        const hiddenResponse = await fetch("https://api.steampowered.com/IPlayerService/GetGameAchievements/v1/?" + params);
+        if (!hiddenResponse.ok) {
+            return {};
+        }
+        const hiddenData = await hiddenResponse.json();
+        const descriptions = {};
+        for (const achievement of hiddenData.response?.achievements || []) {
+            if (achievement.localized_desc) {
+                descriptions[achievement.internal_name] = achievement.localized_desc;
+            }
+        }
+        return descriptions;
+    } catch {
+        return {};
+    }
+}
+
 app.get("/api/steam/achievements", async (request, response) => {
     const params = new URLSearchParams({
         key: process.env.STEAM_API_KEY,
@@ -184,6 +207,9 @@ app.get("/api/steam/achievements", async (request, response) => {
     const rarity = await getRarity(request.query.appId);
     const playerAchievements = playerData.playerstats.achievements || [];
     const schemaAchievements = schemaData.game.availableGameStats?.achievements || [];
+    const hiddenDescriptions = schemaAchievements.some((achievement) => achievement.hidden === 1 && !achievement.description)
+        ? await getHiddenDescriptions(request.query.appId)
+        : {};
 
     const achievements = schemaAchievements.map((schemaAchievement) => {
         const playerAchievement = playerAchievements.find((achievement) => achievement.apiname === schemaAchievement.name);
@@ -192,7 +218,8 @@ app.get("/api/steam/achievements", async (request, response) => {
         const achievement = {
             steamApiName: schemaAchievement.name,
             name: schemaAchievement.displayName,
-            description: schemaAchievement.description || "",
+            description: schemaAchievement.description || hiddenDescriptions[schemaAchievement.name] || "",
+            hidden: schemaAchievement.hidden === 1,
             source: "steam",
             gamerscore: null,
             trophyTier: null,

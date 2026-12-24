@@ -1,5 +1,5 @@
 import { starterGames } from "./data";
-import { mergeSteamGames } from "./steamSync";
+import { mergeSteamGames, needsAchievementCheck } from "./steamSync";
 import { repairGoalLinks } from "./goalStatus";
 import { useState, useEffect, useMemo, useRef } from "react";
 import { get, set } from "idb-keyval";
@@ -420,20 +420,38 @@ function App() {
     }
 
     const [isSyncing, setIsSyncing] = useState(false);
+    const [isQuickSyncing, setIsQuickSyncing] = useState(false);
     const [syncStatus, setSyncStatus] = useState("");
+    const isSyncRunning = useRef(false);
 
-    async function syncSteam() {
-        if (isDemo) {
+    // The Settings button runs a full sync: every game's achievements. The quick one (when Playdex opens) only fetches
+    // achievements for games played since the last sync, so it's usually a few requests instead of the whole library
+    async function syncSteam({ quick = false } = {}) {
+        if (isDemo || !profile.steamId || isSyncRunning.current) {
             return;
         }
 
+        isSyncRunning.current = true;
         setIsSyncing(true);
+        setIsQuickSyncing(quick);
+        try {
+            await runSteamSync(quick);
+        } catch (error) {
+            console.error("Couldn't sync with Steam", error);
+            setSyncStatus("Couldn't reach Steam. Check your connection and try again.");
+        } finally {
+            isSyncRunning.current = false;
+            setIsSyncing(false);
+            setIsQuickSyncing(false);
+        }
+    }
+
+    async function runSteamSync(quick) {
         setSyncStatus("Getting your Steam games...");
 
         const gamesResponse = await fetch("/api/steam/games?steamId=" + profile.steamId);
         if (!gamesResponse.ok) {
             setSyncStatus("Couldn't reach Steam. Check your Steam ID and that the server is running.");
-            setIsSyncing(false);
             return;
         }
 
@@ -457,10 +475,11 @@ function App() {
         // game details, stop asking: games and hours played still update below
         let failedInARow = 0;
         let achievementProblem = null;
+        const gamesToCheck = quick ? steamGames.filter((steamGame) => needsAchievementCheck(games, steamGame)) : steamGames;
 
-        for (let index = 0; index < steamGames.length; index++) {
-            const steamGame = steamGames[index];
-            setSyncStatus("Getting achievements " + (index + 1) + " of " + steamGames.length + ": " + steamGame.title);
+        for (let index = 0; index < gamesToCheck.length; index++) {
+            const steamGame = gamesToCheck[index];
+            setSyncStatus("Getting achievements " + (index + 1) + " of " + gamesToCheck.length + ": " + steamGame.title);
 
             const achievementsResponse = await fetch("/api/steam/achievements?steamId=" + profile.steamId + "&appId=" + steamGame.steamAppId);
             if (achievementsResponse.ok) {
@@ -513,8 +532,32 @@ function App() {
         } else {
             setSyncStatus("Synced " + steamGames.length + " games from Steam.");
         }
-        setIsSyncing(false);
     }
+
+    // A quick sync each time Playdex opens signed in, and when you come back to it after 6 hours or more
+    const syncSteamRef = useRef(syncSteam);
+    useEffect(() => {
+        syncSteamRef.current = syncSteam;
+    });
+    const lastQuickSync = useRef(0);
+
+    useEffect(() => {
+        if (storage !== "server") {
+            return;
+        }
+
+        function syncIfDue() {
+            if (document.visibilityState !== "visible" || Date.now() - lastQuickSync.current < 6 * 60 * 60 * 1000) {
+                return;
+            }
+            lastQuickSync.current = Date.now();
+            syncSteamRef.current({ quick: true });
+        }
+
+        syncIfDue();
+        document.addEventListener("visibilitychange", syncIfDue);
+        return () => document.removeEventListener("visibilitychange", syncIfDue);
+    }, [storage]);
 
     function toggleAchievement(gameId, achievementName) {
         setGames(games.map((game) => {
@@ -913,8 +956,13 @@ function App() {
     return (
         <>
         {isDemo && <DemoBar />}
-        {(hasSaveProblem || isNewVersionReady) && (
+        {(hasSaveProblem || isNewVersionReady || isQuickSyncing) && (
             <div className="notices">
+                {isQuickSyncing && (
+                    <div className="update-notice" role="status">
+                        <p>Syncing with Steam…</p>
+                    </div>
+                )}
                 {hasSaveProblem && <SaveStatusBar problems={saveProblems} />}
                 {isNewVersionReady && <UpdateNotice isDemo={isDemo} />}
             </div>
