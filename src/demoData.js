@@ -74,7 +74,7 @@ function achievementGoal(id, achievementName, gameId, tags) {
 }
 
 // An evening session, starting at 7 pm
-function session(id, daysAgo, minutes, gameIds, goalIds, summaries = [], keptGoalIds = []) {
+function session(id, daysAgo, minutes, gameIds, goalIds, summaries = [], keptGoalIds = [], screenshots = []) {
     const startedAt = dayBefore(daysAgo, 19).getTime();
     return {
         id: id,
@@ -88,8 +88,14 @@ function session(id, daysAgo, minutes, gameIds, goalIds, summaries = [], keptGoa
         pausedMs: 0,
         pausedAt: null,
         keptGoalIds: keptGoalIds,
-        summaries: summaries
+        summaries: summaries,
+        ...(screenshots.length > 0 ? { screenshots: screenshots } : {})
     };
+}
+
+// One of the demo's sample screenshots: a made-up game capture in public/demo/shots, e.g. demoShot("cinderwatch-wave-30")
+function demoShot(name) {
+    return { id: name, width: 1600, height: 900 };
 }
 
 function journalEntry(id, daysAgo, gameId, text) {
@@ -137,7 +143,8 @@ export function createDemoData() {
                 steamAchievement("Lost and Found", "Find your first relic.", 34, 79.1),
                 steamAchievement("Into the Woods", "Leave the village.", 34, 94.7),
                 steamAchievement("Relic Hunter", "Find 20 hidden relics.", null, 8.4, [17, 20]),
-                steamAchievement("What the Trees Know", "See the true ending.", null, 5.5)
+                // Hidden on Steam: shows as "Hidden achievement. Show description" until it's unlocked
+                { ...steamAchievement("What the Trees Know", "See the true ending.", null, 5.5), hidden: true }
             ]
         },
         {
@@ -257,13 +264,13 @@ export function createDemoData() {
     const sessions = [
         session("session-8", 1, 125, ["hollow-pines"], ["goal-relics", "goal-ending"], [
             { gameId: "hollow-pines", text: "Made it to sunrise with one match left. Three relics to go, and I think one is behind the waterfall." }
-        ], ["goal-relics", "goal-ending"]),
+        ], ["goal-relics", "goal-ending"], [demoShot("hollow-pines-sunrise"), demoShot("hollow-pines-waterfall")]),
         session("session-7", 3, 55, ["neon-switchback"], ["goal-mountain"], [
             { gameId: "neon-switchback", text: "Finally a clean run. Braking earlier on the second hairpin made all the difference." }
         ]),
         session("session-6", 5, 160, ["cinderwatch-keep"], ["goal-walls"], [
             { gameId: "cinderwatch-keep", text: "Wave 30 with a single wall standing. My hands were shaking." }
-        ]),
+        ], [], [demoShot("cinderwatch-wave-30")]),
         session("session-5", 8, 190, ["starfall-covenant"], [], [
             { gameId: "starfall-covenant", text: "Finished the story. I'm not ready to talk about the ending." }
         ]),
@@ -276,7 +283,7 @@ export function createDemoData() {
     ];
 
     const journalEntries = [
-        journalEntry("entry-6", 0, "skyward-arena", "Won a whole match from the air. Nobody is going to believe me."),
+        { ...journalEntry("entry-6", 0, "skyward-arena", "Won a whole match from the air. Nobody is going to believe me."), screenshots: [demoShot("skyward-arena-air-win")] },
         journalEntry("entry-5", 6, "hollow-pines", "The ranger has been leaving the lanterns on for me this whole time. I only just noticed."),
         journalEntry("entry-4", 14, "tidewater-acres", "Rainy day in town, so I reorganised every single chest. Very satisfying."),
         journalEntry("entry-3", 23, "moonlit-noodles", "A perfect review from the grumpiest customer in the game."),

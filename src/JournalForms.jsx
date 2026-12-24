@@ -1,6 +1,7 @@
 import { useId, useState } from "react";
 import GameSearchInput from "./GameSearchInput";
 import GamePicker from "./GamePicker";
+import { ScreenshotPicker } from "./JournalScreenshots";
 
 function today() {
     return new Date().toLocaleDateString("en-CA");
@@ -10,14 +11,20 @@ export function NewEntryForm({ games, fixedGameId = "", onAdd, onCancel }) {
     const [gameId, setGameId] = useState(fixedGameId);
     const [date, setDate] = useState(today);
     const [text, setText] = useState("");
+    const [screenshots, setScreenshots] = useState([]);
+    const [isUploading, setIsUploading] = useState(false);
 
     function handleSubmit(event) {
         event.preventDefault();
-        if (!gameId) {
+        if (!gameId || isUploading || (text.trim() === "" && screenshots.length === 0)) {
             return;
         }
 
-        onAdd(gameId, { id: crypto.randomUUID(), date: date, text: text });
+        const entry = { id: crypto.randomUUID(), date: date, text: text.trim() };
+        if (screenshots.length > 0) {
+            entry.screenshots = screenshots;
+        }
+        onAdd(gameId, entry);
     }
 
     return (
@@ -39,17 +46,21 @@ export function NewEntryForm({ games, fixedGameId = "", onAdd, onCancel }) {
                 required
             />
 
-            <label htmlFor="new-entry-text">Entry</label>
-            <textarea
-                id="new-entry-text"
-                rows="4"
-                value={text}
-                onChange={(event) => setText(event.target.value)}
-                required
-            />
+            <ScreenshotPicker screenshots={screenshots} onChange={setScreenshots} onBusyChange={setIsUploading}>
+                <label htmlFor="new-entry-text">Entry</label>
+                <textarea
+                    id="new-entry-text"
+                    rows="4"
+                    value={text}
+                    onChange={(event) => setText(event.target.value)}
+                    required={screenshots.length === 0}
+                />
+            </ScreenshotPicker>
 
             <div className="button-row">
-                <button type="submit" disabled={!gameId}>Add entry</button>
+                <button type="submit" disabled={!gameId || isUploading}>
+                    {isUploading ? "Uploading…" : "Add entry"}
+                </button>
                 <button type="button" className="button-quiet" onClick={onCancel}>Cancel</button>
             </div>
         </form>
@@ -186,6 +197,36 @@ export function SessionNoteForm({ games, sessionGames, onAdd, onCancel }) {
 
             <div className="button-row">
                 <button type="submit" disabled={!gameId}>Save story</button>
+                <button type="button" className="button-quiet" onClick={onCancel}>Cancel</button>
+            </div>
+        </form>
+    );
+}
+
+// Editing one journal entry: its text and its screenshots. onSave(text, screenshots)
+export function EditEntryForm({ entry, onSave, onCancel }) {
+    const idPrefix = useId();
+    const [text, setText] = useState(entry.text);
+    const [screenshots, setScreenshots] = useState(entry.screenshots || []);
+    const [isUploading, setIsUploading] = useState(false);
+
+    function handleSubmit(event) {
+        event.preventDefault();
+        if (!isUploading) {
+            onSave(text.trim(), screenshots);
+        }
+    }
+
+    return (
+        <form onSubmit={handleSubmit} className="session-note-form">
+            <ScreenshotPicker screenshots={screenshots} onChange={setScreenshots} onBusyChange={setIsUploading}>
+                <label htmlFor={idPrefix + "text"}>Entry</label>
+                <textarea id={idPrefix + "text"} rows="3" value={text} onChange={(event) => setText(event.target.value)} />
+            </ScreenshotPicker>
+            <p className="stat-detail">Empty the box and remove the screenshots to delete the entry.</p>
+
+            <div className="button-row">
+                <button type="submit" disabled={isUploading}>{isUploading ? "Uploading…" : "Save changes"}</button>
                 <button type="button" className="button-quiet" onClick={onCancel}>Cancel</button>
             </div>
         </form>

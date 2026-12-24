@@ -5,7 +5,8 @@ export function downloadBackup(backup) {
     link.href = URL.createObjectURL(file);
     link.download = "playdex-backup-" + new Date().toLocaleDateString("en-CA") + ".json";
     link.click();
-    URL.revokeObjectURL(link.href);
+    // Given a minute before it's thrown away, so a slower browser still gets the whole file
+    setTimeout(() => URL.revokeObjectURL(link.href), 60000);
 }
 
 // Reads a backup file back in. Throws an error with a message to show if it isn't a Playdex backup

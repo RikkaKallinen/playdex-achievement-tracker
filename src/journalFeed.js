@@ -27,7 +27,8 @@ export function buildJournalFeed({ games, goals, sessions, journalEntries }) {
             summaries: (session.summaries || []).map((summary) => ({
                 game: findGame(summary.gameId),
                 text: summary.text
-            }))
+            })),
+            screenshots: session.screenshots || []
         });
     }
 
@@ -40,7 +41,8 @@ export function buildJournalFeed({ games, goals, sessions, journalEntries }) {
                 sourceId: goal.id,
                 date: status.completedDate,
                 game: status.game,
-                text: goal.text
+                text: goal.text,
+                screenshots: goal.screenshots || []
             });
         }
     }
@@ -69,7 +71,7 @@ export function buildJournalFeed({ games, goals, sessions, journalEntries }) {
             item.type === "unlocks" && item.game.id === entry.gameId && item.date === entry.date
         );
         if (unlockCard) {
-            unlockCard.dayNotes = [...(unlockCard.dayNotes || []), { id: entry.id, text: entry.text }];
+            unlockCard.dayNotes = [...(unlockCard.dayNotes || []), { id: entry.id, text: entry.text, screenshots: entry.screenshots || [] }];
             continue;
         }
 
@@ -79,7 +81,8 @@ export function buildJournalFeed({ games, goals, sessions, journalEntries }) {
             sourceId: entry.id,
             date: entry.date,
             game: findGame(entry.gameId),
-            text: entry.text
+            text: entry.text,
+            screenshots: entry.screenshots || []
         });
     }
 

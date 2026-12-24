@@ -843,11 +843,51 @@ function App() {
         setJournalEntries(journalEntries.filter((entry) => entry.id !== entryId));
     }
 
-    // Saving an empty entry removes it
-    function updateJournalEntry(entryId, text) {
-        setJournalEntries((currentEntries) => (text
-            ? currentEntries.map((entry) => (entry.id === entryId ? { ...entry, text: text } : entry))
-            : currentEntries.filter((entry) => entry.id !== entryId)));
+    // screenshots is left out when only the text was edited. An entry with no text and no screenshots is removed
+    // (its screenshots are cleared off the server a day later, see server/screenshots.js)
+    function updateJournalEntry(entryId, text, screenshots) {
+        setJournalEntries((currentEntries) => currentEntries.flatMap((entry) => {
+            if (entry.id !== entryId) {
+                return [entry];
+            }
+            const kept = screenshots === undefined ? entry.screenshots || [] : screenshots;
+            if (!text && kept.length === 0) {
+                return [];
+            }
+            const updated = { ...entry, text: text };
+            if (kept.length > 0) {
+                updated.screenshots = kept;
+            } else {
+                delete updated.screenshots;
+            }
+            return [updated];
+        }));
+    }
+
+    // Changes the screenshots on any journal card. target says where they're kept:
+    // { kind: "session", id }, { kind: "goal", id }, { kind: "entry", id }, or { kind: "newEntry", gameId, date } for a
+    // day of unlocks with no note yet (a picture-only note is made for it). screenshots is the full new list
+    function setScreenshots(target, screenshots) {
+        const withScreenshots = (thing) => {
+            const updated = { ...thing, screenshots: screenshots };
+            if (screenshots.length === 0) {
+                delete updated.screenshots;
+            }
+            return updated;
+        };
+
+        if (target.kind === "session") {
+            setSessions((current) => current.map((session) => (session.id === target.id ? withScreenshots(session) : session)));
+        } else if (target.kind === "goal") {
+            setGoals((current) => current.map((goal) => (goal.id === target.id ? withScreenshots(goal) : goal)));
+        } else if (target.kind === "entry") {
+            const entry = journalEntries.find((existing) => existing.id === target.id);
+            updateJournalEntry(target.id, entry ? entry.text : "", screenshots);
+        } else if (target.kind === "newEntry" && screenshots.length > 0) {
+            setJournalEntries((current) => [...current, {
+                id: crypto.randomUUID(), gameId: target.gameId, date: target.date, text: "", screenshots: screenshots
+            }]);
+        }
     }
 
     // texts lines up with session.summaries; an emptied note is removed
@@ -1011,6 +1051,7 @@ function App() {
                                 onAddSessionNote={addSessionNote}
                                 onUpdateSessionSummaries={updateSessionSummaries}
                                 onDeleteGoal={deleteGoal}
+                                onSetScreenshots={setScreenshots}
                             />
                         }
                     />
@@ -1068,6 +1109,7 @@ function App() {
                                 onUpdateEntry={updateJournalEntry}
                                 onUpdateSessionSummaries={updateSessionSummaries}
                                 onDeleteGoal={deleteGoal}
+                                onSetScreenshots={setScreenshots}
                             />
                         }
                     />

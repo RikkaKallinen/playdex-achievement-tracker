@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#bae6fd"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<g fill="#fff" opacity=".9"><ellipse cx="260" cy="220" rx="170" ry="50"/><ellipse cx="340" cy="190" rx="110" ry="50"/><ellipse cx="1240" cy="300" rx="200" ry="56"/><ellipse cx="1340" cy="270" rx="120" ry="56"/><ellipse cx="760" cy="700" rx="260" ry="60"/></g>
+<g transform="translate(820 430) rotate(-14)"><path d="M-160 0 L160 0 L40 -30 Z" fill="#f97316"/><rect x="-60" y="-26" width="120" height="44" rx="22" fill="#fb923c"/><path d="M-20 -26 L20 -90 L40 -26Z" fill="#fdba74"/><circle cx="34" cy="-6" r="12" fill="#e0f2fe"/></g>
+<g stroke="#fff" stroke-width="5" opacity=".7" stroke-linecap="round"><path d="M560 470 H400"/><path d="M580 500 H460"/><path d="M570 440 H480"/></g>
+<g font-family="Verdana, sans-serif" text-anchor="middle"><rect x="500" y="70" width="600" height="130" rx="20" fill="#000" opacity=".45"/><text x="800" y="135" font-size="52" font-weight="bold" fill="#fde047">VICTORY</text><text x="800" y="178" font-size="26" fill="#fff">Time on the ground: 0.0 s</text></g></svg>

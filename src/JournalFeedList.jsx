@@ -3,7 +3,8 @@ import { Link } from "react-router";
 import { NotebookPen, Target, Trophy, X, Zap } from "lucide-react";
 import { groupByDay } from "./journalFeed";
 import { cleanDescription } from "./summaryStats";
-import { AchievementStoryForm, EditWritingForm, SessionNoteForm } from "./JournalForms";
+import { AchievementStoryForm, EditEntryForm, EditWritingForm, SessionNoteForm } from "./JournalForms";
+import { ScreenshotEditor, ScreenshotStrip } from "./JournalScreenshots";
 import SlidingHighlight from "./SlidingHighlight";
 
 const filters = [
@@ -100,11 +101,38 @@ function EditButton({ label, onClick }) {
     );
 }
 
-function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntry, onDeleteGoal, onAddSessionNote, onUpdateAchievement, onAddEntry, onUpdateEntry, onUpdateSessionSummaries }) {
+// "+ Add screenshots", or "✎ Edit screenshots" once the card has some
+function ScreenshotsButton({ screenshots, onClick }) {
+    return (
+        <button type="button" className="button-quiet journal-add-note" onClick={onClick}>
+            {screenshots.length > 0 ? "✎ Edit screenshots" : "+ Add screenshots"}
+        </button>
+    );
+}
+
+// target says where the card's screenshots are kept (see setScreenshots in App.jsx)
+function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntry, onDeleteGoal, onAddSessionNote, onUpdateAchievement, onAddEntry, onUpdateEntry, onUpdateSessionSummaries, onSetScreenshots }) {
     const [isAddingNote, setIsAddingNote] = useState(false);
     const [showAllUnlocks, setShowAllUnlocks] = useState(false);
     const [isAddingStory, setIsAddingStory] = useState(false);
     const [isEditing, setIsEditing] = useState(false);
+    const [isEditingScreenshots, setIsEditingScreenshots] = useState(false);
+    const isBusy = isAddingNote || isAddingStory || isEditing || isEditingScreenshots;
+
+    function screenshotsPanel(screenshots, target) {
+        return isEditingScreenshots && (
+            <div className="add-panel journal-note-panel">
+                <ScreenshotEditor
+                    screenshots={screenshots}
+                    onSave={(list) => {
+                        onSetScreenshots(target, list);
+                        setIsEditingScreenshots(false);
+                    }}
+                    onCancel={() => setIsEditingScreenshots(false)}
+                />
+            </div>
+        );
+    }
 
     if (item.type === "session") {
         return (
@@ -143,6 +171,8 @@ function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntr
                             {summary.text}
                         </blockquote>
                     ))}
+                    {!isEditingScreenshots && <ScreenshotStrip screenshots={item.screenshots} />}
+                    {screenshotsPanel(item.screenshots, { kind: "session", id: item.sourceId })}
                     {isAddingNote ? (
                         <div className="add-panel journal-note-panel">
                             <SessionNoteForm
@@ -155,7 +185,7 @@ function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntr
                                 onCancel={() => setIsAddingNote(false)}
                             />
                         </div>
-                    ) : !isEditing && (
+                    ) : !isBusy && (
                         <div className="journal-actions">
                             <button type="button" className="button-quiet journal-add-note" onClick={() => setIsAddingNote(true)}>
                                 + Add a story
@@ -166,6 +196,7 @@ function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntr
                                     onClick={() => setIsEditing(true)}
                                 />
                             )}
+                            <ScreenshotsButton screenshots={item.screenshots} onClick={() => setIsEditingScreenshots(true)} />
                         </div>
                     )}
                 </div>
@@ -183,10 +214,10 @@ function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntr
                     <p className="journal-kind"><TypePill Icon={NotebookPen} label="Journal entry" /></p>
                     {isEditing ? (
                         <div className="add-panel journal-note-panel">
-                            <EditWritingForm
-                                fields={[{ key: "entry", label: "Entry", text: item.text }]}
-                                onSave={([text]) => {
-                                    onUpdateEntry(item.sourceId, text);
+                            <EditEntryForm
+                                entry={item}
+                                onSave={(text, screenshots) => {
+                                    onUpdateEntry(item.sourceId, text, screenshots);
                                     setIsEditing(false);
                                 }}
                                 onCancel={() => setIsEditing(false)}
@@ -194,10 +225,15 @@ function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntr
                         </div>
                     ) : (
                         <>
-                            <p className="journal-text">{item.text}</p>
-                            <div className="journal-actions">
-                                <EditButton label="entry" onClick={() => setIsEditing(true)} />
-                            </div>
+                            {item.text && <p className="journal-text">{item.text}</p>}
+                            {!isEditingScreenshots && <ScreenshotStrip screenshots={item.screenshots} />}
+                            {screenshotsPanel(item.screenshots, { kind: "entry", id: item.sourceId })}
+                            {!isBusy && (
+                                <div className="journal-actions">
+                                    <EditButton label="entry" onClick={() => setIsEditing(true)} />
+                                    <ScreenshotsButton screenshots={item.screenshots} onClick={() => setIsEditingScreenshots(true)} />
+                                </div>
+                            )}
                         </>
                     )}
                 </div>
@@ -214,14 +250,29 @@ function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntr
                     <GameLinks games={[item.game]} toJournal currentGameId={currentGameId} />
                     <p className="journal-kind"><TypePill Icon={Target} label="Goal completed" /></p>
                     <p className="journal-text">{item.text}</p>
+                    {!isEditingScreenshots && <ScreenshotStrip screenshots={item.screenshots} />}
+                    {screenshotsPanel(item.screenshots, { kind: "goal", id: item.sourceId })}
+                    {!isBusy && (
+                        <div className="journal-actions">
+                            <ScreenshotsButton screenshots={item.screenshots} onClick={() => setIsEditingScreenshots(true)} />
+                        </div>
+                    )}
                 </div>
                 <DeleteButton label="goal" onDelete={() => onDeleteGoal(item.sourceId)} />
             </article>
         );
     }
 
-    const dayNotes = item.dayNotes || [];
+    const allDayNotes = item.dayNotes || [];
+    // Notes that are only screenshots have no text to show or edit
+    const dayNotes = allDayNotes.filter((note) => note.text);
     const stories = item.achievements.filter((achievement) => achievement.notes);
+    // The day's screenshots are kept on its first note for this game, or on a new picture-only note if there's none
+    const holder = allDayNotes[0];
+    const holderScreenshots = holder ? holder.screenshots : [];
+    const holderTarget = holder
+        ? { kind: "entry", id: holder.id }
+        : { kind: "newEntry", gameId: item.game.id, date: item.date };
 
     return (
         <article className="journal-item">
@@ -282,12 +333,14 @@ function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntr
                             <blockquote key={note.id} className="journal-quote journal-day-note">
                                 <span className="journal-quote-game">General</span>
                                 {note.text}
+                                {!(isEditingScreenshots && note === holder) && <ScreenshotStrip screenshots={note.screenshots} />}
                                 <button
                                     type="button"
                                     className="icon-button journal-note-delete"
                                     aria-label="Delete this note"
                                     onClick={() => {
-                                        if (confirm("Delete this note? This can't be undone.")) {
+                                        const what = note.screenshots.length > 0 ? "this note and its screenshots" : "this note";
+                                        if (confirm("Delete " + what + "? This can't be undone.")) {
                                             onDeleteEntry(note.id);
                                         }
                                     }}
@@ -302,8 +355,12 @@ function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntr
                                 {achievement.notes}
                             </blockquote>
                         ))}
+                        {allDayNotes.filter((note) => !note.text && !(isEditingScreenshots && note === holder)).map((note) => (
+                            <ScreenshotStrip key={note.id} screenshots={note.screenshots} />
+                        ))}
                     </>
                 )}
+                {screenshotsPanel(holderScreenshots, holderTarget)}
                 {isAddingStory ? (
                     <div className="add-panel journal-note-panel">
                         <AchievementStoryForm
@@ -319,7 +376,7 @@ function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntr
                             onCancel={() => setIsAddingStory(false)}
                         />
                     </div>
-                ) : !isEditing && (
+                ) : !isBusy && (
                     <div className="journal-actions">
                         <button type="button" className="button-quiet journal-add-note" onClick={() => setIsAddingStory(true)}>
                             + Add a story
@@ -330,6 +387,7 @@ function JournalItem({ item, games, currentGameId, onDeleteSession, onDeleteEntr
                                 onClick={() => setIsEditing(true)}
                             />
                         )}
+                        <ScreenshotsButton screenshots={holderScreenshots} onClick={() => setIsEditingScreenshots(true)} />
                     </div>
                 )}
             </div>

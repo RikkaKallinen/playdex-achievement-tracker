@@ -1,6 +1,7 @@
 import express from "express";
 import { prisma } from "./db.js";
 import { getSignedInSteamId } from "./auth.js";
+import { clearUnlistedScreenshots, partsWithScreenshots } from "./screenshots.js";
 
 // The parts of a person's Playdex, matching the backup file. "settings" holds hiddenPlatforms, accentColor and profile
 const parts = ["games", "goals", "sessions", "journalEntries", "settings"];
@@ -119,6 +120,11 @@ export function addDataRoutes(app) {
 
         if (saved) {
             response.json({ saved: part, version: newVersion });
+            // These parts decide which screenshots are still wanted. Done after answering, so saving never waits on it
+            if (partsWithScreenshots.includes(part)) {
+                clearUnlistedScreenshots(steamId)
+                    .catch((error) => console.error("Couldn't clear out unused screenshots", error));
+            }
             return;
         }
 

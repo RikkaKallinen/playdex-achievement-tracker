@@ -21,3 +21,16 @@ model SavedPart {
 
   @@id([steamId, part])
 }
+
+// A screenshot added to a journal entry, stored apart from the journal itself so editing a note never re-sends the
+// pictures. The id is made by the app (a UUID) and listed in the entry, e.g. screenshots: [{ id, width, height }].
+// Screenshots no entry lists any more are cleared out a day later (see server/screenshots.js)
+model Screenshot {
+  steamId     String
+  id          String
+  contentType String
+  data        Bytes
+  createdAt   DateTime @default(now())
+
+  @@id([steamId, id])
+}

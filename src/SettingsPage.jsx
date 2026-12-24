@@ -5,6 +5,7 @@ import { cropImage } from "./resizeImage";
 import AvatarCropper from "./AvatarCropper";
 import { downloadBackup, readBackupFile } from "./backup";
 import { formatDate } from "./formatDate";
+import { collectScreenshots, restoreScreenshots } from "./screenshots";
 
 function SettingsPage({ isDemo, account, onSignOut, games, hiddenPlatforms, onTogglePlatform, accentColor, onChangeAccent, profile, onUpdateProfile, onSyncSteam, isSyncing, syncStatus, onBuildBackup, onRestoreBackup }) {
     const [draft, setDraft] = useState(profile);
@@ -12,6 +13,21 @@ function SettingsPage({ isDemo, account, onSignOut, games, hiddenPlatforms, onTo
     const [searchParams] = useSearchParams();
     const signInResult = searchParams.get("signin");
     const [restoreStatus, setRestoreStatus] = useState("");
+    const [isWorkingOnBackup, setIsWorkingOnBackup] = useState(false);
+
+    // The backup file also carries the journal's screenshots, so restoring it brings them back too
+    async function handleDownloadBackup() {
+        setIsWorkingOnBackup(true);
+        setRestoreStatus("");
+        try {
+            const backup = onBuildBackup();
+            backup.screenshots = await collectScreenshots(backup);
+            downloadBackup(backup);
+        } catch {
+            setRestoreStatus("The backup couldn't be made. Check your connection and try again.");
+        }
+        setIsWorkingOnBackup(false);
+    }
     const restoreInputRef = useRef(null);
     const [cropSource, setCropSource] = useState(null);
 
@@ -42,6 +58,10 @@ function SettingsPage({ isDemo, account, onSignOut, games, hiddenPlatforms, onTo
                 return;
             }
 
+            setIsWorkingOnBackup(true);
+            setRestoreStatus("Restoring…");
+            // Screenshots first, so the journal never lists one that isn't on the server yet
+            await restoreScreenshots(backup.screenshots);
             onRestoreBackup(backup);
             // The profile form keeps its own copy, so it needs the restored profile too
             if (backup.profile) {
@@ -51,6 +71,7 @@ function SettingsPage({ isDemo, account, onSignOut, games, hiddenPlatforms, onTo
         } catch (error) {
             setRestoreStatus(error.message);
         }
+        setIsWorkingOnBackup(false);
     }
 
     function addGamertag() {
@@ -324,10 +345,10 @@ function SettingsPage({ isDemo, account, onSignOut, games, hiddenPlatforms, onTo
                         A backup is a copy on your computer, to keep or to bring things back from.
                     </p>
                     <div className="button-row">
-                        <button type="button" onClick={() => downloadBackup(onBuildBackup())}>
-                            Download backup
+                        <button type="button" onClick={handleDownloadBackup} disabled={isWorkingOnBackup}>
+                            {isWorkingOnBackup ? "Working on it…" : "Download backup"}
                         </button>
-                        <button type="button" className="button-quiet" onClick={() => restoreInputRef.current.click()}>
+                        <button type="button" className="button-quiet" onClick={() => restoreInputRef.current.click()} disabled={isWorkingOnBackup}>
                             Restore from a backup
                         </button>
                         <input
