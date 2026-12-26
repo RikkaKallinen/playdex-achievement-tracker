@@ -22,6 +22,8 @@ import { useNewVersion } from "./useNewVersion";
 import DemoBar from "./DemoBar";
 import { isDemo } from "./demoMode";
 import { createDemoData } from "./demoData";
+import RecapStory from "./RecapStory";
+import { buildRecap, getRecapPeriod, recapKind } from "./recap";
 
 function App() {
     // Where your data lives:
@@ -161,6 +163,11 @@ function App() {
         }
     }, [profile, storage]);
 
+    // When Steam last synced (a timestamp), shown in Settings, and the recaps already watched (e.g. "week-2026-12-14"),
+    // so each recap pops up only once. Both are saved with the account's settings
+    const [lastSteamSync, setLastSteamSync] = useState(null);
+    const [recapsSeen, setRecapsSeen] = useState([]);
+
     // Who's signed in through Steam: null while still asking the server, then { signedIn, steamId, name, avatarUrl }
     const [account, setAccount] = useState(null);
 
@@ -182,6 +189,8 @@ function App() {
         setHiddenPlatforms(settings.hiddenPlatforms || []);
         setAccentColor(settings.accentColor || "green");
         setProfile(settings.profile ? { ...settings.profile, steamId: me.steamId } : freshProfile(me));
+        setLastSteamSync(settings.lastSteamSync || null);
+        setRecapsSeen(settings.recapsSeen || []);
         setGamesLoaded(true);
     }
 
@@ -248,8 +257,15 @@ function App() {
 
     // The five parts saved to your account, matching the backup file. Settings bundles the smaller bits together
     const settingsPart = useMemo(
-        () => ({ hiddenPlatforms: hiddenPlatforms, accentColor: accentColor, profile: profile }),
-        [hiddenPlatforms, accentColor, profile]
+        // The newer two are left out (undefined) until they have something in them, so older accounts' settings don't look changed
+        () => ({
+            hiddenPlatforms: hiddenPlatforms,
+            accentColor: accentColor,
+            profile: profile,
+            lastSteamSync: lastSteamSync || undefined,
+            recapsSeen: recapsSeen.length > 0 ? recapsSeen : undefined
+        }),
+        [hiddenPlatforms, accentColor, profile, lastSteamSync, recapsSeen]
     );
     const savingToServer = storage === "server";
     useServerSave("games", games, savingToServer, syncRef, handleSaveResult);
@@ -274,6 +290,9 @@ function App() {
         if (part === "settings") {
             setHiddenPlatforms((current) => mergeValues(base?.hiddenPlatforms, current, remote.hiddenPlatforms) || []);
             setAccentColor((current) => mergeValues(base?.accentColor, current, remote.accentColor) || "green");
+            // The newer sync time wins, and a recap watched on either device counts as watched
+            setLastSteamSync((current) => Math.max(current || 0, remote.lastSteamSync || 0) || null);
+            setRecapsSeen((current) => [...new Set([...current, ...(remote.recapsSeen || [])])]);
             // The Steam ID always stays the signed-in account's
             setProfile((current) => ({
                 name: "", avatarUrl: "", gamertags: [],
@@ -529,6 +548,7 @@ function App() {
         }
 
         setGames((currentGames) => mergeSteamGames(currentGames, steamGames));
+        setLastSteamSync(Date.now());
         if (achievementProblem === "private") {
             setSyncStatus("Synced " + steamGames.length + " games, but Steam keeps this profile's achievements private. "
                 + "In Steam, go to Edit Profile → Privacy Settings and set Game details to Public, then sync again.");
@@ -906,6 +926,33 @@ function App() {
         }));
     }
 
+    // The recap that's open, if any. The one for the period that just ended pops up once when Playdex opens signed in.
+    // Not in the demo, which saves nothing, so it would pop up on every visit
+    const [openRecap, setOpenRecap] = useState(null);
+    const checkedForRecap = useRef(false);
+    useEffect(() => {
+        if (storage !== "server" || checkedForRecap.current) {
+            return;
+        }
+
+        checkedForRecap.current = true;
+        const period = getRecapPeriod(recapKind, 1);
+        if (!recapsSeen.includes(period.id)) {
+            const recap = buildRecap({ games: activeGames, goals: goals, sessions: sessions, journalEntries: journalEntries }, period);
+            if (recap) {
+                setOpenRecap(recap);
+            }
+        }
+    }, [storage, recapsSeen, activeGames, goals, sessions, journalEntries]);
+
+    // A finished period's recap counts as watched once it's closed. One still in progress ("so far") doesn't
+    function closeRecap() {
+        if (openRecap.period.done && !recapsSeen.includes(openRecap.period.id)) {
+            setRecapsSeen([...recapsSeen, openRecap.period.id]);
+        }
+        setOpenRecap(null);
+    }
+
     // Everything Playdex keeps in this browser, bundled into one object for Settings → Backup
     function buildBackup() {
         return {
@@ -918,7 +965,9 @@ function App() {
             journalEntries: journalEntries,
             hiddenPlatforms: hiddenPlatforms,
             accentColor: accentColor,
-            profile: profile
+            profile: profile,
+            lastSteamSync: lastSteamSync,
+            recapsSeen: recapsSeen
         };
     }
 
@@ -933,6 +982,7 @@ function App() {
         if (backup.profile) {
             setProfile(backup.profile);
         }
+        setRecapsSeen(backup.recapsSeen || recapsSeen);
     }
 
     function togglePlatform(platform) {
@@ -1013,6 +1063,7 @@ function App() {
                 {isNewVersionReady && <UpdateNotice isDemo={isDemo} />}
             </div>
         )}
+        {openRecap && <RecapStory recap={openRecap} onClose={closeRecap} />}
         <div className="app-layout">
             <Sidebar games={activeGames} profile={profile} goals={goals} activeSession={activeSession} steamAvatarUrl={account && account.avatarUrl} isDemo={isDemo} />
 
@@ -1115,7 +1166,7 @@ function App() {
                     />
                     <Route
                         path="/summary"
-                        element={<SummaryPage games={activeGames} goals={goals} sessions={sessions} hiddenPlatforms={hiddenPlatforms} />}
+                        element={<SummaryPage games={activeGames} goals={goals} sessions={sessions} journalEntries={journalEntries} hiddenPlatforms={hiddenPlatforms} onOpenRecap={setOpenRecap} />}
                     />
                     <Route
                         path="/settings"
@@ -1135,6 +1186,7 @@ function App() {
                                 onSyncSteam={syncSteam}
                                 isSyncing={isSyncing}
                                 syncStatus={syncStatus}
+                                lastSteamSync={lastSteamSync}
                                 onBuildBackup={buildBackup}
                                 onRestoreBackup={restoreBackup}
                             />

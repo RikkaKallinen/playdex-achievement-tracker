@@ -12,13 +12,16 @@ import { useInView } from "./useInView";
 import ActivityChart from "./ActivityChart";
 import GenreChart from "./GenreChart";
 import SlidingHighlight from "./SlidingHighlight";
+import { listRecaps } from "./recap";
 
 function getPercent(counts) {
     return counts.total > 0 ? Math.round((counts.unlocked / counts.total) * 100) : 0;
 }
 
-function SummaryPage({ games, goals, sessions, hiddenPlatforms }) {
+function SummaryPage({ games, goals, sessions, journalEntries, hiddenPlatforms, onOpenRecap }) {
     const [period, setPeriod] = useState("all");
+    const [isShowingRecaps, setIsShowingRecaps] = useState(false);
+    const recaps = isShowingRecaps ? listRecaps({ games, goals, sessions, journalEntries }) : [];
     const [highlightsRef, highlightsInView] = useInView();
     const [platformsRef, platformsInView] = useInView();
     const periodStart = getPeriodStart(period);
@@ -136,7 +139,22 @@ function SummaryPage({ games, goals, sessions, hiddenPlatforms }) {
     return (
         <>
             <section>
-                <h2>Summary</h2>
+                <div className="summary-heading">
+                    <h2>Summary</h2>
+                    <button type="button" className="button-quiet" onClick={() => setIsShowingRecaps(!isShowingRecaps)} aria-expanded={isShowingRecaps}>
+                        {isShowingRecaps ? "Hide recaps" : "Your recaps"}
+                    </button>
+                </div>
+                {isShowingRecaps && (
+                    <div className="recap-list">
+                        {recaps.length === 0 && <p className="stat-detail">No recaps yet. Play a session or unlock something!</p>}
+                        {recaps.map((recap) => (
+                            <button key={recap.period.id} type="button" className="chip" onClick={() => onOpenRecap(recap)}>
+                                {recap.period.label}{recap.period.done ? "" : " (so far)"}
+                            </button>
+                        ))}
+                    </div>
+                )}
 
                 <div className="period-panel">
                     <div className="filter-chips">

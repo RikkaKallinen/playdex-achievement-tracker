@@ -4,10 +4,10 @@ import { platformNames, accentColors } from "./data";
 import { cropImage } from "./resizeImage";
 import AvatarCropper from "./AvatarCropper";
 import { downloadBackup, readBackupFile } from "./backup";
-import { formatDate } from "./formatDate";
+import { formatDate, formatTimeAgo } from "./formatDate";
 import { collectScreenshots, restoreScreenshots } from "./screenshots";
 
-function SettingsPage({ isDemo, account, onSignOut, games, hiddenPlatforms, onTogglePlatform, accentColor, onChangeAccent, profile, onUpdateProfile, onSyncSteam, isSyncing, syncStatus, onBuildBackup, onRestoreBackup }) {
+function SettingsPage({ isDemo, account, onSignOut, games, hiddenPlatforms, onTogglePlatform, accentColor, onChangeAccent, profile, onUpdateProfile, onSyncSteam, isSyncing, syncStatus, lastSteamSync, onBuildBackup, onRestoreBackup }) {
     const [draft, setDraft] = useState(profile);
     // Steam sends people back to /settings?signin=ok (or =failed)
     const [searchParams] = useSearchParams();
@@ -284,6 +284,11 @@ function SettingsPage({ isDemo, account, onSignOut, games, hiddenPlatforms, onTo
                         </button>
                         {syncStatus && <span>{syncStatus}</span>}
                     </div>
+                    {profile.steamId && (
+                        <p className="stat-detail sync-note">
+                            {lastSteamSync ? "Last synced with Steam " + formatTimeAgo(lastSteamSync) : "Not synced with Steam yet"}
+                        </p>
+                    )}
                     <p className="stat-detail sync-note">
                         Needs Steam <strong>Game details</strong> set to <strong>Public</strong> (Edit Profile → Privacy Settings).
                     </p>
