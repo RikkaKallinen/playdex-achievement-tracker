@@ -3,6 +3,7 @@ import AddGoalForm from "./AddGoalForm";
 import GoalCard from "./GoalCard";
 import { getGoalStatus, groupGoalsByGame } from "./goalStatus";
 import SlidingHighlight from "./SlidingHighlight";
+import EmptyState from "./EmptyState";
 import { getAllTags, hasTag } from "./goalTags";
 
 function GoalsPage({ goals, games, onAddGoal, onToggleGoal, onDeleteGoal, onUpdateGoalProgress, onUpdateGoal }) {
@@ -75,7 +76,7 @@ function GoalsPage({ goals, games, onAddGoal, onToggleGoal, onDeleteGoal, onUpda
                 </div>
             )}
 
-            {goals.length === 0 && <p>No goals yet</p>}
+            {goals.length === 0 && <EmptyState picture="goals" message="No goals yet" />}
 
             {goals.length > 0 && (
                 <div className="filter-chips">

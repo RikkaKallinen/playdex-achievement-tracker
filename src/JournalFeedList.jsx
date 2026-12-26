@@ -6,6 +6,7 @@ import { cleanDescription } from "./summaryStats";
 import { AchievementStoryForm, EditEntryForm, EditWritingForm, SessionNoteForm } from "./JournalForms";
 import { ScreenshotEditor, ScreenshotStrip } from "./JournalScreenshots";
 import SlidingHighlight from "./SlidingHighlight";
+import EmptyState from "./EmptyState";
 
 const filters = [
     { value: "all", label: "All" },
@@ -421,7 +422,7 @@ function JournalFeedList({ feed, games, currentGameId = null, emptyMessage, ...h
                 <SlidingHighlight className="chip-highlight" />
             </div>
 
-            {days.length === 0 && <p>{emptyMessage}</p>}
+            {days.length === 0 && <EmptyState picture="journal" message={emptyMessage} />}
 
             {days.slice(0, shownDays).map((day) => (
                 <div key={day.date} className="journal-day">

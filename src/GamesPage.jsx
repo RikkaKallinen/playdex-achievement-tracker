@@ -5,6 +5,7 @@ import GameCard from "./GameCard";
 import { countAchievements } from "./stats";
 import { platformNames } from "./data";
 import SlidingHighlight from "./SlidingHighlight";
+import EmptyState from "./EmptyState";
 
 function isBacklog(game) {
     if (typeof game.playtimeMinutes === "number" && game.playtimeMinutes === 0) {
@@ -109,7 +110,7 @@ function GamesPage({ games, onAddGame, onDeleteGame, onRestoreGame }) {
                     </div>
                 )}
 
-                {activeGames.length === 0 && <p>No games yet</p>}
+                {activeGames.length === 0 && <EmptyState picture="games" message="No games yet" />}
 
                 {activeGames.length > 0 && (
                     <div className="filter-chips">

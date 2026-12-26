@@ -1,4 +1,4 @@
-# Playdex
+![Playdex](docs/banner.jpg)
 
 Track it. Log it. Beat it.
 

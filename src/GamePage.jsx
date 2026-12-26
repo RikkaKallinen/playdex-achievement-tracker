@@ -5,6 +5,7 @@ import AddAchievementForm from "./AddAchievementForm";
 import { getGoalStatus } from "./goalStatus";
 import { getPlatformText } from "./data";
 import GameCover from "./GameCover";
+import EmptyState from "./EmptyState";
 import PlatformStat from "./PlatformStat";
 import ProgressRing from "./ProgressRing";
 import { countAchievements } from "./stats";
@@ -193,7 +194,7 @@ function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, on
                         </div>
                     )}
 
-                    {game.achievements.length === 0 && <p>No achievements yet</p>}
+                    {game.achievements.length === 0 && <EmptyState picture="trophy" message="No achievements yet" />}
 
                     {game.achievements.length > 0 && (
                         <div className="filter-chips">
