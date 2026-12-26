@@ -57,39 +57,6 @@ The screenshots are from the demo, so the games and covers are made up.
 
 **Steam problems.** The Steam API key only lives on the server. If Steam is busy or a profile is private, the app says so instead of wiping achievements that already synced.
 
-## Running it yourself
-
-You'll need Node.js 24 or newer, a [Steam Web API key](https://steamcommunity.com/dev/apikey) and a PostgreSQL database (a free [Neon](https://neon.tech) one works).
-
-1. Install:
-
-   ```
-   npm install
-   ```
-
-2. Make a `.env` file in the project folder:
-
-   ```
-   STEAM_API_KEY=your Steam Web API key
-   SESSION_SECRET=any long random text
-   DATABASE_URL=your PostgreSQL connection string
-   ```
-
-3. Set up the database:
-
-   ```
-   npx prisma migrate deploy
-   ```
-
-4. Start the server and the site in two terminals:
-
-   ```
-   npm run server
-   npm run dev
-   ```
-
-5. Open http://localhost:5173
-
 ## Folders
 
 ```
@@ -101,4 +68,4 @@ docs/      the screenshots in this README
 
 ---
 
-© 2026 Rikka Kallinen. All rights reserved. This code is shared so people can see my work. Please don't copy or reuse it without asking.
+© 2026 Rikka Kallinen. All rights reserved. This code is shared so people can see my work. Please don't copy, reuse or publish it without asking. See [LICENSE](LICENSE).
