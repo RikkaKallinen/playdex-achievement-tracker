@@ -95,7 +95,7 @@ function session(id, daysAgo, minutes, gameIds, goalIds, summaries = [], keptGoa
 
 // One of the demo's sample screenshots: a made-up game capture in public/demo/shots, e.g. demoShot("square-one-night-30")
 function demoShot(name) {
-    return { id: name, width: 1600, height: 900 };
+    return { id: name, width: 762, height: 506 };
 }
 
 function journalEntry(id, daysAgo, gameId, text) {
@@ -110,7 +110,7 @@ export function createDemoData() {
             title: "Lawn Order",
             platform: "steam",
             otherPlatform: "",
-            coverUrl: "/demo/lawn-order.svg",
+            coverUrl: "/demo/lawn-order.webp",
             genres: ["Survival", "Adventure"],
             playtimeMinutes: 8520,
             lastPlayed: dateString(0),
@@ -131,7 +131,7 @@ export function createDemoData() {
             title: "Reel Bad Idea",
             platform: "steam",
             otherPlatform: "",
-            coverUrl: "/demo/reel-bad-idea.svg",
+            coverUrl: "/demo/reel-bad-idea.webp",
             genres: ["Horror", "Adventure"],
             playtimeMinutes: 2310,
             lastPlayed: dateString(1),
@@ -152,7 +152,7 @@ export function createDemoData() {
             title: "Turnip for What",
             platform: "steam",
             otherPlatform: "",
-            coverUrl: "/demo/turnip-for-what.svg",
+            coverUrl: "/demo/turnip-for-what.webp",
             genres: ["Simulation", "Casual"],
             playtimeMinutes: 11940,
             lastPlayed: dateString(16),
@@ -170,7 +170,7 @@ export function createDemoData() {
             title: "Square One",
             platform: "steam",
             otherPlatform: "",
-            coverUrl: "/demo/square-one.svg",
+            coverUrl: "/demo/square-one.webp",
             genres: ["Sandbox", "Survival"],
             playtimeMinutes: 5280,
             lastPlayed: dateString(5),
@@ -207,7 +207,7 @@ export function createDemoData() {
             title: "Partly Smitten",
             platform: "xbox",
             otherPlatform: "",
-            coverUrl: "/demo/partly-smitten.svg",
+            coverUrl: "/demo/partly-smitten.webp",
             genres: ["Simulation"],
             achievements: [
                 xboxAchievement("Smooth Talker", "Finish a date without one awkward answer.", 3, 50),
@@ -223,7 +223,7 @@ export function createDemoData() {
             title: "Loan Shark Island",
             platform: "other",
             otherPlatform: "Switch",
-            coverUrl: "/demo/loan-shark-island.svg",
+            coverUrl: "/demo/loan-shark-island.webp",
             genres: ["Casual"],
             achievements: [
                 achievement("Five-Star Island", "Earn a perfect island rating.", 23, { notes: "It was the flowers. It was always the flowers." }),

@@ -11,7 +11,7 @@ const demoPictures = new Map();
 
 // In the demo, pictures added this visit are kept in memory; the demo's own sample ones are files in public/demo/shots
 export function screenshotUrl(id) {
-    return isDemo ? demoPictures.get(id) || "/demo/shots/" + id + ".svg" : "/api/screenshots/" + id;
+    return isDemo ? demoPictures.get(id) || "/demo/shots/" + id + ".webp" : "/api/screenshots/" + id;
 }
 
 // Makes a screenshot small enough to upload quickly: at most 1920px on its longest side, saved as a JPEG.
