@@ -1305,29 +1305,56 @@ main {
     font-style: italic;
 }
 
-/* Dex and a "nothing here yet" message in a card like the rest of the app. The pictures have see-through backgrounds, so they sit on any color */
+/* Dex "saying" the "nothing here yet" message in a speech bubble. The pictures have see-through backgrounds, so they sit on any color */
 .empty-state {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    max-width: 420px;
-    margin: 24px auto;
-    padding: 28px 24px 24px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    text-align: center;
-    color: var(--text-muted);
+    justify-content: center;
+    gap: 18px;
+    margin: 32px auto;
+    max-width: 520px;
 }
 
 .empty-state img {
     display: block;
+    flex-shrink: 0;
     width: auto;
-    height: 140px;
+    height: 130px;
 }
 
 .empty-state p {
-    margin: 12px 0 0;
+    position: relative;
+    margin: 0;
+    padding: 14px 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    color: var(--text);
+    line-height: 1.45;
+}
+
+/* The bubble's tail: a small square turned on its corner, showing only the two edges that point at Dex */
+.empty-state p::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: -7px;
+    width: 12px;
+    height: 12px;
+    background: var(--surface);
+    border-left: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    transform: translateY(-50%) rotate(45deg);
+}
+
+@media (max-width: 480px) {
+    .empty-state {
+        gap: 12px;
+    }
+
+    .empty-state img {
+        height: 100px;
+    }
 }
 
 .link-button {
