@@ -165,7 +165,7 @@ function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, on
                                 value={bannerChoice}
                                 onChange={(event) => onUpdateGame(game.id, { bannerChoice: event.target.value })}
                             >
-                                {heroUrl && <option value="hero">Steam artwork</option>}
+                                {heroUrl && <option value="hero">{game.platform === "steam" ? "Steam artwork" : "Wide artwork"}</option>}
                                 <option value="cover">Game cover</option>
                                 <option value="none">No banner</option>
                             </select>

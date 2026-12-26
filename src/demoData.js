@@ -194,6 +194,7 @@ export function createDemoData() {
             platform: "playstation",
             otherPlatform: "",
             coverUrl: "/demo/starfall-covenant.webp",
+            heroUrl: "/demo/heroes/starfall-covenant.webp",
             genres: ["RPG"],
             achievements: [
                 trophy("The Covenant Kept", "Finish the main story.", 8, "gold"),
@@ -212,6 +213,7 @@ export function createDemoData() {
             platform: "xbox",
             otherPlatform: "",
             coverUrl: "/demo/partly-smitten.webp",
+            heroUrl: "/demo/heroes/partly-smitten.webp",
             genres: ["Simulation"],
             achievements: [
                 xboxAchievement("Smooth Talker", "Finish a date without one awkward answer.", 3, 50),
@@ -228,6 +230,7 @@ export function createDemoData() {
             platform: "other",
             otherPlatform: "Switch",
             coverUrl: "/demo/loan-shark-island.webp",
+            heroUrl: "/demo/heroes/loan-shark-island.webp",
             genres: ["Casual"],
             achievements: [
                 achievement("Five-Star Island", "Earn a perfect island rating.", 23, { notes: "It was the flowers. It was always the flowers." }),
@@ -242,6 +245,7 @@ export function createDemoData() {
             platform: "steam",
             otherPlatform: "",
             coverUrl: "/demo/iron-caravan.webp",
+            heroUrl: "/demo/heroes/iron-caravan.webp",
             genres: ["Strategy", "Simulation"],
             playtimeMinutes: 0,
             lastPlayed: null,
