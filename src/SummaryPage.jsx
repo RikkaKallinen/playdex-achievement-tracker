@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router";
-import { Award, CalendarDays, Clock, Flag, Flame, Percent } from "lucide-react";
+import { Award, CalendarDays, Clock, Flag, Flame, Percent, Sparkles } from "lucide-react";
 import { platformNames } from "./data";
 import { countAchievements, countGamerscore, countTrophies } from "./stats";
 import { getGoalStatus } from "./goalStatus";
@@ -141,7 +141,8 @@ function SummaryPage({ games, goals, sessions, journalEntries, hiddenPlatforms, 
             <section>
                 <div className="summary-heading">
                     <h2>Summary</h2>
-                    <button type="button" className="button-quiet" onClick={() => setIsShowingRecaps(!isShowingRecaps)} aria-expanded={isShowingRecaps}>
+                    <button type="button" className="recap-button" onClick={() => setIsShowingRecaps(!isShowingRecaps)} aria-expanded={isShowingRecaps}>
+                        <Sparkles size={16} aria-hidden="true" />
                         {isShowingRecaps ? "Hide recaps" : "Your recaps"}
                     </button>
                 </div>

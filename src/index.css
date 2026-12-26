@@ -4037,3 +4037,24 @@ body::before {
     justify-content: space-between;
     gap: 12px;
 }
+
+/* "Your recaps" on the Summary page: an accent-tinted pill, so it reads as something fun to open */
+.recap-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+    border-radius: 999px;
+    box-shadow: 0 0 18px color-mix(in srgb, var(--accent) 18%, transparent);
+    transition: background 0.2s, box-shadow 0.2s;
+}
+
+.recap-button:hover {
+    background: color-mix(in srgb, var(--accent) 22%, transparent);
+    box-shadow: 0 0 24px color-mix(in srgb, var(--accent) 32%, transparent);
+}
