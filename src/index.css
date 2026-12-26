@@ -1315,13 +1315,30 @@ main {
     color: var(--text-muted);
 }
 
+/* isolation keeps the headset color blending with Dex only, not with the page behind */
+.empty-state-picture {
+    position: relative;
+    isolation: isolate;
+}
+
 .empty-state img {
-    width: 170px;
-    height: auto;
+    display: block;
+    width: auto;
+    height: 140px;
+}
+
+/* "color" blending takes the accent's color but keeps the headset's own light and shadow */
+.empty-state-headset {
+    position: absolute;
+    inset: 0;
+    background: var(--accent);
+    mix-blend-mode: color;
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
 }
 
 .empty-state p {
-    margin: 4px 0 0;
+    margin: 12px 0 0;
 }
 
 .link-button {
