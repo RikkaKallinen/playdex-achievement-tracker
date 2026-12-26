@@ -1305,12 +1305,17 @@ main {
     font-style: italic;
 }
 
-/* Dex and a "nothing here yet" message, centered. The pictures have see-through backgrounds, so they sit on any color */
+/* Dex and a "nothing here yet" message in a card like the rest of the app. The pictures have see-through backgrounds, so they sit on any color */
 .empty-state {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 16px 0 32px;
+    max-width: 420px;
+    margin: 24px auto;
+    padding: 28px 24px 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
     text-align: center;
     color: var(--text-muted);
 }
