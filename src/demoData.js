@@ -189,7 +189,7 @@ export function createDemoData() {
             title: "Starfall Covenant",
             platform: "playstation",
             otherPlatform: "",
-            coverUrl: "/demo/starfall-covenant.svg",
+            coverUrl: "/demo/starfall-covenant.webp",
             genres: ["RPG"],
             achievements: [
                 trophy("The Covenant Kept", "Finish the main story.", 8, "gold"),
@@ -237,7 +237,7 @@ export function createDemoData() {
             title: "Iron Caravan",
             platform: "steam",
             otherPlatform: "",
-            coverUrl: "/demo/iron-caravan.svg",
+            coverUrl: "/demo/iron-caravan.webp",
             genres: ["Strategy", "Simulation"],
             playtimeMinutes: 0,
             lastPlayed: null,
