@@ -160,7 +160,7 @@ function GamesPage({ games, onAddGame, onDeleteGame, onRestoreGame }) {
                     </div>
                 )}
 
-                {activeGames.length > 0 && shownGames.length === 0 && <p>Nothing here yet</p>}
+                {activeGames.length > 0 && shownGames.length === 0 && <EmptyState picture="games" message="Nothing here yet" />}
 
                 <div className="game-grid">
                     {shownGames.map(renderGameCard)}

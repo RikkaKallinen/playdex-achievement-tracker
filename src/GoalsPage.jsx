@@ -117,7 +117,7 @@ function GoalsPage({ goals, games, onAddGoal, onToggleGoal, onDeleteGoal, onUpda
                 </div>
             )}
 
-            {goals.length > 0 && shownGoals.length === 0 && <p>Nothing here yet</p>}
+            {goals.length > 0 && shownGoals.length === 0 && <EmptyState picture="goals" message="Nothing here yet" />}
 
             {renderGroups(shownGoals)}
         </section>
