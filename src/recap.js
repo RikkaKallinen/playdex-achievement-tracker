@@ -94,10 +94,19 @@ export function buildRecap(data, period) {
     const story = writing.filter((piece) => piece.text.length <= 220).sort((a, b) => b.text.length - a.text.length)[0]
         || (writing[0] ? { ...writing[0], text: writing[0].text.slice(0, 217).trimEnd() + "…" } : null);
 
-    const screenshotIds = items.flatMap((item) => [
+    // Screenshots with the game and day they're from, for the "moment" card
+    const screenshots = items.flatMap((item) => [
         ...(item.screenshots || []),
         ...(item.dayNotes || []).flatMap((note) => note.screenshots || [])
-    ]).map((shot) => shot.id);
+    ].map((shot) => ({ id: shot.id, game: item.game || (item.games || [])[0] || null, date: item.date })));
+
+    // Monday to Sunday: minutes played on each weekday, or (with no timed sessions) how many things happened on it
+    const weekdays = [0, 0, 0, 0, 0, 0, 0];
+    const hasMinutes = sessions.some((session) => sessionMinutes(session) > 0);
+    for (const item of hasMinutes ? sessions : items) {
+        const weekday = (new Date(item.date + "T00:00").getDay() + 6) % 7;
+        weekdays[weekday] += hasMinutes ? sessionMinutes(item) : 1;
+    }
 
     const longestSession = sessions.reduce((longest, session) => (sessionMinutes(session) > sessionMinutes(longest || {}) ? session : longest), null);
 
@@ -108,11 +117,16 @@ export function buildRecap(data, period) {
         longestSession: longestSession && sessionMinutes(longestSession) > 0 ? longestSession : null,
         gameCount: ranked.length,
         topGames: ranked.slice(0, 3),
+        // Every game from the period, top game first, for the cover collages
+        games: ranked.map((entry) => entry.game),
         unlockCount: unlocks.length,
+        unlocks: unlocks,
         rarest: rarest,
         goals: goals,
         story: story,
-        screenshotId: screenshotIds[0] || null,
+        screenshot: screenshots[0] || null,
+        weekdays: weekdays,
+        weekdaysAreMinutes: hasMinutes,
         activeDays: new Set(items.map((item) => item.date)).size
     };
 }
@@ -137,4 +151,27 @@ export function formatMinutes(minutes) {
         return rest + "m";
     }
     return rest === 0 ? hours + "h" : hours + "h " + rest + "m";
+}
+
+export const weekdayNames = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+
+// A fun way to picture play time: "about 3 movies' worth" (2 hours each) or "about 5 sitcom episodes" (22 minutes each)
+export function compareMinutes(minutes) {
+    if (minutes >= 120) {
+        const movies = Math.round(minutes / 120);
+        return "That's about " + movies + (movies === 1 ? " movie's" : " movies'") + " worth";
+    }
+    const episodes = Math.max(1, Math.round(minutes / 22));
+    return "That's about " + episodes + (episodes === 1 ? " sitcom episode" : " sitcom episodes");
+}
+
+// The wide artwork for a game: its own banner, Steam's library banner, or else its cover
+export function bannerFor(game) {
+    if (game.heroUrl) {
+        return game.heroUrl;
+    }
+    if (game.heroUrl === undefined && game.steamAppId) {
+        return "https://cdn.cloudflare.steamstatic.com/steam/apps/" + game.steamAppId + "/library_hero.jpg";
+    }
+    return game.coverUrl || null;
 }

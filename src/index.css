@@ -3832,8 +3832,10 @@ body::before {
 }
 
 .recap-slide-body {
+    position: relative;
     flex: 1;
     display: flex;
+    overflow: hidden;
     flex-direction: column;
     align-items: center;
     justify-content: center;
@@ -3919,28 +3921,6 @@ body::before {
     margin: 8px 0;
 }
 
-.recap-shot {
-    width: 100%;
-    max-height: 60%;
-    object-fit: cover;
-    border-radius: 14px;
-    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
-}
-
-.recap-runners-up,
-.recap-goals {
-    margin: 10px 0 0;
-    padding: 0;
-    list-style-position: inside;
-    color: var(--text-muted);
-    line-height: 1.7;
-}
-
-.recap-goals {
-    list-style: none;
-    color: var(--text);
-}
-
 .recap-panel {
     margin-top: 18px;
     padding: 14px 18px;
@@ -3987,9 +3967,247 @@ body::before {
     color: var(--text);
 }
 
+/* Everything on a card sits above its background pictures (collage, blurred banner, big quote mark) */
+.recap-slide-body > * {
+    position: relative;
+    z-index: 1;
+}
+
+.recap-slide-body > .recap-collage,
+.recap-slide-body > .recap-backdrop,
+.recap-slide-body > .recap-quote-mark {
+    position: absolute;
+    z-index: 0;
+}
+
+.recap-collage {
+    inset: 0;
+    overflow: hidden;
+    opacity: 0.55;
+    -webkit-mask-image: radial-gradient(ellipse at center, transparent 30%, black 75%);
+    mask-image: radial-gradient(ellipse at center, transparent 30%, black 75%);
+}
+
+.recap-collage.faint {
+    opacity: 0.22;
+}
+
+.recap-collage-cover {
+    position: absolute;
+    width: 46%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Six spots around the edges, each tilted its own way */
+.recap-collage-cover.spot-0 { top: 4%; left: -8%; transform: rotate(-10deg); }
+.recap-collage-cover.spot-1 { top: 10%; right: -10%; transform: rotate(8deg); }
+.recap-collage-cover.spot-2 { bottom: 8%; left: -12%; transform: rotate(7deg); }
+.recap-collage-cover.spot-3 { bottom: 2%; right: -6%; transform: rotate(-6deg); }
+.recap-collage-cover.spot-4 { top: 40%; left: -24%; transform: rotate(-4deg); }
+.recap-collage-cover.spot-5 { top: 46%; right: -26%; transform: rotate(5deg); }
+
+.recap-backdrop {
+    inset: -10%;
+    width: 120%;
+    height: 120%;
+    object-fit: cover;
+    filter: blur(18px) brightness(0.45) saturate(1.2);
+    -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 95%);
+    mask-image: linear-gradient(to bottom, black 40%, transparent 95%);
+}
+
+.recap-quote-mark {
+    top: 4%;
+    left: 6%;
+    font-family: var(--font-heading);
+    font-size: 16rem;
+    line-height: 1;
+    color: var(--accent);
+    opacity: 0.18;
+}
+
+.recap-fun {
+    margin: 2px 0 6px;
+    padding: 6px 14px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    border-radius: 999px;
+}
+
+.recap-weekdays {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    margin: 8px 0;
+}
+
+.recap-weekday-bars {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    width: 100%;
+    max-width: 280px;
+    height: 110px;
+}
+
+.recap-weekday {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    height: 100%;
+}
+
+.recap-weekday-bar {
+    width: 100%;
+    border-radius: 6px 6px 3px 3px;
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.recap-weekday-bar.busiest {
+    background: var(--accent);
+    box-shadow: 0 0 16px color-mix(in srgb, var(--accent) 50%, transparent);
+}
+
+.recap-weekday-name {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.recap-runners-up {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    max-width: 320px;
+    margin-top: 10px;
+}
+
+.recap-runner-up {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 10px;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 10px;
+}
+
+.recap-runner-up img {
+    width: 64px;
+    border-radius: 5px;
+}
+
+.recap-rank {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.recap-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 14px;
+}
+
+.recap-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 999px;
+}
+
+.recap-chip svg {
+    color: var(--accent);
+}
+
+.recap-chip.more {
+    color: var(--text-muted);
+}
+
+.recap-goal-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    max-width: 320px;
+    margin-top: 12px;
+}
+
+.recap-goal {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    text-align: left;
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 12px;
+}
+
+.recap-goal-check {
+    display: flex;
+    flex-shrink: 0;
+    padding: 4px;
+    color: var(--accent-text);
+    background: var(--accent);
+    border-radius: 50%;
+}
+
+/* The screenshot as a tilted instant photo with a handwritten-looking caption */
+.recap-polaroid {
+    margin: 16px 0 0;
+    padding: 10px 10px 14px;
+    background: #f4f1ea;
+    border-radius: 4px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    transform: rotate(-3deg);
+}
+
+.recap-polaroid img {
+    display: block;
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+}
+
+.recap-polaroid figcaption {
+    margin-top: 10px;
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    color: #2a2a2a;
+}
+
 @media (prefers-reduced-motion: no-preference) {
     .recap {
         animation: recap-open 0.3s ease-out;
+    }
+
+    .recap-weekday-bar {
+        animation: recap-bar-grow 0.7s var(--ease-out) both;
+        transform-origin: bottom;
+    }
+
+    .recap-collage-cover {
+        animation: recap-drift 9s ease-in-out infinite alternate;
+    }
+
+    .recap-collage-cover.spot-1, .recap-collage-cover.spot-3, .recap-collage-cover.spot-5 {
+        animation-delay: -4s;
     }
 
     .recap-slide {
@@ -3999,6 +4217,15 @@ body::before {
 
 @keyframes recap-open {
     from { opacity: 0; }
+}
+
+@keyframes recap-bar-grow {
+    from { transform: scaleY(0); }
+}
+
+/* translate keeps each cover's own tilt (rotate) from the spot rules above */
+@keyframes recap-drift {
+    to { translate: 0 -10px; }
 }
 
 @keyframes recap-card-in {
