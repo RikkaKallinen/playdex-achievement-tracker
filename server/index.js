@@ -68,6 +68,18 @@ async function findHeroUrls(appIds) {
     return heroUrls;
 }
 
+// A Steam time (seconds since 1970) as the day it was for the player, e.g. "2026-12-27". The browser sends its timezone
+// (e.g. "America/Chicago"), since the server's clock is UTC: an evening unlock would otherwise land on the next day.
+// Without a timezone, or with one that doesn't exist, it uses the server's clock
+function steamDay(seconds, timeZone) {
+    const date = new Date(seconds * 1000);
+    try {
+        return date.toLocaleDateString("en-CA", { timeZone: timeZone });
+    } catch {
+        return date.toLocaleDateString("en-CA");
+    }
+}
+
 app.get("/api/steam/games", async (request, response) => {
     const params = new URLSearchParams({
         key: process.env.STEAM_API_KEY,
@@ -101,7 +113,7 @@ app.get("/api/steam/games", async (request, response) => {
         title: steamGame.name.trim(),
         playtimeMinutes: steamGame.playtime_forever,
         lastPlayed: steamGame.rtime_last_played > 0
-            ? new Date(steamGame.rtime_last_played * 1000).toLocaleDateString("en-CA")
+            ? steamDay(steamGame.rtime_last_played, request.query.timeZone)
             : null,
         coverUrl: await findCoverUrl(steamGame.appid),
         heroUrl: heroUrls[steamGame.appid] || null
@@ -233,7 +245,7 @@ app.get("/api/steam/achievements", async (request, response) => {
             trophyTier: null,
             iconUrl: schemaAchievement.icon.replace("https://steamcdn-a.akamaihd.net/steamcommunity/public/images/", "https://shared.akamai.steamstatic.com/community_assets/images/"),
             earned: earned,
-            earnedDate: earned ? new Date(playerAchievement.unlocktime * 1000).toLocaleDateString("en-CA") : null,
+            earnedDate: earned ? steamDay(playerAchievement.unlocktime, request.query.timeZone) : null,
             rarity: rarity[schemaAchievement.name] ?? null
         };
 

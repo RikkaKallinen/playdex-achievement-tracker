@@ -468,7 +468,9 @@ function App() {
     async function runSteamSync(quick) {
         setSyncStatus("Getting your Steam games...");
 
-        const gamesResponse = await fetch("/api/steam/games?steamId=" + profile.steamId);
+        // Steam gives times, and the server turns them into days in this timezone (e.g. "America/Chicago")
+        const timeZone = encodeURIComponent(Intl.DateTimeFormat().resolvedOptions().timeZone);
+        const gamesResponse = await fetch("/api/steam/games?steamId=" + profile.steamId + "&timeZone=" + timeZone);
         if (!gamesResponse.ok) {
             setSyncStatus("Couldn't reach Steam. Check your Steam ID and that the server is running.");
             return;
@@ -504,7 +506,7 @@ function App() {
                 const steamGame = gamesToCheck[nextIndex];
                 nextIndex++;
 
-                const achievementsResponse = await fetch("/api/steam/achievements?steamId=" + profile.steamId + "&appId=" + steamGame.steamAppId);
+                const achievementsResponse = await fetch("/api/steam/achievements?steamId=" + profile.steamId + "&appId=" + steamGame.steamAppId + "&timeZone=" + timeZone);
                 doneCount++;
                 setSyncStatus("Getting achievements " + doneCount + " of " + gamesToCheck.length + ": " + steamGame.title);
                 if (achievementsResponse.ok) {
@@ -962,6 +964,7 @@ function App() {
         if (backup.profile) {
             setProfile(backup.profile);
         }
+        setLastSteamSync(backup.lastSteamSync || lastSteamSync);
         setRecapsSeen(backup.recapsSeen || recapsSeen);
     }
 
