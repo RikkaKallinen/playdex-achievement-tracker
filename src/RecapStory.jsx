@@ -26,7 +26,7 @@ function CoverCollage({ games, faint = false }) {
 }
 
 // Seven bars, Monday to Sunday, with the busiest day lit up
-function WeekdayBars({ values, valuesAreMinutes }) {
+function WeekdayBars({ values }) {
     const most = Math.max(...values);
     const busiest = values.indexOf(most);
     return (
@@ -43,8 +43,7 @@ function WeekdayBars({ values, valuesAreMinutes }) {
                 ))}
             </div>
             <p className="recap-small">
-                Busiest day: <strong>{weekdayNames[busiest]}</strong>
-                {valuesAreMinutes ? " (" + formatMinutes(most) + ")" : ""}
+                Busiest day: <strong>{weekdayNames[busiest]}</strong> ({formatMinutes(most)})
             </p>
         </div>
     );
@@ -62,7 +61,10 @@ function buildSlides(recap) {
             <p className="recap-kicker">Your Playdex recap</p>
             <h2 className="recap-title">{recap.period.label}</h2>
             <img className="recap-dex" src={dexPicture("trophy")} alt="" />
-            <p className="recap-line">{recap.gameCount} {recap.gameCount === 1 ? "game" : "games"}, {recap.activeDays} {recap.activeDays === 1 ? "day" : "days"} of playing</p>
+            <p className="recap-line">
+                {recap.gameCount} {recap.gameCount === 1 ? "game" : "games"}
+                {recap.unlockCount > 0 ? ", " + recap.unlockCount + (recap.unlockCount === 1 ? " unlock" : " unlocks") : ""}
+            </p>
             <p className="recap-hint">Tap to start</p>
         </div>
     );
@@ -74,19 +76,10 @@ function buildSlides(recap) {
                 <p className="recap-big">{formatMinutes(recap.minutes)}</p>
                 <p className="recap-line">across {recap.sessionCount} {recap.sessionCount === 1 ? "session" : "sessions"}</p>
                 <p className="recap-fun">{compareMinutes(recap.minutes)}</p>
-                {hasDays && <WeekdayBars values={recap.weekdays} valuesAreMinutes={recap.weekdaysAreMinutes} />}
+                {hasDays && <WeekdayBars values={recap.weekdays} />}
                 {recap.longestSession && (
                     <p className="recap-small">Longest sitting: {formatMinutes(recap.longestSession.minutes)}{recap.longestSession.games[0] ? " of " + recap.longestSession.games[0].title : ""}</p>
                 )}
-            </div>
-        );
-    } else {
-        slides.push(
-            <div className="recap-slide-body">
-                <p className="recap-kicker">You showed up on</p>
-                <p className="recap-big"><CountUp value={recap.activeDays} /></p>
-                <p className="recap-line">{recap.activeDays === 1 ? "day" : "days"} this {periodName[recap.period.kind]}</p>
-                {hasDays && <WeekdayBars values={recap.weekdays} valuesAreMinutes={false} />}
             </div>
         );
     }

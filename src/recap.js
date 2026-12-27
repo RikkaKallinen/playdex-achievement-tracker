@@ -96,12 +96,10 @@ export function buildRecap(data, period) {
         ...(item.dayNotes || []).flatMap((note) => note.screenshots || [])
     ].map((shot) => ({ id: shot.id, game: item.game || (item.games || [])[0] || null, date: item.date })));
 
-    // Monday to Sunday: minutes played on each weekday, or (with no timed sessions) how many things happened on it
+    // Monday to Sunday: minutes of sessions on each weekday. Only sessions say for sure when you played
     const weekdays = [0, 0, 0, 0, 0, 0, 0];
-    const hasMinutes = sessions.some((session) => sessionMinutes(session) > 0);
-    for (const item of hasMinutes ? sessions : items) {
-        const weekday = (new Date(item.date + "T00:00").getDay() + 6) % 7;
-        weekdays[weekday] += hasMinutes ? sessionMinutes(item) : 1;
+    for (const session of sessions) {
+        weekdays[(new Date(session.date + "T00:00").getDay() + 6) % 7] += sessionMinutes(session);
     }
 
     const longestSession = sessions.reduce((longest, session) => (sessionMinutes(session) > sessionMinutes(longest || {}) ? session : longest), null);
@@ -121,9 +119,7 @@ export function buildRecap(data, period) {
         goals: goals,
         story: story,
         screenshot: screenshots[0] || null,
-        weekdays: weekdays,
-        weekdaysAreMinutes: hasMinutes,
-        activeDays: new Set(items.map((item) => item.date)).size
+        weekdays: weekdays
     };
 }
 
