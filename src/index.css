@@ -933,6 +933,13 @@ main:has(.game-grid) {
     background: color-mix(in srgb, var(--accent) 18%, transparent);
 }
 
+/* In the sidebar the list stays inside it (the sidebar scrolls, so anything wider would be cut off) */
+.game-search .game-combobox-list {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
 .game-combobox-list .game-combobox-empty {
     color: var(--text-muted);
     cursor: default;
@@ -4414,4 +4421,145 @@ body::before {
 .recap-button:hover {
     background: color-mix(in srgb, var(--accent) 22%, transparent);
     box-shadow: 0 0 24px color-mix(in srgb, var(--accent) 32%, transparent);
+}
+
+/* Session page: a game's achievements to look through, with a filter and a "Goal" button on each */
+.session-start-achievements {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.session-achievements {
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.session-panel .session-achievements + .session-achievements {
+    margin-top: 12px;
+}
+
+.session-achievements summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 10px;
+    padding: 12px 16px;
+    cursor: pointer;
+}
+
+.session-achievements-title {
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+.session-achievements-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 0 16px 12px;
+}
+
+.session-achievements-controls input {
+    flex: 1;
+    min-width: 160px;
+    margin: 0;
+}
+
+.session-achievements .chip.on {
+    color: var(--text);
+    background: color-mix(in srgb, var(--accent) 20%, transparent);
+    border-color: var(--accent);
+}
+
+/* Long lists scroll inside the box, so the Start button stays in reach */
+.session-achievement-list {
+    max-height: 380px;
+    overflow-y: auto;
+    margin: 0;
+    padding: 0 8px 8px;
+    list-style: none;
+}
+
+.session-achievement-list > .stat-detail {
+    padding: 8px;
+}
+
+.session-achievement {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.session-achievement:hover {
+    background: var(--surface-raised);
+}
+
+.session-achievement.unlocked {
+    opacity: 0.6;
+}
+
+.session-achievement-icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    overflow: hidden;
+    font-size: 1.2rem;
+    background: var(--surface-raised);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.session-achievement-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.session-achievement-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.session-achievement-body p {
+    margin: 0;
+}
+
+.session-achievement-name {
+    font-weight: 600;
+}
+
+.session-achievement-description {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.session-achievement-meta {
+    margin-top: 2px;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.session-achievement-add,
+.session-achievement-state {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.8rem;
+}
+
+.session-achievement-add {
+    padding: 4px 10px;
+}
+
+.session-achievement-state {
+    color: var(--accent);
+    font-weight: 600;
 }

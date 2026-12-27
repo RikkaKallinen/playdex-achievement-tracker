@@ -1133,6 +1133,7 @@ function App() {
                                 onAddGameToSession={addGameToSession}
                                 onRemoveGameFromSession={removeGameFromSession}
                                 onAddNewGoal={addNewSessionGoal}
+                                onAddGoal={addGoal}
                                 onToggleGoal={toggleGoal}
                                 onDeleteGoal={deleteGoal}
                                 onUpdateGoalProgress={updateGoalProgress}

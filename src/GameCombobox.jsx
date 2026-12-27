@@ -1,23 +1,16 @@
 import { useId, useState } from "react";
+import { searchGames } from "./gameSearch";
 
-// Ignores capitals, ® ™ and apostrophes, so "civ" finds "Sid Meier's Civilization® V"
-function simplify(text) {
-    return text.toLowerCase().replace(/[®™'’]/g, "");
-}
-
-function findGames(games, typed) {
-    const wanted = simplify(typed.trim());
-    return wanted ? games.filter((game) => simplify(game.title).includes(wanted)) : games;
-}
-
-// A text box with our own dropdown of games. Clicking in lists every game; typing narrows it to titles containing the text.
+// A text box with our own dropdown of games. Clicking in lists every game (unless listWhenEmpty is false);
+// typing narrows it to the best matches (see gameSearch.js).
 // Arrow keys move through the list (scrolling it to keep the highlighted game in view), Enter picks, Escape closes.
 // Games are picked on mousedown, not click: a click would blur the box first, which closes the list before the click lands
-function GameCombobox({ games, value, onTextChange, onPick, onKeyDown, onBlur, ...inputProps }) {
+function GameCombobox({ games, value, onTextChange, onPick, onKeyDown, onBlur, listWhenEmpty = true, ...inputProps }) {
     const listId = useId();
-    const [isOpen, setIsOpen] = useState(false);
+    const [isOpenState, setIsOpen] = useState(false);
+    const isOpen = isOpenState && (listWhenEmpty || value.trim() !== "");
     const [highlighted, setHighlighted] = useState(0);
-    const matches = findGames(games, value);
+    const matches = searchGames(games, value);
 
     function pick(game) {
         onPick(game);

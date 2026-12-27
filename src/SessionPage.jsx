@@ -4,7 +4,8 @@ import GoalCard from "./GoalCard";
 import AddGoalForm from "./AddGoalForm";
 import GamePicker from "./GamePicker";
 import SessionTimer from "./SessionTimer";
-import { getGoalStatus, groupGoalsByGame } from "./goalStatus";
+import SessionAchievements from "./SessionAchievements";
+import { getGoalStatus, groupGoalsByGame, makeAchievementGoal } from "./goalStatus";
 import { formatDate } from "./formatDate";
 
 function SessionPage({
@@ -20,6 +21,7 @@ function SessionPage({
     onAddGameToSession,
     onRemoveGameFromSession,
     onAddNewGoal,
+    onAddGoal,
     onToggleGoal,
     onDeleteGoal,
     onUpdateGoalProgress,
@@ -110,6 +112,7 @@ function SessionPage({
         const pickedGoals = unfinishedGoals.filter((goal) => pickedGoalIds.includes(goal.id));
         const openGroups = groupGoalsByGame(unfinishedGoals.filter((goal) => !pickedGoalIds.includes(goal.id)), games);
         const chosenGroup = openGroups.find((group) => group.key === goalGameKey);
+        const pickedGames = activeGames.filter((game) => pickedGameIds.includes(game.id));
 
         return (
             <section>
@@ -133,6 +136,27 @@ function SessionPage({
                             onRemove={(gameId) => setPickedGameIds(pickedGameIds.filter((id) => id !== gameId))}
                         />
                     </div>
+
+                    {pickedGames.some((game) => game.achievements.length > 0) && (
+                        <div className="session-start-achievements">
+                            {pickedGames.map((game) => (
+                                <SessionAchievements
+                                    key={game.id}
+                                    game={game}
+                                    goals={goals}
+                                    sessionGoalIds={pickedGoalIds}
+                                    onPick={(achievement, existingGoal) => {
+                                        // An achievement with a goal already just gets picked; otherwise its goal is made now
+                                        const goal = existingGoal || makeAchievementGoal(game.id, achievement.name);
+                                        if (!existingGoal) {
+                                            onAddGoal(goal);
+                                        }
+                                        setPickedGoalIds([...pickedGoalIds, goal.id]);
+                                    }}
+                                />
+                            ))}
+                        </div>
+                    )}
 
                     <div className="session-start-row">
                         <p className="session-start-label"><Target size={16} aria-hidden="true" /> Goals</p>
@@ -359,6 +383,28 @@ function SessionPage({
                 )}
                 {renderGoalGroups(sessionGoals)}
             </div>
+
+            {/* Below the goals, so they stay at the top while playing */}
+            {sessionGames.some((game) => game.achievements.length > 0) && (
+                <div className="session-panel">
+                    <h3 className="label">Achievements</h3>
+                    {sessionGames.map((game) => (
+                        <SessionAchievements
+                            key={game.id}
+                            game={game}
+                            goals={goals}
+                            sessionGoalIds={activeSession.goalIds}
+                            onPick={(achievement, existingGoal) => {
+                                if (existingGoal) {
+                                    onAddGoalToSession(existingGoal.id);
+                                } else {
+                                    onAddNewGoal(makeAchievementGoal(game.id, achievement.name));
+                                }
+                            }}
+                        />
+                    ))}
+                </div>
+            )}
 
             <div className="button-row">
                 <button type="button" onClick={() => setIsEnding(true)}>End session</button>

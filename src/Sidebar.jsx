@@ -5,6 +5,7 @@ import { getPlatformText } from "./data";
 import { countAchievements } from "./stats";
 import { getGoalStatus } from "./goalStatus";
 import SlidingHighlight from "./SlidingHighlight";
+import GameCombobox from "./GameCombobox";
 
 const navLinks = [
     { to: "/", label: "Games", Icon: Gamepad2 },
@@ -29,25 +30,6 @@ function Sidebar({ games, profile, goals, activeSession, steamAvatarUrl, isDemo 
         setSearch("");
     }
 
-    function handleSearchChange(event) {
-        const typed = event.target.value;
-        const exactMatch = games.find((game) => game.title === typed);
-        if (exactMatch) {
-            openGame(exactMatch);
-            return;
-        }
-
-        setSearch(typed);
-    }
-
-    function handleSearchSubmit(event) {
-        event.preventDefault();
-        const firstMatch = games.find((game) => game.title.toLowerCase().includes(search.trim().toLowerCase()));
-        if (search.trim() && firstMatch) {
-            openGame(firstMatch);
-        }
-    }
-
     const shownGamertags = profile.gamertags.filter((gamertag) => gamertag.shown && gamertag.tag);
     const counts = countAchievements(games);
     const percent = counts.total > 0 ? Math.round((counts.unlocked / counts.total) * 100) : 0;
@@ -70,20 +52,17 @@ function Sidebar({ games, profile, goals, activeSession, steamAvatarUrl, isDemo 
                 </div>
             </div>
 
-            <form className="game-search" role="search" onSubmit={handleSearchSubmit}>
-                <input
-                    type="search"
+            {/* Enter or a click opens the best match (see gameSearch.js) */}
+            <form className="game-search" role="search" onSubmit={(event) => event.preventDefault()}>
+                <GameCombobox
+                    games={games}
                     aria-label="Find a game"
                     placeholder="Find a game..."
-                    list="sidebar-game-options"
                     value={search}
-                    onChange={handleSearchChange}
+                    onTextChange={setSearch}
+                    onPick={openGame}
+                    listWhenEmpty={false}
                 />
-                <datalist id="sidebar-game-options">
-                    {games.map((game) => (
-                        <option key={game.id} value={game.title} />
-                    ))}
-                </datalist>
             </form>
 
             <nav>

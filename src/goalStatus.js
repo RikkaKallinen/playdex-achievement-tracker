@@ -1,3 +1,19 @@
+// A new goal to unlock one achievement, e.g. makeAchievementGoal("reel-bad-idea", "Dawn Patrol")
+export function makeAchievementGoal(gameId, achievementName, tags = []) {
+    return {
+        id: crypto.randomUUID(),
+        type: "achievement",
+        text: achievementName,
+        gameId: gameId,
+        achievementName: achievementName,
+        target: null,
+        progress: 0,
+        completed: false,
+        completedDate: null,
+        tags: tags
+    };
+}
+
 export function getGoalStatus(goal, games) {
     const game = games.find((game) => game.id === goal.gameId);
 

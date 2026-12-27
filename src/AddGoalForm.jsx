@@ -5,6 +5,7 @@ import SlidingHighlight from "./SlidingHighlight";
 import GoalCard from "./GoalCard";
 import { getTagsForGame } from "./goalTags";
 import { today } from "./formatDate";
+import { makeAchievementGoal } from "./goalStatus";
 
 // Adds a new goal, or edits one when `goal` is passed in (the form starts filled in and the type can't change)
 function AddGoalForm({ games, goals, goal = null, onAddGoal, onSaveGoal, onCancel }) {
@@ -64,18 +65,7 @@ function AddGoalForm({ games, goals, goal = null, onAddGoal, onSaveGoal, onCance
         }
 
         if (type === "achievement") {
-            onAddGoal({
-                id: crypto.randomUUID(),
-                type: "achievement",
-                text: achievementName,
-                gameId: gameId,
-                achievementName: achievementName,
-                target: null,
-                progress: 0,
-                completed: false,
-                completedDate: null,
-                tags: tags
-            });
+            onAddGoal(makeAchievementGoal(gameId, achievementName, tags));
         } else {
             onAddGoal({
                 id: crypto.randomUUID(),
