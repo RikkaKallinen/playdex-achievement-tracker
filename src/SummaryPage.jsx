@@ -12,7 +12,7 @@ import { useInView } from "./useInView";
 import ActivityChart from "./ActivityChart";
 import GenreChart from "./GenreChart";
 import SlidingHighlight from "./SlidingHighlight";
-import { listRecaps } from "./recap";
+import { listRecapsByYear } from "./recap";
 
 function getPercent(counts) {
     return counts.total > 0 ? Math.round((counts.unlocked / counts.total) * 100) : 0;
@@ -21,7 +21,7 @@ function getPercent(counts) {
 function SummaryPage({ games, goals, sessions, journalEntries, hiddenPlatforms, onOpenRecap }) {
     const [period, setPeriod] = useState("all");
     const [isShowingRecaps, setIsShowingRecaps] = useState(false);
-    const recaps = isShowingRecaps ? listRecaps({ games, goals, sessions, journalEntries }) : [];
+    const recapYears = isShowingRecaps ? listRecapsByYear({ games, goals, sessions, journalEntries }) : [];
     const [highlightsRef, highlightsInView] = useInView();
     const [platformsRef, platformsInView] = useInView();
     const periodStart = getPeriodStart(period);
@@ -148,11 +148,18 @@ function SummaryPage({ games, goals, sessions, journalEntries, hiddenPlatforms, 
                 </div>
                 {isShowingRecaps && (
                     <div className="recap-list">
-                        {recaps.length === 0 && <p className="stat-detail">No recaps yet. Play a session or unlock something!</p>}
-                        {recaps.map((recap) => (
-                            <button key={recap.period.id} type="button" className="chip" onClick={() => onOpenRecap(recap)}>
-                                {recap.period.label}{recap.period.done ? "" : " (so far)"}
-                            </button>
+                        {recapYears.length === 0 && <p className="stat-detail">No recaps yet. Play a session or unlock something!</p>}
+                        {recapYears.map(({ year, months }) => (
+                            <div key={year.period.id} className="recap-year">
+                                <button type="button" className="chip recap-year-chip" onClick={() => onOpenRecap(year)}>
+                                    {year.period.label}{year.period.done ? "" : " (so far)"}
+                                </button>
+                                {months.map((month) => (
+                                    <button key={month.period.id} type="button" className="chip" onClick={() => onOpenRecap(month)}>
+                                        {month.period.label.split(" ")[0]}{month.period.done ? "" : " (so far)"}
+                                    </button>
+                                ))}
+                            </div>
                         ))}
                     </div>
                 )}

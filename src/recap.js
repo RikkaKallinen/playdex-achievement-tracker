@@ -1,9 +1,5 @@
 import { buildJournalFeed } from "./journalFeed";
 
-// How long each recap covers. The plan is "month" (and a yearly one in January), but it's "week" while we test
-// so there's a recap to look at right away
-export const recapKind = "week";
-
 function toDateString(date) {
     return date.toLocaleDateString("en-CA");
 }
@@ -131,16 +127,36 @@ export function buildRecap(data, period) {
     };
 }
 
-// The recaps worth listing on the Summary page, newest first: the one in progress ("so far") and the last few finished ones
-export function listRecaps(data, kind = recapKind, howMany = 6) {
-    const recaps = [];
-    for (let back = 0; back < howMany; back++) {
-        const recap = buildRecap(data, getRecapPeriod(kind, back));
-        if (recap) {
-            recaps.push(recap);
-        }
+// Every recap there is, grouped by year, newest first: each year's own recap plus its months.
+// e.g. [{ year: (2026 recap), months: [(December 2026), (November 2026), ...] }, { year: (2025 recap), months: [...] }]
+export function listRecapsByYear(data, today = new Date()) {
+    const dates = buildJournalFeed(data).map((item) => item.date).sort();
+    if (dates.length === 0) {
+        return [];
     }
-    return recaps;
+
+    const firstYear = Number(dates[0].slice(0, 4));
+    const years = [];
+    for (let back = 0; back <= today.getFullYear() - firstYear; back++) {
+        const yearRecap = buildRecap(data, getRecapPeriod("year", back, today));
+        if (!yearRecap) {
+            continue;
+        }
+
+        const months = [];
+        for (let month = 11; month >= 0; month--) {
+            const monthsBack = back * 12 + today.getMonth() - month;
+            if (monthsBack < 0) {
+                continue;
+            }
+            const monthRecap = buildRecap(data, getRecapPeriod("month", monthsBack, today));
+            if (monthRecap) {
+                months.push(monthRecap);
+            }
+        }
+        years.push({ year: yearRecap, months: months });
+    }
+    return years;
 }
 
 // "2h 15m", "45m"

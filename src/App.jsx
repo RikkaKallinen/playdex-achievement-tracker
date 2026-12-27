@@ -23,7 +23,7 @@ import DemoBar from "./DemoBar";
 import { isDemo } from "./demoMode";
 import { createDemoData } from "./demoData";
 import RecapStory from "./RecapStory";
-import { buildRecap, getRecapPeriod, recapKind } from "./recap";
+import { buildRecap, getRecapPeriod } from "./recap";
 
 function App() {
     // Where your data lives:
@@ -936,11 +936,17 @@ function App() {
         }
 
         checkedForRecap.current = true;
-        const period = getRecapPeriod(recapKind, 1);
-        if (!recapsSeen.includes(period.id)) {
+        // Last month's recap, and in January last year's comes first. Only one pops up per visit, so in January
+        // the year shows on one visit and December on the next
+        const periods = new Date().getMonth() === 0 ? [getRecapPeriod("year", 1), getRecapPeriod("month", 1)] : [getRecapPeriod("month", 1)];
+        for (const period of periods) {
+            if (recapsSeen.includes(period.id)) {
+                continue;
+            }
             const recap = buildRecap({ games: activeGames, goals: goals, sessions: sessions, journalEntries: journalEntries }, period);
             if (recap) {
                 setOpenRecap(recap);
+                break;
             }
         }
     }, [storage, recapsSeen, activeGames, goals, sessions, journalEntries]);
