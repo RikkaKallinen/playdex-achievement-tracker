@@ -4256,23 +4256,85 @@ body::before {
 }
 
 /* The "Your recaps" list on the Summary page */
-.recap-list {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-top: 12px;
-    margin-bottom: 16px;
+/* The recap picker on Summary: a year with arrows, then that year's 12 months (months with nothing in them are faded) */
+.recap-picker {
+    margin: 12px 0 16px;
+    padding: 14px 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: calc(var(--radius) + 4px);
 }
 
-.recap-year {
+.recap-picker-top {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
+    margin-bottom: 12px;
 }
 
-.recap-year-chip {
+.recap-arrow {
+    display: inline-flex;
+    padding: 4px;
+    color: var(--text-muted);
+    background: none;
+    border: none;
+    border-radius: 999px;
+}
+
+.recap-arrow:disabled {
+    opacity: 0.25;
+}
+
+.recap-picker-year {
+    min-width: 3.2em;
+    font-size: 1.05rem;
     font-weight: 700;
+    text-align: center;
+}
+
+.recap-whole-year {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: auto;
+    padding: 4px 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+    border-radius: 999px;
+}
+
+.recap-months {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 6px;
+}
+
+.recap-month {
+    padding: 6px 0;
+    font-size: 0.85rem;
+    color: var(--text);
+    background: color-mix(in srgb, var(--accent) 6%, transparent);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.recap-month.current {
+    border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.recap-month:disabled {
+    color: var(--text-muted);
+    background: none;
+    opacity: 0.35;
+}
+
+@media (max-width: 700px) {
+    .recap-months {
+        grid-template-columns: repeat(6, 1fr);
+    }
 }
 
 .summary-heading {

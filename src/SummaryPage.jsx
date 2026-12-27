@@ -1,6 +1,6 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { Link } from "react-router";
-import { Award, CalendarDays, Clock, Flag, Flame, Percent, Sparkles } from "lucide-react";
+import { Award, CalendarDays, ChevronLeft, ChevronRight, Clock, Flag, Flame, Percent, Sparkles } from "lucide-react";
 import { platformNames } from "./data";
 import { countAchievements, countGamerscore, countTrophies } from "./stats";
 import { getGoalStatus } from "./goalStatus";
@@ -14,6 +14,8 @@ import GenreChart from "./GenreChart";
 import SlidingHighlight from "./SlidingHighlight";
 import { listRecapsByYear } from "./recap";
 
+const monthInitials = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
 function getPercent(counts) {
     return counts.total > 0 ? Math.round((counts.unlocked / counts.total) * 100) : 0;
 }
@@ -21,7 +23,16 @@ function getPercent(counts) {
 function SummaryPage({ games, goals, sessions, journalEntries, hiddenPlatforms, onOpenRecap }) {
     const [period, setPeriod] = useState("all");
     const [isShowingRecaps, setIsShowingRecaps] = useState(false);
-    const recapYears = isShowingRecaps ? listRecapsByYear({ games, goals, sessions, journalEntries }) : [];
+    // Every year with a recap, newest first. Built only while the recaps are showing, and only again when the data changes
+    const recapYears = useMemo(
+        () => (isShowingRecaps ? listRecapsByYear({ games, goals, sessions, journalEntries }) : []),
+        [isShowingRecaps, games, goals, sessions, journalEntries]
+    );
+    // Which year the picker shows: 0 is the newest, 1 the one before, ...
+    const [recapYearIndex, setRecapYearIndex] = useState(0);
+    const shownYear = recapYears[Math.min(recapYearIndex, recapYears.length - 1)];
+    // The shown year's months by month number (0 = January), so each square of the grid can find its recap
+    const shownMonths = new Map((shownYear ? shownYear.months : []).map((month) => [Number(month.period.start.slice(5, 7)) - 1, month]));
     const [highlightsRef, highlightsInView] = useInView();
     const [platformsRef, platformsInView] = useInView();
     const periodStart = getPeriodStart(period);
@@ -147,20 +158,42 @@ function SummaryPage({ games, goals, sessions, journalEntries, hiddenPlatforms, 
                     </button>
                 </div>
                 {isShowingRecaps && (
-                    <div className="recap-list">
-                        {recapYears.length === 0 && <p className="stat-detail">No recaps yet. Play a session or unlock something!</p>}
-                        {recapYears.map(({ year, months }) => (
-                            <div key={year.period.id} className="recap-year">
-                                <button type="button" className="chip recap-year-chip" onClick={() => onOpenRecap(year)}>
-                                    {year.period.label}{year.period.done ? "" : " (so far)"}
-                                </button>
-                                {months.map((month) => (
-                                    <button key={month.period.id} type="button" className="chip" onClick={() => onOpenRecap(month)}>
-                                        {month.period.label.split(" ")[0]}{month.period.done ? "" : " (so far)"}
+                    <div className="recap-picker">
+                        {!shownYear && <p className="stat-detail">No recaps yet. Play a session or unlock something!</p>}
+                        {shownYear && (
+                            <>
+                                <div className="recap-picker-top">
+                                    <button type="button" className="recap-arrow" onClick={() => setRecapYearIndex(recapYearIndex + 1)} disabled={recapYearIndex >= recapYears.length - 1} aria-label="Older year">
+                                        <ChevronLeft size={18} aria-hidden="true" />
                                     </button>
-                                ))}
-                            </div>
-                        ))}
+                                    <span className="recap-picker-year">{shownYear.year.period.label}</span>
+                                    <button type="button" className="recap-arrow" onClick={() => setRecapYearIndex(recapYearIndex - 1)} disabled={recapYearIndex === 0} aria-label="Newer year">
+                                        <ChevronRight size={18} aria-hidden="true" />
+                                    </button>
+                                    <button type="button" className="recap-whole-year" onClick={() => onOpenRecap(shownYear.year)}>
+                                        <Sparkles size={14} aria-hidden="true" />
+                                        {shownYear.year.period.done ? "Whole year" : "Year so far"}
+                                    </button>
+                                </div>
+                                <div className="recap-months">
+                                    {monthInitials.map((name, index) => {
+                                        const month = shownMonths.get(index);
+                                        return (
+                                            <button
+                                                key={name}
+                                                type="button"
+                                                className={month && !month.period.done ? "recap-month current" : "recap-month"}
+                                                onClick={() => onOpenRecap(month)}
+                                                disabled={!month}
+                                                aria-label={month ? "Recap for " + month.period.label : name + ": nothing to recap"}
+                                            >
+                                                {name}
+                                            </button>
+                                        );
+                                    })}
+                                </div>
+                            </>
+                        )}
                     </div>
                 )}
 
