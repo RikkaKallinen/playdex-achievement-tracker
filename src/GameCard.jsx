@@ -1,11 +1,12 @@
-import { getPlatformText } from "./data";
+import { getPlatformText, listWords } from "./data";
 import GameCover from "./GameCover";
 import PlatformStat from "./PlatformStat";
 import ProgressRing from "./ProgressRing";
 import { countAchievements } from "./stats";
 
-function GameCard({ game, onSelect, onDelete }) {
+function GameCard({ game, sessions, onSelect, onDelete }) {
     const counts = countAchievements([game]);
+    const words = listWords(game.platform);
     const percent = counts.total > 0 ? Math.round((counts.unlocked / counts.total) * 100) : 0;
 
     return (
@@ -18,13 +19,13 @@ function GameCard({ game, onSelect, onDelete }) {
                     {counts.total > 0 ? (
                         <>
                             <ProgressRing percent={percent} />
-                            <span>{counts.unlocked} / {counts.total} achievements</span>
+                            <span>{counts.unlocked} / {counts.total} {words.items}</span>
                         </>
                     ) : (
-                        <span>No achievements</span>
+                        <span>{game.platform === "nintendo" ? "No checklist" : "No achievements"}</span>
                     )}
                 </div>
-                <PlatformStat game={game} />
+                <PlatformStat game={game} sessions={sessions} />
                 <button
                     className="button-quiet"
                     onClick={(event) => {

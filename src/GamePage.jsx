@@ -3,7 +3,7 @@ import { Link, useParams, useSearchParams } from "react-router";
 import AchievementCard from "./AchievementCard";
 import AddAchievementForm from "./AddAchievementForm";
 import { getGoalStatus } from "./goalStatus";
-import { getPlatformText } from "./data";
+import { getPlatformText, listWords } from "./data";
 import GameCover from "./GameCover";
 import EmptyState from "./EmptyState";
 import PlatformStat from "./PlatformStat";
@@ -63,6 +63,7 @@ function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, on
     }
 
     const counts = countAchievements([game]);
+    const words = listWords(game.platform);
     const percent = counts.total > 0 ? Math.round((counts.unlocked / counts.total) * 100) : 0;
 
     const achievementFilters = [
@@ -114,9 +115,9 @@ function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, on
                             </div>
                         )}
                         <p className="game-header-stats">
-                            {counts.unlocked} / {counts.total} achievements · {percent}% complete
+                            {counts.unlocked} / {counts.total} {words.items} · {percent}% complete
                         </p>
-                        <PlatformStat game={game} />
+                        <PlatformStat game={game} sessions={sessions} />
                     </div>
                     <ProgressRing percent={percent} size="large" />
                 </div>
@@ -129,7 +130,7 @@ function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, on
                         className={shownSection === "achievements" ? "section-tab selected" : "section-tab"}
                         onClick={() => setSearchParams({}, { replace: true })}
                     >
-                        Achievements <span className="section-tab-count">{counts.total}</span>
+                        {words.section} <span className="section-tab-count">{counts.total}</span>
                     </button>
                     <button
                         type="button"
@@ -148,7 +149,7 @@ function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, on
                 <section>
                     <div className="game-header-actions">
                         {!isAdding && (
-                            <button type="button" onClick={() => setIsAdding(true)}>+ Add achievement</button>
+                            <button type="button" onClick={() => setIsAdding(true)}>+ {words.add}</button>
                         )}
                         <details>
                             <summary>Game settings</summary>
@@ -194,7 +195,7 @@ function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, on
                         </div>
                     )}
 
-                    {game.achievements.length === 0 && <EmptyState picture="trophy" message="No achievements yet" />}
+                    {game.achievements.length === 0 && <EmptyState picture="trophy" message={words.empty} />}
 
                     {game.achievements.length > 0 && (
                         <div className="filter-chips">

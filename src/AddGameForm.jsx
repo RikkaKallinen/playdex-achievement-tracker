@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { platformNames } from "./data";
 
 function AddGameForm({ onAddGame, onCancel }) {
     const [title, setTitle] = useState("");
@@ -48,9 +49,9 @@ function AddGameForm({ onAddGame, onCancel }) {
                 value={platform}
                 onChange={(event) => setPlatform(event.target.value)}
             >
-                <option value="steam">Steam</option>
-                <option value="xbox">Xbox</option>
-                <option value="playstation">PlayStation</option>
+                {Object.keys(platformNames).map((option) => (
+                    <option key={option} value={option}>{platformNames[option]}</option>
+                ))}
                 <option value="other">Other</option>
             </select>
 

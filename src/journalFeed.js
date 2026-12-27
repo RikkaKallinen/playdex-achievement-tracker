@@ -1,4 +1,5 @@
 import { getGoalStatus } from "./goalStatus";
+import { sessionMinutes } from "./stats";
 
 const typeOrder = ["session", "entry", "goal", "unlocks"];
 
@@ -17,9 +18,7 @@ export function buildJournalFeed({ games, goals, sessions, journalEntries }) {
             id: "session-" + session.id,
             sourceId: session.id,
             date: session.endedDate || session.startedDate,
-            minutes: session.startedAt && session.endedAt
-                ? Math.round((session.endedAt - session.startedAt - (session.pausedMs || 0)) / 60000)
-                : session.minutes || null,
+            minutes: sessionMinutes(session),
             loggedLater: Boolean(session.loggedLater),
             games: gameIds.map(findGame).filter((game) => game),
             goalsDone: sessionGoals.filter((goal) => getGoalStatus(goal, games).completed).length,

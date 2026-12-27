@@ -1,4 +1,4 @@
-import { starterGames } from "./data";
+import { starterGames, upgradeNintendo } from "./data";
 import { mergeSteamGames, needsAchievementCheck } from "./steamSync";
 import { repairGoalLinks } from "./goalStatus";
 import { useState, useEffect, useMemo, useRef } from "react";
@@ -100,6 +100,13 @@ function App() {
         setGoals((currentGoals) => repairGoalLinks(currentGoals, games));
     }, [games, gamesLoaded]);
 
+    // Games and gamertags saved as "Other - Switch" from before Nintendo was its own platform become Nintendo ones
+    useEffect(() => {
+        if (gamesLoaded) {
+            setGames((currentGames) => upgradeNintendo(currentGames));
+        }
+    }, [games, gamesLoaded]);
+
     const [sessions, setSessions] = useState(() => {
         const savedSessions = localStorage.getItem("playdex-sessions");
         return savedSessions ? JSON.parse(savedSessions) : [];
@@ -165,6 +172,13 @@ function App() {
 
     // When Steam last synced (a timestamp), shown in Settings, and the recaps already watched (e.g. "month-2026-11-01"),
     // so each recap pops up only once. Both are saved with the account's settings
+    useEffect(() => {
+        setProfile((current) => {
+            const gamertags = upgradeNintendo(current.gamertags || []);
+            return gamertags === (current.gamertags || []) ? current : { ...current, gamertags: gamertags };
+        });
+    }, [profile]);
+
     const [lastSteamSync, setLastSteamSync] = useState(null);
     const [recapsSeen, setRecapsSeen] = useState([]);
 
@@ -1058,6 +1072,7 @@ function App() {
                         element={
                             <GamesPage
                                 games={sortedGames}
+                                sessions={sessions}
                                 onAddGame={addGame}
                                 onDeleteGame={deleteGame}
                                 onRestoreGame={(gameId) => updateGame(gameId, { deleted: false })}

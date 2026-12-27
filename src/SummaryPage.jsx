@@ -1,8 +1,8 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router";
 import { Award, CalendarDays, ChevronLeft, ChevronRight, Clock, Flag, Flame, Percent, Sparkles } from "lucide-react";
-import { platformNames } from "./data";
-import { countAchievements, countGamerscore, countTrophies } from "./stats";
+import { listWords, platformNames } from "./data";
+import { countAchievements, countGamerscore, countTrophies, sessionMinutesForGame } from "./stats";
 import { getGoalStatus } from "./goalStatus";
 import { formatDate } from "./formatDate";
 import { periods, getPeriodStart, getUnlocks, getLongestStreak, getActivityBuckets, formatPercent, cleanDescription } from "./summaryStats";
@@ -367,6 +367,9 @@ function SummaryPage({ games, goals, sessions, journalEntries, hiddenPlatforms, 
                             const hoursPlayed = Math.round(
                                 section.games.reduce((sum, game) => sum + (game.playtimeMinutes || 0), 0) / 60
                             );
+                            const nintendoHours = section.platform === "nintendo"
+                                ? Math.round(section.games.reduce((sum, game) => sum + sessionMinutesForGame(sessions, game.id), 0) / 60)
+                                : 0;
 
                             return (
                                 <article key={section.platform} className="platform-card">
@@ -382,11 +385,14 @@ function SummaryPage({ games, goals, sessions, journalEntries, hiddenPlatforms, 
 
                                     <p className="platform-card-stat">
                                         <CountUp value={counts.unlocked} />
-                                        <span className="unit"> / {counts.total.toLocaleString()} achievements</span>
+                                        <span className="unit"> / {counts.total.toLocaleString()} {listWords(section.platform).items}</span>
                                     </p>
 
                                     {section.platform === "steam" && hoursPlayed > 0 && (
                                         <p className="stat-detail">{hoursPlayed.toLocaleString()} hours played</p>
+                                    )}
+                                    {section.platform === "nintendo" && nintendoHours > 0 && (
+                                        <p className="stat-detail">{nintendoHours.toLocaleString()} hours in Playdex sessions</p>
                                     )}
                                     {section.platform === "xbox" && (
                                         <p className="stat-detail">

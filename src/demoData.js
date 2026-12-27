@@ -229,8 +229,8 @@ export function createDemoData() {
         {
             id: "loan-shark-island",
             title: "Loan Shark Island",
-            platform: "other",
-            otherPlatform: "Switch",
+            platform: "nintendo",
+            otherPlatform: "",
             coverUrl: "/demo/loan-shark-island.webp",
             heroUrl: "/demo/heroes/loan-shark-island.webp",
             genres: ["Casual"],
@@ -287,6 +287,9 @@ export function createDemoData() {
         session("session-4", 12, 95, ["reel-bad-idea", "lawn-order"], ["goal-bugs"]),
         session("session-3", 19, 140, ["starfall-covenant"], ["goal-weapon"], [
             { gameId: "starfall-covenant", text: "Spent the whole evening hunting star iron. Worth it." }
+        ]),
+        session("session-9", 26, 85, ["loan-shark-island"], [], [
+            { gameId: "loan-shark-island", text: "Paid off the boat loan and immediately took out a bigger one for a bridge. This is how they get you." }
         ]),
         session("session-2", 41, 110, ["lawn-order"], ["goal-bugs"]),
         session("session-1", 71, 150, ["square-one"], [])

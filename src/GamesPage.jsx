@@ -43,7 +43,7 @@ const sortOptions = [
     { value: "hours", label: "Most hours played", compare: (a, b) => (b.playtimeMinutes || 0) - (a.playtimeMinutes || 0) }
 ];
 
-function GamesPage({ games, onAddGame, onDeleteGame, onRestoreGame }) {
+function GamesPage({ games, sessions, onAddGame, onDeleteGame, onRestoreGame }) {
     const navigate = useNavigate();
     const [isAdding, setIsAdding] = useState(false);
     const [shownTab, setShownTab] = useState("playing");
@@ -84,6 +84,7 @@ function GamesPage({ games, onAddGame, onDeleteGame, onRestoreGame }) {
             <GameCard
                 key={game.id}
                 game={game}
+                sessions={sessions}
                 onSelect={() => navigate("/games/" + game.id)}
                 onDelete={() => onDeleteGame(game)}
             />

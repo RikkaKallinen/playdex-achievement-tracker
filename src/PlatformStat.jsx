@@ -1,6 +1,6 @@
-import { countGamerscore, countTrophies  } from "./stats";
+import { countGamerscore, countTrophies, sessionMinutesForGame } from "./stats";
 
-function PlatformStat({game}) {
+function PlatformStat({ game, sessions }) {
     if (game.platform === "xbox") {
         const gamerscore = countGamerscore([game]);
 
@@ -37,6 +37,20 @@ function PlatformStat({game}) {
         return (
             <p className="title-gamerscore">
                 {hours}<span className="unit"> hrs played</span>
+            </p>
+        );
+    }
+
+    // Nintendo has no play time to fetch, so it's the time of your Playdex sessions with the game
+    if (game.platform === "nintendo") {
+        const minutes = sessionMinutesForGame(sessions, game.id);
+        if (minutes === 0) {
+            return null;
+        }
+
+        return (
+            <p className="title-gamerscore" title="From your Playdex sessions">
+                {Math.round(minutes / 6) / 10}<span className="unit"> hrs played</span>
             </p>
         );
     }

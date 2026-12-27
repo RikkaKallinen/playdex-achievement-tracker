@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { trophyTiers } from "./data";
+import { listWords, trophyTiers } from "./data";
 
 function AddAchievementForm({ platform, onAddAchievement, onCancel }) {
     const [name, setName] = useState("");
@@ -7,6 +7,7 @@ function AddAchievementForm({ platform, onAddAchievement, onCancel }) {
     const [gamerscore, setGamerscore] = useState("");
     const [trophyTier, setTrophyTier] = useState("bronze");
     const [iconUrl, setIconUrl] = useState("");
+    const words = listWords(platform);
 
     function handleSubmit(event) {
         event.preventDefault();
@@ -31,7 +32,7 @@ function AddAchievementForm({ platform, onAddAchievement, onCancel }) {
 
     return (
         <form onSubmit={handleSubmit}>
-            <label htmlFor="achievement-name">Achievement name</label>
+            <label htmlFor="achievement-name">{platform === "nintendo" ? "Checklist item" : "Achievement name"}</label>
             <input
                 type="text"
                 id="achievement-name"
@@ -87,7 +88,7 @@ function AddAchievementForm({ platform, onAddAchievement, onCancel }) {
             />
 
             <div className="button-row">
-                <button type="submit">Add achievement</button>
+                <button type="submit">{words.add}</button>
                 <button type="button" className="button-quiet" onClick={onCancel}>Cancel</button>
             </div>
         </form>
