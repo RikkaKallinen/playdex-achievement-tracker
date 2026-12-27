@@ -71,6 +71,11 @@ main {
     box-sizing: border-box;
 }
 
+/* The Games page uses the whole width on big screens, so the grid of cards adds columns instead of leaving space on the right */
+main:has(.game-grid) {
+    max-width: 1800px;
+}
+
 .label {
     margin: 0;
     font-family: var(--font-heading);
