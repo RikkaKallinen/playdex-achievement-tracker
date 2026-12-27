@@ -1,10 +1,11 @@
 import { buildJournalFeed } from "./journalFeed";
+import { getMainGenre } from "./summaryStats";
 
 function toDateString(date) {
     return date.toLocaleDateString("en-CA");
 }
 
-const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+export const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const shortMonths = monthNames.map((name) => name.slice(0, 3));
 
 // One period, counted back from today: 0 is the one we're in now, 1 the one before, and so on.
@@ -47,7 +48,8 @@ function sessionMinutes(item) {
 
 // Everything a recap shows for one period, or null if nothing happened in it
 export function buildRecap(data, period) {
-    const items = buildJournalFeed(data).filter((item) => item.date >= period.start && item.date <= period.end);
+    const feed = buildJournalFeed(data);
+    const items = feed.filter((item) => item.date >= period.start && item.date <= period.end);
     if (items.length === 0) {
         return null;
     }
@@ -65,7 +67,7 @@ export function buildRecap(data, period) {
         }
     }
 
-    const unlocks = unlockCards.flatMap((card) => card.achievements.map((achievement) => ({ game: card.game, achievement: achievement })));
+    const unlocks = unlockCards.flatMap((card) => card.achievements.map((achievement) => ({ game: card.game, achievement: achievement, date: card.date })));
     const unlocksByGame = new Map();
     for (const unlock of unlocks) {
         unlocksByGame.set(unlock.game, (unlocksByGame.get(unlock.game) || 0) + 1);
@@ -102,6 +104,66 @@ export function buildRecap(data, period) {
         weekdays[(new Date(session.date + "T00:00").getDay() + 6) % 7] += sessionMinutes(session);
     }
 
+    // The day with the most unlocks, and which game most of them came from
+    const unlocksByDay = new Map();
+    for (const unlock of unlocks) {
+        unlocksByDay.set(unlock.date, [...(unlocksByDay.get(unlock.date) || []), unlock]);
+    }
+    const [bestDate, bestDayUnlocks] = [...unlocksByDay].sort((a, b) => b[1].length - a[1].length)[0] || [null, []];
+    const biggestDay = bestDayUnlocks.length >= 2
+        ? { date: bestDate, count: bestDayUnlocks.length, game: mostCommonGame(bestDayUnlocks) }
+        : null;
+
+    // Games finished (every achievement earned) with the last one earned in the period, and games whose very first
+    // unlock was in the period
+    const inPeriod = (date) => date >= period.start && date <= period.end;
+    const completedGames = [];
+    const newGames = [];
+    for (const game of data.games) {
+        const dates = game.achievements.filter((achievement) => achievement.earned && achievement.earnedDate).map((achievement) => achievement.earnedDate).sort();
+        if (dates.length === 0) {
+            continue;
+        }
+        if (dates.length === game.achievements.length && inPeriod(dates[dates.length - 1])) {
+            completedGames.push(game);
+        }
+        if (inPeriod(dates[0])) {
+            newGames.push(game);
+        }
+    }
+
+    // Main genres, weighted by how many unlocks each game got: { name: "Roguelike", share: 45 } means 45% of the unlocks
+    const genreUnlocks = new Map();
+    for (const [game, count] of unlocksByGame) {
+        const genre = getMainGenre(game);
+        if (genre && genre !== "Other") {
+            genreUnlocks.set(genre, (genreUnlocks.get(genre) || 0) + count);
+        }
+    }
+    const genreTotal = [...genreUnlocks.values()].reduce((sum, count) => sum + count, 0);
+    const genres = [...genreUnlocks]
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 3)
+        .map(([name, count]) => ({ name: name, share: Math.round((count / genreTotal) * 100) }));
+
+    // For a year: unlocks in each month, January to December
+    const months = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+    for (const unlock of unlocks) {
+        months[Number(unlock.date.slice(5, 7)) - 1] += 1;
+    }
+
+    // The same totals for the period before (November for December, 2025 for 2026), to compare against
+    const previousPeriod = getRecapPeriod(period.kind, 1, new Date(period.start + "T00:00"));
+    const previousItems = feed.filter((item) => item.date >= previousPeriod.start && item.date <= previousPeriod.end);
+    const previousSessions = previousItems.filter((item) => item.type === "session");
+    const previousUnlockCards = previousItems.filter((item) => item.type === "unlocks");
+    const previous = {
+        label: previousPeriod.label,
+        unlocks: previousUnlockCards.reduce((total, card) => total + card.achievements.length, 0),
+        minutes: Math.round(previousSessions.reduce((total, session) => total + sessionMinutes(session), 0)),
+        games: new Set([...previousSessions.flatMap((session) => session.games), ...previousUnlockCards.map((card) => card.game)]).size
+    };
+
     const longestSession = sessions.reduce((longest, session) => (sessionMinutes(session) > sessionMinutes(longest || {}) ? session : longest), null);
 
     return {
@@ -116,9 +178,17 @@ export function buildRecap(data, period) {
         unlockCount: unlocks.length,
         unlocks: unlocks,
         rarest: rarest,
+        rareCount: unlocks.filter((unlock) => typeof unlock.achievement.rarity === "number" && unlock.achievement.rarity < 10).length,
+        ultraRareCount: unlocks.filter((unlock) => typeof unlock.achievement.rarity === "number" && unlock.achievement.rarity < 5).length,
+        biggestDay: biggestDay,
+        completedGames: completedGames,
+        newGames: newGames,
+        genres: genres,
+        months: months,
+        previous: previous,
         goals: goals,
         story: story,
-        screenshot: screenshots[0] || null,
+        screenshots: screenshots.slice(0, 6),
         weekdays: weekdays
     };
 }
@@ -153,6 +223,15 @@ export function listRecapsByYear(data, today = new Date()) {
         years.push({ year: yearRecap, months: months });
     }
     return years;
+}
+
+// The game that shows up most in a list of unlocks
+function mostCommonGame(unlocks) {
+    const counts = new Map();
+    for (const unlock of unlocks) {
+        counts.set(unlock.game, (counts.get(unlock.game) || 0) + 1);
+    }
+    return [...counts].sort((a, b) => b[1] - a[1])[0][0];
 }
 
 // "2h 15m", "45m"

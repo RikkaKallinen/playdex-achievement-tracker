@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import { Check, Trophy, X } from "lucide-react";
+import { ArrowDown, ArrowUp, Check, Equal, Trophy, X } from "lucide-react";
 import CountUp from "./CountUp";
-import { bannerFor, compareMinutes, formatMinutes, weekdayNames } from "./recap";
+import { bannerFor, compareMinutes, formatMinutes, monthNames, weekdayNames } from "./recap";
 import { formatPercent } from "./summaryStats";
 import { formatDate } from "./formatDate";
 import { screenshotUrl } from "./screenshots";
@@ -25,26 +25,55 @@ function CoverCollage({ games, faint = false }) {
     );
 }
 
-// Seven bars, Monday to Sunday, with the busiest day lit up
-function WeekdayBars({ values }) {
+// A row of bars with the biggest one lit up, e.g. Monday to Sunday or January to December.
+// names are the full names ("Saturday"), describe turns the biggest value into text ("3h 20m")
+function Bars({ values, names, title, describe, wide = false }) {
     const most = Math.max(...values);
     const busiest = values.indexOf(most);
     return (
         <div className="recap-weekdays">
-            <div className="recap-weekday-bars" aria-hidden="true">
+            <div className={wide ? "recap-weekday-bars wide" : "recap-weekday-bars"} aria-hidden="true">
                 {values.map((value, index) => (
                     <div key={index} className="recap-weekday">
                         <span
                             className={index === busiest ? "recap-weekday-bar busiest" : "recap-weekday-bar"}
                             style={{ height: most > 0 ? Math.max(6, (value / most) * 100) + "%" : "6%" }}
                         />
-                        <span className="recap-weekday-name">{weekdayNames[index][0]}</span>
+                        <span className="recap-weekday-name">{names[index][0]}</span>
                     </div>
                 ))}
             </div>
             <p className="recap-small">
-                Busiest day: <strong>{weekdayNames[busiest]}</strong> ({formatMinutes(most)})
+                {title}: <strong>{names[busiest]}</strong> ({describe(most)})
             </p>
+        </div>
+    );
+}
+
+// One line of the "compared to" card: up, down or the same, and by how much
+function Change({ now, before, more, fewer, same, show = (value) => value }) {
+    if (now === 0 && before === 0) {
+        return null;
+    }
+
+    let Icon = Equal;
+    let text = same;
+    if (before === 0) {
+        Icon = ArrowUp;
+        text = more + ", up from none";
+    } else if (now !== before) {
+        const percent = Math.round((Math.abs(now - before) / before) * 100);
+        Icon = now > before ? ArrowUp : ArrowDown;
+        text = percent + "% " + (now > before ? more : fewer);
+    }
+
+    return (
+        <div className="recap-goal">
+            <span className={"recap-change " + (Icon === ArrowUp ? "up" : Icon === ArrowDown ? "down" : "same")}><Icon size={14} aria-hidden="true" /></span>
+            <span>
+                {text}
+                <span className="recap-small"> · {show(now)} vs {show(before)}</span>
+            </span>
         </div>
     );
 }
@@ -76,7 +105,7 @@ function buildSlides(recap) {
                 <p className="recap-big">{formatMinutes(recap.minutes)}</p>
                 <p className="recap-line">across {recap.sessionCount} {recap.sessionCount === 1 ? "session" : "sessions"}</p>
                 <p className="recap-fun">{compareMinutes(recap.minutes)}</p>
-                {hasDays && <WeekdayBars values={recap.weekdays} />}
+                {hasDays && <Bars values={recap.weekdays} names={weekdayNames} title="Busiest day" describe={formatMinutes} />}
                 {recap.longestSession && (
                     <p className="recap-small">Longest sitting: {formatMinutes(recap.longestSession.minutes)}{recap.longestSession.games[0] ? " of " + recap.longestSession.games[0].title : ""}</p>
                 )}
@@ -112,6 +141,23 @@ function buildSlides(recap) {
         );
     }
 
+    if (recap.newGames.length > 0) {
+        slides.push(
+            <div className="recap-slide-body">
+                <CoverCollage games={recap.newGames} faint />
+                <p className="recap-kicker">New adventures</p>
+                <p className="recap-big"><CountUp value={recap.newGames.length} /></p>
+                <p className="recap-line">{recap.newGames.length === 1 ? "new game started" : "new games started"}</p>
+                <div className="recap-chips">
+                    {recap.newGames.slice(0, 8).map((game) => (
+                        <span key={game.id} className="recap-chip">{game.title}</span>
+                    ))}
+                    {recap.newGames.length > 8 && <span className="recap-chip more">+{recap.newGames.length - 8} more</span>}
+                </div>
+            </div>
+        );
+    }
+
     if (recap.unlockCount > 0) {
         const others = recap.unlocks.filter((unlock) => unlock !== recap.rarest).slice(0, 6);
         slides.push(
@@ -139,6 +185,88 @@ function buildSlides(recap) {
                     </div>
                 )}
                 <img className="recap-dex small" src={dexPicture("trophy")} alt="" />
+            </div>
+        );
+    }
+
+    if (recap.rareCount > 0) {
+        slides.push(
+            <div className="recap-slide-body">
+                <p className="recap-kicker">Hard-earned</p>
+                <p className="recap-big">{Math.round((recap.rareCount / recap.unlockCount) * 100)}%</p>
+                <p className="recap-line">of your unlocks were rare</p>
+                <div className="recap-totals">
+                    <div><p className="recap-total"><CountUp value={recap.rareCount} /></p><p className="recap-small">rare<br />under 10% of players</p></div>
+                    <div><p className="recap-total"><CountUp value={recap.ultraRareCount} /></p><p className="recap-small">ultra rare<br />under 5% of players</p></div>
+                </div>
+                <img className="recap-dex small" src={dexPicture("trophy")} alt="" />
+            </div>
+        );
+    }
+
+    if (recap.biggestDay) {
+        const banner = bannerFor(recap.biggestDay.game);
+        slides.push(
+            <div className="recap-slide-body">
+                {banner && <img className="recap-backdrop" src={banner} alt="" aria-hidden="true" />}
+                <p className="recap-kicker">Your biggest day</p>
+                <h2 className="recap-title">{formatDate(recap.biggestDay.date)}</h2>
+                <p className="recap-big"><CountUp value={recap.biggestDay.count} /></p>
+                <p className="recap-line">achievements in one day</p>
+                <p className="recap-small">Mostly in <strong>{recap.biggestDay.game.title}</strong></p>
+            </div>
+        );
+    }
+
+    if (recap.completedGames.length > 0) {
+        slides.push(
+            <div className="recap-slide-body">
+                <CoverCollage games={recap.completedGames} faint />
+                <p className="recap-kicker">You 100%'d</p>
+                <p className="recap-big"><CountUp value={recap.completedGames.length} /></p>
+                <p className="recap-line">{recap.completedGames.length === 1 ? "game" : "games"}</p>
+                <div className="recap-runners-up">
+                    {recap.completedGames.slice(0, 4).map((game) => (
+                        <div key={game.id} className="recap-runner-up">
+                            <span className="recap-rank"><Trophy size={16} aria-hidden="true" /></span>
+                            {game.coverUrl && <img src={game.coverUrl} alt="" />}
+                            <span>{game.title}<span className="recap-small"> · {game.achievements.length} achievements</span></span>
+                        </div>
+                    ))}
+                </div>
+                {recap.completedGames.length > 4 && <p className="recap-small">and {recap.completedGames.length - 4} more</p>}
+            </div>
+        );
+    }
+
+    if (recap.period.kind === "year" && recap.unlockCount > 0) {
+        slides.push(
+            <div className="recap-slide-body">
+                <p className="recap-kicker">Month by month</p>
+                <h2 className="recap-title">Your unlocks</h2>
+                <Bars values={recap.months} names={monthNames} title="Best month" describe={(count) => count + (count === 1 ? " unlock" : " unlocks")} wide />
+            </div>
+        );
+    }
+
+    if (recap.genres.length > 0) {
+        const [first, ...rest] = recap.genres;
+        slides.push(
+            <div className="recap-slide-body">
+                <p className="recap-kicker">Your genre of the {periodName[recap.period.kind]}</p>
+                <h2 className="recap-title">{first.name}</h2>
+                <p className="recap-line">{first.share}% of your unlocks</p>
+                {rest.length > 0 && (
+                    <div className="recap-runners-up">
+                        {rest.map((genre, index) => (
+                            <div key={genre.name} className="recap-runner-up">
+                                <span className="recap-rank">#{index + 2}</span>
+                                <span>{genre.name}<span className="recap-small"> · {genre.share}%</span></span>
+                            </div>
+                        ))}
+                    </div>
+                )}
+                <img className="recap-dex small" src={dexPicture("games")} alt="" />
             </div>
         );
     }
@@ -177,16 +305,47 @@ function buildSlides(recap) {
         );
     }
 
-    if (recap.screenshot) {
+    if (recap.screenshots.length === 1) {
+        const shot = recap.screenshots[0];
         slides.push(
             <div className="recap-slide-body">
                 <p className="recap-kicker">Moment of the {periodName[recap.period.kind]}</p>
                 <figure className="recap-polaroid">
-                    <img src={screenshotUrl(recap.screenshot.id)} alt="One of your screenshots" />
+                    <img src={screenshotUrl(shot.id)} alt="One of your screenshots" />
                     <figcaption>
-                        {recap.screenshot.game ? recap.screenshot.game.title + " · " : ""}{formatDate(recap.screenshot.date)}
+                        {shot.game ? shot.game.title + " · " : ""}{formatDate(shot.date)}
                     </figcaption>
                 </figure>
+            </div>
+        );
+    } else if (recap.screenshots.length > 1) {
+        slides.push(
+            <div className="recap-slide-body">
+                <p className="recap-kicker">Moments of the {periodName[recap.period.kind]}</p>
+                <div className="recap-gallery">
+                    {recap.screenshots.map((shot) => (
+                        <figure key={shot.id} className="recap-polaroid">
+                            <img src={screenshotUrl(shot.id)} alt={"Screenshot" + (shot.game ? " from " + shot.game.title : "")} />
+                            <figcaption>{shot.game ? shot.game.title : formatDate(shot.date)}</figcaption>
+                        </figure>
+                    ))}
+                </div>
+            </div>
+        );
+    }
+
+    const { previous } = recap;
+    if (previous.unlocks > 0 || previous.minutes > 0 || previous.games > 0) {
+        slides.push(
+            <div className="recap-slide-body">
+                <p className="recap-kicker">Compared to</p>
+                <h2 className="recap-title">{previous.label}</h2>
+                <div className="recap-goal-list">
+                    <Change now={recap.unlockCount} before={previous.unlocks} more="more unlocks" fewer="fewer unlocks" same="Same number of unlocks" />
+                    <Change now={recap.minutes} before={previous.minutes} more="more play time" fewer="less play time" same="Same play time" show={formatMinutes} />
+                    <Change now={recap.gameCount} before={previous.games} more="more games" fewer="fewer games" same="Same number of games" />
+                </div>
+                <img className="recap-dex small" src={dexPicture("trophy")} alt="" />
             </div>
         );
     }

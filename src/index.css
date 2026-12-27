@@ -4081,6 +4081,12 @@ body::before {
     box-shadow: 0 0 16px color-mix(in srgb, var(--accent) 50%, transparent);
 }
 
+.recap-weekday-bars.wide {
+    gap: 6px;
+    max-width: 360px;
+    height: 150px;
+}
+
 .recap-weekday-name {
     font-size: 0.75rem;
     color: var(--text-muted);
@@ -4171,6 +4177,57 @@ body::before {
     color: var(--accent-text);
     background: var(--accent);
     border-radius: 50%;
+}
+
+/* Up, down or the same, on the "compared to" card */
+.recap-change {
+    display: flex;
+    flex-shrink: 0;
+    padding: 4px;
+    border-radius: 50%;
+}
+
+.recap-change.up {
+    color: var(--accent-text);
+    background: var(--accent);
+}
+
+.recap-change.down,
+.recap-change.same {
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.14);
+}
+
+/* Several screenshots as small instant photos spread on a table, tilted different ways */
+.recap-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+    gap: 14px;
+    width: 100%;
+    max-width: 380px;
+    margin-top: 8px;
+}
+
+.recap-gallery .recap-polaroid {
+    margin: 0;
+    padding: 6px 6px 8px;
+}
+
+.recap-gallery .recap-polaroid:nth-child(even) {
+    transform: rotate(3deg);
+}
+
+.recap-gallery .recap-polaroid img {
+    aspect-ratio: 4 / 3;
+    max-height: none;
+}
+
+.recap-gallery .recap-polaroid figcaption {
+    margin-top: 6px;
+    overflow: hidden;
+    font-size: 0.7rem;
+    white-space: nowrap;
+    text-overflow: ellipsis;
 }
 
 /* The screenshot as a tilted instant photo with a handwritten-looking caption */
