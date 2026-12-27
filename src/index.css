@@ -4256,40 +4256,47 @@ body::before {
 }
 
 /* The "Your recaps" list on the Summary page */
-/* The recap picker on Summary: a year with arrows, then that year's 12 months (months with nothing in them are faded) */
+/* The recap picker on Summary: an accent panel like the one below it, with a year switcher and that year's 12 months
+   as chips (months with nothing in them are faded, the one in progress has the selected-chip outline) */
 .recap-picker {
     margin: 12px 0 16px;
-    padding: 14px 16px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: calc(var(--radius) + 4px);
 }
 
 .recap-picker-top {
     display: flex;
     align-items: center;
-    gap: 6px;
-    margin-bottom: 12px;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.recap-year-switch {
+    display: flex;
+    align-items: center;
+    gap: 4px;
 }
 
 .recap-arrow {
     display: inline-flex;
     padding: 4px;
     color: var(--text-muted);
-    background: none;
-    border: none;
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 999px;
 }
 
 .recap-arrow:disabled {
-    opacity: 0.25;
+    opacity: 0.3;
 }
 
 .recap-picker-year {
-    min-width: 3.2em;
-    font-size: 1.05rem;
+    min-width: 3.4em;
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
     font-weight: 700;
+    letter-spacing: 0.06em;
     text-align: center;
+    color: var(--text);
 }
 
 .recap-whole-year {
@@ -4306,28 +4313,29 @@ body::before {
     border-radius: 999px;
 }
 
+.recap-whole-year:hover {
+    background: color-mix(in srgb, var(--accent) 22%, transparent);
+    box-shadow: 0 0 24px color-mix(in srgb, var(--accent) 32%, transparent);
+}
+
 .recap-months {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
-    gap: 6px;
+    gap: 8px;
 }
 
 .recap-month {
-    padding: 6px 0;
-    font-size: 0.85rem;
+    padding: 4px 0;
     color: var(--text);
-    background: color-mix(in srgb, var(--accent) 6%, transparent);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
 }
 
 .recap-month.current {
-    border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 20%, transparent);
 }
 
 .recap-month:disabled {
     color: var(--text-muted);
-    background: none;
     opacity: 0.35;
 }
 

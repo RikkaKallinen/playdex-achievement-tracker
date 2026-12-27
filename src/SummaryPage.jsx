@@ -158,18 +158,21 @@ function SummaryPage({ games, goals, sessions, journalEntries, hiddenPlatforms, 
                     </button>
                 </div>
                 {isShowingRecaps && (
-                    <div className="recap-picker">
+                    <div className="period-panel recap-picker">
                         {!shownYear && <p className="stat-detail">No recaps yet. Play a session or unlock something!</p>}
                         {shownYear && (
                             <>
                                 <div className="recap-picker-top">
-                                    <button type="button" className="recap-arrow" onClick={() => setRecapYearIndex(recapYearIndex + 1)} disabled={recapYearIndex >= recapYears.length - 1} aria-label="Older year">
-                                        <ChevronLeft size={18} aria-hidden="true" />
-                                    </button>
-                                    <span className="recap-picker-year">{shownYear.year.period.label}</span>
-                                    <button type="button" className="recap-arrow" onClick={() => setRecapYearIndex(recapYearIndex - 1)} disabled={recapYearIndex === 0} aria-label="Newer year">
-                                        <ChevronRight size={18} aria-hidden="true" />
-                                    </button>
+                                    <p className="label">Your recaps</p>
+                                    <div className="recap-year-switch">
+                                        <button type="button" className="recap-arrow" onClick={() => setRecapYearIndex(recapYearIndex + 1)} disabled={recapYearIndex >= recapYears.length - 1} aria-label="Older year">
+                                            <ChevronLeft size={18} aria-hidden="true" />
+                                        </button>
+                                        <span className="recap-picker-year">{shownYear.year.period.label}</span>
+                                        <button type="button" className="recap-arrow" onClick={() => setRecapYearIndex(recapYearIndex - 1)} disabled={recapYearIndex === 0} aria-label="Newer year">
+                                            <ChevronRight size={18} aria-hidden="true" />
+                                        </button>
+                                    </div>
                                     <button type="button" className="recap-whole-year" onClick={() => onOpenRecap(shownYear.year)}>
                                         <Sparkles size={14} aria-hidden="true" />
                                         {shownYear.year.period.done ? "Whole year" : "Year so far"}
@@ -182,7 +185,7 @@ function SummaryPage({ games, goals, sessions, journalEntries, hiddenPlatforms, 
                                             <button
                                                 key={name}
                                                 type="button"
-                                                className={month && !month.period.done ? "recap-month current" : "recap-month"}
+                                                className={month && !month.period.done ? "chip recap-month current" : "chip recap-month"}
                                                 onClick={() => onOpenRecap(month)}
                                                 disabled={!month}
                                                 aria-label={month ? "Recap for " + month.period.label : name + ": nothing to recap"}
