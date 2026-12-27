@@ -1,13 +1,13 @@
 import { useEffect, useState } from "react";
 import { ArrowDown, ArrowUp, Check, Equal, Trophy, X } from "lucide-react";
 import CountUp from "./CountUp";
-import { bannerFor, compareMinutes, formatMinutes, monthNames, weekdayNames } from "./recap";
+import { bannerFor, compareMinutes, monthNames, weekdayNames } from "./recap";
 import { formatPercent } from "./summaryStats";
-import { formatDate } from "./formatDate";
+import { formatDate, formatMinutes } from "./formatDate";
 import { screenshotUrl } from "./screenshots";
 
-const nextPeriodName = { week: "next week", month: "next month", year: "next year" };
-const periodName = { week: "week", month: "month", year: "year" };
+const nextPeriodName = { month: "next month", year: "next year" };
+const periodName = { month: "month", year: "year" };
 
 function dexPicture(pose) {
     return "/dex/" + pose + "-" + (document.documentElement.dataset.accent || "green") + ".webp";

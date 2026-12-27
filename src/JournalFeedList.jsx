@@ -7,6 +7,7 @@ import { AchievementStoryForm, EditEntryForm, EditWritingForm, SessionNoteForm }
 import { ScreenshotEditor, ScreenshotStrip } from "./JournalScreenshots";
 import SlidingHighlight from "./SlidingHighlight";
 import EmptyState from "./EmptyState";
+import { formatMinutes } from "./formatDate";
 
 const filters = [
     { value: "all", label: "All" },
@@ -25,14 +26,6 @@ function formatDay(date) {
         day: "numeric",
         year: "numeric"
     });
-}
-
-function formatMinutes(minutes) {
-    if (minutes < 60) {
-        return minutes + "m";
-    }
-
-    return Math.floor(minutes / 60) + "h " + (minutes % 60) + "m";
 }
 
 function GameLinks({ games, toJournal = false, currentGameId = null }) {

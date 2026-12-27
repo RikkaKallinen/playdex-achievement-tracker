@@ -4,10 +4,7 @@ import TagInput from "./TagInput";
 import SlidingHighlight from "./SlidingHighlight";
 import GoalCard from "./GoalCard";
 import { getTagsForGame } from "./goalTags";
-
-function today() {
-    return new Date().toLocaleDateString("en-CA");
-}
+import { today } from "./formatDate";
 
 // Adds a new goal, or edits one when `goal` is passed in (the form starts filled in and the type can't change)
 function AddGoalForm({ games, goals, goal = null, onAddGoal, onSaveGoal, onCancel }) {

@@ -1,19 +1,10 @@
 import express from "express";
 import { prisma } from "./db.js";
-import { getSignedInSteamId } from "./auth.js";
+import { requireSignIn } from "./auth.js";
 import { clearUnlistedScreenshots, partsWithScreenshots } from "./screenshots.js";
 
 // The parts of a person's Playdex, matching the backup file. "settings" holds hiddenPlatforms, accentColor and profile
 const parts = ["games", "goals", "sessions", "journalEntries", "settings"];
-
-// Whose data it is always comes from the sign-in cookie, never from the request, so nobody can read or overwrite someone else's
-function requireSignIn(request, response) {
-    const steamId = getSignedInSteamId(request);
-    if (!steamId) {
-        response.status(401).json({ error: "Sign in through Steam first" });
-    }
-    return steamId;
-}
 
 // Each saved part has a version: the moment it was last saved, in milliseconds, e.g. 1766251234567.
 // A device sends back the version its copy came from, so the server can tell when another device saved in between

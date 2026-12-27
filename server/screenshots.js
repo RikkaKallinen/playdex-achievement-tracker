@@ -1,23 +1,15 @@
 import express from "express";
 import { prisma } from "./db.js";
-import { getSignedInSteamId } from "./auth.js";
+import { requireSignIn } from "./auth.js";
 
 // Screenshots added to the journal: on entries, sessions and completed goals. Each one is stored on its own (not inside the journal), so editing a note
 // never re-sends its pictures. The app shrinks them before uploading, so one is usually a few hundred KB
-export const screenshotLimit = 100;
+const screenshotLimit = 100;
 const allowedTypes = ["image/jpeg", "image/png", "image/webp"];
 // Ids are UUIDs made by the app, e.g. "3f2b1c9e-8a7d-4e6f-9b1a-2c3d4e5f6a7b"
 const idPattern = /^[0-9a-f-]{36}$/;
 // Uploaded but not in any entry yet (still writing the note, or the note was deleted): kept this long before clearing out
 const graceMs = 24 * 60 * 60 * 1000;
-
-function requireSignIn(request, response) {
-    const steamId = getSignedInSteamId(request);
-    if (!steamId) {
-        response.status(401).json({ error: "Sign in through Steam first" });
-    }
-    return steamId;
-}
 
 // The parts that can list screenshots
 export const partsWithScreenshots = ["journalEntries", "sessions", "goals"];

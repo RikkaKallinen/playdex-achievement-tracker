@@ -61,7 +61,7 @@ export async function uploadScreenshot(id, blob) {
 }
 
 // Screenshots can sit on journal entries, sessions and goals: [{ screenshots: [...] }, ...] -> ["3f2b...", ...]
-export function listScreenshotIds(...lists) {
+function listScreenshotIds(...lists) {
     return [...new Set(lists.flat().flatMap((thing) => (Array.isArray(thing?.screenshots) ? thing.screenshots : []))
         .map((screenshot) => screenshot?.id)
         .filter((id) => typeof id === "string"))];

@@ -2,10 +2,7 @@ import { useId, useState } from "react";
 import GameSearchInput from "./GameSearchInput";
 import GamePicker from "./GamePicker";
 import { ScreenshotPicker } from "./JournalScreenshots";
-
-function today() {
-    return new Date().toLocaleDateString("en-CA");
-}
+import { today } from "./formatDate";
 
 export function NewEntryForm({ games, fixedGameId = "", onAdd, onCancel }) {
     const [gameId, setGameId] = useState(fixedGameId);

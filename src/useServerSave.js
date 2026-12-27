@@ -19,7 +19,7 @@ export function recordPart(sync, part, data, version) {
 //   { result: "saved" }, { result: "conflict", data, version } (the account's newer copy),
 //   { result: "offline" } (no answer, try again), { result: "failed" } (server error, try again),
 //   { result: "signedOut" }, { result: "outdated" } (this page is older than the server), { result: "rejected" }
-export async function savePart(sync, part, value, keepalive = false) {
+async function savePart(sync, part, value, keepalive = false) {
     const record = sync.parts[part];
     const json = stableJson(value);
     sync.saving[part] = true;

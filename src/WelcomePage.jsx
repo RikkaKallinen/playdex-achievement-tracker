@@ -5,17 +5,13 @@ import GoalCard from "./GoalCard";
 import SessionTimer from "./SessionTimer";
 import CountUp from "./CountUp";
 import SlidingHighlight from "./SlidingHighlight";
-import { formatDate } from "./formatDate";
+import { formatDate, today } from "./formatDate";
 import { startDemo } from "./demoMode";
 
 const clipLength = 6000;
 
 function prefersReducedMotion() {
     return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-}
-
-function today() {
-    return new Date().toLocaleDateString("en-CA");
 }
 
 // How long the current clip has been showing, ticking 10 times a second.

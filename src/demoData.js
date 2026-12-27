@@ -1,13 +1,15 @@
 // Sample data for the demo. Every game, person and story here is made up.
 // Dates are counted back from today, so the demo always looks recently played
 
+import { toDateString } from "./formatDate";
+
 function dayBefore(daysAgo, hour = 0) {
     const now = new Date();
     return new Date(now.getFullYear(), now.getMonth(), now.getDate() - daysAgo, hour);
 }
 
 function dateString(daysAgo) {
-    return dayBefore(daysAgo).toLocaleDateString("en-CA");
+    return toDateString(dayBefore(daysAgo));
 }
 
 // earnedDaysAgo: 0 is today, null is still locked. extra holds anything only some achievements have

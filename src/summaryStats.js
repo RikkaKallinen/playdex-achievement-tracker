@@ -1,13 +1,11 @@
+import { toDateString } from "./formatDate";
+
 export const periods = [
     { value: "week", label: "This week" },
     { value: "month", label: "This month" },
     { value: "year", label: "This year" },
     { value: "all", label: "All time" }
 ];
-
-function toDateString(date) {
-    return date.toLocaleDateString("en-CA");
-}
 
 function daysBetween(firstDate, secondDate) {
     return Math.round((new Date(secondDate + "T00:00") - new Date(firstDate + "T00:00")) / 86400000);

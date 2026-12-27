@@ -15,7 +15,7 @@ import { NewEntryForm } from "./JournalForms";
 import JournalFeedList from "./JournalFeedList";
 import SlidingHighlight from "./SlidingHighlight";
 
-function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, onToggleAchievement, onDeleteAchievement, onUpdateAchievement, onUpdateGameCover, onUpdateGame, onAddJournalEntry, onDeleteJournalEntry, onUpdateJournalEntry, onDeleteSession, onAddSessionNote, onUpdateSessionSummaries, onDeleteGoal, onSetScreenshots }) {
+function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, onToggleAchievement, onDeleteAchievement, onUpdateAchievement, onUpdateGame, onAddJournalEntry, onDeleteJournalEntry, onUpdateJournalEntry, onDeleteSession, onAddSessionNote, onUpdateSessionSummaries, onDeleteGoal, onSetScreenshots }) {
     const { gameId } = useParams();
     const [searchParams, setSearchParams] = useSearchParams();
     const game = games.find((game) => game.id === gameId);
@@ -158,7 +158,7 @@ function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, on
                                 id="cover-url"
                                 placeholder="https://..."
                                 value={game.coverUrl || ""}
-                                onChange={(event) => onUpdateGameCover(game.id, event.target.value)}
+                                onChange={(event) => onUpdateGame(game.id, { coverUrl: event.target.value })}
                             />
                             <label htmlFor="banner-choice">Banner</label>
                             <select

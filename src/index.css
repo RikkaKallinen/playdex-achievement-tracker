@@ -250,6 +250,10 @@ main:has(.game-grid) {
 }
 
 .summary-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
     margin: 0;
     font-size: 1.3rem;
 }
@@ -1116,6 +1120,7 @@ main:has(.game-grid) {
 
 .game-cover {
     position: relative;
+    overflow: hidden;
     display: grid;
     place-items: center;
     aspect-ratio: 460 / 215;
@@ -1124,10 +1129,6 @@ main:has(.game-grid) {
     font-weight: 700;
     color: color-mix(in srgb, var(--text) 85%, transparent);
     background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 60%, black), var(--surface-raised));
-}
-
-.game-cover {
-    overflow: hidden;
 }
 
 .game-cover img {
@@ -2541,6 +2542,10 @@ details summary {
 }
 
 .journal-kind {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
     margin: 2px 0 0;
     font-size: 0.85rem;
     color: var(--text-muted);
@@ -2880,13 +2885,6 @@ section:has(> .section-tabs) + section {
     object-fit: cover;
 }
 
-.journal-kind {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 6px;
-}
-
 .journal-type {
     display: inline-flex;
     align-items: center;
@@ -2897,12 +2895,6 @@ section:has(> .section-tabs) + section {
     color: var(--accent);
     background: color-mix(in srgb, var(--accent) 14%, transparent);
     border-radius: 999px;
-}
-
-@media (max-width: 560px) {
-    .journal-thumb {
-        width: 80px;
-    }
 }
 
 .achievement-rarity {
@@ -4400,13 +4392,6 @@ body::before {
     .recap-months {
         grid-template-columns: repeat(6, 1fr);
     }
-}
-
-.summary-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
 }
 
 /* "Your recaps" on the Summary page: an accent-tinted pill, so it reads as something fun to open */

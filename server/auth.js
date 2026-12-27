@@ -34,7 +34,7 @@ function readCookies(request) {
     return cookies;
 }
 
-// The signed-in person's Steam ID, or null. Later routes (saving data) will use this to know whose data it is
+// The signed-in person's Steam ID, or null
 export function getSignedInSteamId(request) {
     const [payload, signature] = (readCookies(request)[cookieName] || "").split(".");
     if (!payload || !signature) {
@@ -52,6 +52,16 @@ export function getSignedInSteamId(request) {
     } catch {
         return null;
     }
+}
+
+// For routes that need someone signed in: their Steam ID, or null after answering 401 (the route then stops).
+// Whose data it is always comes from the sign-in cookie, never from the request, so nobody can read or overwrite someone else's
+export function requireSignIn(request, response) {
+    const steamId = getSignedInSteamId(request);
+    if (!steamId) {
+        response.status(401).json({ error: "Sign in through Steam first" });
+    }
+    return steamId;
 }
 
 async function isGenuineSteamReply(query) {

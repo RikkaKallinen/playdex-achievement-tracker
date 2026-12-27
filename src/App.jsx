@@ -24,6 +24,7 @@ import { isDemo } from "./demoMode";
 import { createDemoData } from "./demoData";
 import RecapStory from "./RecapStory";
 import { buildRecap, getRecapPeriod } from "./recap";
+import { today } from "./formatDate";
 
 function App() {
     // Where your data lives:
@@ -151,7 +152,6 @@ function App() {
         document.querySelector('link[rel="apple-touch-icon"]').href = "/icons/" + shownAccent + ".png";
     }, [accentColor, storage]);
 
-
     const [profile, setProfile] = useState(() => {
         const savedProfile = localStorage.getItem("playdex-profile");
         return savedProfile ? JSON.parse(savedProfile) : { name: "", avatarUrl: "", gamertags: [], steamId: "" };
@@ -163,7 +163,7 @@ function App() {
         }
     }, [profile, storage]);
 
-    // When Steam last synced (a timestamp), shown in Settings, and the recaps already watched (e.g. "week-2026-12-14"),
+    // When Steam last synced (a timestamp), shown in Settings, and the recaps already watched (e.g. "month-2026-11-01"),
     // so each recap pops up only once. Both are saved with the account's settings
     const [lastSteamSync, setLastSteamSync] = useState(null);
     const [recapsSeen, setRecapsSeen] = useState([]);
@@ -601,7 +601,7 @@ function App() {
                     const nowEarned = !achievement.earned;
                     let earnedDate = achievement.earnedDate;
                     if (nowEarned && !earnedDate) {
-                        earnedDate = new Date().toLocaleDateString("en-CA");
+                        earnedDate = today();
                     }
 
                     return { ...achievement, earned: nowEarned, earnedDate: earnedDate };
@@ -629,33 +629,7 @@ function App() {
             return;
         }
 
-        setGames(games.map((game) => {
-            if (game.id !== gameToDelete.id) {
-                return game;
-            }
-
-            return { ...game, deleted: true };
-        }));
-    }
-
-    function restoreGame(gameId) {
-        setGames(games.map((game) => {
-            if (game.id !== gameId) {
-                return game;
-            }
-
-            return { ...game, deleted: false };
-        }));
-    }
-
-    function updateGameCover(gameId, coverUrl) {
-        setGames(games.map((game) => {
-            if (game.id !== gameId) {
-                return game;
-            }
-
-            return { ...game, coverUrl: coverUrl };
-        }));
+        updateGame(gameToDelete.id, { deleted: true });
     }
 
     function updateGame(gameId, changes) {
@@ -725,7 +699,7 @@ function App() {
 
             const nowCompleted = !goal.completed;
             const completedDate = nowCompleted
-                ? new Date().toLocaleDateString("en-CA")
+                ? today()
                 : null;
 
             return { ...goal, completed: nowCompleted, completedDate: completedDate };
@@ -752,7 +726,7 @@ function App() {
             if (nowCompleted) {
                 completedDate = goal.completed
                     ? goal.completedDate
-                    : new Date().toLocaleDateString("en-CA");
+                    : today();
             }
 
             return { ...goal, progress: newProgress, completed: nowCompleted, completedDate: completedDate };
@@ -762,7 +736,7 @@ function App() {
     function startSession(goalIds, gameIds) {
         setSessions([...sessions, {
             id: crypto.randomUUID(),
-            startedDate: new Date().toLocaleDateString("en-CA"),
+            startedDate: today(),
             startedAt: Date.now(),
             goalIds: goalIds,
             gameIds: gameIds,
@@ -848,7 +822,7 @@ function App() {
             pausedMs: (session.pausedMs || 0) + (session.pausedAt ? Date.now() - session.pausedAt : 0),
             pausedAt: null,
             ended: true,
-            endedDate: new Date().toLocaleDateString("en-CA"),
+            endedDate: today(),
             endedAt: Date.now(),
             keptGoalIds: keptGoalIds,
             summaries: summaries
@@ -964,7 +938,7 @@ function App() {
         return {
             app: "playdex",
             version: 1,
-            savedAt: new Date().toLocaleDateString("en-CA"),
+            savedAt: today(),
             games: games,
             goals: goals,
             sessions: sessions,
@@ -1083,7 +1057,7 @@ function App() {
                                 games={sortedGames}
                                 onAddGame={addGame}
                                 onDeleteGame={deleteGame}
-                                onRestoreGame={restoreGame}
+                                onRestoreGame={(gameId) => updateGame(gameId, { deleted: false })}
                             />
                         }
                     />
@@ -1096,7 +1070,6 @@ function App() {
                                 onToggleAchievement={toggleAchievement}
                                 onDeleteAchievement={deleteAchievement}
                                 onUpdateAchievement={updateAchievement}
-                                onUpdateGameCover={updateGameCover}
                                 onUpdateGame={updateGame}
                                 goals={goals}
                                 sessions={sessions}

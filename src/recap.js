@@ -1,28 +1,17 @@
 import { buildJournalFeed } from "./journalFeed";
 import { getMainGenre } from "./summaryStats";
-
-function toDateString(date) {
-    return date.toLocaleDateString("en-CA");
-}
+import { toDateString } from "./formatDate";
 
 export const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-const shortMonths = monthNames.map((name) => name.slice(0, 3));
 
-// One period, counted back from today: 0 is the one we're in now, 1 the one before, and so on.
-// e.g. getRecapPeriod("week", 1) on Sat Dec 26 → { id: "week-2026-12-14", start: "2026-12-14", end: "2026-12-20", label: "Dec 14–20", done: true }
+// One period ("month" or "year"), counted back from today: 0 is the one we're in now, 1 the one before, and so on.
+// e.g. getRecapPeriod("month", 1) on Dec 27, 2026 → { id: "month-2026-11-01", start: "2026-11-01", end: "2026-11-30", label: "November 2026", done: true }
 export function getRecapPeriod(kind, back, today = new Date()) {
     let start;
     let end;
     let label;
 
-    if (kind === "week") {
-        const monday = new Date(today.getFullYear(), today.getMonth(), today.getDate() - ((today.getDay() + 6) % 7) - back * 7);
-        const sunday = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + 6);
-        start = monday;
-        end = sunday;
-        label = shortMonths[monday.getMonth()] + " " + monday.getDate() + "–"
-            + (sunday.getMonth() === monday.getMonth() ? "" : shortMonths[sunday.getMonth()] + " ") + sunday.getDate();
-    } else if (kind === "month") {
+    if (kind === "month") {
         start = new Date(today.getFullYear(), today.getMonth() - back, 1);
         end = new Date(start.getFullYear(), start.getMonth() + 1, 0);
         label = monthNames[start.getMonth()] + " " + start.getFullYear();
@@ -232,16 +221,6 @@ function mostCommonGame(unlocks) {
         counts.set(unlock.game, (counts.get(unlock.game) || 0) + 1);
     }
     return [...counts].sort((a, b) => b[1] - a[1])[0][0];
-}
-
-// "2h 15m", "45m"
-export function formatMinutes(minutes) {
-    const hours = Math.floor(minutes / 60);
-    const rest = minutes % 60;
-    if (hours === 0) {
-        return rest + "m";
-    }
-    return rest === 0 ? hours + "h" : hours + "h " + rest + "m";
 }
 
 export const weekdayNames = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];

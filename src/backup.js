@@ -1,9 +1,11 @@
+import { today } from "./formatDate";
+
 // Saves the backup as a file in Downloads, e.g. playdex-backup-2026-11-21.json
 export function downloadBackup(backup) {
     const file = new Blob([JSON.stringify(backup, null, 2)], { type: "application/json" });
     const link = document.createElement("a");
     link.href = URL.createObjectURL(file);
-    link.download = "playdex-backup-" + new Date().toLocaleDateString("en-CA") + ".json";
+    link.download = "playdex-backup-" + today() + ".json";
     link.click();
     // Given a minute before it's thrown away, so a slower browser still gets the whole file
     setTimeout(() => URL.revokeObjectURL(link.href), 60000);
