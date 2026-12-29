@@ -19,6 +19,13 @@ export const demoCollections = {
                 Crops: [["Turnip", "Spring"], ["Sun Pepper", "Summer"], ["Moon Melon", "Summer"], ["Copper Squash", "Fall"], ["Frost Leek", "Winter"], ["Sweet Clover", "Spring"]],
                 Forage: [["Wild Garlic", "Spring"], ["Cloudberry", "Summer"], ["Acorn Cap", "Fall"], ["Snowdrop", "Winter"]]
             }),
+            // Done by its achievement: Full Harvest is earned, so every crop shows grown
+            list("crops", "Crops grown", "Grow every crop once", {
+                Spring: [["Turnip"], ["Sweet Clover"], ["Pea Pod"]],
+                Summer: [["Sun Pepper"], ["Moon Melon"]],
+                Fall: [["Copper Squash"], ["Barley"]],
+                Winter: [["Frost Leek"]]
+            }, { achievement: "Full Harvest" }),
             list("fish", "Fish", "Catch one of each", {
                 River: [["Silver Minnow", "Any season"], ["Mud Carp", "Spring, Fall · Rain"], ["Ghost Trout", "Winter · 6pm-2am"]],
                 Lake: [["Lily Bass", "Summer"], ["Old Whiskers", "Any season · Rain"]]

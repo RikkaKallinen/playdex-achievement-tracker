@@ -4,9 +4,9 @@ import { demoCollections } from "./demo";
 // A game's in-game collections, like Stardew Valley's items shipped, fish and museum. Each game's lists live in a file
 // here; what you've ticked is saved on the game as game.collected = { fish: ["128", "131"], ... } (item ids per list).
 //
-// A game's file: { game, source (where the lists came from, credited under them), lists }
-// A list: { id, name, about, found (also track found before donating), foundLabel, kind ("bundles"),
-//   groups: [{ name, section, needed, items: [{ id, name, note, points }] }] }
+// A game's file: { game, source (where the lists came from, credited under them), maps (ARK: see shownLists), lists }
+// A list: { id, name, about, achievement (the one for finishing it), found (also track found before donating), foundLabel,
+//   kind ("bundles"), groups: [{ name, section, needed, maps, items: [{ id, name, note, points, maps, ascendedOnly }] }] }
 const matchesGame = (appIds, title) => (game) => appIds.includes(Number(game.steamAppId)) || title.test(game.title);
 
 const catalogs = [
@@ -58,6 +58,43 @@ export function useCollections(game) {
     return loaded && loaded.catalog === catalog ? loaded.file : null;
 }
 
+// ARK's lists cover every map, so they're cut down to the maps the player picked (saved as game.collectionMaps; the base
+// map is always in). Survival Evolved also drops what only Survival Ascended has
+export function isAscended(game) {
+    return Number(game.steamAppId) === 2399830 || /ascended/i.test(game.title);
+}
+
+export function pickedMaps(file, game) {
+    return [file.maps.base, ...(game.collectionMaps || [])];
+}
+
+export function shownLists(file, game) {
+    if (!file.maps) {
+        return file.lists;
+    }
+
+    const picked = new Set(pickedMaps(file, game));
+    const ascended = isAscended(game);
+    const isIn = (entry) => (!entry.maps || entry.maps.some((map) => picked.has(map))) && (ascended || !entry.ascendedOnly);
+    return file.lists.map((list) => ({
+        ...list,
+        groups: list.groups
+            .filter(isIn)
+            .map((group) => ({ ...group, items: group.items.filter(isIn) }))
+            .filter((group) => group.items.length > 0)
+    }));
+}
+
+// The list's achievement, once the player has earned it (Stardew's Full Shipment for items shipped, ...)
+export function earnedAchievement(list, game) {
+    return list.achievement ? game.achievements?.find((achievement) => achievement.earned && achievement.name === list.achievement) : undefined;
+}
+
+// What's ticked in a list: everything once its achievement is earned, so a finished list shows done without ticking it all
+export function tickedIds(list, game) {
+    return earnedAchievement(list, game) ? new Set(listItems(list).map((item) => item.id)) : new Set(game.collected?.[list.id] || []);
+}
+
 export function listItems(list) {
     return list.groups.flatMap((group) => group.items);
 }
@@ -71,7 +108,7 @@ export function groupNeeds(group) {
 // { count, total, found, points, totalPoints } for a list's tile: ticked items (or finished bundles) out of all of them, and for the museum
 // how many are found but not donated yet. Ids no longer in the list (a game update renamed one) don't count
 export function listProgress(list, game) {
-    const ticked = new Set(game.collected?.[list.id] || []);
+    const ticked = tickedIds(list, game);
     const found = new Set(game.found?.[list.id] || []);
     if (list.kind === "bundles") {
         const done = list.groups.filter((group) => group.items.filter((item) => ticked.has(item.id)).length >= groupNeeds(group));

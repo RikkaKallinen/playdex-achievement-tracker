@@ -1,7 +1,8 @@
-import { useState } from "react";
-import { Check, Search } from "lucide-react";
-import { groupNeeds, listProgress, useCollections } from "./collections";
+import { Fragment, useState } from "react";
+import { Check, Search, Trophy } from "lucide-react";
+import { earnedAchievement, groupNeeds, isAscended, listProgress, pickedMaps, shownLists, tickedIds, useCollections } from "./collections";
 import SlidingHighlight from "./SlidingHighlight";
+import { formatDate } from "./formatDate";
 
 const plainShows = [
     { value: "all", label: "All" },
@@ -19,9 +20,9 @@ function museumShows(foundLabel) {
     ];
 }
 
-// A game's in-game collections: a tile per list (Items shipped, Bundles, Fish, ...) with its progress, then the chosen
-// list's items to tick off, grouped like the game groups them. Used on the game page and, for each game being played,
-// in a live session (compact: the list scrolls inside its box)
+// A game's in-game collections: the lists down the side (Items shipped, Bundles, Fish, ...) with their progress, then the
+// chosen list's items to tick off, grouped like the game groups them. Used on the game page and, for each game being
+// played, in a live session (compact: the lists sit in a row above and the items scroll inside their box)
 function GameCollections({ game, onUpdateGame, compact = false }) {
     const file = useCollections(game);
     const [chosenId, setChosenId] = useState(null);
@@ -32,9 +33,10 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
         return <p className="stat-detail">Loading {game.title}'s collections...</p>;
     }
 
-    const lists = file.lists;
+    const lists = shownLists(file, game);
     const chosen = lists.find((list) => list.id === chosenId) || lists[0];
-    const ticked = new Set(game.collected?.[chosen.id] || []);
+    const earned = earnedAchievement(chosen, game);
+    const ticked = tickedIds(chosen, game);
     const found = new Set(game.found?.[chosen.id] || []);
     const foundLabel = chosen.foundLabel || "Found";
     const shows = chosen.found ? museumShows(foundLabel) : plainShows;
@@ -51,6 +53,12 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
             changes.found = { ...(game.found || {}), [chosen.id]: [...found, itemId] };
         }
         onUpdateGame(game.id, changes);
+    }
+
+    // ARK: switching a map's creatures, artifacts and bosses in or out
+    function toggleMap(map) {
+        const current = game.collectionMaps || [];
+        onUpdateGame(game.id, { collectionMaps: current.includes(map) ? current.filter((other) => other !== map) : [...current, map] });
     }
 
     function isShown(item, group) {
@@ -74,143 +82,195 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
         .map((group) => ({ ...group, shown: group.items.filter((item) => isShown(item, group)) }))
         .filter((group) => group.shown.length > 0);
     const progress = listProgress(chosen, game);
+    const picked = file.maps ? pickedMaps(file, game) : [];
+    const mapChoices = file.maps ? file.maps.choices.filter((map) => isAscended(game) || !map.ascendedOnly) : [];
+
+    function itemRow(item) {
+        const isTicked = ticked.has(item.id);
+        const isFound = found.has(item.id);
+        return (
+            <li key={item.id} className="collection-item-row">
+                <button
+                    type="button"
+                    className={isTicked ? "collection-item collected" : isFound && chosen.found ? "collection-item found" : "collection-item"}
+                    aria-pressed={isTicked}
+                    aria-label={chosen.found ? (isTicked ? item.name + ", donated" : "Mark " + item.name + " donated") : undefined}
+                    disabled={Boolean(earned)}
+                    onClick={() => toggle(item.id)}
+                >
+                    <span className="collection-check" aria-hidden="true">
+                        {isTicked && <Check size={14} />}
+                    </span>
+                    <span className="collection-item-text">
+                        <span className="collection-item-name">{item.name}</span>
+                        {item.note && <span className="collection-item-note">{item.note}</span>}
+                        {chosen.found && isFound && !isTicked && <span className="collection-item-note">{foundLabel}, ready to donate</span>}
+                    </span>
+                </button>
+                {chosen.found && !isTicked && (
+                    <button
+                        type="button"
+                        className={isFound ? "collection-found on" : "collection-found"}
+                        aria-pressed={isFound}
+                        aria-label={(isFound ? "Unmark " : "Mark ") + item.name + " " + foundLabel.toLowerCase()}
+                        title={isFound ? foundLabel : "Mark " + foundLabel.toLowerCase()}
+                        onClick={() => toggle(item.id, "found")}
+                    >
+                        <Search size={14} aria-hidden="true" />
+                        {foundLabel}
+                    </button>
+                )}
+            </li>
+        );
+    }
 
     return (
         <div className={compact ? "collections compact" : "collections"}>
-            {lists.length > 1 && (
-                <div className="collection-tiles">
-                    {lists.map((list) => {
-                        const { count, total } = listProgress(list, game);
-                        return (
+            {file.maps && (
+                <details className="collection-maps">
+                    <summary>
+                        Maps you play: <strong>{picked.join(", ")}</strong>
+                    </summary>
+                    <p className="stat-detail">
+                        {file.maps.base} is always in. Switch on the other maps and DLC you play, and their creatures, artifacts and bosses join the lists.
+                    </p>
+                    <div className="filter-chips">
+                        {mapChoices.map((map) => (
                             <button
-                                key={list.id}
+                                key={map.name}
                                 type="button"
-                                className={list.id === chosen.id ? "collection-tile selected" : "collection-tile"}
-                                aria-pressed={list.id === chosen.id}
-                                onClick={() => setChosenId(list.id)}
+                                className={picked.includes(map.name) ? "chip selected" : "chip"}
+                                aria-pressed={picked.includes(map.name)}
+                                disabled={map.name === file.maps.base}
+                                onClick={() => toggleMap(map.name)}
                             >
-                                <span className="collection-tile-name">{list.name}</span>
-                                <span className="collection-tile-count">
-                                    {count === total ? <><Check size={14} aria-hidden="true" /> Done</> : count + " / " + total}
-                                </span>
-                                <span className="collection-bar" aria-hidden="true">
-                                    <span style={{ width: (total > 0 ? (count / total) * 100 : 0) + "%" }} />
-                                </span>
+                                {map.name}
                             </button>
-                        );
-                    })}
-                </div>
+                        ))}
+                    </div>
+                </details>
             )}
 
-            <div className="collection-panel">
-                <div className="collection-panel-header">
-                    <div>
-                        <h3>{chosen.name}</h3>
-                        <p className="stat-detail">
-                            {chosen.about} · {progress.count} of {progress.total} {isBundles ? "bundles done" : chosen.found ? "donated" : "collected"}
-                            {progress.found > 0 && " · " + progress.found + " " + foundLabel.toLowerCase() + ", not donated yet"}
-                            {progress.totalPoints > 0 && " · " + progress.points.toLocaleString() + " of " + progress.totalPoints.toLocaleString() + " reputation"}
-                        </p>
+            <div className={lists.length > 1 ? "collection-layout" : undefined}>
+                {lists.length > 1 && (
+                    <nav className="collection-nav" aria-label={game.title + " collections"}>
+                        {lists.map((list) => {
+                            const { count, total } = listProgress(list, game);
+                            return (
+                                <button
+                                    key={list.id}
+                                    type="button"
+                                    className={list.id === chosen.id ? "collection-tab selected" : "collection-tab"}
+                                    aria-pressed={list.id === chosen.id}
+                                    onClick={() => setChosenId(list.id)}
+                                >
+                                    <span className="collection-tab-name">{list.name}</span>
+                                    <span className="collection-tab-count">
+                                        {count === total ? <><Check size={14} aria-hidden="true" /> Done</> : count + " / " + total}
+                                    </span>
+                                    <span className="collection-bar" aria-hidden="true">
+                                        <span style={{ width: (total > 0 ? (count / total) * 100 : 0) + "%" }} />
+                                    </span>
+                                </button>
+                            );
+                        })}
+                    </nav>
+                )}
+
+                <div className="collection-panel">
+                    <div className="collection-panel-header">
+                        <div>
+                            <h3>{chosen.name}</h3>
+                            <p className="stat-detail">
+                                {chosen.about} · {progress.count} of {progress.total} {isBundles ? "bundles done" : chosen.found ? "donated" : "collected"}
+                                {progress.found > 0 && " · " + progress.found + " " + foundLabel.toLowerCase() + ", not donated yet"}
+                                {progress.totalPoints > 0 && " · " + progress.points.toLocaleString() + " of " + progress.totalPoints.toLocaleString() + " reputation"}
+                            </p>
+                        </div>
+                        <input
+                            type="search"
+                            aria-label={"Filter " + chosen.name}
+                            placeholder={"Filter " + chosen.name.toLowerCase() + "..."}
+                            value={filter}
+                            onChange={(event) => setFilter(event.target.value)}
+                        />
                     </div>
-                    <input
-                        type="search"
-                        aria-label={"Filter " + chosen.name}
-                        placeholder={"Filter " + chosen.name.toLowerCase() + "..."}
-                        value={filter}
-                        onChange={(event) => setFilter(event.target.value)}
-                    />
-                </div>
 
-                <div className="filter-chips">
-                    {shows.map((option) => (
-                        <button
-                            key={option.value}
-                            type="button"
-                            className={option.value === shownShow ? "chip selected" : "chip"}
-                            onClick={() => setShow(option.value)}
-                        >
-                            {option.label}
-                        </button>
-                    ))}
-                    <SlidingHighlight className="chip-highlight" />
-                </div>
-
-                <div className="collection-groups">
-                    {groups.length === 0 && (
-                        <p className="stat-detail">
-                            {typed ? "Nothing matches \"" + filter.trim() + "\"." : shownShow === "missing" ? "All collected. Nice!" : "Nothing here yet."}
+                    {earned && (
+                        <p className="collection-earned">
+                            <Trophy size={16} aria-hidden="true" />
+                            You earned {earned.name}{earned.earnedDate && " on " + formatDate(earned.earnedDate)}, so this whole list is done.
                         </p>
                     )}
-                    {groups.map((group, index) => {
-                        const tickedCount = group.items.filter((item) => ticked.has(item.id)).length;
-                        const needs = groupNeeds(group);
-                        const isDone = tickedCount >= needs;
-                        // Bundles sit under their room (Pantry, Crafts Room, ...)
-                        const startsSection = group.section && group.section !== groups[index - 1]?.section;
 
-                        return (
-                            <div key={group.name} className={isBundles && isDone ? "collection-group done" : "collection-group"}>
-                                {startsSection && <p className="label collection-section">{group.section}</p>}
-                                {chosen.groups.length > 1 && (
-                                    <h4 className="goal-group-title">
-                                        {group.name}
-                                        <span className="goal-group-count">
-                                            {isBundles && isDone ? <><Check size={12} aria-hidden="true" /> Done</> : tickedCount + " / " + needs}
-                                        </span>
-                                        {needs < group.items.length && !isDone && (
-                                            <span className="stat-detail">any {needs} of {group.items.length}</span>
-                                        )}
-                                    </h4>
-                                )}
-                                <ul className={chosen.found ? "collection-items with-found" : "collection-items"}>
-                                    {group.shown.map((item) => {
-                                        const isTicked = ticked.has(item.id);
-                                        const isFound = found.has(item.id);
-                                        return (
-                                            <li key={item.id} className="collection-item-row">
-                                                <button
-                                                    type="button"
-                                                    className={isTicked ? "collection-item collected" : isFound && chosen.found ? "collection-item found" : "collection-item"}
-                                                    aria-pressed={isTicked}
-                                                    aria-label={chosen.found ? (isTicked ? item.name + ", donated" : "Mark " + item.name + " donated") : undefined}
-                                                    onClick={() => toggle(item.id)}
-                                                >
-                                                    <span className="collection-check" aria-hidden="true">
-                                                        {isTicked && <Check size={14} />}
-                                                    </span>
-                                                    <span className="collection-item-text">
-                                                        <span className="collection-item-name">{item.name}</span>
-                                                        {item.note && <span className="collection-item-note">{item.note}</span>}
-                                                        {chosen.found && isFound && !isTicked && <span className="collection-item-note">{foundLabel}, ready to donate</span>}
-                                                    </span>
-                                                </button>
-                                                {chosen.found && !isTicked && (
-                                                    <button
-                                                        type="button"
-                                                        className={isFound ? "collection-found on" : "collection-found"}
-                                                        aria-pressed={isFound}
-                                                        aria-label={(isFound ? "Unmark " : "Mark ") + item.name + " " + foundLabel.toLowerCase()}
-                                                        title={isFound ? foundLabel : "Mark " + foundLabel.toLowerCase()}
-                                                        onClick={() => toggle(item.id, "found")}
-                                                    >
-                                                        <Search size={14} aria-hidden="true" />
-                                                        {foundLabel}
-                                                    </button>
-                                                )}
-                                            </li>
-                                        );
-                                    })}
-                                </ul>
-                            </div>
-                        );
-                    })}
+                    <div className="filter-chips">
+                        {shows.map((option) => (
+                            <button
+                                key={option.value}
+                                type="button"
+                                className={option.value === shownShow ? "chip selected" : "chip"}
+                                onClick={() => setShow(option.value)}
+                            >
+                                {option.label}
+                            </button>
+                        ))}
+                        <SlidingHighlight className="chip-highlight" />
+                    </div>
+
+                    <div className={isBundles ? "collection-groups bundles" : "collection-groups"}>
+                        {groups.length === 0 && (
+                            <p className="stat-detail">
+                                {typed ? "Nothing matches \"" + filter.trim() + "\"." : shownShow === "missing" ? "All collected. Nice!" : "Nothing here yet."}
+                            </p>
+                        )}
+                        {groups.map((group, index) => {
+                            const tickedCount = group.items.filter((item) => ticked.has(item.id)).length;
+                            const needs = groupNeeds(group);
+                            const isDone = tickedCount >= needs;
+                            const count = isDone && isBundles ? <><Check size={12} aria-hidden="true" /> Done</> : tickedCount + " / " + needs;
+
+                            // A bundle is a card of its own, in a grid under its room (Pantry, Crafts Room, ...)
+                            if (isBundles) {
+                                const startsSection = group.section && group.section !== groups[index - 1]?.section;
+                                return (
+                                    <Fragment key={group.name}>
+                                        {startsSection && <p className="label collection-section">{group.section}</p>}
+                                        <div className={isDone ? "bundle-card done" : "bundle-card"}>
+                                            <h4 className="bundle-title">
+                                                <span>{group.name.replace(/ Bundle$/, "")}</span>
+                                                <span className="goal-group-count">{count}</span>
+                                            </h4>
+                                            {needs < group.items.length && !isDone && (
+                                                <p className="stat-detail bundle-needs">Any {needs} of {group.items.length}</p>
+                                            )}
+                                            <ul className="collection-items">{group.shown.map(itemRow)}</ul>
+                                        </div>
+                                    </Fragment>
+                                );
+                            }
+
+                            return (
+                                <div key={group.name} className="collection-group">
+                                    {chosen.groups.length > 1 && (
+                                        <h4 className="goal-group-title">
+                                            {group.name}
+                                            <span className="goal-group-count">{count}</span>
+                                        </h4>
+                                    )}
+                                    <ul className={chosen.found ? "collection-items with-found" : "collection-items"}>
+                                        {group.shown.map(itemRow)}
+                                    </ul>
+                                </div>
+                            );
+                        })}
+                    </div>
+
+                    {file.source && (
+                        <p className="stat-detail collection-source">
+                            Lists from <a href={file.source} target="_blank" rel="noreferrer">{new URL(file.source).hostname}</a>
+                        </p>
+                    )}
                 </div>
-
-                {file.source && (
-                    <p className="stat-detail collection-source">
-                        Lists from <a href={file.source} target="_blank" rel="noreferrer">{new URL(file.source).hostname}</a>
-                    </p>
-                )}
             </div>
         </div>
     );

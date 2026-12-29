@@ -197,18 +197,21 @@ for key, bundle in load("Data_Bundles").items():
     })
 
 
+# Each list names the achievement for finishing it: once Steam says it's earned, Playdex counts the whole list as done
 catalog = {
     "game": "Stardew Valley",
     "version": "1.6",
     "lists": [
         {
             "id": "shipped",
+            "achievement": "Full Shipment",
             "name": "Items shipped",
-            "about": "Ship one of each (Full Shipment)",
+            "about": "Ship one of each",
             "groups": [group(name, items) for name, items in shipped.items() if items],
         },
         {
             "id": "bundles",
+            "achievement": "Local Legend",
             "name": "Bundles",
             "about": "Fix up the Community Center (standard bundles, not remixed)",
             "kind": "bundles",
@@ -216,12 +219,14 @@ catalog = {
         },
         {
             "id": "fish",
+            "achievement": "Master Angler",
             "name": "Fish",
-            "about": "Catch one of each (Master Angler)",
+            "about": "Catch one of each",
             "groups": [group(name, items) for name, items in fish_groups.items()],
         },
         {
             "id": "artifacts",
+            "achievement": "A Complete Collection",
             "name": "Artifacts",
             "about": "Donate to the museum",
             "found": True,
@@ -229,6 +234,7 @@ catalog = {
         },
         {
             "id": "minerals",
+            "achievement": "A Complete Collection",
             "name": "Minerals",
             "about": "Donate to the museum",
             "found": True,
@@ -239,14 +245,16 @@ catalog = {
         },
         {
             "id": "cooking",
+            "achievement": "Gourmet Chef",
             "name": "Cooking",
-            "about": "Cook every recipe (Gourmet Chef)",
+            "about": "Cook every recipe",
             "groups": [group("Recipes", cooking)],
         },
         {
             "id": "crafting",
+            "achievement": "Craft Master",
             "name": "Crafting",
-            "about": "Craft every recipe (Craft Master)",
+            "about": "Craft every recipe",
             "groups": [group("Recipes", crafting)],
         },
     ],

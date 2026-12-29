@@ -4635,51 +4635,63 @@ body::before {
     margin: 0;
 }
 
-/* Collections: a game's in-game collections (src/collections). Tiles to pick a list, then its items to tick */
-.collection-tiles {
+/* Collections: a game's in-game collections (src/collections). The lists down the side, the chosen one's items beside */
+.collection-layout {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 10px;
-    margin-bottom: 16px;
+    grid-template-columns: 200px minmax(0, 1fr);
+    align-items: start;
+    gap: 16px;
 }
 
-.collection-tile {
+.collection-nav {
     display: grid;
-    gap: 6px;
-    padding: 12px 14px;
+    gap: 4px;
+    position: sticky;
+    top: 16px;
+}
+
+.collection-tab {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 6px 8px;
+    padding: 10px 12px;
+    font-weight: normal;
     text-align: left;
     color: var(--text);
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.collection-tab:hover {
     background: var(--surface);
-    border: 2px solid var(--border);
-    border-radius: var(--radius);
-    transition: border-color 0.25s ease, box-shadow 0.4s ease, background-color 0.25s ease;
 }
 
-.collection-tile:hover {
-    border-color: color-mix(in srgb, var(--accent) 50%, var(--border));
-}
-
-.collection-tile.selected {
+.collection-tab.selected {
     background: color-mix(in srgb, var(--accent) 10%, var(--surface));
-    border-color: var(--accent);
-    box-shadow: 0 0 18px color-mix(in srgb, var(--accent) 25%, transparent);
+    border-color: color-mix(in srgb, var(--accent) 50%, transparent);
 }
 
-.collection-tile-name {
-    font-family: var(--font-heading);
-    font-weight: 700;
+.collection-tab-name {
+    font-weight: 600;
 }
 
-.collection-tile-count {
+.collection-tab-count {
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    font-size: 0.85rem;
+    font-size: 0.8rem;
     color: var(--text-muted);
 }
 
-.collection-tile.selected .collection-tile-count {
+.collection-tab.selected .collection-tab-count {
     color: var(--accent);
+}
+
+.collection-tab .collection-bar {
+    grid-column: 1 / -1;
+    height: 4px;
 }
 
 .collection-bar {
@@ -4863,8 +4875,130 @@ body::before {
     margin-top: 0;
 }
 
-.collection-group.done .collection-items {
-    opacity: 0.6;
+/* Bundles: a card each, in a grid under its room. A finished one fades back */
+.collection-groups.bundles {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    align-items: start;
+    gap: 10px;
+}
+
+.collection-groups.bundles > .stat-detail,
+.collection-groups.bundles .collection-section {
+    grid-column: 1 / -1;
+}
+
+.collection-groups.bundles .collection-section {
+    margin: 14px 0 0;
+}
+
+.collection-groups.bundles .collection-section:first-child {
+    margin-top: 0;
+}
+
+.bundle-card {
+    min-width: 0;
+    padding: 10px;
+    background: var(--surface-raised);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: opacity 0.2s ease;
+}
+
+.bundle-title .goal-group-count {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.bundle-card.done {
+    opacity: 0.55;
+}
+
+.bundle-title {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 0 0 6px;
+    font-size: 0.95rem;
+}
+
+.bundle-needs {
+    margin: -2px 0 6px;
+    font-size: 0.75rem;
+}
+
+.bundle-card .collection-items {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+}
+
+.bundle-card .collection-item {
+    padding: 4px 6px;
+    background: transparent;
+}
+
+.bundle-card .collection-item:hover {
+    background: var(--surface);
+}
+
+.bundle-card .collection-check {
+    width: 18px;
+    height: 18px;
+}
+
+/* ARK: which maps you play, folded away until you open it */
+.collection-maps {
+    margin-bottom: 14px;
+    padding: 10px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.collection-maps summary {
+    cursor: pointer;
+    color: var(--text-muted);
+}
+
+.collection-maps summary strong {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.collection-maps .stat-detail {
+    margin: 10px 0;
+}
+
+/* Several maps can be on at once, so these chips light up themselves instead of sharing one sliding highlight */
+.collection-maps .filter-chips {
+    margin-bottom: 4px;
+}
+
+.collection-maps .chip.selected {
+    background: color-mix(in srgb, var(--accent) 15%, var(--surface));
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+}
+
+.collection-maps .chip:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+/* A list whose achievement is earned counts as done */
+.collection-earned {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 12px;
+    padding: 8px 12px;
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+    border-radius: 8px;
+}
+
+.collection-item:disabled {
+    cursor: default;
 }
 
 .goal-group-title .stat-detail {
@@ -4873,28 +5007,56 @@ body::before {
     font-weight: normal;
 }
 
+/* Narrow screens and a live session: the lists move into a row above the items, scrolling sideways */
+@media (max-width: 900px) {
+    .collection-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .collection-nav {
+        position: static;
+        grid-auto-columns: max-content;
+        grid-auto-flow: column;
+        overflow-x: auto;
+        padding-bottom: 4px;
+    }
+}
+
+.collections.compact .collection-layout {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.collections.compact .collection-nav {
+    position: static;
+    grid-auto-columns: max-content;
+    grid-auto-flow: column;
+    overflow-x: auto;
+    padding-bottom: 4px;
+}
+
 /* Three tabs on a game page fit a phone: they share the width, with tighter spacing */
 @media (max-width: 600px) {
     .section-tabs {
         gap: 0;
     }
 
-    .collection-tiles {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 8px;
+    .collection-groups.bundles {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
     }
 
-    .collection-tile {
-        gap: 4px;
-        padding: 8px 10px;
+    .bundle-card {
+        padding: 8px 6px;
     }
 
-    .collection-tile-name {
+    .bundle-title {
+        padding: 0 4px;
         font-size: 0.85rem;
     }
 
-    .collection-tile-count {
-        font-size: 0.75rem;
+    .bundle-card .collection-item {
+        gap: 6px;
+        padding: 4px;
+        font-size: 0.9rem;
     }
 
     .section-tab {

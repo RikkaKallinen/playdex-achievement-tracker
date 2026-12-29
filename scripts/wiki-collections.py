@@ -153,7 +153,13 @@ def ark():
             kind = next((tag for tag in tags if tag in kinds), "Other")
             lives = {"Aerial": "Flyer", "Aquatic": "Water", "Amphibious": "Amphibious"}.get(tags[0], "")
             note = " · ".join(filter(None, [lives, field("diet"), field("temperament")]))
-            creatures.setdefault(kind, []).append(item(page["title"], note))
+            # "dlc" lists the extra maps (and paid mods) it lives on; left empty, it's in the base game. A creature
+            # that only has Ascended release dates isn't in Survival Evolved
+            maps = [name.strip(" }") for name in field("dlc").split(",") if name.strip(" }")]
+            extra = {"maps": maps} if maps else {}
+            if field("asa_release_version") and not field("release_version"):
+                extra["ascendedOnly"] = True
+            creatures.setdefault(kind, []).append(item(page["title"], note, **extra))
 
     # Artifacts: the wiki's table has a column per map, ticked where that map has the artifact
     table = page_text(wiki, "Artifacts")
@@ -183,6 +189,16 @@ def ark():
     }
     one_difficulty = {"Forest Titan", "Desert Titan", "Ice Titan"}
 
+    # In release order. The last few came out for Survival Ascended only (Fantastic Tames is its paid creature pack)
+    map_order = ["The Island", "The Center", "Scorched Earth", "Ragnarok", "Aberration", "Extinction", "Valguero",
+                 "Genesis: Part 1", "Crystal Isles", "Genesis: Part 2", "Lost Island", "Fjordur", "Aquatica", "Astraeos",
+                 "Lost Colony", "Dragontopia", "Fantastic Tames"]
+    ascended_maps = {"Aquatica", "Astraeos", "Lost Colony", "Dragontopia", "Fantastic Tames"}
+    used = {name for kind in creatures.values() for entry in kind for name in entry.get("maps", [])} | set(by_map) | set(bosses)
+    missing = used - set(map_order)
+    if missing:
+        sys.exit("New ARK maps to put in map_order: " + ", ".join(sorted(missing)))
+
     def boss_items(map_name, names):
         items = []
         for name in names:
@@ -193,6 +209,12 @@ def ark():
     save("ark.json", {
         "game": "ARK",
         "source": "https://ark.wiki.gg",
+        # Players pick the maps they play; The Island is the base game, so it's always in. A creature, artifact group or
+        # boss group with "maps" shows once one of them is picked (left out: it's on The Island)
+        "maps": {
+            "base": "The Island",
+            "choices": [{"name": name, **({"ascendedOnly": True} if name in ascended_maps else {})} for name in map_order],
+        },
         "lists": [
             {
                 "id": "tamed",
@@ -205,14 +227,14 @@ def ark():
                 "id": "artifacts",
                 "name": "Artifacts",
                 "about": "Collect each map's artifacts from its caves (used to summon the bosses)",
-                "groups": [{"name": map_name, "items": [{"id": slug(map_name + " " + name), "name": name, "note": ""} for name in names]}
+                "groups": [{"name": map_name, "maps": [map_name], "items": [{"id": slug(map_name + " " + name), "name": name, "note": ""} for name in names]}
                            for map_name, names in by_map.items() if names],
             },
             {
                 "id": "bosses",
                 "name": "Bosses beaten",
                 "about": "The story bosses on each map, at each difficulty",
-                "groups": [{"name": map_name, "items": boss_items(map_name, names)} for map_name, names in bosses.items()],
+                "groups": [{"name": map_name, "maps": [map_name], "items": boss_items(map_name, names)} for map_name, names in bosses.items()],
             },
         ],
     })

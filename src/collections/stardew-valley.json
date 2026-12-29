@@ -4,8 +4,9 @@
  "lists": [
   {
    "id": "shipped",
+   "achievement": "Full Shipment",
    "name": "Items shipped",
-   "about": "Ship one of each (Full Shipment)",
+   "about": "Ship one of each",
    "groups": [
     {
      "name": "Vegetables",
@@ -821,6 +822,7 @@
   },
   {
    "id": "bundles",
+   "achievement": "Local Legend",
    "name": "Bundles",
    "about": "Fix up the Community Center (standard bundles, not remixed)",
    "kind": "bundles",
@@ -1721,8 +1723,9 @@
   },
   {
    "id": "fish",
+   "achievement": "Master Angler",
    "name": "Fish",
-   "about": "Catch one of each (Master Angler)",
+   "about": "Catch one of each",
    "groups": [
     {
      "name": "Fishing rod",
@@ -2103,6 +2106,7 @@
   },
   {
    "id": "artifacts",
+   "achievement": "A Complete Collection",
    "name": "Artifacts",
    "about": "Donate to the museum",
    "found": true,
@@ -2326,6 +2330,7 @@
   },
   {
    "id": "minerals",
+   "achievement": "A Complete Collection",
    "name": "Minerals",
    "about": "Donate to the museum",
    "found": true,
@@ -2609,8 +2614,9 @@
   },
   {
    "id": "cooking",
+   "achievement": "Gourmet Chef",
    "name": "Cooking",
-   "about": "Cook every recipe (Gourmet Chef)",
+   "about": "Cook every recipe",
    "groups": [
     {
      "name": "Recipes",
@@ -3026,8 +3032,9 @@
   },
   {
    "id": "crafting",
+   "achievement": "Craft Master",
    "name": "Crafting",
-   "about": "Craft every recipe (Craft Master)",
+   "about": "Craft every recipe",
    "groups": [
     {
      "name": "Recipes",

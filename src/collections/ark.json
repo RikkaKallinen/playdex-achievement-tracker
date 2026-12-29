@@ -1,6 +1,67 @@
 {
  "game": "ARK",
  "source": "https://ark.wiki.gg",
+ "maps": {
+  "base": "The Island",
+  "choices": [
+   {
+    "name": "The Island"
+   },
+   {
+    "name": "The Center"
+   },
+   {
+    "name": "Scorched Earth"
+   },
+   {
+    "name": "Ragnarok"
+   },
+   {
+    "name": "Aberration"
+   },
+   {
+    "name": "Extinction"
+   },
+   {
+    "name": "Valguero"
+   },
+   {
+    "name": "Genesis: Part 1"
+   },
+   {
+    "name": "Crystal Isles"
+   },
+   {
+    "name": "Genesis: Part 2"
+   },
+   {
+    "name": "Lost Island"
+   },
+   {
+    "name": "Fjordur"
+   },
+   {
+    "name": "Aquatica",
+    "ascendedOnly": true
+   },
+   {
+    "name": "Astraeos",
+    "ascendedOnly": true
+   },
+   {
+    "name": "Lost Colony",
+    "ascendedOnly": true
+   },
+   {
+    "name": "Dragontopia",
+    "ascendedOnly": true
+   },
+   {
+    "name": "Fantastic Tames",
+    "ascendedOnly": true
+   }
+  ]
+ },
  "lists": [
   {
    "id": "tamed",
@@ -13,17 +74,48 @@
       {
        "id": "acrocanthosaurus",
        "name": "Acrocanthosaurus",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "The Island",
+        "The Center",
+        "Scorched Earth",
+        "Extinction",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "allosaurus",
        "name": "Allosaurus",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "The Island",
+        "The Center",
+        "Ragnarok",
+        "Extinction",
+        "Valguero",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ]
       },
       {
        "id": "amargasaurus",
        "name": "Amargasaurus",
-       "note": "Herbivore · Extremely Aggressive"
+       "note": "Herbivore · Extremely Aggressive",
+       "maps": [
+        "Lost Island"
+       ]
       },
       {
        "id": "ankylosaurus",
@@ -58,7 +150,20 @@
       {
        "id": "ceratosaurus",
        "name": "Ceratosaurus",
-       "note": "Carnivore · Extremely Aggressive"
+       "note": "Carnivore · Extremely Aggressive",
+       "maps": [
+        "The Island",
+        "Scorched Earth",
+        "The Center",
+        "Extinction",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "compy",
@@ -68,12 +173,33 @@
       {
        "id": "concavenator",
        "name": "Concavenator",
-       "note": "Carnivore · Territorial"
+       "note": "Carnivore · Territorial",
+       "maps": [
+        "Scorched Earth",
+        "Aberration",
+        "Ragnarok",
+        "Extinction",
+        "Genesis: Part 1",
+        "Astraeos"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "cryolophosaurus",
        "name": "Cryolophosaurus",
-       "note": "Carnivore · Extremely Aggressive"
+       "note": "Carnivore · Extremely Aggressive",
+       "maps": [
+        "The Island",
+        "The Center",
+        "Ragnarok",
+        "Extinction",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "dilophosaur",
@@ -88,7 +214,11 @@
       {
        "id": "dreadnoughtus",
        "name": "Dreadnoughtus",
-       "note": "Herbivore · Territorial"
+       "note": "Herbivore · Territorial",
+       "maps": [
+        "Extinction",
+        "Astraeos"
+       ]
       },
       {
        "id": "gallimimus",
@@ -118,7 +248,15 @@
       {
        "id": "megaraptor",
        "name": "Megaraptor",
-       "note": "Carnivore · Extremely Aggressive"
+       "note": "Carnivore · Extremely Aggressive",
+       "maps": [
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "microraptor",
@@ -128,7 +266,17 @@
       {
        "id": "morellatops",
        "name": "Morellatops",
-       "note": "Herbivore · Defensive"
+       "note": "Herbivore · Defensive",
+       "maps": [
+        "Scorched Earth",
+        "Ragnarok",
+        "Extinction",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Astraeos",
+        "Dragontopia"
+       ]
       },
       {
        "id": "oviraptor",
@@ -163,7 +311,22 @@
       {
        "id": "rex",
        "name": "Rex",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "The Island",
+        "The Center",
+        "Scorched Earth",
+        "Ragnarok",
+        "Extinction",
+        "Valguero",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur",
+        "Astraeos",
+        "Lost Colony"
+       ]
       },
       {
        "id": "spino",
@@ -198,12 +361,26 @@
       {
        "id": "velonasaur",
        "name": "Velonasaur",
-       "note": "Carnivore · Territorial"
+       "note": "Carnivore · Territorial",
+       "maps": [
+        "Extinction",
+        "Genesis: Part 2",
+        "Fjordur",
+        "Astraeos",
+        "Dragontopia"
+       ]
       },
       {
        "id": "yi-ling",
        "name": "Yi Ling",
-       "note": "Flyer · Omnivore · Extremely Aggressive"
+       "note": "Flyer · Omnivore · Extremely Aggressive",
+       "maps": [
+        "Aberration",
+        "Lost Colony",
+        "Genesis: Part 1",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "yutyrannus",
@@ -218,22 +395,39 @@
       {
        "id": "andrewsarchus",
        "name": "Andrewsarchus",
-       "note": "Omnivore · Opportunistic"
+       "note": "Omnivore · Opportunistic",
+       "maps": [
+        "Fjordur"
+       ]
       },
       {
        "id": "armadoggo",
        "name": "Armadoggo",
-       "note": "Omnivore · Curious"
+       "note": "Omnivore · Curious",
+       "maps": [
+        "Extinction",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Dragontopia"
+       ]
       },
       {
        "id": "astrocetus",
        "name": "Astrocetus",
-       "note": "Flyer · Carnivore · Territorial"
+       "note": "Flyer · Carnivore · Territorial",
+       "maps": [
+        "Genesis: Part 1",
+        "Genesis: Part 2",
+        "Dragontopia"
+       ]
       },
       {
        "id": "astrodelphis",
        "name": "Astrodelphis",
-       "note": "Carnivore · Curious"
+       "note": "Carnivore · Curious",
+       "maps": [
+        "Genesis: Part 2"
+       ]
       },
       {
        "id": "basilosaurus",
@@ -243,22 +437,57 @@
       {
        "id": "bison",
        "name": "Bison",
-       "note": "Herbivore · Territorial"
+       "note": "Herbivore · Territorial",
+       "maps": [
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "boaratos",
        "name": "Boaratos",
-       "note": "Omnivore · Extremely Aggressive"
+       "note": "Omnivore · Extremely Aggressive",
+       "maps": [
+        "Astraeos"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "bulbdog",
        "name": "Bulbdog",
-       "note": "Omnivore · Passive"
+       "note": "Omnivore · Passive",
+       "maps": [
+        "Aberration",
+        "Valguero",
+        "Genesis: Part 1",
+        "Genesis: Part 2",
+        "Fjordur",
+        "Astraeos",
+        "Dragontopia"
+       ]
       },
       {
        "id": "burrowbuck",
        "name": "Burrowbuck",
-       "note": "Herbivore · Skittish"
+       "note": "Herbivore · Skittish",
+       "maps": [
+        "Fantastic Tames",
+        "Valguero",
+        "Scorched Earth",
+        "The Center",
+        "Aberration",
+        "Ragnarok",
+        "Extinction",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "castoroides",
@@ -268,12 +497,35 @@
       {
        "id": "cat",
        "name": "Cat",
-       "note": "Carnivore · Cat"
+       "note": "Carnivore · Cat",
+       "maps": [
+        "The Island",
+        "The Center",
+        "Ragnarok",
+        "Valguero",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "cerberax",
        "name": "Cerberax",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "Fantastic Tames",
+        "The Center",
+        "Scorched Earth",
+        "Ragnarok",
+        "Extinction",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "chalicotherium",
@@ -288,12 +540,31 @@
       {
        "id": "deinotherium",
        "name": "Deinotherium",
-       "note": "Herbivore · Territorial"
+       "note": "Herbivore · Territorial",
+       "maps": [
+        "The Island",
+        "Scorched Earth",
+        "The Center",
+        "Extinction",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "desmodus",
        "name": "Desmodus",
-       "note": "Flyer · Sanguinivore · Aggressive"
+       "note": "Flyer · Sanguinivore · Aggressive",
+       "maps": [
+        "Fjordur",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ]
       },
       {
        "id": "dire-bear",
@@ -303,7 +574,11 @@
       {
        "id": "dire-polar-bear",
        "name": "Dire Polar Bear",
-       "note": "Omnivore · Territorial"
+       "note": "Omnivore · Territorial",
+       "maps": [
+        "Ragnarok",
+        "Valguero"
+       ]
       },
       {
        "id": "direwolf",
@@ -318,7 +593,19 @@
       {
        "id": "dreadmare",
        "name": "Dreadmare",
-       "note": "Flyer · Carnivore · Reactive"
+       "note": "Flyer · Carnivore · Reactive",
+       "maps": [
+        "Fantastic Tames",
+        "The Center",
+        "Scorched Earth",
+        "Extinction",
+        "Ragnarok",
+        "Valguero",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "equus",
@@ -328,12 +615,25 @@
       {
        "id": "ferox",
        "name": "Ferox",
-       "note": "Omnivore · Reactive"
+       "note": "Omnivore · Reactive",
+       "maps": [
+        "Genesis: Part 1",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur",
+        "Dragontopia"
+       ]
       },
       {
        "id": "gacha",
        "name": "Gacha",
-       "note": "Omnivore · Docile"
+       "note": "Omnivore · Docile",
+       "maps": [
+        "Extinction",
+        "Genesis: Part 2",
+        "Fjordur",
+        "Dragontopia"
+       ]
       },
       {
        "id": "gigantopithecus",
@@ -348,12 +648,28 @@
       {
        "id": "jerboa",
        "name": "Jerboa",
-       "note": "Herbivore · Cowardly"
+       "note": "Herbivore · Cowardly",
+       "maps": [
+        "Scorched Earth",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Astraeos",
+        "Dragontopia"
+       ]
       },
       {
        "id": "maewing",
        "name": "Maewing",
-       "note": "Flyer · Omnivore · Skittish"
+       "note": "Flyer · Omnivore · Skittish",
+       "maps": [
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur"
+       ]
       },
       {
        "id": "mammoth",
@@ -363,7 +679,15 @@
       {
        "id": "managarmr",
        "name": "Managarmr",
-       "note": "Flyer · Carnivore · Aggressive"
+       "note": "Flyer · Carnivore · Aggressive",
+       "maps": [
+        "Extinction",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ]
       },
       {
        "id": "megaloceros",
@@ -383,17 +707,39 @@
       {
        "id": "monodon",
        "name": "Monodon",
-       "note": "Piscivore · Defensive"
+       "note": "Piscivore · Defensive",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "onyc",
        "name": "Onyc",
-       "note": "Flyer · Omnivore · Aggressive"
+       "note": "Flyer · Omnivore · Aggressive",
+       "maps": [
+        "The Island",
+        "The Center",
+        "Scorched Earth",
+        "Ragnarok",
+        "Extinction",
+        "Valguero",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Lost Island",
+        "Fjordur",
+        "Astraeos",
+        "Lost Colony"
+       ]
       },
       {
        "id": "ossidon",
        "name": "Ossidon",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "otter",
@@ -423,22 +769,58 @@
       {
        "id": "pyromane",
        "name": "Pyromane",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "Fantastic Tames",
+        "The Center",
+        "Scorched Earth",
+        "Aberration",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "qilin",
        "name": "Qilin",
-       "note": "Flyer · Herbivore · Docile"
+       "note": "Flyer · Herbivore · Docile",
+       "maps": [
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "ravager",
        "name": "Ravager",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "Aberration",
+        "Valguero",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur",
+        "Astraeos",
+        "Dragontopia"
+       ]
       },
       {
        "id": "roll-rat",
        "name": "Roll Rat",
-       "note": "Herbivore · Neutral"
+       "note": "Herbivore · Neutral",
+       "maps": [
+        "Aberration",
+        "Valguero",
+        "Genesis: Part 1",
+        "Genesis: Part 2",
+        "Fjordur",
+        "Astraeos",
+        "Dragontopia"
+       ]
       },
       {
        "id": "sabertooth",
@@ -448,17 +830,33 @@
       {
        "id": "shadowmane",
        "name": "Shadowmane",
-       "note": "Amphibious · Carnivore · Aggressive"
+       "note": "Amphibious · Carnivore · Aggressive",
+       "maps": [
+        "Genesis: Part 2",
+        "Fjordur"
+       ]
       },
       {
        "id": "shinehorn",
        "name": "Shinehorn",
-       "note": "Herbivore · Passive"
+       "note": "Herbivore · Passive",
+       "maps": [
+        "Aberration",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Genesis: Part 2",
+        "Fjordur",
+        "Dragontopia"
+       ]
       },
       {
        "id": "spirit-dire-bear",
        "name": "Spirit Dire Bear",
-       "note": "Omnivore · Territorial"
+       "note": "Omnivore · Territorial",
+       "maps": [
+        "Ragnarok"
+       ]
       },
       {
        "id": "thylacoleo",
@@ -473,7 +871,12 @@
       {
        "id": "veilwyn",
        "name": "Veilwyn",
-       "note": "Omnivore · Skittish (Aggressive in Groups)"
+       "note": "Omnivore · Skittish (Aggressive in Groups)",
+       "maps": [
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "woolly-rhino",
@@ -488,27 +891,59 @@
       {
        "id": "archelon",
        "name": "Archelon",
-       "note": "Amphibious · Omnivore · Docile"
+       "note": "Amphibious · Omnivore · Docile",
+       "maps": [
+        "The Island",
+        "The Center",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "aureliax",
        "name": "Aureliax",
-       "note": "Flyer · Carnivore · Neutral"
+       "note": "Flyer · Carnivore · Neutral",
+       "maps": [
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "autumn-drakeling",
        "name": "Autumn Drakeling",
-       "note": "Carnivore · Curious"
+       "note": "Carnivore · Curious",
+       "maps": [
+        "Ragnarok"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "basilisk",
        "name": "Basilisk",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "Aberration",
+        "Valguero",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur",
+        "Dragontopia"
+       ]
       },
       {
        "id": "blood-crystal-wyvern",
        "name": "Blood Crystal Wyvern",
-       "note": "Carnivore · Docile"
+       "note": "Carnivore · Docile",
+       "maps": [
+        "Crystal Isles"
+       ]
       },
       {
        "id": "carbonemys",
@@ -518,17 +953,36 @@
       {
        "id": "crystal-wyvern",
        "name": "Crystal Wyvern",
-       "note": "Carnivore · Docile"
+       "note": "Carnivore · Docile",
+       "maps": [
+        "Crystal Isles",
+        "Genesis: Part 2"
+       ]
       },
       {
        "id": "dakosaurus",
        "name": "Dakosaurus",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "deinosuchus",
        "name": "Deinosuchus",
-       "note": "Amphibious · Carnivore · Aggressive"
+       "note": "Amphibious · Carnivore · Aggressive",
+       "maps": [
+        "The Island",
+        "Scorched Earth",
+        "The Center",
+        "Extinction",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "dimorphodon",
@@ -538,37 +992,91 @@
       {
        "id": "drakeling",
        "name": "Drakeling",
-       "note": "Flyer · Carnivore · Curious"
+       "note": "Flyer · Carnivore · Curious",
+       "maps": [
+        "Fantastic Tames",
+        "Ragnarok",
+        "The Center",
+        "Extinction",
+        "Scorched Earth",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "ember-crystal-wyvern",
        "name": "Ember Crystal Wyvern",
-       "note": "Carnivore · Docile"
+       "note": "Carnivore · Docile",
+       "maps": [
+        "Crystal Isles"
+       ]
       },
       {
        "id": "enigmasaur",
        "name": "Enigmasaur",
-       "note": "Insectivore · Evasive"
+       "note": "Insectivore · Evasive",
+       "maps": [
+        "Fantastic Tames",
+        "The Center",
+        "Scorched Earth",
+        "Aberration",
+        "Ragnarok",
+        "Extinction",
+        "Valguero",
+        "Lost Colony",
+        "Astraeos"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "fasolasuchus",
        "name": "Fasolasuchus",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "Scorched Earth",
+        "Aberration",
+        "Ragnarok",
+        "Astraeos",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "gargantar",
        "name": "Gargantar",
-       "note": "Flyer · Omnivore · Neutral"
+       "note": "Flyer · Omnivore · Neutral",
+       "maps": [
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "glowtail",
        "name": "Glowtail",
-       "note": "Omnivore · Passive"
+       "note": "Omnivore · Passive",
+       "maps": [
+        "Aberration",
+        "Valguero",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur",
+        "Astraeos",
+        "Dragontopia"
+       ]
       },
       {
        "id": "grand-tortugar",
        "name": "Grand Tortugar",
-       "note": "Amphibious · Omnivore · Aggressive"
+       "note": "Amphibious · Omnivore · Aggressive",
+       "maps": [
+        "Astraeos"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "ichthyosaurus",
@@ -583,7 +1091,11 @@
       {
        "id": "khoron",
        "name": "Khoron",
-       "note": "Flyer · Carnivore · Extremely Territorial"
+       "note": "Flyer · Carnivore · Extremely Territorial",
+       "maps": [
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "liopleurodon",
@@ -593,17 +1105,31 @@
       {
        "id": "lumina",
        "name": "Lumina",
-       "note": "Flyer · Carnivore · Neutral"
+       "note": "Flyer · Carnivore · Neutral",
+       "maps": [
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "maeguana",
        "name": "Maeguana",
-       "note": "Flyer · Omnivore · Skittish"
+       "note": "Flyer · Omnivore · Skittish",
+       "maps": [
+        "Astraeos"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "megachelon",
        "name": "Megachelon",
-       "note": "Amphibious · Omnivore · Docile"
+       "note": "Amphibious · Omnivore · Docile",
+       "maps": [
+        "Genesis: Part 1",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur"
+       ]
       },
       {
        "id": "megalania",
@@ -618,12 +1144,19 @@
       {
        "id": "nanuqo",
        "name": "Nanuqo",
-       "note": "Flyer · Carnivore · Aggressive"
+       "note": "Flyer · Carnivore · Aggressive",
+       "maps": [
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "ocepechelon",
        "name": "Ocepechelon",
-       "note": "Amphibious · Piscivore · Defensive"
+       "note": "Amphibious · Piscivore · Defensive",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "plesiosaur",
@@ -638,7 +1171,11 @@
       {
        "id": "pyraxus",
        "name": "Pyraxus",
-       "note": "Flyer · Carnivore · Aggressive"
+       "note": "Flyer · Carnivore · Aggressive",
+       "maps": [
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "quetzal",
@@ -653,27 +1190,48 @@
       {
        "id": "shastasaurus",
        "name": "Shastasaurus",
-       "note": "Water · Piscivore · Curious"
+       "note": "Water · Piscivore · Curious",
+       "maps": [
+        "The Center",
+        "Genesis: Part 1",
+        "Astraeos"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "silvanor",
        "name": "Silvanor",
-       "note": "Flyer · Herbivore · Neutral"
+       "note": "Flyer · Herbivore · Neutral",
+       "maps": [
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "sinomacrops",
        "name": "Sinomacrops",
-       "note": "Flyer · Insectivore · Docile... usually"
+       "note": "Flyer · Insectivore · Docile... usually",
+       "maps": [
+        "Lost Island"
+       ]
       },
       {
        "id": "spring-drakeling",
        "name": "Spring Drakeling",
-       "note": "Carnivore · Curious"
+       "note": "Carnivore · Curious",
+       "maps": [
+        "Ragnarok"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "summer-drakeling",
        "name": "Summer Drakeling",
-       "note": "Carnivore · Curious"
+       "note": "Carnivore · Curious",
+       "maps": [
+        "Ragnarok"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "tapejara",
@@ -683,7 +1241,19 @@
       {
        "id": "thorny-dragon",
        "name": "Thorny Dragon",
-       "note": "Carnivore · Territorial"
+       "note": "Carnivore · Territorial",
+       "maps": [
+        "Scorched Earth",
+        "Ragnarok",
+        "Extinction",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur",
+        "Astraeos",
+        "Dragontopia"
+       ]
       },
       {
        "id": "titanoboa",
@@ -693,37 +1263,65 @@
       {
        "id": "tropeognathus",
        "name": "Tropeognathus",
-       "note": "Piscivore · Neutral"
+       "note": "Piscivore · Neutral",
+       "maps": [
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Fjordur"
+       ]
       },
       {
        "id": "tropical-crystal-wyvern",
        "name": "Tropical Crystal Wyvern",
-       "note": "Carnivore · Docile"
+       "note": "Carnivore · Docile",
+       "maps": [
+        "Crystal Isles"
+       ]
       },
       {
        "id": "umbra",
        "name": "Umbra",
-       "note": "Flyer · Carnivore · Neutral"
+       "note": "Flyer · Carnivore · Neutral",
+       "maps": [
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "vitryon",
        "name": "Vitryon",
-       "note": "Flyer · Carnivore · Aggressive"
+       "note": "Flyer · Carnivore · Aggressive",
+       "maps": [
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "winter-drakeling",
        "name": "Winter Drakeling",
-       "note": "Carnivore · Curious"
+       "note": "Carnivore · Curious",
+       "maps": [
+        "Ragnarok"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "xeranox",
        "name": "Xeranox",
-       "note": "Flyer · Carnivore · Extremely Aggressive"
+       "note": "Flyer · Carnivore · Extremely Aggressive",
+       "maps": [
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "zuffin",
        "name": "Zuffin",
-       "note": "Flyer · Carnivore · Evasive"
+       "note": "Flyer · Carnivore · Evasive",
+       "maps": [
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       }
      ]
     },
@@ -743,17 +1341,38 @@
       {
        "id": "featherlight",
        "name": "Featherlight",
-       "note": "Flyer · Omnivore · Passive"
+       "note": "Flyer · Omnivore · Passive",
+       "maps": [
+        "Aberration",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Fjordur",
+        "Dragontopia"
+       ]
       },
       {
        "id": "fjordhawk",
        "name": "Fjordhawk",
-       "note": "Flyer · Carnivore · Calculating"
+       "note": "Flyer · Carnivore · Calculating",
+       "maps": [
+        "Fjordur"
+       ]
       },
       {
        "id": "griffin",
        "name": "Griffin",
-       "note": "Flyer · Carnivore · Aggressive"
+       "note": "Flyer · Carnivore · Aggressive",
+       "maps": [
+        "Ragnarok",
+        "Crystal Isles",
+        "Lost Island",
+        "Fjordur",
+        "Dragontopia",
+        "Astraeos"
+       ]
       },
       {
        "id": "hesperornis",
@@ -773,7 +1392,11 @@
       {
        "id": "parrot",
        "name": "Parrot",
-       "note": "Flyer · Omnivore · Curious"
+       "note": "Flyer · Omnivore · Curious",
+       "maps": [
+        "Genesis: Part 1"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "pelagornis",
@@ -783,12 +1406,27 @@
       {
        "id": "phoenix",
        "name": "Phoenix",
-       "note": "Flame Eater · Elusive"
+       "note": "Flame Eater · Elusive",
+       "maps": [
+        "Scorched Earth",
+        "Genesis: Part 1",
+        "Genesis: Part 2",
+        "Astraeos"
+       ]
       },
       {
        "id": "snow-owl",
        "name": "Snow Owl",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "Extinction",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ]
       },
       {
        "id": "terror-bird",
@@ -798,7 +1436,18 @@
       {
        "id": "vulture",
        "name": "Vulture",
-       "note": "Flyer · Carrion feeder · Docile"
+       "note": "Flyer · Carrion feeder · Docile",
+       "maps": [
+        "Scorched Earth",
+        "Ragnarok",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur",
+        "Lost Colony",
+        "Dragontopia"
+       ]
       }
      ]
     },
@@ -828,22 +1477,47 @@
       {
        "id": "helicoprion",
        "name": "Helicoprion",
-       "note": "Carnivore · Docile"
+       "note": "Carnivore · Docile",
+       "maps": [
+        "The Island",
+        "The Center",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "istiophorus",
        "name": "Istiophorus",
-       "note": "Water · Piscivore · Defensive"
+       "note": "Water · Piscivore · Defensive",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "lamprey",
        "name": "Lamprey",
-       "note": "Water · Carnivore · Aggressive"
+       "note": "Water · Carnivore · Aggressive",
+       "maps": [
+        "Aberration",
+        "Valguero",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Fjordur",
+        "Lost Colony",
+        "Dragontopia"
+       ]
       },
       {
        "id": "malleocephalus",
        "name": "Malleocephalus",
-       "note": "Piscivore · Aggressive"
+       "note": "Piscivore · Aggressive",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "manta",
@@ -858,7 +1532,10 @@
       {
        "id": "onchopristis",
        "name": "Onchopristis",
-       "note": "Piscivore · Defensive"
+       "note": "Piscivore · Defensive",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "piranha",
@@ -868,7 +1545,10 @@
       {
        "id": "qarmoutus",
        "name": "Qarmoutus",
-       "note": "Water · Carrion feeder · Skittish"
+       "note": "Water · Carrion feeder · Skittish",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "sabertooth-salmon",
@@ -878,32 +1558,57 @@
       {
        "id": "seahorse",
        "name": "Seahorse",
-       "note": "Herbivore · Defensive"
+       "note": "Herbivore · Defensive",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "shark",
        "name": "Shark",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "Astraeos"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "stereolepis",
        "name": "Stereolepis",
-       "note": "Water · Piscivore · Skittish"
+       "note": "Water · Piscivore · Skittish",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "thunnus",
        "name": "Thunnus",
-       "note": "Water · Piscivore · Defensive"
+       "note": "Water · Piscivore · Defensive",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "tiktaalik",
        "name": "Tiktaalik",
-       "note": "Amphibious · Piscivore · Skittish"
+       "note": "Amphibious · Piscivore · Skittish",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "xiphactinus",
        "name": "Xiphactinus",
-       "note": "Water · Carnivore · Frenzied"
+       "note": "Water · Carnivore · Frenzied",
+       "maps": [
+        "The Island",
+        "The Center",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos"
+       ],
+       "ascendedOnly": true
       }
      ]
     },
@@ -928,17 +1633,33 @@
       {
        "id": "bloodstalker",
        "name": "Bloodstalker",
-       "note": "Sanguinivore · Aggressive"
+       "note": "Sanguinivore · Aggressive",
+       "maps": [
+        "Genesis: Part 1",
+        "Genesis: Part 2",
+        "Dragontopia"
+       ]
       },
       {
        "id": "chrysaora",
        "name": "Chrysaora",
-       "note": "Piscivore · Aggressive"
+       "note": "Piscivore · Aggressive",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "cosmo",
        "name": "Cosmo",
-       "note": "Carnivore · Skittish"
+       "note": "Carnivore · Skittish",
+       "maps": [
+        "Aberration",
+        "Valguero",
+        "Genesis: Part 1",
+        "Astraeos",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "diseased-leech",
@@ -953,7 +1674,14 @@
       {
        "id": "gasbags",
        "name": "Gasbags",
-       "note": "Herbivore · Docile"
+       "note": "Herbivore · Docile",
+       "maps": [
+        "Extinction",
+        "Genesis: Part 1",
+        "Genesis: Part 2",
+        "Fjordur",
+        "Dragontopia"
+       ]
       },
       {
        "id": "giant-bee",
@@ -968,17 +1696,34 @@
       {
        "id": "homarus",
        "name": "Homarus",
-       "note": "Amphibious · Piscivore · Aggressive"
+       "note": "Amphibious · Piscivore · Aggressive",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "karkinos",
        "name": "Karkinos",
-       "note": "Amphibious · Carnivore · Aggressive"
+       "note": "Amphibious · Carnivore · Aggressive",
+       "maps": [
+        "Aberration",
+        "Valguero",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Fjordur",
+        "Ragnarok",
+        "Astraeos",
+        "Dragontopia"
+       ]
       },
       {
        "id": "kathreptis",
        "name": "Kathreptis",
-       "note": "Piscivore · Skittish"
+       "note": "Piscivore · Skittish",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "leech",
@@ -988,27 +1733,64 @@
       {
        "id": "lymantria",
        "name": "Lymantria",
-       "note": "Herbivore · Evasive"
+       "note": "Herbivore · Evasive",
+       "maps": [
+        "Scorched Earth",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Astraeos",
+        "Dragontopia"
+       ]
       },
       {
        "id": "mantis",
        "name": "Mantis",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "Scorched Earth",
+        "Ragnarok",
+        "Valguero",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur",
+        "Dragontopia"
+       ]
       },
       {
        "id": "mantis-shrimp",
        "name": "Mantis Shrimp",
-       "note": "Water · Piscivore · Territorial"
+       "note": "Water · Piscivore · Territorial",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "oasisaur",
        "name": "Oasisaur",
-       "note": "Flyer · Herbivore · Friendly"
+       "note": "Flyer · Herbivore · Friendly",
+       "maps": [
+        "Scorched Earth",
+        "Astraeos",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "palaeoctopus",
        "name": "Palaeoctopus",
-       "note": "Amphibious · Carnivore · Patient"
+       "note": "Amphibious · Carnivore · Patient",
+       "maps": [
+        "Genesis: Part 1",
+        "Astraeos",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "pulmonoscorpius",
@@ -1018,17 +1800,27 @@
       {
        "id": "riftcrawler",
        "name": "Riftcrawler",
-       "note": "Amphibious · Herbivore · Defensive"
+       "note": "Amphibious · Herbivore · Defensive",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "squid",
        "name": "Squid",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "Astraeos"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "tridacna",
        "name": "Tridacna",
-       "note": "Water · Carnivore · Territorial"
+       "note": "Water · Carnivore · Territorial",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "trilobite",
@@ -1058,17 +1850,30 @@
       {
        "id": "gloon",
        "name": "Gloon",
-       "note": "Flyer · Omnivore · Aggressive"
+       "note": "Flyer · Omnivore · Aggressive",
+       "maps": [
+        "Lost Colony"
+       ],
+       "ascendedOnly": true
       },
       {
        "id": "mudpuppy",
        "name": "Mudpuppy",
-       "note": "Amphibious · Piscivore · Defensive"
+       "note": "Amphibious · Piscivore · Defensive",
+       "maps": [
+        "Aquatica"
+       ]
       },
       {
        "id": "tidepup",
        "name": "Tidepup",
-       "note": "Amphibious · Carnivore · Curious"
+       "note": "Amphibious · Carnivore · Curious",
+       "maps": [
+        "Genesis: Part 1",
+        "Astraeos",
+        "Dragontopia"
+       ],
+       "ascendedOnly": true
       }
      ]
     },
@@ -1093,7 +1898,10 @@
       {
        "id": "noglin",
        "name": "Noglin",
-       "note": "Free Will · Aggressive"
+       "note": "Free Will · Aggressive",
+       "maps": [
+        "Genesis: Part 2"
+       ]
       },
       {
        "id": "purlovia",
@@ -1108,27 +1916,54 @@
       {
        "id": "chalk-golem",
        "name": "Chalk Golem",
-       "note": "Minerals · Extremely Territorial"
+       "note": "Minerals · Extremely Territorial",
+       "maps": [
+        "Valguero"
+       ]
       },
       {
        "id": "dinopithecus",
        "name": "Dinopithecus",
-       "note": "Omnivore · Aggressive in large groups, Skittish in small groups"
+       "note": "Omnivore · Aggressive in large groups, Skittish in small groups",
+       "maps": [
+        "Lost Island"
+       ]
       },
       {
        "id": "ice-golem",
        "name": "Ice Golem",
-       "note": "Minerals · Extremely Territorial"
+       "note": "Minerals · Extremely Territorial",
+       "maps": [
+        "Valguero",
+        "Genesis: Part 1"
+       ]
       },
       {
        "id": "rock-elemental",
        "name": "Rock Elemental",
-       "note": "Minerals · Extremely Territorial"
+       "note": "Minerals · Extremely Territorial",
+       "maps": [
+        "Scorched Earth",
+        "Ragnarok",
+        "Extinction",
+        "Valguero",
+        "Genesis: Part 1",
+        "Crystal Isles",
+        "Genesis: Part 2",
+        "Lost Island",
+        "Fjordur",
+        "Astraeos",
+        "Lost Colony",
+        "Dragontopia"
+       ]
       },
       {
        "id": "voidwyrm",
        "name": "Voidwyrm",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "maps": [
+        "Genesis: Part 2"
+       ]
       }
      ]
     }
@@ -1141,6 +1976,9 @@
    "groups": [
     {
      "name": "The Island",
+     "maps": [
+      "The Island"
+     ],
      "items": [
       {
        "id": "the-island-artifact-of-the-brute",
@@ -1196,6 +2034,9 @@
     },
     {
      "name": "The Center",
+     "maps": [
+      "The Center"
+     ],
      "items": [
       {
        "id": "the-center-artifact-of-the-brute",
@@ -1256,6 +2097,9 @@
     },
     {
      "name": "Scorched Earth",
+     "maps": [
+      "Scorched Earth"
+     ],
      "items": [
       {
        "id": "scorched-earth-artifact-of-the-crag",
@@ -1276,6 +2120,9 @@
     },
     {
      "name": "Ragnarok",
+     "maps": [
+      "Ragnarok"
+     ],
      "items": [
       {
        "id": "ragnarok-artifact-of-the-brute",
@@ -1336,6 +2183,9 @@
     },
     {
      "name": "Aberration",
+     "maps": [
+      "Aberration"
+     ],
      "items": [
       {
        "id": "aberration-artifact-of-the-depths",
@@ -1356,6 +2206,9 @@
     },
     {
      "name": "Extinction",
+     "maps": [
+      "Extinction"
+     ],
      "items": [
       {
        "id": "extinction-artifact-of-chaos",
@@ -1376,6 +2229,9 @@
     },
     {
      "name": "Valguero",
+     "maps": [
+      "Valguero"
+     ],
      "items": [
       {
        "id": "valguero-artifact-of-the-brute",
@@ -1431,6 +2287,9 @@
     },
     {
      "name": "Crystal Isles",
+     "maps": [
+      "Crystal Isles"
+     ],
      "items": [
       {
        "id": "crystal-isles-artifact-of-the-brute",
@@ -1526,6 +2385,9 @@
     },
     {
      "name": "Lost Island",
+     "maps": [
+      "Lost Island"
+     ],
      "items": [
       {
        "id": "lost-island-artifact-of-the-brute",
@@ -1586,6 +2448,9 @@
     },
     {
      "name": "Fjordur",
+     "maps": [
+      "Fjordur"
+     ],
      "items": [
       {
        "id": "fjordur-artifact-of-the-brute",
@@ -1641,6 +2506,9 @@
     },
     {
      "name": "Aquatica",
+     "maps": [
+      "Aquatica"
+     ],
      "items": [
       {
        "id": "aquatica-artifact-of-the-fallen",
@@ -1668,6 +2536,9 @@
    "groups": [
     {
      "name": "The Island",
+     "maps": [
+      "The Island"
+     ],
      "items": [
       {
        "id": "the-island-broodmother-lysrix-gamma",
@@ -1733,6 +2604,9 @@
     },
     {
      "name": "Scorched Earth",
+     "maps": [
+      "Scorched Earth"
+     ],
      "items": [
       {
        "id": "scorched-earth-manticore-gamma",
@@ -1753,6 +2627,9 @@
     },
     {
      "name": "Aberration",
+     "maps": [
+      "Aberration"
+     ],
      "items": [
       {
        "id": "aberration-rockwell-gamma",
@@ -1773,6 +2650,9 @@
     },
     {
      "name": "Extinction",
+     "maps": [
+      "Extinction"
+     ],
      "items": [
       {
        "id": "extinction-forest-titan",
@@ -1808,6 +2688,9 @@
     },
     {
      "name": "Genesis: Part 1",
+     "maps": [
+      "Genesis: Part 1"
+     ],
      "items": [
       {
        "id": "genesis-part-1-moeder-master-of-the-ocean-gamma",
@@ -1843,6 +2726,9 @@
     },
     {
      "name": "Genesis: Part 2",
+     "maps": [
+      "Genesis: Part 2"
+     ],
      "items": [
       {
        "id": "genesis-part-2-rockwell-prime-gamma",
