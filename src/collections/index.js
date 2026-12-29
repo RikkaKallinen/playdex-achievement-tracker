@@ -23,6 +23,28 @@ const catalogs = [
         matches: matchesGame([346110, 2399830], /^ark\b.*(survival|ascended)/i),
         load: () => import("./ark.json").then((file) => file.default)
     },
+    {
+        matches: matchesGame([1401590], /disney dreamlight valley/i),
+        load: () => import("./disney-dreamlight-valley.json").then((file) => file.default)
+    },
+    {
+        // Only the first game: Silksong has its own collectibles
+        matches: matchesGame([367520], /^hollow knight$/i),
+        load: () => import("./hollow-knight.json").then((file) => file.default)
+    },
+    {
+        matches: matchesGame([1623730], /^palworld/i),
+        load: () => import("./palworld.json").then((file) => file.default)
+    },
+    {
+        matches: matchesGame([1158160], /^coral island/i),
+        load: () => import("./coral-island.json").then((file) => file.default)
+    },
+    {
+        // Not Hades II, which has its own keepsakes and weapons
+        matches: matchesGame([1145360], /^hades$/i),
+        load: () => import("./hades.json").then((file) => file.default)
+    },
     // The demo's made-up games
     ...Object.entries(demoCollections).map(([gameId, catalog]) => ({
         matches: (game) => game.id === gameId,

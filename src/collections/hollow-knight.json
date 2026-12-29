@@ -1,0 +1,1626 @@
+{
+ "game": "Hollow Knight",
+ "source": "https://hollowknight.fandom.com",
+ "lists": [
+  {
+   "id": "charms",
+   "name": "Charms",
+   "about": "Find or buy every charm",
+   "groups": [
+    {
+     "name": "Charms",
+     "items": [
+      {
+       "id": "baldur-shell",
+       "name": "Baldur Shell",
+       "note": "2 notches"
+      },
+      {
+       "id": "carefree-melody",
+       "name": "Carefree Melody",
+       "note": "3 notches · replaces Grimmchild"
+      },
+      {
+       "id": "dashmaster",
+       "name": "Dashmaster",
+       "note": "2 notches"
+      },
+      {
+       "id": "deep-focus",
+       "name": "Deep Focus",
+       "note": "4 notches"
+      },
+      {
+       "id": "defender-s-crest",
+       "name": "Defender's Crest",
+       "note": "1 notch"
+      },
+      {
+       "id": "dream-wielder",
+       "name": "Dream Wielder",
+       "note": "1 notch"
+      },
+      {
+       "id": "dreamshield",
+       "name": "Dreamshield",
+       "note": "3 notches"
+      },
+      {
+       "id": "flukenest",
+       "name": "Flukenest",
+       "note": "3 notches"
+      },
+      {
+       "id": "fragile-greed",
+       "name": "Fragile Greed",
+       "note": "2 notches"
+      },
+      {
+       "id": "fragile-heart",
+       "name": "Fragile Heart",
+       "note": "2 notches"
+      },
+      {
+       "id": "fragile-strength",
+       "name": "Fragile Strength",
+       "note": "3 notches"
+      },
+      {
+       "id": "fury-of-the-fallen",
+       "name": "Fury of the Fallen",
+       "note": "2 notches"
+      },
+      {
+       "id": "gathering-swarm",
+       "name": "Gathering Swarm",
+       "note": "1 notch"
+      },
+      {
+       "id": "glowing-womb",
+       "name": "Glowing Womb",
+       "note": "2 notches"
+      },
+      {
+       "id": "grimmchild",
+       "name": "Grimmchild",
+       "note": "2 notches"
+      },
+      {
+       "id": "grubberfly-s-elegy",
+       "name": "Grubberfly's Elegy",
+       "note": "3 notches"
+      },
+      {
+       "id": "grubsong",
+       "name": "Grubsong",
+       "note": "1 notch"
+      },
+      {
+       "id": "heavy-blow",
+       "name": "Heavy Blow",
+       "note": "2 notches"
+      },
+      {
+       "id": "hiveblood",
+       "name": "Hiveblood",
+       "note": "4 notches"
+      },
+      {
+       "id": "joni-s-blessing",
+       "name": "Joni's Blessing",
+       "note": "4 notches"
+      },
+      {
+       "id": "kingsoul",
+       "name": "Kingsoul",
+       "note": "5 notches"
+      },
+      {
+       "id": "lifeblood-core",
+       "name": "Lifeblood Core",
+       "note": "3 notches"
+      },
+      {
+       "id": "lifeblood-heart",
+       "name": "Lifeblood Heart",
+       "note": "2 notches"
+      },
+      {
+       "id": "longnail",
+       "name": "Longnail",
+       "note": "2 notches"
+      },
+      {
+       "id": "mark-of-pride",
+       "name": "Mark of Pride",
+       "note": "3 notches"
+      },
+      {
+       "id": "nailmaster-s-glory",
+       "name": "Nailmaster's Glory",
+       "note": "1 notch"
+      },
+      {
+       "id": "quick-focus",
+       "name": "Quick Focus",
+       "note": "3 notches"
+      },
+      {
+       "id": "quick-slash",
+       "name": "Quick Slash",
+       "note": "3 notches"
+      },
+      {
+       "id": "shaman-stone",
+       "name": "Shaman Stone",
+       "note": "3 notches"
+      },
+      {
+       "id": "shape-of-unn",
+       "name": "Shape of Unn",
+       "note": "2 notches"
+      },
+      {
+       "id": "sharp-shadow",
+       "name": "Sharp Shadow",
+       "note": "2 notches"
+      },
+      {
+       "id": "soul-catcher",
+       "name": "Soul Catcher",
+       "note": "2 notches"
+      },
+      {
+       "id": "soul-eater",
+       "name": "Soul Eater",
+       "note": "4 notches"
+      },
+      {
+       "id": "spell-twister",
+       "name": "Spell Twister",
+       "note": "2 notches"
+      },
+      {
+       "id": "spore-shroom",
+       "name": "Spore Shroom",
+       "note": "1 notch"
+      },
+      {
+       "id": "sprintmaster",
+       "name": "Sprintmaster",
+       "note": "1 notch"
+      },
+      {
+       "id": "stalwart-shell",
+       "name": "Stalwart Shell",
+       "note": "2 notches"
+      },
+      {
+       "id": "steady-body",
+       "name": "Steady Body",
+       "note": "1 notch"
+      },
+      {
+       "id": "thorns-of-agony",
+       "name": "Thorns of Agony",
+       "note": "1 notch"
+      },
+      {
+       "id": "unbreakable-greed",
+       "name": "Unbreakable Greed",
+       "note": "2 notches · replaces Fragile Greed"
+      },
+      {
+       "id": "unbreakable-heart",
+       "name": "Unbreakable Heart",
+       "note": "2 notches · replaces Fragile Heart"
+      },
+      {
+       "id": "unbreakable-strength",
+       "name": "Unbreakable Strength",
+       "note": "3 notches · replaces Fragile Strength"
+      },
+      {
+       "id": "void-heart",
+       "name": "Void Heart",
+       "note": "0 notches · replaces Kingsoul"
+      },
+      {
+       "id": "wayward-compass",
+       "name": "Wayward Compass",
+       "note": "1 notch"
+      },
+      {
+       "id": "weaversong",
+       "name": "Weaversong",
+       "note": "2 notches"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "masks",
+   "name": "Mask Shards",
+   "about": "Four make a new mask",
+   "achievement": "Masked",
+   "groups": [
+    {
+     "name": "Mask Shards",
+     "items": [
+      {
+       "id": "1",
+       "name": "Mask Shard 1",
+       "note": "Bought from Sly in Dirtmouth for 150 Geo"
+      },
+      {
+       "id": "2",
+       "name": "Mask Shard 2",
+       "note": "Bought from Sly in Dirtmouth for 500 Geo"
+      },
+      {
+       "id": "3",
+       "name": "Mask Shard 3",
+       "note": "Bought from Sly in Dirtmouth for 800 Geo"
+      },
+      {
+       "id": "4",
+       "name": "Mask Shard 4",
+       "note": "Bought from Sly in Dirtmouth for 1500 Geo"
+      },
+      {
+       "id": "5",
+       "name": "Mask Shard 5",
+       "note": "Far west end of the Forgotten Crossroads"
+      },
+      {
+       "id": "6",
+       "name": "Mask Shard 6",
+       "note": "Given by Grubfather"
+      },
+      {
+       "id": "7",
+       "name": "Mask Shard 7",
+       "note": "Forgotten Crossroads, south of False Knight where some Goams are"
+      },
+      {
+       "id": "8",
+       "name": "Mask Shard 8",
+       "note": "Queen's Station, near the east side"
+      },
+      {
+       "id": "9",
+       "name": "Mask Shard 9",
+       "note": "Bretta's house in Dirtmouth"
+      },
+      {
+       "id": "10",
+       "name": "Mask Shard 10",
+       "note": "Stone Sanctuary in Greenpath, in a room northeast of No Eyes"
+      },
+      {
+       "id": "11",
+       "name": "Mask Shard 11",
+       "note": "Northwest section of the Royal Waterways, swim west under main path"
+      },
+      {
+       "id": "12",
+       "name": "Mask Shard 12",
+       "note": "Deepnest, when entered through the Fungal Core, near Mantis Lords"
+      },
+      {
+       "id": "13",
+       "name": "Mask Shard 13",
+       "note": "Reward from Enraged Guardian"
+      },
+      {
+       "id": "14",
+       "name": "Mask Shard 14",
+       "note": "Behind a wall in the Hive"
+      },
+      {
+       "id": "15",
+       "name": "Mask Shard 15",
+       "note": "Given by the Seer"
+      },
+      {
+       "id": "16",
+       "name": "Mask Shard 16",
+       "note": "Given by Grey Mourner in the Resting Grounds"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vessels",
+   "name": "Vessel Fragments",
+   "about": "Three make a new soul vessel",
+   "achievement": "Worldsoul",
+   "groups": [
+    {
+     "name": "Vessel Fragments",
+     "items": [
+      {
+       "id": "1",
+       "name": "Vessel Fragment 1",
+       "note": "Bought from Sly in Dirtmouth for 550 Geo"
+      },
+      {
+       "id": "2",
+       "name": "Vessel Fragment 2",
+       "note": "Bought from Sly in Dirtmouth for 900 Geo"
+      },
+      {
+       "id": "3",
+       "name": "Vessel Fragment 3",
+       "note": "Found in Greenpath near the inaccessible Queen's Gardens entrance"
+      },
+      {
+       "id": "4",
+       "name": "Vessel Fragment 4",
+       "note": "Left of the lift in Forgotten Crossroads"
+      },
+      {
+       "id": "5",
+       "name": "Vessel Fragment 5",
+       "note": "Found above King's Station near a lift"
+      },
+      {
+       "id": "6",
+       "name": "Vessel Fragment 6",
+       "note": "Found in Deepnest above the working tram"
+      },
+      {
+       "id": "7",
+       "name": "Vessel Fragment 7",
+       "note": "Found at the beginning of the Stag Nest"
+      },
+      {
+       "id": "8",
+       "name": "Vessel Fragment 8",
+       "note": "Given by the Seer"
+      },
+      {
+       "id": "9",
+       "name": "Vessel Fragment 9",
+       "note": "Found in the fountain in Ancient Basin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grubs",
+   "name": "Grubs",
+   "about": "Free every grub from its jar",
+   "achievement": "Metamorphosis",
+   "groups": [
+    {
+     "name": "Forgotten Crossroads",
+     "items": [
+      {
+       "id": "1",
+       "name": "Grub 1",
+       "note": "Defeat Husk Guard"
+      },
+      {
+       "id": "2",
+       "name": "Grub 2",
+       "note": ""
+      },
+      {
+       "id": "3",
+       "name": "Grub 3",
+       "note": "Breakable wall"
+      },
+      {
+       "id": "4",
+       "name": "Grub 4",
+       "note": "Nail-bounce"
+      },
+      {
+       "id": "5",
+       "name": "Grub 5",
+       "note": "Mothwing Cloak (or Nail-bounce)"
+      }
+     ]
+    },
+    {
+     "name": "Greenpath",
+     "items": [
+      {
+       "id": "6",
+       "name": "Grub 6",
+       "note": "Throw off a moss block"
+      },
+      {
+       "id": "7",
+       "name": "Grub 7",
+       "note": ""
+      },
+      {
+       "id": "8",
+       "name": "Grub 8",
+       "note": "Defeat Moss Knight"
+      },
+      {
+       "id": "9",
+       "name": "Grub 9",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fungal Wastes",
+     "items": [
+      {
+       "id": "10",
+       "name": "Grub 10",
+       "note": "Mothwing Cloak"
+      },
+      {
+       "id": "11",
+       "name": "Grub 11",
+       "note": "Mantis Claw"
+      }
+     ]
+    },
+    {
+     "name": "City of Tears",
+     "items": [
+      {
+       "id": "12",
+       "name": "Grub 12",
+       "note": ""
+      },
+      {
+       "id": "13",
+       "name": "Grub 13",
+       "note": "Defeat Great Husk Sentry"
+      },
+      {
+       "id": "14",
+       "name": "Grub 14",
+       "note": "Desolate Dive"
+      },
+      {
+       "id": "15",
+       "name": "Grub 15",
+       "note": ""
+      },
+      {
+       "id": "16",
+       "name": "Grub 16",
+       "note": "Mantis Claw Monarch Wings (or Nail-bounce)"
+      }
+     ]
+    },
+    {
+     "name": "Crystal Peak",
+     "items": [
+      {
+       "id": "17",
+       "name": "Grub 17",
+       "note": "Mantis Claw Crystal Heart"
+      },
+      {
+       "id": "18",
+       "name": "Grub 18",
+       "note": "Mothwing Cloak Mantis Claw"
+      },
+      {
+       "id": "19",
+       "name": "Grub 19",
+       "note": "Mantis Claw Crystal Heart/Monarch Wings"
+      },
+      {
+       "id": "20",
+       "name": "Grub 20",
+       "note": "Mothwing Cloak Monarch Wings (or Nail-bounce)"
+      },
+      {
+       "id": "21",
+       "name": "Grub 21",
+       "note": "Mothwing Cloak Mantis Claw"
+      },
+      {
+       "id": "22",
+       "name": "Grub 22",
+       "note": "Mothwing Cloak"
+      },
+      {
+       "id": "23",
+       "name": "Grub 23",
+       "note": "Mothwing Cloak Mantis Claw Desolate Dive"
+      }
+     ]
+    },
+    {
+     "name": "Resting Grounds",
+     "items": [
+      {
+       "id": "24",
+       "name": "Grub 24",
+       "note": "Desolate Dive"
+      }
+     ]
+    },
+    {
+     "name": "Royal Waterways",
+     "items": [
+      {
+       "id": "25",
+       "name": "Grub 25",
+       "note": ""
+      },
+      {
+       "id": "26",
+       "name": "Grub 26",
+       "note": "Crystal Heart Monarch Wings (or Nail-bounce)"
+      },
+      {
+       "id": "27",
+       "name": "Grub 27",
+       "note": "Isma's Tear"
+      }
+     ]
+    },
+    {
+     "name": "Howling Cliffs",
+     "items": [
+      {
+       "id": "28",
+       "name": "Grub 28",
+       "note": "Mantis Claw"
+      }
+     ]
+    },
+    {
+     "name": "Kingdom's Edge",
+     "items": [
+      {
+       "id": "29",
+       "name": "Grub 29",
+       "note": "Desolate Dive"
+      },
+      {
+       "id": "30",
+       "name": "Grub 30",
+       "note": "Mantis Claw"
+      }
+     ]
+    },
+    {
+     "name": "Fog Canyon",
+     "items": [
+      {
+       "id": "31",
+       "name": "Grub 31",
+       "note": "Crystal Heart"
+      }
+     ]
+    },
+    {
+     "name": "Queen's Gardens",
+     "items": [
+      {
+       "id": "32",
+       "name": "Grub 32",
+       "note": ""
+      },
+      {
+       "id": "33",
+       "name": "Grub 33",
+       "note": "Mantis Claw Crystal Heart Monarch Wings (or Nail-bounce)"
+      },
+      {
+       "id": "34",
+       "name": "Grub 34",
+       "note": "Mantis Claw"
+      }
+     ]
+    },
+    {
+     "name": "Deepnest",
+     "items": [
+      {
+       "id": "35",
+       "name": "Grub 35",
+       "note": "Mantis Claw Breakable wall"
+      },
+      {
+       "id": "36",
+       "name": "Grub 36",
+       "note": "Mantis Claw Crystal Heart (or Nail-bounce)"
+      },
+      {
+       "id": "37",
+       "name": "Grub 37",
+       "note": "Breakable Wall Monarch Wings/Crystal Heart"
+      },
+      {
+       "id": "38",
+       "name": "Grub 38",
+       "note": "Mothwing Cloak Mantis Claw"
+      },
+      {
+       "id": "39",
+       "name": "Grub 39",
+       "note": "Mothwing Cloak Mantis Claw"
+      }
+     ]
+    },
+    {
+     "name": "Ancient Basin",
+     "items": [
+      {
+       "id": "40",
+       "name": "Grub 40",
+       "note": "Mothwing Cloak Monarch Wings"
+      },
+      {
+       "id": "41",
+       "name": "Grub 41",
+       "note": "Desolate Dive"
+      }
+     ]
+    },
+    {
+     "name": "The Hive",
+     "items": [
+      {
+       "id": "42",
+       "name": "Grub 42",
+       "note": "Desolate Dive Isma's Tear"
+      },
+      {
+       "id": "43",
+       "name": "Grub 43",
+       "note": "Crystal Heart Monarch Wings (or Nail-bounce)"
+      }
+     ]
+    },
+    {
+     "name": "Tower of Love",
+     "items": [
+      {
+       "id": "44",
+       "name": "Grub 44",
+       "note": "Love Key"
+      },
+      {
+       "id": "45",
+       "name": "Grub 45",
+       "note": "Love Key"
+      },
+      {
+       "id": "46",
+       "name": "Grub 46",
+       "note": "Love Key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stags",
+   "name": "Stag Stations",
+   "about": "Open every station and find the Stag Nest",
+   "groups": [
+    {
+     "name": "Stations",
+     "items": [
+      {
+       "id": "city-of-tears-city-storerooms",
+       "name": "City of Tears (City Storerooms)",
+       "note": ""
+      },
+      {
+       "id": "city-of-tears-king-s-station",
+       "name": "City of Tears (King's Station)",
+       "note": ""
+      },
+      {
+       "id": "deepnest-distant-village",
+       "name": "Deepnest (Distant Village)",
+       "note": ""
+      },
+      {
+       "id": "dirtmouth",
+       "name": "Dirtmouth",
+       "note": ""
+      },
+      {
+       "id": "forgotten-crossroads",
+       "name": "Forgotten Crossroads",
+       "note": ""
+      },
+      {
+       "id": "fungal-wastes-queen-s-station",
+       "name": "Fungal Wastes (Queen's Station)",
+       "note": ""
+      },
+      {
+       "id": "greenpath",
+       "name": "Greenpath",
+       "note": ""
+      },
+      {
+       "id": "howling-cliffs-stag-nest",
+       "name": "Howling Cliffs (Stag Nest)",
+       "note": ""
+      },
+      {
+       "id": "queen-s-gardens",
+       "name": "Queen's Gardens",
+       "note": ""
+      },
+      {
+       "id": "resting-grounds",
+       "name": "Resting Grounds",
+       "note": ""
+      },
+      {
+       "id": "palace-grounds-hidden-station",
+       "name": "Palace Grounds (Hidden Station)",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "journal",
+   "name": "Hunter's Journal",
+   "about": "Record every creature, in the journal's own order",
+   "groups": [
+    {
+     "name": "Entries",
+     "items": [
+      {
+       "id": "crawlid",
+       "name": "Crawlid",
+       "note": ""
+      },
+      {
+       "id": "vengefly",
+       "name": "Vengefly",
+       "note": "Defeat 45 for the full entry"
+      },
+      {
+       "id": "vengefly-king",
+       "name": "Vengefly King",
+       "note": "Defeat 2 for the full entry"
+      },
+      {
+       "id": "gruzzer",
+       "name": "Gruzzer",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "gruz-mother",
+       "name": "Gruz Mother",
+       "note": "Defeat 3 for the full entry"
+      },
+      {
+       "id": "tiktik",
+       "name": "Tiktik",
+       "note": "Defeat 30 for the full entry"
+      },
+      {
+       "id": "aspid-hunter",
+       "name": "Aspid Hunter",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "aspid-mother",
+       "name": "Aspid Mother",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "aspid-hatchling",
+       "name": "Aspid Hatchling",
+       "note": "Defeat 30 for the full entry"
+      },
+      {
+       "id": "goam",
+       "name": "Goam",
+       "note": ""
+      },
+      {
+       "id": "wandering-husk",
+       "name": "Wandering Husk",
+       "note": "Defeat 35 for the full entry"
+      },
+      {
+       "id": "husk-hornhead",
+       "name": "| Husk Hornhead",
+       "note": "Defeat 35 for the full entry"
+      },
+      {
+       "id": "leaping-husk",
+       "name": "Leaping Husk",
+       "note": "Defeat 35 for the full entry"
+      },
+      {
+       "id": "husk-bully",
+       "name": "Husk Bully",
+       "note": "Defeat 35 for the full entry"
+      },
+      {
+       "id": "husk-warrior",
+       "name": "Husk Warrior",
+       "note": "Defeat 10 for the full entry"
+      },
+      {
+       "id": "husk-guard",
+       "name": "Husk Guard",
+       "note": "Defeat 6 for the full entry"
+      },
+      {
+       "id": "entombed-husk",
+       "name": "Entombed Husk",
+       "note": "Defeat 10 for the full entry"
+      },
+      {
+       "id": "false-knight",
+       "name": "False Knight",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "maggot",
+       "name": "Maggot",
+       "note": "Defeat 2 for the full entry"
+      },
+      {
+       "id": "menderbug",
+       "name": "Menderbug",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "lifeseed",
+       "name": "Lifeseed",
+       "note": "Defeat 10 for the full entry"
+      },
+      {
+       "id": "baldur",
+       "name": "Baldur",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "elder-baldur",
+       "name": "Elder Baldur",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "mosscreep",
+       "name": "Mosscreep",
+       "note": "Defeat 30 for the full entry"
+      },
+      {
+       "id": "mossfly",
+       "name": "Mossfly",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "mosskin",
+       "name": "Mosskin",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "volatile-mosskin",
+       "name": "Volatile Mosskin",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "fool-eater",
+       "name": "Fool Eater",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "squit",
+       "name": "Squit",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "obble",
+       "name": "Obble",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "gulka",
+       "name": "Gulka",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "maskfly",
+       "name": "Maskfly",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "moss-charger",
+       "name": "Moss Charger",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "massive-moss-charger",
+       "name": "Massive Moss Charger",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "moss-knight",
+       "name": "Moss Knight",
+       "note": "Defeat 8 for the full entry"
+      },
+      {
+       "id": "mossy-vagabond",
+       "name": "Mossy Vagabond",
+       "note": ""
+      },
+      {
+       "id": "durandoo",
+       "name": "Durandoo",
+       "note": "Defeat 8 for the full entry"
+      },
+      {
+       "id": "duranda",
+       "name": "Duranda",
+       "note": "Defeat 8 for the full entry"
+      },
+      {
+       "id": "aluba",
+       "name": "Aluba",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "charged-lumafly",
+       "name": "Charged Lumafly",
+       "note": ""
+      },
+      {
+       "id": "uoma",
+       "name": "Uoma",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "ooma",
+       "name": "Ooma",
+       "note": "Defeat 12 for the full entry"
+      },
+      {
+       "id": "uumuu",
+       "name": "Uumuu",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "ambloom",
+       "name": "Ambloom",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "fungling",
+       "name": "Fungling",
+       "note": "Defeat 30 for the full entry"
+      },
+      {
+       "id": "fungoon",
+       "name": "Fungoon",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "sporg",
+       "name": "Sporg",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "fungified-husk",
+       "name": "Fungified Husk",
+       "note": "Defeat 10 for the full entry"
+      },
+      {
+       "id": "shrumeling",
+       "name": "Shrumeling",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "shrumal-warrior",
+       "name": "Shrumal Warrior",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "shrumal-ogre",
+       "name": "Shrumal Ogre",
+       "note": "Defeat 8 for the full entry"
+      },
+      {
+       "id": "mantis-youth",
+       "name": "Mantis Youth",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "mantis-warrior",
+       "name": "Mantis Warrior",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "mantis-lords",
+       "name": "Mantis Lords",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "husk-sentry",
+       "name": "Husk Sentry",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "heavy-sentry",
+       "name": "Heavy Sentry",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "winged-sentry",
+       "name": "Winged Sentry",
+       "note": "Defeat 30 for the full entry"
+      },
+      {
+       "id": "lance-sentry",
+       "name": "Lance Sentry",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "mistake",
+       "name": "Mistake",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "folly",
+       "name": "Folly",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "soul-twister",
+       "name": "Soul Twister",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "soul-warrior",
+       "name": "Soul Warrior",
+       "note": "Defeat 2 for the full entry"
+      },
+      {
+       "id": "soul-master",
+       "name": "Soul Master",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "husk-dandy",
+       "name": "Husk Dandy",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "cowardly-husk",
+       "name": "Cowardly Husk",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "gluttonous-husk",
+       "name": "Gluttonous Husk",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "gorgeous-husk",
+       "name": "Gorgeous Husk",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "great-husk-sentry",
+       "name": "Great Husk Sentry",
+       "note": "Defeat 10 for the full entry"
+      },
+      {
+       "id": "watcher-knight",
+       "name": "Watcher Knight",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "the-collector",
+       "name": "The Collector",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "belfly",
+       "name": "Belfly",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "pilflip",
+       "name": "Pilflip",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "hwurmp",
+       "name": "Hwurmp",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "bluggsac",
+       "name": "Bluggsac",
+       "note": "Defeat 5 for the full entry"
+      },
+      {
+       "id": "dung-defender",
+       "name": "Dung Defender",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "white-defender",
+       "name": "White Defender",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "flukefey",
+       "name": "Flukefey",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "flukemon",
+       "name": "Flukemon",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "flukemunga",
+       "name": "Flukemunga",
+       "note": "Defeat 8 for the full entry"
+      },
+      {
+       "id": "flukemarm",
+       "name": "Flukemarm",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "shardmite",
+       "name": "Shardmite",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "glimback",
+       "name": "Glimback",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "crystal-hunter",
+       "name": "Crystal Hunter",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "crystal-crawler",
+       "name": "Crystal Crawler",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "husk-miner",
+       "name": "Husk Miner",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "crystallised-husk",
+       "name": "Crystallised Husk",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "crystal-guardian",
+       "name": "Crystal Guardian",
+       "note": "Defeat 2 for the full entry"
+      },
+      {
+       "id": "furious-vengefly",
+       "name": "Furious Vengefly",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "volatile-gruzzer",
+       "name": "Volatile Gruzzer",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "violent-husk",
+       "name": "Violent Husk",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "slobbering-husk",
+       "name": "Slobbering Husk",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "dirtcarver",
+       "name": "Dirtcarver",
+       "note": "Defeat 35 for the full entry"
+      },
+      {
+       "id": "carver-hatcher",
+       "name": "Carver Hatcher",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "garpede",
+       "name": "Garpede",
+       "note": ""
+      },
+      {
+       "id": "corpse-creeper",
+       "name": "Corpse Creeper",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "deepling",
+       "name": "Deepling",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "deephunter",
+       "name": "Deephunter",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "little-weaver",
+       "name": "Little Weaver",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "stalking-devout",
+       "name": "Stalking Devout",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "nosk",
+       "name": "Nosk",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "shadow-creeper",
+       "name": "Shadow Creeper",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "lesser-mawlek",
+       "name": "Lesser Mawlek",
+       "note": "Defeat 10 for the full entry"
+      },
+      {
+       "id": "mawlurk",
+       "name": "Mawlurk",
+       "note": "Defeat 10 for the full entry"
+      },
+      {
+       "id": "brooding-mawlek",
+       "name": "Brooding Mawlek",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "lightseed",
+       "name": "Lightseed",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "infected-balloon",
+       "name": "Infected Balloon",
+       "note": "Defeat 10 for the full entry"
+      },
+      {
+       "id": "broken-vessel",
+       "name": "Broken Vessel",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "boofly",
+       "name": "Boofly",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "primal-aspid",
+       "name": "Primal Aspid",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "hopper",
+       "name": "Hopper",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "great-hopper",
+       "name": "Great Hopper",
+       "note": "Defeat 10 for the full entry"
+      },
+      {
+       "id": "grub-mimic",
+       "name": "Grub Mimic",
+       "note": "Defeat 5 for the full entry"
+      },
+      {
+       "id": "hiveling",
+       "name": "Hiveling",
+       "note": "Defeat 30 for the full entry"
+      },
+      {
+       "id": "hive-soldier",
+       "name": "Hive Soldier",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "hive-guardian",
+       "name": "Hive Guardian",
+       "note": "Defeat 12 for the full entry"
+      },
+      {
+       "id": "husk-hive",
+       "name": "Husk Hive",
+       "note": "Defeat 10 for the full entry"
+      },
+      {
+       "id": "hive-knight",
+       "name": "Hive Knight",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "spiny-husk",
+       "name": "Spiny Husk",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "loodle",
+       "name": "Loodle",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "mantis-petra",
+       "name": "Mantis Petra",
+       "note": "Defeat 16 for the full entry"
+      },
+      {
+       "id": "mantis-traitor",
+       "name": "Mantis Traitor",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "traitor-lord",
+       "name": "Traitor Lord",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "sharp-baldur",
+       "name": "Sharp Baldur",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "armoured-squit",
+       "name": "Armoured Squit",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "battle-obble",
+       "name": "Battle Obble",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "oblobble",
+       "name": "Oblobble",
+       "note": "Defeat 3 for the full entry"
+      },
+      {
+       "id": "shielded-fool",
+       "name": "Shielded Fool",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "sturdy-fool",
+       "name": "Sturdy Fool",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "winged-fool",
+       "name": "Winged Fool",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "heavy-fool",
+       "name": "Heavy Fool",
+       "note": "Defeat 20 for the full entry"
+      },
+      {
+       "id": "death-loodle",
+       "name": "Death Loodle",
+       "note": "Defeat 15 for the full entry"
+      },
+      {
+       "id": "volt-twister",
+       "name": "Volt Twister",
+       "note": "Defeat 6 for the full entry"
+      },
+      {
+       "id": "god-tamer",
+       "name": "God Tamer",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "pale-lurker",
+       "name": "Pale Lurker",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "zote",
+       "name": "Zote",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "grey-prince-zote",
+       "name": "Grey Prince Zote",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "winged-zoteling",
+       "name": "Winged Zoteling",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "hopping-zoteling",
+       "name": "Hopping Zoteling",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "volatile-zoteling",
+       "name": "Volatile Zoteling",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "xero",
+       "name": "Xero",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "gorb",
+       "name": "Gorb",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "elder-hu",
+       "name": "Elder Hu",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "marmu",
+       "name": "Marmu",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "no-eyes",
+       "name": "No Eyes",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "galien",
+       "name": "Galien",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "markoth",
+       "name": "Markoth",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "grimmkin-novice",
+       "name": "Grimmkin Novice",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "grimmkin-master",
+       "name": "Grimmkin Master",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "grimmkin-nightmare",
+       "name": "Grimmkin Nightmare",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "grimm",
+       "name": "Grimm",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "nightmare-king",
+       "name": "Nightmare King",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "nailmasters-oro-mato",
+       "name": "Nailmasters Oro & Mato",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "paintmaster-sheo",
+       "name": "Paintmaster Sheo",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "great-nailsage-sly",
+       "name": "Great Nailsage Sly",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "wingmould",
+       "name": "Wingmould",
+       "note": "Defeat 10 for the full entry"
+      },
+      {
+       "id": "royal-retainer",
+       "name": "Royal Retainer",
+       "note": "Defeat 10 for the full entry"
+      },
+      {
+       "id": "kingsmould",
+       "name": "Kingsmould",
+       "note": "Defeat 2 for the full entry"
+      },
+      {
+       "id": "sibling",
+       "name": "Sibling",
+       "note": "Defeat 25 for the full entry"
+      },
+      {
+       "id": "void-tendrils",
+       "name": "Void Tendrils",
+       "note": ""
+      },
+      {
+       "id": "hornet",
+       "name": "Hornet",
+       "note": "Defeat 2 for the full entry"
+      },
+      {
+       "id": "hollow-knight",
+       "name": "Hollow Knight",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "pure-vessel",
+       "name": "Pure Vessel",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "radiance",
+       "name": "Radiance",
+       "note": "Defeat 1 for the full entry"
+      },
+      {
+       "id": "shade",
+       "name": "Shade",
+       "note": ""
+      },
+      {
+       "id": "hunter-s-mark",
+       "name": "Hunter's Mark",
+       "note": ""
+      },
+      {
+       "id": "seal-of-binding",
+       "name": "Seal of Binding",
+       "note": ""
+      },
+      {
+       "id": "void-idol",
+       "name": "Void Idol",
+       "note": ""
+      },
+      {
+       "id": "weathered-mask",
+       "name": "Weathered Mask",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

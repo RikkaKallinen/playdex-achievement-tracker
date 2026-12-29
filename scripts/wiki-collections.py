@@ -1,9 +1,14 @@
 # Builds in-game collections for games whose lists come from their wiki rather than the game's own files:
 #   src/collections/my-time-at-portia.json  from mytimeatportia.fandom.com (the Portia Museum page)
 #   src/collections/ark.json                from ark.wiki.gg (creature infoboxes, the Artifacts table, Boss Arenas)
-# Run: python3 scripts/wiki-collections.py [portia|ark]   (both when left out). It asks the wikis' public API, a
-# handful of requests per game. Wiki text is CC BY-SA; only names and short facts (size, points, diet) are kept, and
-# each game's lists say where they came from.
+#   src/collections/hollow-knight.json      from hollowknight.fandom.com (charms, shards, fragments, grubs, stags, journal)
+#   src/collections/coral-island.json       from coralisland.fandom.com (the museum's six collections)
+#   src/collections/hades.json              from hades.fandom.com (weapons, aspects, keepsakes, companions)
+#   src/collections/palworld.json           from palworld.wiki.gg (the Paldeck)
+#   src/collections/disney-dreamlight-valley.json  from disneydreamlightvalley.fandom.com (the Collection menu)
+# Run: python3 scripts/wiki-collections.py [portia|ark|hollow-knight|coral-island|hades|palworld|dreamlight-valley]
+# (all of them when left out). It asks the wikis' public API, a handful of requests per game. Wiki text is CC BY-SA;
+# only names and short facts (size, points, diet) are kept, and each game's lists say where they came from.
 
 import json
 import re
@@ -25,7 +30,7 @@ def ask(wiki, **params):
 
 
 def page_text(wiki, title):
-    return ask(wiki, action="parse", page=title, prop="wikitext")["parse"]["wikitext"]
+    return ask(wiki, action="parse", page=title, prop="wikitext", redirects=1)["parse"]["wikitext"]
 
 
 def slug(text):
@@ -36,7 +41,90 @@ def item(name, note="", **extra):
     return {"id": slug(name), "name": name, "note": note, **extra}
 
 
+# A wiki table's text without its markup: links become their words, files and footnotes go, {{G|150}} becomes "150 Geo"
+def plain(text):
+    text = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>", "", text, flags=re.S)
+    text = re.sub(r"\[\[(?:File|Image):[^\]]*\]\]", "", text, flags=re.I)
+    text = re.sub(r"\{\{[Gg]\|([\d,]+)\}\}", r"\1 Geo", text)
+    for _ in range(3):
+        text = re.sub(r"\{\{(?:[^{}|]*\|)*([^{}|]*)\}\}", r"\1", text)
+    text = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", text)
+    text = re.sub(r"<br\s*/?>", ", ", text)
+    text = re.sub(r"<[^>]+>|'{2,3}", "", text)
+    return re.sub(r"\s+", " ", text).strip(" ,*")
+
+
+# Every {| table |} in a page's wikitext, as rows of cell texts (still with markup, for plain() or a closer look)
+def tables(text):
+    found = []
+    for raw in re.findall(r"\{\|.*?\n\|\}", text, flags=re.S):
+        rows = []
+        for chunk in re.split(r"\n\|-[^\n]*", raw)[1:]:
+            cells = []
+            for line in chunk.strip("\n").split("\n"):
+                if line.startswith(("|", "!")) and not line.startswith("|}"):
+                    for cell in re.split(r"\|\||!!", line[1:]):
+                        # Drop cell styling like style="width: 5%" | or data-row-id="1" |
+                        cells.append(re.sub(r'^\s*(?:[a-z-]+="[^"]*";?\s*)+\|(?!\|)', "", cell))
+                elif cells:
+                    cells[-1] += "\n" + line
+            if cells:
+                rows.append(cells)
+        found.append(rows)
+    return found
+
+
+# The wikitext of many pages at once (50 a request), as {title asked for: text}. A title that redirects (Unbreakable
+# Greed to Fragile Greed) gets the page it lands on
+def page_texts(wiki, titles):
+    texts = {}
+    for start in range(0, len(titles), 50):
+        batch = titles[start:start + 50]
+        answer = ask(wiki, action="query", prop="revisions", rvprop="content", rvslots="main", redirects=1,
+                     titles="|".join(batch))["query"]
+        landed = {found["title"]: found.get("revisions", [{}])[0].get("slots", {}).get("main", {}).get("content", "")
+                  for found in answer["pages"]}
+        moves = {move["from"]: move["to"] for move in answer.get("normalized", []) + answer.get("redirects", [])}
+        for title in batch:
+            target = title
+            while target in moves:
+                target = moves[target]
+            texts[title] = landed.get(target, "")
+    return texts
+
+
+def category(wiki, name):
+    return [member["title"] for member in ask(wiki, action="query", list="categorymembers", cmtitle="Category:" + name,
+                                              cmlimit=500, cmnamespace=0)["query"]["categorymembers"]]
+
+
+# One infobox value, e.g. infobox_field(text, "season") gives "Fall • Winter". Several fields can share a line
+# (|spring=✓|summer=✓), so the value stops at the next | that isn't inside a [[link]] or {{template}}
+def infobox_field(text, key):
+    found = re.search(r"\|\s*" + key + r"\s*=([^\n]*)", text)
+    if not found:
+        return ""
+    value, depth = "", 0
+    for index, char in enumerate(found.group(1)):
+        pair = found.group(1)[index:index + 2]
+        if pair in ("[[", "{{"):
+            depth += 1
+        elif pair in ("]]", "}}"):
+            depth = max(0, depth - 1)
+        elif char == "|" and depth == 0:
+            break
+        value += char
+    return plain(value)
+
+
 def save(file_name, catalog):
+    # An item listed twice (the wiki shows a recipe in two tables) would tick and untick together, so only the first stays
+    for collection in catalog["lists"]:
+        seen = set()
+        for group in collection["groups"]:
+            for repeat in [entry["name"] for entry in group["items"] if entry["id"] in seen]:
+                print(file_name, "-", collection["name"], "lists", repeat, "twice; keeping the first")
+            group["items"] = [entry for entry in group["items"] if not (entry["id"] in seen or seen.add(entry["id"]))]
     (folder / file_name).write_text(json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")
     for collection in catalog["lists"]:
         total = sum(len(group["items"]) for group in collection["groups"])
@@ -240,8 +328,294 @@ def ark():
     })
 
 
-wanted = sys.argv[1:] or ["portia", "ark"]
-if "portia" in wanted:
-    portia()
-if "ark" in wanted:
-    ark()
+# Hollow Knight: charms, the mask shards and vessel fragments (each from its own place), the grubs by area, stag stations
+# and the Hunter's Journal in the game's own order. Only lists whose achievement plainly means "all of these" name it
+def hollow_knight():
+    wiki = "hollowknight.fandom.com"
+
+    charm_pages = page_texts(wiki, [name for name in category(wiki, "Charms") if name != "Charm Synergies"])
+    # The five charms that later take another's place (Kingsoul becomes Void Heart, ...)
+    replaces = {"Void Heart": "Kingsoul", "Unbreakable Greed": "Fragile Greed", "Unbreakable Heart": "Fragile Heart",
+                "Unbreakable Strength": "Fragile Strength", "Carefree Melody": "Grimmchild"}
+    charms = []
+    for name in sorted(charm_pages):
+        notches = infobox_field(charm_pages[name], "notch_cost1")
+        notes = [notches + (" notch" if notches == "1" else " notches") if notches.isdigit() else ""]
+        if name in replaces:
+            notes.append("replaces " + replaces[name])
+        charms.append(item(name, " · ".join(filter(None, notes))))
+
+    # Mask shards and vessel fragments: "1. Bought from Sly in Dirtmouth for 150 Geo * Shop description..." per row
+    def numbered_sources(title, label):
+        found = []
+        for row in tables(page_text(wiki, title))[0][1:]:
+            source = next((plain(cell) for cell in row if re.match(r"\d+\.", plain(cell))), None)
+            if source:
+                number, text = source.split(".", 1)
+                found.append({"id": number, "name": f"{label} {number}", "note": text.split(" * ")[0].strip()})
+        return found
+
+    # Grubs: number, area (linked the first time it comes up), map, what it takes, reward
+    grubs = {}
+    for row in next(table for table in tables(page_text(wiki, "Grubs")) if len(table) > 40):
+        cells = [plain(cell) for cell in row]
+        if len(cells) >= 4 and cells[0].isdigit():
+            needs = "" if cells[3] in ("-", "") else cells[3]
+            grubs.setdefault(cells[1], []).append({"id": cells[0], "name": f"Grub {cells[0]}", "note": needs})
+
+    stations = [plain(row[0]) for row in tables(page_text(wiki, "Stag Station"))[0][1:]]
+    stations = [re.sub(r"^Hidden Dreams ", "", name) for name in stations if name and not name.startswith("|")]
+
+    journal = []
+    for row in next(table for table in tables(page_text(wiki, "Hunter's Journal")) if len(table) > 100)[2:]:
+        name, kills = plain(row[0]), plain(row[1]) if len(row) > 1 else ""
+        if name:
+            journal.append(item(name, f"Defeat {kills} for the full entry" if kills.isdigit() and kills != "0" else ""))
+
+    save("hollow-knight.json", {
+        "game": "Hollow Knight",
+        "source": "https://hollowknight.fandom.com",
+        "lists": [
+            {"id": "charms", "name": "Charms", "about": "Find or buy every charm", "groups": [{"name": "Charms", "items": charms}]},
+            {"id": "masks", "name": "Mask Shards", "about": "Four make a new mask", "achievement": "Masked",
+             "groups": [{"name": "Mask Shards", "items": numbered_sources("Mask Shard", "Mask Shard")}]},
+            {"id": "vessels", "name": "Vessel Fragments", "about": "Three make a new soul vessel", "achievement": "Worldsoul",
+             "groups": [{"name": "Vessel Fragments", "items": numbered_sources("Vessel Fragment", "Vessel Fragment")}]},
+            {"id": "grubs", "name": "Grubs", "about": "Free every grub from its jar", "achievement": "Metamorphosis",
+             "groups": [{"name": area, "items": items} for area, items in grubs.items()]},
+            {"id": "stags", "name": "Stag Stations", "about": "Open every station and find the Stag Nest",
+             "groups": [{"name": "Stations", "items": [item(name) for name in stations]}]},
+            {"id": "journal", "name": "Hunter's Journal", "about": "Record every creature, in the journal's own order",
+             "groups": [{"name": "Entries", "items": journal}]},
+        ],
+    })
+
+
+# Coral Island: the museum's six collections, each finished by its own achievement. Every piece the museum takes has a
+# journal number on the wiki, which is also its order in the game's journal; pages without one (variants, groups) are skipped
+def coral_island():
+    wiki = "coralisland.fandom.com"
+
+    def entries(category_name):
+        found = []
+        for name, text in page_texts(wiki, category(wiki, category_name)).items():
+            number = infobox_field(text, "journalid")
+            if number.isdigit() and "/" not in name and "(group)" not in name:
+                found.append((int(number), name, text))
+        return sorted(found)
+
+    def when_and_where(text):
+        season = infobox_field(text, "season").replace(" • ", ", ")
+        time_of_day = infobox_field(text, "time").replace(" • ", ", ")
+        place = re.sub(r":,\s*", ": ", re.sub(r"\s*•\s*", ", ", infobox_field(text, "location")))
+        return " · ".join(part for part in [place, "" if season == "Any" else season, time_of_day] if part)
+
+    def grouped(rows, group_of, note_of=lambda text: ""):
+        groups = {}
+        for number, name, text in rows:
+            groups.setdefault(group_of(name, text), []).append(item(name.capitalize() if name.islower() else name, note_of(text)))
+        return [{"name": group, "items": items} for group, items in groups.items()]
+
+    def rarity(name, text):
+        return infobox_field(text, "category").split(";")[0].replace(" artifact", "").replace(" fossil", "").replace(" gem", "").capitalize()
+
+    def geode(name, text):
+        kinds = [part.strip() for part in infobox_field(text, "category").split(";") if "(group)" in part]
+        return kinds[0].replace(" (group)", "").replace(" gem", " gems").capitalize() if kinds else "Other gems"
+
+    def by_geode(rows):
+        order = ["Earth gems", "Water gems", "Wind gems", "Fire gems", "Other gems"]
+        return sorted(grouped(rows, geode, lambda text: rarity("", text)), key=lambda group: order.index(group["name"]) if group["name"] in order else 9)
+
+    lists = [
+        ("artifacts", "Artifacts", "Dig them up and donate to the museum", "Memento of the Past", "Artifacts",
+         lambda rows: grouped(sorted(rows, key=lambda row: ["Common", "Uncommon", "Rare", "Super rare"].index(rarity(row[1], row[2]))
+                                     if rarity(row[1], row[2]) in ["Common", "Uncommon", "Rare", "Super rare"] else 9),
+                              rarity)),
+        ("fossils", "Fossils", "Every bone of every skeleton", "Paleontologist", "Fossils",
+         lambda rows: grouped(sorted(rows, key=lambda row: row[1]), lambda name, text: name.split(" ")[0].capitalize(),
+                              lambda text: rarity("", text))),
+        ("gems", "Gems", "Crack geodes and mine for them", "Bejeweled", "Gems", by_geode),
+        ("insects", "Insects", "Catch one of each", "Bug Fancier", "Insects",
+         lambda rows: [{"name": "Insects", "items": grouped(rows, lambda name, text: "", when_and_where)[0]["items"]}]),
+        ("fish", "Fish", "Catch one of each", "Fishing Mania", "Fish",
+         lambda rows: [{"name": "Fish", "items": grouped(rows, lambda name, text: "", when_and_where)[0]["items"]}]),
+        ("critters", "Sea Critters", "Dive for them in the ocean", "Marine Observer", "Critters",
+         lambda rows: [{"name": "Sea critters", "items": grouped(rows, lambda name, text: "", when_and_where)[0]["items"]}]),
+    ]
+
+    save("coral-island.json", {
+        "game": "Coral Island",
+        "source": "https://coralisland.fandom.com/wiki/Museum",
+        "lists": [
+            {"id": list_id, "name": name, "about": about, "achievement": achievement, "groups": build(entries(category_name))}
+            for list_id, name, about, achievement, category_name, build in lists
+        ],
+    })
+
+
+# Hades: the six Infernal Arms and their aspects (the fourth of each is hidden until a character reveals it), every
+# keepsake (from whom), and the Chthonic Companions
+def hades():
+    wiki = "hades.fandom.com"
+    arms_page = tables(page_text(wiki, "Infernal Arms"))
+
+    weapons = []
+    for row in arms_page[0]:
+        cells = [plain(cell) for cell in row]
+        named = re.match(r'"(\w+)" / (.+)', cells[1])
+        if named:
+            unlock = re.sub(r"(\d+) Chthonic Key\b", lambda key: key.group(0) + ("" if key.group(1) == "1" else "s"), cells[2])
+            weapons.append({"id": slug(named.group(2)), "name": named.group(2), "note": named.group(1) + " · " + unlock})
+
+    # Who reveals each hidden aspect ("Aspect of Arthur": "Nyx")
+    revealed_by = {plain(row[1]): plain(row[2]) for row in arms_page[1] if len(row) > 2}
+    weapon_pages = {"Stygian Blade": "Stygian Blade", "Eternal Spear": "Eternal Spear", "Shield of Chaos": "Shield of Chaos",
+                    "Heart-Seeking Bow": "Heart-Seeking Bow", "Twin Fists of Malphon": "Twin Fists", "Adamant Rail": "Adamant Rail"}
+    aspects = []
+    for weapon in weapons:
+        sentence = re.search(r"ha(?:s|ve) 4 Aspects: (.+?)\.\s", page_text(wiki, weapon_pages[weapon["name"]]))
+        names = re.findall(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", sentence.group(1))
+        items = []
+        for name in names:
+            aspect = "Aspect of " + name
+            note = "Hidden · revealed by " + revealed_by[aspect] if aspect in revealed_by else ""
+            items.append({"id": slug(weapon["name"] + " " + name), "name": aspect, "note": note})
+        aspects.append({"name": weapon["name"], "items": items})
+
+    keepsakes = {"From the Underworld": [], "From the Olympians": []}
+    for row in tables(page_text(wiki, "Keepsakes"))[0]:
+        cells = [plain(cell) for cell in row]
+        giver = re.match(r"From ([^;]+);", cells[2])
+        olympian = "Olympians" in cells[1] or giver and giver.group(1) == "Hermes"
+        keepsakes["From the Olympians" if olympian else "From the Underworld"].append(
+            item(cells[0], "From " + giver.group(1) if giver else ""))
+
+    companions = [item(plain(row[0]).replace("Companion ", ""), "From " + plain(row[1]))
+                  for row in tables(page_text(wiki, "Companions"))[0]]
+
+    save("hades.json", {
+        "game": "Hades",
+        "source": "https://hades.fandom.com",
+        "lists": [
+            {"id": "weapons", "name": "Infernal Arms", "about": "Unlock each weapon with Chthonic Keys", "achievement": "Arms Collector",
+             "groups": [{"name": "Weapons", "items": weapons}]},
+            {"id": "aspects", "name": "Weapon Aspects", "about": "Unlock every aspect with Titan Blood, hidden ones too",
+             "achievement": "Infernal Arms", "groups": aspects},
+            {"id": "keepsakes", "name": "Keepsakes", "about": "Get each one by gifting Nectar", "achievement": "Something From Everyone",
+             "groups": [{"name": name, "items": items} for name, items in keepsakes.items()]},
+            {"id": "companions", "name": "Companions", "about": "Get each one by gifting Ambrosia", "achievement": "Complete Set",
+             "groups": [{"name": "Chthonic Companions", "items": companions}]},
+        ],
+    })
+
+
+# Palworld: the Paldeck in its own order (variants like Chillet Ignis, No. 103B, sit after their base Pal), in groups of 50
+def palworld():
+    wiki = "palworld.wiki.gg"
+    pals = []
+    for name, text in page_texts(wiki, category(wiki, "Pals")).items():
+        number = re.fullmatch(r"(\d+)(B?)", infobox_field(text, "no"))
+        if "{{Pal\n" in text and number:
+            elements = [infobox_field(text, key) for key in ("ele1", "ele2")]
+            pals.append((int(number.group(1)), number.group(2), name, " · ".join(filter(None, elements))))
+
+    groups = {}
+    for number, variant, name, elements in sorted(pals):
+        start = (number - 1) // 50 * 50 + 1
+        groups.setdefault(f"No. {start}–{start + 49}", []).append(
+            {"id": f"{number}{variant}", "name": name, "note": " · ".join(filter(None, [f"No. {number}{variant}", elements]))})
+
+    save("palworld.json", {
+        "game": "Palworld",
+        "source": "https://palworld.wiki.gg/wiki/Palpedia",
+        "lists": [
+            {"id": "paldeck", "name": "Paldeck", "about": "Catch one of each Pal",
+             "groups": [{"name": name, "items": items} for name, items in groups.items()]},
+        ],
+    })
+
+
+# Disney Dreamlight Valley: the game's Collection menu (characters by island, critters, fish, foraging, ingredients,
+# meals, gems and crafting), leaving out furniture and clothing, which run to thousands of items
+def dreamlight_valley():
+    wiki = "disneydreamlightvalley.fandom.com"
+
+    # Each {| table |} on a page, named by the heading above it: [("Appetizers", rows), ("Entrees", rows), ...]
+    def headed_tables(title):
+        text = page_text(wiki, title)
+        found, heading = [], title
+        for part in re.split(r"(\n={2,4}[^=\n]+={2,4}[^\n]*)", text):
+            if re.match(r"\n={2,4}", part):
+                heading = plain(part.strip("\n= "))
+            else:
+                found += [(heading, rows) for rows in tables(part)]
+        return found
+
+    def data_rows(rows):
+        return [[plain(cell) for cell in row] for row in rows if len(row) >= 2 and plain(row[0]) not in ("", "Name", "Item", "Fish")]
+
+    def grouped_from(title, note_of, skip=()):
+        groups = []
+        for heading, rows in headed_tables(title):
+            if heading in skip:
+                continue
+            items = [item(cells[0], note_of(cells)) for cells in data_rows(rows)]
+            groups.append({"name": heading.replace(" Collection", ""), "items": items})
+        return [group for group in groups if group["items"]]
+
+    def cells_note(*indexes):
+        return lambda cells: " · ".join(cells[index] for index in indexes if index < len(cells) and cells[index]
+                                        and not cells[index].lower().startswith(("starcoin", "energy", "there are no")))
+
+    characters = {}
+    for island in ["Dreamlight Valley", "Eternity Isle", "Storybook Vale", "Wishblossom Mountains", "Honeyglow Woods", "Keepsake Sea"]:
+        film = ""
+        for line in page_text(wiki, "Characters/" + island).split("\n"):
+            if line.startswith("==="):
+                film = plain(line.strip("= "))
+            elif line.startswith("File:") and "|link=" in line:
+                caption = line.split("|", 2)[-1]
+                name = plain(re.search(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", caption).group(1))
+                characters.setdefault(island, []).append(item(name, film + (" · Realm" if "Realm Icon" in caption else "")))
+
+    critters = []
+    for species in ["Crocodiles", "Foxes", "Rabbits", "Raccoons", "Ravens", "SeaTurtles", "Squirrels", "Sunbirds",
+                    "BabyDragons", "Owls", "Pegasi", "Capybaras", "Cobras", "Monkeys"]:
+        days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+        items = []
+        for row in tables("{|\n" + page_text(wiki, "Template:CrittersList" + species) + "\n|}")[0]:
+            cells = [plain(cell) for cell in row]
+            if len(cells) >= 9 and cells[0]:
+                seen = [day for day, cell in zip(days, cells[2:9]) if cell]
+                items.append(item(cells[0], " · ".join(filter(None, [cells[1], ", ".join(seen) if len(seen) < 7 else "Every day"]))))
+        critters.append({"name": re.sub(r"(?<=[a-z])(?=[A-Z])", " ", species), "items": items})
+
+    gems = []
+    for cells in data_rows(tables(page_text(wiki, "Gems"))[0]):
+        gems.append(item(cells[0], "" if cells[0].startswith("Shiny") else cells_note(1)(cells)))
+
+    save("disney-dreamlight-valley.json", {
+        "game": "Disney Dreamlight Valley",
+        "source": "https://disneydreamlightvalley.fandom.com/wiki/Collection",
+        "lists": [
+            {"id": "characters", "name": "Characters", "about": "Bring every character to the Valley",
+             "groups": [{"name": island, "items": items} for island, items in characters.items()]},
+            {"id": "critters", "name": "Critters", "about": "Befriend every critter, in every colour", "groups": critters},
+            {"id": "fish", "name": "Fish", "about": "Catch one of each",
+             "groups": grouped_from("Fish", cells_note(1, 2))},
+            {"id": "foraging", "name": "Foraging", "about": "Gather one of each", "groups": grouped_from("Foraging (collection)", cells_note(1, 2))},
+            {"id": "ingredients", "name": "Ingredients", "about": "Grow, forage or buy one of each",
+             "groups": grouped_from("Ingredients", cells_note(1))},
+            {"id": "meals", "name": "Meals", "about": "Cook every recipe",
+             "groups": grouped_from("Meals", lambda cells: ", ".join(cell for cell in cells[1:6] if cell and cell != "IDe"))},
+            {"id": "gems", "name": "Gems", "about": "Mine every gem, and its Shiny version", "groups": [{"name": "Gems", "items": gems}]},
+            {"id": "crafting", "name": "Crafting", "about": "Craft one of each", "groups": grouped_from("Crafting (collection)", cells_note(1), skip=("Furniture Collection",))},
+        ],
+    })
+
+
+builders = {"portia": portia, "ark": ark, "hollow-knight": hollow_knight, "coral-island": coral_island, "hades": hades,
+            "palworld": palworld, "dreamlight-valley": dreamlight_valley}
+for name in sys.argv[1:] or builders:
+    builders[name]()

@@ -1,0 +1,1864 @@
+{
+ "game": "Coral Island",
+ "source": "https://coralisland.fandom.com/wiki/Museum",
+ "lists": [
+  {
+   "id": "artifacts",
+   "name": "Artifacts",
+   "about": "Dig them up and donate to the museum",
+   "achievement": "Memento of the Past",
+   "groups": [
+    {
+     "name": "Common",
+     "items": [
+      {
+       "id": "ship-s-wheel",
+       "name": "Ship's wheel",
+       "note": ""
+      },
+      {
+       "id": "hammerstone",
+       "name": "Hammerstone",
+       "note": ""
+      },
+      {
+       "id": "harpoon",
+       "name": "Harpoon",
+       "note": ""
+      },
+      {
+       "id": "clay-vessel",
+       "name": "Clay vessel",
+       "note": ""
+      },
+      {
+       "id": "shadow-puppet",
+       "name": "Shadow puppet",
+       "note": ""
+      },
+      {
+       "id": "chipped-pottery-jug",
+       "name": "Chipped pottery jug",
+       "note": ""
+      },
+      {
+       "id": "ancient-compass",
+       "name": "Ancient compass",
+       "note": ""
+      },
+      {
+       "id": "wooden-hand-fan",
+       "name": "Wooden hand fan",
+       "note": ""
+      },
+      {
+       "id": "unfinished-clay-statue",
+       "name": "Unfinished clay statue",
+       "note": ""
+      },
+      {
+       "id": "gardonite-ring",
+       "name": "Gardonite ring",
+       "note": ""
+      },
+      {
+       "id": "jasmine-crown",
+       "name": "Jasmine crown",
+       "note": ""
+      },
+      {
+       "id": "jade-locket",
+       "name": "Jade locket",
+       "note": ""
+      },
+      {
+       "id": "masquerade-mask",
+       "name": "Masquerade mask",
+       "note": ""
+      },
+      {
+       "id": "gold-earring",
+       "name": "Gold earring",
+       "note": ""
+      },
+      {
+       "id": "shell-anklet",
+       "name": "Shell anklet",
+       "note": ""
+      },
+      {
+       "id": "ancient-rainbow-armband",
+       "name": "Ancient rainbow armband",
+       "note": ""
+      },
+      {
+       "id": "stingray-jewel-plate",
+       "name": "Stingray jewel plate",
+       "note": ""
+      },
+      {
+       "id": "moonlight-earrings",
+       "name": "Moonlight earrings",
+       "note": ""
+      },
+      {
+       "id": "carved-ring-holder",
+       "name": "Carved ring holder",
+       "note": ""
+      },
+      {
+       "id": "broken-blade",
+       "name": "Broken blade",
+       "note": ""
+      },
+      {
+       "id": "batik-shawl",
+       "name": "Batik shawl",
+       "note": ""
+      },
+      {
+       "id": "royal-bowl",
+       "name": "Royal bowl",
+       "note": ""
+      },
+      {
+       "id": "beach-snow-globe",
+       "name": "Beach snow globe",
+       "note": ""
+      },
+      {
+       "id": "glass-bowl",
+       "name": "Glass bowl",
+       "note": ""
+      },
+      {
+       "id": "gold-fish",
+       "name": "Gold fish",
+       "note": ""
+      },
+      {
+       "id": "gemstone-candlestick",
+       "name": "Gemstone candlestick",
+       "note": ""
+      },
+      {
+       "id": "broken-sundial",
+       "name": "Broken sundial",
+       "note": ""
+      },
+      {
+       "id": "salt-lamp",
+       "name": "Salt lamp",
+       "note": ""
+      },
+      {
+       "id": "glass-star",
+       "name": "Glass star",
+       "note": ""
+      },
+      {
+       "id": "cassete-player",
+       "name": "Cassete player",
+       "note": ""
+      },
+      {
+       "id": "dumbphone",
+       "name": "Dumbphone",
+       "note": ""
+      },
+      {
+       "id": "gemstone-beads",
+       "name": "Gemstone beads",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Uncommon",
+     "items": [
+      {
+       "id": "small-figurine",
+       "name": "Small figurine",
+       "note": ""
+      },
+      {
+       "id": "stone-hand-axe",
+       "name": "Stone hand axe",
+       "note": ""
+      },
+      {
+       "id": "rusty-spear",
+       "name": "Rusty spear",
+       "note": ""
+      },
+      {
+       "id": "underwater-tablet",
+       "name": "Underwater tablet",
+       "note": ""
+      },
+      {
+       "id": "green-mask",
+       "name": "Green mask",
+       "note": ""
+      },
+      {
+       "id": "red-mask",
+       "name": "Red mask",
+       "note": ""
+      },
+      {
+       "id": "blue-mask",
+       "name": "Blue mask",
+       "note": ""
+      },
+      {
+       "id": "prehistoric-bowl",
+       "name": "Prehistoric bowl",
+       "note": ""
+      },
+      {
+       "id": "leather-parchment",
+       "name": "Leather parchment",
+       "note": ""
+      },
+      {
+       "id": "chipped-helmet",
+       "name": "Chipped helmet",
+       "note": ""
+      },
+      {
+       "id": "beaded-necklace",
+       "name": "Beaded necklace",
+       "note": ""
+      },
+      {
+       "id": "metal-boot",
+       "name": "Metal boot",
+       "note": ""
+      },
+      {
+       "id": "pearl-chain",
+       "name": "Pearl chain",
+       "note": ""
+      },
+      {
+       "id": "dragon-s-tears",
+       "name": "Dragon's tears",
+       "note": ""
+      },
+      {
+       "id": "dragon-s-trisula",
+       "name": "Dragon's trisula",
+       "note": ""
+      },
+      {
+       "id": "gemstone-bonsai",
+       "name": "Gemstone bonsai",
+       "note": ""
+      },
+      {
+       "id": "crystal-ball",
+       "name": "Crystal ball",
+       "note": ""
+      },
+      {
+       "id": "gemstone-hourglass",
+       "name": "Gemstone hourglass",
+       "note": ""
+      },
+      {
+       "id": "magic-lamp",
+       "name": "Magic lamp",
+       "note": ""
+      },
+      {
+       "id": "silver-sandal",
+       "name": "Silver sandal",
+       "note": ""
+      },
+      {
+       "id": "c-i-jo",
+       "name": "C.I. Jo",
+       "note": ""
+      },
+      {
+       "id": "water-bottle",
+       "name": "Water bottle",
+       "note": ""
+      },
+      {
+       "id": "vinyl-record",
+       "name": "Vinyl record",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Rare",
+     "items": [
+      {
+       "id": "rusty-anchor",
+       "name": "Rusty anchor",
+       "note": ""
+      },
+      {
+       "id": "snow-globe",
+       "name": "Snow globe",
+       "note": ""
+      },
+      {
+       "id": "bronze-hammer",
+       "name": "Bronze hammer",
+       "note": ""
+      },
+      {
+       "id": "sky-disk",
+       "name": "Sky disk",
+       "note": ""
+      },
+      {
+       "id": "golden-bell",
+       "name": "Golden bell",
+       "note": ""
+      },
+      {
+       "id": "optical-glass-prism",
+       "name": "Optical glass prism",
+       "note": ""
+      },
+      {
+       "id": "wood-carving",
+       "name": "Wood carving",
+       "note": ""
+      },
+      {
+       "id": "terrarium-pendant",
+       "name": "Terrarium pendant",
+       "note": ""
+      },
+      {
+       "id": "jade-hair-stick",
+       "name": "Jade hair stick",
+       "note": ""
+      },
+      {
+       "id": "pearl-brooch",
+       "name": "Pearl brooch",
+       "note": ""
+      },
+      {
+       "id": "town-model",
+       "name": "Town model",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Super rare",
+     "items": [
+      {
+       "id": "oversized-spoon",
+       "name": "Oversized spoon",
+       "note": ""
+      },
+      {
+       "id": "terracotta-soldier",
+       "name": "Terracotta soldier",
+       "note": ""
+      },
+      {
+       "id": "ancient-map",
+       "name": "Ancient map",
+       "note": ""
+      },
+      {
+       "id": "stone-portrait",
+       "name": "Stone portrait",
+       "note": ""
+      },
+      {
+       "id": "ancient-battery",
+       "name": "Ancient battery",
+       "note": ""
+      },
+      {
+       "id": "golden-keris",
+       "name": "Golden keris",
+       "note": ""
+      },
+      {
+       "id": "bronze-statue",
+       "name": "Bronze statue",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Legendary",
+     "items": [
+      {
+       "id": "silver-spoon",
+       "name": "Silver spoon",
+       "note": ""
+      },
+      {
+       "id": "silver-fork",
+       "name": "Silver fork",
+       "note": ""
+      },
+      {
+       "id": "ruby-hairpin",
+       "name": "Ruby hairpin",
+       "note": ""
+      },
+      {
+       "id": "ceramic-vase",
+       "name": "Ceramic vase",
+       "note": ""
+      },
+      {
+       "id": "flying-dragon-teapot",
+       "name": "Flying dragon teapot",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fossils",
+   "name": "Fossils",
+   "about": "Every bone of every skeleton",
+   "achievement": "Paleontologist",
+   "groups": [
+    {
+     "name": "Brontosaurus",
+     "items": [
+      {
+       "id": "brontosaurus-hip",
+       "name": "Brontosaurus hip",
+       "note": "Uncommon"
+      },
+      {
+       "id": "brontosaurus-leg",
+       "name": "Brontosaurus leg",
+       "note": "Common"
+      },
+      {
+       "id": "brontosaurus-skull",
+       "name": "Brontosaurus skull",
+       "note": "Legendary"
+      },
+      {
+       "id": "brontosaurus-spine",
+       "name": "Brontosaurus spine",
+       "note": "Super rare"
+      },
+      {
+       "id": "brontosaurus-tail",
+       "name": "Brontosaurus tail",
+       "note": "Uncommon"
+      },
+      {
+       "id": "brontosaurus-torso",
+       "name": "Brontosaurus torso",
+       "note": "Rare"
+      }
+     ]
+    },
+    {
+     "name": "Gallimimus",
+     "items": [
+      {
+       "id": "gallimimus-claw",
+       "name": "Gallimimus claw",
+       "note": "Common"
+      },
+      {
+       "id": "gallimimus-pelvis",
+       "name": "Gallimimus pelvis",
+       "note": "Uncommon"
+      },
+      {
+       "id": "gallimimus-skull",
+       "name": "Gallimimus skull",
+       "note": "Legendary"
+      },
+      {
+       "id": "gallimimus-spine",
+       "name": "Gallimimus spine",
+       "note": "Super rare"
+      },
+      {
+       "id": "gallimimus-tail",
+       "name": "Gallimimus tail",
+       "note": "Uncommon"
+      },
+      {
+       "id": "gallimimus-torso",
+       "name": "Gallimimus torso",
+       "note": "Rare"
+      }
+     ]
+    },
+    {
+     "name": "Mammoth",
+     "items": [
+      {
+       "id": "mammoth-claw",
+       "name": "Mammoth claw",
+       "note": "Common"
+      },
+      {
+       "id": "mammoth-leg",
+       "name": "Mammoth leg",
+       "note": "Common"
+      },
+      {
+       "id": "mammoth-skull",
+       "name": "Mammoth skull",
+       "note": "Legendary"
+      },
+      {
+       "id": "mammoth-spine",
+       "name": "Mammoth spine",
+       "note": "Super rare"
+      },
+      {
+       "id": "mammoth-tail",
+       "name": "Mammoth tail",
+       "note": "Uncommon"
+      },
+      {
+       "id": "mammoth-torso",
+       "name": "Mammoth torso",
+       "note": "Rare"
+      }
+     ]
+    },
+    {
+     "name": "Mosasaurus",
+     "items": [
+      {
+       "id": "mosasaurus-arm",
+       "name": "Mosasaurus arm",
+       "note": "Common"
+      },
+      {
+       "id": "mosasaurus-leg",
+       "name": "Mosasaurus leg",
+       "note": "Common"
+      },
+      {
+       "id": "mosasaurus-skull",
+       "name": "Mosasaurus skull",
+       "note": "Legendary"
+      },
+      {
+       "id": "mosasaurus-spine",
+       "name": "Mosasaurus spine",
+       "note": "Super rare"
+      },
+      {
+       "id": "mosasaurus-tail",
+       "name": "Mosasaurus tail",
+       "note": "Uncommon"
+      },
+      {
+       "id": "mosasaurus-torso",
+       "name": "Mosasaurus torso",
+       "note": "Rare"
+      }
+     ]
+    },
+    {
+     "name": "Plesiosaurus",
+     "items": [
+      {
+       "id": "plesiosaurus-leg",
+       "name": "Plesiosaurus leg",
+       "note": "Common"
+      },
+      {
+       "id": "plesiosaurus-pelvis",
+       "name": "Plesiosaurus pelvis",
+       "note": "Uncommon"
+      },
+      {
+       "id": "plesiosaurus-skull",
+       "name": "Plesiosaurus skull",
+       "note": "Legendary"
+      },
+      {
+       "id": "plesiosaurus-spine",
+       "name": "Plesiosaurus spine",
+       "note": "Super rare"
+      },
+      {
+       "id": "plesiosaurus-tail",
+       "name": "Plesiosaurus tail",
+       "note": "Uncommon"
+      },
+      {
+       "id": "plesiosaurus-torso",
+       "name": "Plesiosaurus torso",
+       "note": "Rare"
+      }
+     ]
+    },
+    {
+     "name": "Pterodactyl",
+     "items": [
+      {
+       "id": "pterodactyl-arm",
+       "name": "Pterodactyl arm",
+       "note": "Common"
+      },
+      {
+       "id": "pterodactyl-leg",
+       "name": "Pterodactyl leg",
+       "note": "Common"
+      },
+      {
+       "id": "pterodactyl-skull",
+       "name": "Pterodactyl skull",
+       "note": "Legendary"
+      },
+      {
+       "id": "pterodactyl-spine",
+       "name": "Pterodactyl spine",
+       "note": "Super rare"
+      },
+      {
+       "id": "pterodactyl-tail",
+       "name": "Pterodactyl tail",
+       "note": "Uncommon"
+      },
+      {
+       "id": "pterodactyl-torso",
+       "name": "Pterodactyl torso",
+       "note": "Rare"
+      }
+     ]
+    },
+    {
+     "name": "Stegosaurus",
+     "items": [
+      {
+       "id": "stegosaurus-claw",
+       "name": "Stegosaurus claw",
+       "note": "Common"
+      },
+      {
+       "id": "stegosaurus-leg",
+       "name": "Stegosaurus leg",
+       "note": "Common"
+      },
+      {
+       "id": "stegosaurus-skull",
+       "name": "Stegosaurus skull",
+       "note": "Legendary"
+      },
+      {
+       "id": "stegosaurus-spine",
+       "name": "Stegosaurus spine",
+       "note": "Super rare"
+      },
+      {
+       "id": "stegosaurus-tail",
+       "name": "Stegosaurus tail",
+       "note": "Uncommon"
+      },
+      {
+       "id": "stegosaurus-torso",
+       "name": "Stegosaurus torso",
+       "note": "Rare"
+      }
+     ]
+    },
+    {
+     "name": "Triceratops",
+     "items": [
+      {
+       "id": "triceratops-arm",
+       "name": "Triceratops arm",
+       "note": "Common"
+      },
+      {
+       "id": "triceratops-leg",
+       "name": "Triceratops leg",
+       "note": "Common"
+      },
+      {
+       "id": "triceratops-pelvis",
+       "name": "Triceratops pelvis",
+       "note": "Legendary"
+      },
+      {
+       "id": "triceratops-skull",
+       "name": "Triceratops skull",
+       "note": "Super rare"
+      },
+      {
+       "id": "triceratops-tail",
+       "name": "Triceratops tail",
+       "note": "Uncommon"
+      },
+      {
+       "id": "triceratops-torso",
+       "name": "Triceratops torso",
+       "note": "Rare"
+      }
+     ]
+    },
+    {
+     "name": "Tyrannosaurus",
+     "items": [
+      {
+       "id": "tyrannosaurus-arm",
+       "name": "Tyrannosaurus arm",
+       "note": "Common"
+      },
+      {
+       "id": "tyrannosaurus-claw",
+       "name": "Tyrannosaurus claw",
+       "note": "Common"
+      },
+      {
+       "id": "tyrannosaurus-leg",
+       "name": "Tyrannosaurus leg",
+       "note": "Legendary"
+      },
+      {
+       "id": "tyrannosaurus-skull",
+       "name": "Tyrannosaurus skull",
+       "note": "Super rare"
+      },
+      {
+       "id": "tyrannosaurus-spine",
+       "name": "Tyrannosaurus spine",
+       "note": "Uncommon"
+      },
+      {
+       "id": "tyrannosaurus-torso",
+       "name": "Tyrannosaurus torso",
+       "note": "Rare"
+      }
+     ]
+    },
+    {
+     "name": "Velociraptor",
+     "items": [
+      {
+       "id": "velociraptor-claw",
+       "name": "Velociraptor claw",
+       "note": "Common"
+      },
+      {
+       "id": "velociraptor-leg",
+       "name": "Velociraptor leg",
+       "note": "Common"
+      },
+      {
+       "id": "velociraptor-skull",
+       "name": "Velociraptor skull",
+       "note": "Legendary"
+      },
+      {
+       "id": "velociraptor-spine",
+       "name": "Velociraptor spine",
+       "note": "Super rare"
+      },
+      {
+       "id": "velociraptor-tail",
+       "name": "Velociraptor tail",
+       "note": "Uncommon"
+      },
+      {
+       "id": "velociraptor-torso",
+       "name": "Velociraptor torso",
+       "note": "Rare"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gems",
+   "name": "Gems",
+   "about": "Crack geodes and mine for them",
+   "achievement": "Bejeweled",
+   "groups": [
+    {
+     "name": "Earth gems",
+     "items": [
+      {
+       "id": "morganite",
+       "name": "Morganite",
+       "note": "Uncommon"
+      },
+      {
+       "id": "lepidolite",
+       "name": "Lepidolite",
+       "note": "Common"
+      },
+      {
+       "id": "fire-agate",
+       "name": "Fire agate",
+       "note": "Common"
+      },
+      {
+       "id": "diorite",
+       "name": "Diorite",
+       "note": "Common"
+      },
+      {
+       "id": "jasper",
+       "name": "Jasper",
+       "note": "Rare"
+      },
+      {
+       "id": "granite",
+       "name": "Granite",
+       "note": "Common"
+      },
+      {
+       "id": "marble",
+       "name": "Marble",
+       "note": "Uncommon"
+      },
+      {
+       "id": "black-opal",
+       "name": "Black opal",
+       "note": "Super rare"
+      },
+      {
+       "id": "red-beryl",
+       "name": "Red beryl",
+       "note": "Legendary"
+      },
+      {
+       "id": "pink-crystal",
+       "name": "Pink crystal",
+       "note": "Uncommon"
+      }
+     ]
+    },
+    {
+     "name": "Water gems",
+     "items": [
+      {
+       "id": "aquamarine",
+       "name": "Aquamarine",
+       "note": "Common"
+      },
+      {
+       "id": "diamond",
+       "name": "Diamond",
+       "note": "Super rare"
+      },
+      {
+       "id": "moonstone",
+       "name": "Moonstone",
+       "note": "Uncommon"
+      },
+      {
+       "id": "quartz",
+       "name": "Quartz",
+       "note": "Common"
+      },
+      {
+       "id": "blue-quartz",
+       "name": "Blue quartz",
+       "note": "Uncommon"
+      },
+      {
+       "id": "azurite",
+       "name": "Azurite",
+       "note": "Rare"
+      },
+      {
+       "id": "beryl",
+       "name": "Beryl",
+       "note": "Rare"
+      },
+      {
+       "id": "crystal",
+       "name": "Crystal",
+       "note": "Common"
+      }
+     ]
+    },
+    {
+     "name": "Wind gems",
+     "items": [
+      {
+       "id": "emerald",
+       "name": "Emerald",
+       "note": "Common"
+      },
+      {
+       "id": "amethyst",
+       "name": "Amethyst",
+       "note": "Common"
+      },
+      {
+       "id": "jade",
+       "name": "Jade",
+       "note": "Uncommon"
+      },
+      {
+       "id": "peridot",
+       "name": "Peridot",
+       "note": "Rare"
+      },
+      {
+       "id": "variscite",
+       "name": "Variscite",
+       "note": "Common"
+      },
+      {
+       "id": "serpentine",
+       "name": "Serpentine",
+       "note": "Uncommon"
+      },
+      {
+       "id": "amber",
+       "name": "Amber",
+       "note": "Common"
+      },
+      {
+       "id": "pink-diamond",
+       "name": "Pink diamond",
+       "note": "Legendary"
+      }
+     ]
+    },
+    {
+     "name": "Fire gems",
+     "items": [
+      {
+       "id": "topaz",
+       "name": "Topaz",
+       "note": "Common"
+      },
+      {
+       "id": "opal",
+       "name": "Opal",
+       "note": "Rare"
+      },
+      {
+       "id": "onyx",
+       "name": "Onyx",
+       "note": "Common"
+      },
+      {
+       "id": "labradorite",
+       "name": "Labradorite",
+       "note": "Rare"
+      },
+      {
+       "id": "rose-quartz",
+       "name": "Rose quartz",
+       "note": "Uncommon"
+      },
+      {
+       "id": "rhodonite",
+       "name": "Rhodonite",
+       "note": "Common"
+      },
+      {
+       "id": "garnet",
+       "name": "Garnet",
+       "note": "Uncommon"
+      },
+      {
+       "id": "purple-crystal",
+       "name": "Purple crystal",
+       "note": "Uncommon"
+      },
+      {
+       "id": "ruby",
+       "name": "Ruby",
+       "note": "Super rare"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "insects",
+   "name": "Insects",
+   "about": "Catch one of each",
+   "achievement": "Bug Fancier",
+   "groups": [
+    {
+     "name": "Insects",
+     "items": [
+      {
+       "id": "polyphemus-moth",
+       "name": "Polyphemus moth",
+       "note": "Beach, Town, Lookout · Spring, Summer · Night"
+      },
+      {
+       "id": "ghost-mantis",
+       "name": "Ghost mantis",
+       "note": "Garden Lane, Forest (Mid) · Spring, Summer, Fall · All Day"
+      },
+      {
+       "id": "tiger-beetle",
+       "name": "Tiger beetle",
+       "note": "Beach, Garden Lane, Lake, Lookout, Town, Woodlands · Spring · Noon: 06:00 - 18:00"
+      },
+      {
+       "id": "harpalus-beetle",
+       "name": "Harpalus beetle",
+       "note": "Forest (Farm), Hot Spring, Lookout, Town, Vineyard · Spring, Fall · Day"
+      },
+      {
+       "id": "firefly",
+       "name": "Firefly",
+       "note": "Forest (Farm, High, Low), Garden Lane, Lake, Woodlands, Deep Forest · Spring, Summer · Night"
+      },
+      {
+       "id": "pipevine-swallowtail-butterfly",
+       "name": "Pipevine swallowtail butterfly",
+       "note": "Forest (Farm, Low), Garden Lane, Lake, Woodlands, Deep Forest · Day"
+      },
+      {
+       "id": "little-wood-satyr-butterfly",
+       "name": "Little wood satyr butterfly",
+       "note": "Garden Lane, Lake, Woodlands · Spring, Summer · Day"
+      },
+      {
+       "id": "wolf-spider",
+       "name": "Wolf spider",
+       "note": "Forest (Low, Mid), Hot Spring, Vineyard · Summer · Night"
+      },
+      {
+       "id": "yucca-moth",
+       "name": "Yucca moth",
+       "note": "Spring, Summer: Beach, Town, Hot Spring, Any season: Savannah · Day"
+      },
+      {
+       "id": "puss-moth",
+       "name": "Puss moth",
+       "note": "Forest (High), Hot Spring, Lake, Vineyard · Spring, Summer · All Day"
+      },
+      {
+       "id": "lady-beetle",
+       "name": "Lady beetle",
+       "note": "Deep forest, Garden Lane, Hot Spring, Lookout, Town · Spring, Summer, Fall · Day"
+      },
+      {
+       "id": "violin-beetle",
+       "name": "Violin beetle",
+       "note": "Woodlands, Forest, Vineyard · Summer, Fall · All Day"
+      },
+      {
+       "id": "scarites-beetle",
+       "name": "Scarites beetle",
+       "note": "Forest (High, Low), Garden Lane, Vineyard, Woodlands · Spring, Summer · Night"
+      },
+      {
+       "id": "orchid-mantis",
+       "name": "Orchid mantis",
+       "note": "Summer, Fall: Deep forest, Mid Forest, Garden Lane, Any season: Savannah · Day"
+      },
+      {
+       "id": "fly",
+       "name": "Fly",
+       "note": "Beach, Recycling Center, Garden Lane, Lake, Lookout, Town, Woodlands · Day"
+      },
+      {
+       "id": "blue-morpho-butterfly",
+       "name": "Blue morpho butterfly",
+       "note": "Forest (Mid), Lake, Deep Forest · Summer · Day"
+      },
+      {
+       "id": "crowned-hairstreak-butterfly",
+       "name": "Crowned hairstreak butterfly",
+       "note": "Beach, Mid Forest · Summer · All day"
+      },
+      {
+       "id": "widow-spider",
+       "name": "Widow spider",
+       "note": "Beach, Forest (All), Lookout, Town, Woodlands, Deep Forest · Spring, Fall · Night"
+      },
+      {
+       "id": "assam-silk-moth",
+       "name": "Assam silk moth",
+       "note": "Forest (Farm, High), Garden Lane, Hot Spring, Lookout, Vineyard · Spring, Fall · Day"
+      },
+      {
+       "id": "dragonfly",
+       "name": "Dragonfly",
+       "note": "Beach, Lake, Town · Summer, Fall · Day"
+      },
+      {
+       "id": "rove-beetle",
+       "name": "Rove beetle",
+       "note": "Garden Lane, Vineyard · Fall, Winter · Night"
+      },
+      {
+       "id": "soldier-beetle",
+       "name": "Soldier beetle",
+       "note": "Beach, Garden Lane, Hot Spring, Lake, Lookout, Town, Woodlands · Summer, Fall · All Day"
+      },
+      {
+       "id": "praying-mantis",
+       "name": "Praying mantis",
+       "note": "Spring, Fall, Winter: Beach, Forest (Low), Garden Lane, Any: Savannah · Day"
+      },
+      {
+       "id": "tiger-swallowtail-butterfly",
+       "name": "Tiger swallowtail butterfly",
+       "note": "Forest (Farm, Low), Hot Spring, Vineyard, Woodlands · Spring, Summer, Fall · Day"
+      },
+      {
+       "id": "janetta-forester-butterfly",
+       "name": "Janetta forester butterfly",
+       "note": "Forest (Farm, High), Hot Spring, Vineyard · Fall, Winter · Day"
+      },
+      {
+       "id": "tarantula",
+       "name": "Tarantula",
+       "note": "Beach, Town, Deep Forest · Fall · Night"
+      },
+      {
+       "id": "atlas-moth",
+       "name": "Atlas moth",
+       "note": "Forest (Mid, Low) · Fall, Winter · Night"
+      },
+      {
+       "id": "grasshopper",
+       "name": "Grasshopper",
+       "note": "Beach, Forest (High), Garden Lane, Lake, Woodlands · Fall, Winter · All Day"
+      },
+      {
+       "id": "ground-beetle",
+       "name": "Ground beetle",
+       "note": "Garden Lane, Lake, Lookout, Town, Vineyard, Tilling soil · Fall, Winter, Any (tilling only) · Night, All Day (tilling only)"
+      },
+      {
+       "id": "leaf-beetle",
+       "name": "Leaf beetle",
+       "note": "Forest (High), Hot Spring, Vineyard, Deep Forest · Spring, Winter · All Day"
+      },
+      {
+       "id": "monarch-caterpillar",
+       "name": "Monarch caterpillar",
+       "note": "Beach, Garden Lane, Woodlands, Deep Forest · Fall, Winter · Day"
+      },
+      {
+       "id": "spicebush-swallowtail-butterfly",
+       "name": "Spicebush swallowtail butterfly",
+       "note": "Beach, Garden Lane, Woodlands, Deep Forest · Spring, Winter · Day"
+      },
+      {
+       "id": "birdwing-butterfly",
+       "name": "Birdwing butterfly",
+       "note": "Lookout, Forest (Mid, Farm) · Winter · Day"
+      },
+      {
+       "id": "cecropia-caterpillar",
+       "name": "Cecropia caterpillar",
+       "note": "Forest (Low, Mid), Garden Lane, Lake, Lookout, Vineyard · Spring, Summer · Night"
+      },
+      {
+       "id": "maple-leafcutter-moth",
+       "name": "Maple leafcutter moth",
+       "note": "Beach, Garden Lane, Lake, Woodlands · Summer, Fall · All Day"
+      },
+      {
+       "id": "man-faced-stink-bug",
+       "name": "Man-faced stink bug",
+       "note": "Forest (High, Low), Lookout · Summer, Fall · Night"
+      },
+      {
+       "id": "snail",
+       "name": "Snail",
+       "note": "Beach, Forest (Farm, High, Low), Lake, Town, Vineyard, Woodlands · Spring, Summer, Fall · All Day"
+      },
+      {
+       "id": "cricket",
+       "name": "Cricket",
+       "note": "Beach, Forest (Farm, High, Low), Garden Lane, Lake, Lookout, Vineyard, Woodlands · Spring, Summer · Night"
+      },
+      {
+       "id": "wasp",
+       "name": "Wasp",
+       "note": "Forest (Farm, High, Low), Hot Spring, Vineyard · All day"
+      },
+      {
+       "id": "centipede",
+       "name": "Centipede",
+       "note": "Beach, Forest (Higher), Garden Lane, Town, Vineyard, Woodlands · Night"
+      },
+      {
+       "id": "moth",
+       "name": "Moth",
+       "note": "Garden Lane, Hot Spring, Town, Vineyard · Night"
+      },
+      {
+       "id": "magnolia-green-jumper",
+       "name": "Magnolia green jumper",
+       "note": "Lake, Forest (Farm), Deep Forest · Spring, Summer · All Day"
+      },
+      {
+       "id": "pine-sphinx",
+       "name": "Pine sphinx",
+       "note": "Beach, Lookout, Town · Spring, Summer, Fall · All day"
+      },
+      {
+       "id": "luna-moth",
+       "name": "Luna moth",
+       "note": "Forest (Low, Mid), Town, Deep Forest · Spring, Summer, Fall · All day"
+      },
+      {
+       "id": "striped-garden-caterpillar",
+       "name": "Striped garden caterpillar",
+       "note": "Beach, Garden Lane, Hot Spring · Spring, Summer, Fall · All Day"
+      },
+      {
+       "id": "hickory-horned-devil",
+       "name": "Hickory horned devil",
+       "note": "Forest (Low), Lookout, Woodlands, Deep Forest · Spring, Summer · Night"
+      },
+      {
+       "id": "western-tiger-swallowtail",
+       "name": "Western tiger swallowtail",
+       "note": "Garden Lane, Hot Spring, Lake, Town · Summer, Winter · Day"
+      },
+      {
+       "id": "saddleback",
+       "name": "Saddleback",
+       "note": "Beach, Forest (Farm), Lookout · Summer, Fall · All day"
+      },
+      {
+       "id": "eastern-black-swallowtail",
+       "name": "Eastern black swallowtail",
+       "note": "Beach, Forest (Farm, Mid), Hot Spring, Lake, Lookout · Fall · Night"
+      },
+      {
+       "id": "gulf-fritillary",
+       "name": "Gulf fritillary",
+       "note": "Garden Lane, Lookout, Vineyard, Woodlands · Summer, Fall · All day"
+      },
+      {
+       "id": "red-admiral",
+       "name": "Red admiral",
+       "note": "Forest (Low), Garden Lane, Vineyard · Spring, Summer, Fall · Day"
+      },
+      {
+       "id": "banded-woollybear",
+       "name": "Banded woollybear",
+       "note": "Fall, Winter: Lake, Lookout, Town, Woodlands, Any season: Savannah · Day"
+      },
+      {
+       "id": "olivewing-butterfly",
+       "name": "Olivewing butterfly",
+       "note": "Forest (Farm, High), Lake, Woodlands · Fall, Winter · All day"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fish",
+   "name": "Fish",
+   "about": "Catch one of each",
+   "achievement": "Fishing Mania",
+   "groups": [
+    {
+     "name": "Fish",
+     "items": [
+      {
+       "id": "salmon",
+       "name": "Salmon",
+       "note": "Spring, Winter: Estuary, Lake, Fall: River (Farm, Forest, Town) · Spring, Fall, Winter · All Day"
+      },
+      {
+       "id": "giant-snakehead",
+       "name": "Giant snakehead",
+       "note": "River (Forest, Town) · Summer, Fall · Morning, Evening, Night"
+      },
+      {
+       "id": "catfish",
+       "name": "Catfish",
+       "note": "Rice Field, Pond, River (Forest) · Spring, Summer · Evening, Night"
+      },
+      {
+       "id": "flowerhorn",
+       "name": "Flowerhorn",
+       "note": "Cavern Entrance · All Day"
+      },
+      {
+       "id": "tilapia",
+       "name": "Tilapia",
+       "note": "Pond, Lake, Earth Mine · Surface: Spring, Winter , Mine: Any · All Day"
+      },
+      {
+       "id": "red-king-arowana",
+       "name": "Red king arowana",
+       "note": "Fall 22-28: Water Mine, Wind Mine, Fire Mine (Water, Lava), Any season: Savannah · Savannah: All Day, Mines: Afternoon, Evening"
+      },
+      {
+       "id": "silver-arowana",
+       "name": "Silver arowana",
+       "note": "Earth Mine, Water Mine, Wind Mine · Winter · Morning, Afternoon"
+      },
+      {
+       "id": "koi",
+       "name": "Koi",
+       "note": "River (Town), Cavern Entrance, Lake · Spring, Summer · Morning, Afternoon"
+      },
+      {
+       "id": "black-phantom-ghost-fish",
+       "name": "Black phantom ghost fish",
+       "note": "River (Farm, Forest), Lake · Spring · All Day"
+      },
+      {
+       "id": "gator-gar",
+       "name": "Gator gar",
+       "note": "River (Forest), Lake · Spring 3-28 · Morning, Afternoon"
+      },
+      {
+       "id": "rainbow-fish",
+       "name": "Rainbow fish",
+       "note": "Spring, Winter: River (Town), Any season: Deep Forest · All Day"
+      },
+      {
+       "id": "tiger-barb",
+       "name": "Tiger barb",
+       "note": "Pond, Lake · Fall · All Day"
+      },
+      {
+       "id": "crayfish",
+       "name": "Crayfish",
+       "note": "Pond, River (Farm), Savannah · All Day"
+      },
+      {
+       "id": "freshwater-eel",
+       "name": "Freshwater eel",
+       "note": "Estuary, River (Farm), Water Mine · Surface: Spring, Summer, Fall, Mine: Any · Surface: Afternoon, Evening, Night, Mine: All Day"
+      },
+      {
+       "id": "goldfish",
+       "name": "Goldfish",
+       "note": "River (Farm, Forest), Lake · Summer, Fall · All Day"
+      },
+      {
+       "id": "snakehead",
+       "name": "Snakehead",
+       "note": "Lake · Spring, Summer, Fall · Morning, Night"
+      },
+      {
+       "id": "bluegill",
+       "name": "Bluegill",
+       "note": "Pond, River (Town), Lake · Summer · Afternoon, Evening, Night"
+      },
+      {
+       "id": "arapaima",
+       "name": "Arapaima",
+       "note": "Spring, Winter: Deep Forest , Fall, Winter: River (Forest), Any season: Savannah · All Day"
+      },
+      {
+       "id": "zebra-fish",
+       "name": "Zebra fish",
+       "note": "Spring: River (Farm, Forest), All Year: Rice Field · All Day"
+      },
+      {
+       "id": "golden-gar",
+       "name": "Golden gar",
+       "note": "Summer: River (Farm), Lake , Any season: Savannah · All Day"
+      },
+      {
+       "id": "chub",
+       "name": "Chub",
+       "note": "River (Forest, Town), Lake · Summer, Winter · All Day"
+      },
+      {
+       "id": "brown-trout",
+       "name": "Brown trout",
+       "note": "River (Farm) · Afternoon, Evening, Night"
+      },
+      {
+       "id": "cobia",
+       "name": "Cobia",
+       "note": "Estuary, Ocean (Dock), Water Mine · Surface: Spring, Summer, Fall, Mine: Any · Surface: Morning, Afternoon, Mine: All Day"
+      },
+      {
+       "id": "frogfish",
+       "name": "Frogfish",
+       "note": "Estuary, Ocean (Lookout) · All Day"
+      },
+      {
+       "id": "monkfish",
+       "name": "Monkfish",
+       "note": "Spring: Deep Forest, Spring 1-14: Ocean (Forest) · Spring · Evening, Night"
+      },
+      {
+       "id": "yellowtail",
+       "name": "Yellowtail",
+       "note": "Ocean (Dock), Fire Mine (Water) · All Day"
+      },
+      {
+       "id": "tuna",
+       "name": "Tuna",
+       "note": "Ocean (Dock, Lookout), Fire Mine (Water) · Surface: Fall, Mine: Any · Surface: Afternoon, Evening, Mine: All Day"
+      },
+      {
+       "id": "pufferfish",
+       "name": "Pufferfish",
+       "note": "Ocean (Dock, Lookout), Wind Mine · Surface: Winter, Mine: Any · Surface: Morning, Afternoon, Mine: All Day"
+      },
+      {
+       "id": "ruby-red-dragonet",
+       "name": "Ruby red dragonet",
+       "note": "Ocean (Beach), Cavern Entrance · All Day"
+      },
+      {
+       "id": "yellow-moray-eel",
+       "name": "Yellow moray eel",
+       "note": "Any season: Deep Forest, Spring 15-28: Ocean (Beach), Summer 15-28: Ocean (Beach) · Deep Forest: All Day, Ocean (Beach): Night"
+      },
+      {
+       "id": "pink-snapper",
+       "name": "Pink snapper",
+       "note": "Ocean (Dock), Wind Mine · Surface: Spring, Winter, Mine: Any · All Day"
+      },
+      {
+       "id": "squid",
+       "name": "Squid",
+       "note": "Ocean (Lookout) · Summer, Fall · Evening, Night"
+      },
+      {
+       "id": "octopus",
+       "name": "Octopus",
+       "note": "Ocean (Dock, Beach) · Spring, Summer, Fall · Evening, Night"
+      },
+      {
+       "id": "giant-mudskipper",
+       "name": "Giant mudskipper",
+       "note": "Rice Field, Estuary, Fire Mine (Lava) · Fall, Winter · All Day"
+      },
+      {
+       "id": "grouper",
+       "name": "Grouper",
+       "note": "Estuary, Ocean (Dock), Cavern Entrance · Spring, Summer, Fall · All Day"
+      },
+      {
+       "id": "sea-cucumber",
+       "name": "Sea cucumber",
+       "note": "Ocean (Forest) · All Day"
+      },
+      {
+       "id": "parrotfish",
+       "name": "Parrotfish",
+       "note": "Ocean (Beach, Lookout) · Summer, Fall, Winter · Morning, Afternoon"
+      },
+      {
+       "id": "polka-dot-batfish",
+       "name": "Polka-dot batfish",
+       "note": "Ocean (Forest), Wind Mine · All Day"
+      },
+      {
+       "id": "flameback-fish",
+       "name": "Flameback fish",
+       "note": "Ocean (Dock) · Afternoon, Evening, Night"
+      },
+      {
+       "id": "giant-stingray",
+       "name": "Giant stingray",
+       "note": "Any season: Deep Forest, Spring 15-28: River (Forest), Summer 15-28: River (Forest) · Spring 15-28, Summer 15-28 · Deep Forest: All Day, River (Forest): Afternoon, Evening"
+      },
+      {
+       "id": "lobster",
+       "name": "Lobster",
+       "note": "Ocean (Beach), Fire Mine (Water) · All Day"
+      },
+      {
+       "id": "lionfish",
+       "name": "Lionfish",
+       "note": "Ocean (Beach, Forest) · Spring, Summer · Morning, Afternoon, Evening"
+      },
+      {
+       "id": "damselfish",
+       "name": "Damselfish",
+       "note": "Ocean (Beach) · Morning, Afternoon, Evening"
+      },
+      {
+       "id": "mandarin",
+       "name": "Mandarin",
+       "note": "Ocean (Forest) · Evening, Night"
+      },
+      {
+       "id": "archer",
+       "name": "Archer",
+       "note": "Fall, Winter: River (Farm), Cavern Entrance, Any season: Savannah · All Day"
+      },
+      {
+       "id": "angelfish",
+       "name": "Angelfish",
+       "note": "Deep Forest, River (Forest) · Morning, Afternoon, Evening"
+      },
+      {
+       "id": "blue-tang",
+       "name": "Blue tang",
+       "note": "Ocean (Beach), Earth Mine · Surface: Spring, Fall, Winter, Mine: Any · All Day"
+      },
+      {
+       "id": "clownfish",
+       "name": "Clownfish",
+       "note": "Ocean (Dock) · Spring, Summer · Afternoon, Evening, Night"
+      },
+      {
+       "id": "firefish",
+       "name": "Firefish",
+       "note": "Ocean (Forest) · All Day"
+      },
+      {
+       "id": "asian-sheepshead",
+       "name": "Asian sheepshead",
+       "note": "Ocean (Forest) · Winter · All Day"
+      },
+      {
+       "id": "boxfish",
+       "name": "Boxfish",
+       "note": "Ocean (Lookout) · Spring, Winter · Afternoon, Evening, Night"
+      },
+      {
+       "id": "mackerel",
+       "name": "Mackerel",
+       "note": "Ocean (Lookout, Forest), Fire Mine (Lava) · All Day"
+      },
+      {
+       "id": "yellowfin-tuna",
+       "name": "Yellowfin tuna",
+       "note": "Ocean (Dock, Beach) · Winter · Afternoon, Evening"
+      },
+      {
+       "id": "crab",
+       "name": "Crab",
+       "note": "Rice Field, River (Forest), Ocean (Lookout) · All day"
+      },
+      {
+       "id": "swordfish",
+       "name": "Swordfish",
+       "note": "Ocean (Dock) · Spring, Winter · All Day"
+      },
+      {
+       "id": "cod",
+       "name": "Cod",
+       "note": "Estuary · Summer, Fall, Winter · Evening, Night"
+      },
+      {
+       "id": "barracuda",
+       "name": "Barracuda",
+       "note": "Ocean (Beach, Dock) · Spring, Summer, Fall · Morning, Afternoon, Evening"
+      },
+      {
+       "id": "giant-sea-bass",
+       "name": "Giant sea bass",
+       "note": "Fall: Deep Forest, Fall 1-7: Ocean (Forest) · Fall · Morning, Night"
+      },
+      {
+       "id": "sardine",
+       "name": "Sardine",
+       "note": "Ocean (Beach, Lookout), Fire Mine (Lava) · Summer, Fall · Surface: Evening, Night, Mine: All Day"
+      },
+      {
+       "id": "red-snapper",
+       "name": "Red snapper",
+       "note": "River (Town), Estuary, Lake · All Day"
+      },
+      {
+       "id": "green-sawfish",
+       "name": "Green sawfish",
+       "note": "Deep Forest, Estuary · Winter · Afternoon, Evening, Night"
+      },
+      {
+       "id": "sturgeon",
+       "name": "Sturgeon",
+       "note": "Fall to Spring: Deep Forest, Summer to Winter: River (Farm), Lake · Evening, Night"
+      },
+      {
+       "id": "sockeye-salmon",
+       "name": "Sockeye salmon",
+       "note": "Fall: River (Farm, Forest, Town), Winter: Estuary, Lake · Fall, Winter · All Day"
+      },
+      {
+       "id": "shrimp",
+       "name": "Shrimp",
+       "note": "Pond · All Day"
+      },
+      {
+       "id": "barramundi",
+       "name": "Barramundi",
+       "note": "River (Town), Estuary · Spring, Fall · All day"
+      },
+      {
+       "id": "jellyfish",
+       "name": "Jellyfish",
+       "note": "Ocean (Beach, Lookout) · Spring · Evening, Night"
+      },
+      {
+       "id": "great-white-shark",
+       "name": "Great white shark",
+       "note": "Ocean (Dock) Zarah\"s Boat · Summer 1-14 · Morning, Afternoon"
+      },
+      {
+       "id": "hammerhead",
+       "name": "Hammerhead",
+       "note": "Fall 8-21, Winter 8-21 Ocean (Lookout) · Fall 8-21, Winter 8-21 · Morning, Evening, Night"
+      },
+      {
+       "id": "raja-ampat-shark",
+       "name": "Raja Ampat shark",
+       "note": "Summer: Deep Forest, Summer 1-14: Ocean (Lookout) · Summer · Evening, Night"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "critters",
+   "name": "Sea Critters",
+   "about": "Dive for them in the ocean",
+   "achievement": "Marine Observer",
+   "groups": [
+    {
+     "name": "Sea critters",
+     "items": [
+      {
+       "id": "arrow-crab",
+       "name": "Arrow crab",
+       "note": "10-20m: Natural Area, Orchestra Area · Spring, Winter · Night"
+      },
+      {
+       "id": "common-starfish",
+       "name": "Common starfish",
+       "note": "10-20m: Natural Area, Herding Area, Land: Trash cans · All day"
+      },
+      {
+       "id": "flowerhat-jellyfish",
+       "name": "Flowerhat jellyfish",
+       "note": "20-30m: Seahorse Area, Orchestra Area · Spring, Summer, Winter · Night"
+      },
+      {
+       "id": "tigertail-seahorse",
+       "name": "Tigertail seahorse",
+       "note": "10-20m: Jellyfish Area, Herding Area, Land: Trash cans · Spring, Fall, Winter · Night"
+      },
+      {
+       "id": "jayakar-s-seahorse",
+       "name": "Jayakar's seahorse",
+       "note": "20-30m: Seahorse Area, Orchestra Area · Spring, Fall · All day"
+      },
+      {
+       "id": "skunk-cleaner-shrimp",
+       "name": "Skunk cleaner shrimp",
+       "note": "20-30m: Herding Area, Kelp Forest Area · All day"
+      },
+      {
+       "id": "eight-armed-sea-star",
+       "name": "Eight-armed sea star",
+       "note": "20-30m: Herding Area, Orchestra Area · Day"
+      },
+      {
+       "id": "whelk",
+       "name": "Whelk",
+       "note": "20-30m: Seahorse Area, Kelp Forest Area, Orchestra Area, Land: Trash cans · Spring, Summer (trash cans only) · All day"
+      },
+      {
+       "id": "mantis-shrimp",
+       "name": "Mantis shrimp",
+       "note": "20-30m: Herding Area, Orchestra Area · Spring, Winter · All day"
+      },
+      {
+       "id": "blue-lobster",
+       "name": "Blue lobster",
+       "note": "10-20m: Natural Area, Herding Area · Fall, Winter · Night"
+      },
+      {
+       "id": "giraffe-seahorse",
+       "name": "Giraffe seahorse",
+       "note": "40-50m: Orchestra Area, Mid Area, Yoga Retreat Area · All day"
+      },
+      {
+       "id": "hermit-crab",
+       "name": "Hermit crab",
+       "note": "20-30m: Kelp Forest Area, Herding Area, Mid Area · All day"
+      },
+      {
+       "id": "mauve-stinger-jellyfish",
+       "name": "Mauve stinger jellyfish",
+       "note": "10-20m: Jellyfish Area, Mid Area · Summer, Fall · Night"
+      },
+      {
+       "id": "cannonball-jellyfish",
+       "name": "Cannonball jellyfish",
+       "note": "10-20m: Jellyfish Area · Spring, Summer, Fall · Any"
+      },
+      {
+       "id": "upside-down-jellyfish",
+       "name": "Upside-down jellyfish",
+       "note": "10-20m: Jellyfish Area · Day"
+      },
+      {
+       "id": "pom-pom-crab",
+       "name": "Pom-pom crab",
+       "note": "10-20m: Orchestra Area, Herding Area · Spring, Summer · All day"
+      },
+      {
+       "id": "sea-slug",
+       "name": "Sea slug",
+       "note": "10-20m: Natural Area, Orchestra Area · All day"
+      },
+      {
+       "id": "venus-s-flower-basket",
+       "name": "Venus's flower basket",
+       "note": "10-20m: Orchestra Area · Spring, Fall, Winter · All day"
+      },
+      {
+       "id": "bloodbelly-comb-jellyfish",
+       "name": "Bloodbelly comb jellyfish",
+       "note": "50-60m: Zone 1, Zone 4 · All day"
+      },
+      {
+       "id": "pink-meanie-jellyfish",
+       "name": "Pink meanie jellyfish",
+       "note": "50-60m: Orchestra Area · Winter · All day"
+      },
+      {
+       "id": "atolla-jellyfish",
+       "name": "Atolla jellyfish",
+       "note": "40-50m: Orchestra Area, Yoga Retreat Area · Spring, Summer, Fall · All day"
+      },
+      {
+       "id": "white-spotted-jellyfish",
+       "name": "White-spotted jellyfish",
+       "note": "20-30m: Herding Area · Fall, Winter · Night"
+      },
+      {
+       "id": "cauliflower-jellyfish",
+       "name": "Cauliflower jellyfish",
+       "note": "40-50m: Orchestra Area, Zone 5 · Summer, Fall · Any"
+      },
+      {
+       "id": "horseshoe-crab",
+       "name": "Horseshoe crab",
+       "note": "40-50m: Zone 1, Zone 3 · Spring, Summer · Night"
+      },
+      {
+       "id": "blue-crab",
+       "name": "Blue crab",
+       "note": "40m-50m: Zone 1, Mid Area · Spring, Summer, Fall · Night"
+      },
+      {
+       "id": "sexy-shrimp",
+       "name": "Sexy shrimp",
+       "note": "40-50m: Zone 1, Mid Area · Day"
+      },
+      {
+       "id": "harlequin-shrimp",
+       "name": "Harlequin shrimp",
+       "note": "50-60m: Mid Area, Orchestra Area · Summer, Winter · Night"
+      },
+      {
+       "id": "calico-lobster",
+       "name": "Calico lobster",
+       "note": "20-30m: Kelp Forest Area · Summer, Fall, Winter · Night"
+      },
+      {
+       "id": "split-colored-lobster",
+       "name": "Split-colored lobster",
+       "note": "40-50m: Yoga Retreat Area · Spring, Winter · Night"
+      },
+      {
+       "id": "cotton-candy-lobster",
+       "name": "Cotton candy lobster",
+       "note": "50-60m: Zone 5 · Fall · Night"
+      },
+      {
+       "id": "sunflower-sea-star",
+       "name": "Sunflower sea star",
+       "note": "50-60m: , Zone 1, Zone 5 · Spring, Summer · All day"
+      },
+      {
+       "id": "crown-of-thorns-starfish",
+       "name": "Crown-of-thorns starfish",
+       "note": "40-50m: Mid Area, Zone 5 · Spring, Summer, Winter · All day"
+      },
+      {
+       "id": "brisingida-starfish",
+       "name": "Brisingida starfish",
+       "note": "20-30m: Herding Area, Orchestra Area · Fall, Winter · Any"
+      },
+      {
+       "id": "red-knob-starfish",
+       "name": "Red knob starfish",
+       "note": "50-60m: Zone 1, Orchestra Area · Summer, Winter · All day"
+      },
+      {
+       "id": "blue-starfish",
+       "name": "Blue starfish",
+       "note": "50-60m: Mid Area, Zone 4 · Spring, Summer, Fall · Night"
+      },
+      {
+       "id": "leafy-seadragon",
+       "name": "Leafy seadragon",
+       "note": "50-60m: Zone 4 · Fall · Day"
+      },
+      {
+       "id": "hedgehog-seahorse",
+       "name": "Hedgehog seahorse",
+       "note": "40-50m: Zone 4, Yoga Retreat Area · All day"
+      },
+      {
+       "id": "shiho-s-seahorse",
+       "name": "Shiho's seahorse",
+       "note": "50-60m: Zone 1, Zone 4 · Fall, Winter · All day"
+      },
+      {
+       "id": "sea-anemone",
+       "name": "Sea anemone",
+       "note": "50-60m: Orchestra Area, Zone 5 · All day"
+      },
+      {
+       "id": "chambered-nautilus",
+       "name": "Chambered nautilus",
+       "note": "40-50m: Zone 5 · Spring · Day"
+      },
+      {
+       "id": "giant-isopod",
+       "name": "Giant isopod",
+       "note": "50-60m: Zone 1, Mid Area · Summer, Fall · Day"
+      },
+      {
+       "id": "fuchsia-flatworm",
+       "name": "Fuchsia flatworm",
+       "note": "40-50m: Zone 3, Zone 5 · Summer, Fall, Winter · Day"
+      },
+      {
+       "id": "ruby-seadragon",
+       "name": "Ruby seadragon",
+       "note": "20-30m: Seahorse Area · Summer, Winter · Day"
+      },
+      {
+       "id": "stone-crab",
+       "name": "Stone crab",
+       "note": "50-60m: Mid Area, Zone 5 · Spring, Fall, Winter · Night"
+      },
+      {
+       "id": "yeti-crab",
+       "name": "Yeti crab",
+       "note": "10-20m: Natural Area, Herding Area, Orchestra Area · Spring, Summer · Night"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

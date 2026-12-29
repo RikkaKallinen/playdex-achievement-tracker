@@ -1,0 +1,393 @@
+{
+ "game": "Hades",
+ "source": "https://hades.fandom.com",
+ "lists": [
+  {
+   "id": "weapons",
+   "name": "Infernal Arms",
+   "about": "Unlock each weapon with Chthonic Keys",
+   "achievement": "Arms Collector",
+   "groups": [
+    {
+     "name": "Weapons",
+     "items": [
+      {
+       "id": "stygian-blade",
+       "name": "Stygian Blade",
+       "note": "Stygius · Unlocked by default"
+      },
+      {
+       "id": "eternal-spear",
+       "name": "Eternal Spear",
+       "note": "Varatha · Unlocked with 4 Chthonic Keys"
+      },
+      {
+       "id": "shield-of-chaos",
+       "name": "Shield of Chaos",
+       "note": "Aegis · Unlocked with 3 Chthonic Keys"
+      },
+      {
+       "id": "heart-seeking-bow",
+       "name": "Heart-Seeking Bow",
+       "note": "Coronacht · Unlocked with 1 Chthonic Key"
+      },
+      {
+       "id": "twin-fists-of-malphon",
+       "name": "Twin Fists of Malphon",
+       "note": "Malphon · Unlocked with 8 Chthonic Keys, once first four weapons are unlocked"
+      },
+      {
+       "id": "adamant-rail",
+       "name": "Adamant Rail",
+       "note": "Exagryph · Unlocked with 8 Chthonic Keys, once all other weapons are unlocked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aspects",
+   "name": "Weapon Aspects",
+   "about": "Unlock every aspect with Titan Blood, hidden ones too",
+   "achievement": "Infernal Arms",
+   "groups": [
+    {
+     "name": "Stygian Blade",
+     "items": [
+      {
+       "id": "stygian-blade-zagreus",
+       "name": "Aspect of Zagreus",
+       "note": ""
+      },
+      {
+       "id": "stygian-blade-nemesis",
+       "name": "Aspect of Nemesis",
+       "note": ""
+      },
+      {
+       "id": "stygian-blade-poseidon",
+       "name": "Aspect of Poseidon",
+       "note": ""
+      },
+      {
+       "id": "stygian-blade-arthur",
+       "name": "Aspect of Arthur",
+       "note": "Hidden · revealed by Nyx"
+      }
+     ]
+    },
+    {
+     "name": "Eternal Spear",
+     "items": [
+      {
+       "id": "eternal-spear-zagreus",
+       "name": "Aspect of Zagreus",
+       "note": ""
+      },
+      {
+       "id": "eternal-spear-achilles",
+       "name": "Aspect of Achilles",
+       "note": ""
+      },
+      {
+       "id": "eternal-spear-hades",
+       "name": "Aspect of Hades",
+       "note": ""
+      },
+      {
+       "id": "eternal-spear-guan-yu",
+       "name": "Aspect of Guan Yu",
+       "note": "Hidden · revealed by Achilles"
+      }
+     ]
+    },
+    {
+     "name": "Shield of Chaos",
+     "items": [
+      {
+       "id": "shield-of-chaos-zagreus",
+       "name": "Aspect of Zagreus",
+       "note": ""
+      },
+      {
+       "id": "shield-of-chaos-chaos",
+       "name": "Aspect of Chaos",
+       "note": ""
+      },
+      {
+       "id": "shield-of-chaos-zeus",
+       "name": "Aspect of Zeus",
+       "note": ""
+      },
+      {
+       "id": "shield-of-chaos-beowulf",
+       "name": "Aspect of Beowulf",
+       "note": "Hidden · revealed by Chaos"
+      }
+     ]
+    },
+    {
+     "name": "Heart-Seeking Bow",
+     "items": [
+      {
+       "id": "heart-seeking-bow-zagreus",
+       "name": "Aspect of Zagreus",
+       "note": ""
+      },
+      {
+       "id": "heart-seeking-bow-chiron",
+       "name": "Aspect of Chiron",
+       "note": ""
+      },
+      {
+       "id": "heart-seeking-bow-hera",
+       "name": "Aspect of Hera",
+       "note": ""
+      },
+      {
+       "id": "heart-seeking-bow-rama",
+       "name": "Aspect of Rama",
+       "note": "Hidden · revealed by Artemis"
+      }
+     ]
+    },
+    {
+     "name": "Twin Fists of Malphon",
+     "items": [
+      {
+       "id": "twin-fists-of-malphon-zagreus",
+       "name": "Aspect of Zagreus",
+       "note": ""
+      },
+      {
+       "id": "twin-fists-of-malphon-talos",
+       "name": "Aspect of Talos",
+       "note": ""
+      },
+      {
+       "id": "twin-fists-of-malphon-demeter",
+       "name": "Aspect of Demeter",
+       "note": ""
+      },
+      {
+       "id": "twin-fists-of-malphon-gilgamesh",
+       "name": "Aspect of Gilgamesh",
+       "note": "Hidden · revealed by Asterius"
+      }
+     ]
+    },
+    {
+     "name": "Adamant Rail",
+     "items": [
+      {
+       "id": "adamant-rail-zagreus",
+       "name": "Aspect of Zagreus",
+       "note": ""
+      },
+      {
+       "id": "adamant-rail-eris",
+       "name": "Aspect of Eris",
+       "note": ""
+      },
+      {
+       "id": "adamant-rail-hestia",
+       "name": "Aspect of Hestia",
+       "note": ""
+      },
+      {
+       "id": "adamant-rail-lucifer",
+       "name": "Aspect of Lucifer",
+       "note": "Hidden · revealed by Zeus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "keepsakes",
+   "name": "Keepsakes",
+   "about": "Get each one by gifting Nectar",
+   "achievement": "Something From Everyone",
+   "groups": [
+    {
+     "name": "From the Underworld",
+     "items": [
+      {
+       "id": "old-spiked-collar",
+       "name": "Old Spiked Collar",
+       "note": "From Cerberus"
+      },
+      {
+       "id": "myrmidon-bracer",
+       "name": "Myrmidon Bracer",
+       "note": "From Achilles"
+      },
+      {
+       "id": "black-shawl",
+       "name": "Black Shawl",
+       "note": "From Nyx"
+      },
+      {
+       "id": "pierced-butterfly",
+       "name": "Pierced Butterfly",
+       "note": "From Thanatos"
+      },
+      {
+       "id": "bone-hourglass",
+       "name": "Bone Hourglass",
+       "note": "From Charon"
+      },
+      {
+       "id": "chthonic-coin-purse",
+       "name": "Chthonic Coin Purse",
+       "note": "From Hypnos"
+      },
+      {
+       "id": "skull-earring",
+       "name": "Skull Earring",
+       "note": "From Megaera"
+      },
+      {
+       "id": "distant-memory",
+       "name": "Distant Memory",
+       "note": "From Orpheus"
+      },
+      {
+       "id": "harpy-feather-duster",
+       "name": "Harpy Feather Duster",
+       "note": "From Dusa"
+      },
+      {
+       "id": "lucky-tooth",
+       "name": "Lucky Tooth",
+       "note": "From Skelly"
+      },
+      {
+       "id": "cosmic-egg",
+       "name": "Cosmic Egg",
+       "note": "From Primordial Chaos"
+      },
+      {
+       "id": "shattered-shackle",
+       "name": "Shattered Shackle",
+       "note": "From Sisyphus"
+      },
+      {
+       "id": "evergreen-acorn",
+       "name": "Evergreen Acorn",
+       "note": "From Eurydice"
+      },
+      {
+       "id": "broken-spearpoint",
+       "name": "Broken Spearpoint",
+       "note": "From Patroclus"
+      },
+      {
+       "id": "pom-blossom",
+       "name": "Pom Blossom",
+       "note": "From Persephone"
+      },
+      {
+       "id": "sigil-of-the-dead",
+       "name": "Sigil of the Dead",
+       "note": "From Hades"
+      }
+     ]
+    },
+    {
+     "name": "From the Olympians",
+     "items": [
+      {
+       "id": "thunder-signet",
+       "name": "Thunder Signet",
+       "note": "From Zeus"
+      },
+      {
+       "id": "conch-shell",
+       "name": "Conch Shell",
+       "note": "From Poseidon"
+      },
+      {
+       "id": "owl-pendant",
+       "name": "Owl Pendant",
+       "note": "From Athena"
+      },
+      {
+       "id": "eternal-rose",
+       "name": "Eternal Rose",
+       "note": "From Aphrodite"
+      },
+      {
+       "id": "blood-filled-vial",
+       "name": "Blood-Filled Vial",
+       "note": "From Ares"
+      },
+      {
+       "id": "adamant-arrowhead",
+       "name": "Adamant Arrowhead",
+       "note": "From Artemis"
+      },
+      {
+       "id": "overflowing-cup",
+       "name": "Overflowing Cup",
+       "note": "From Dionysus"
+      },
+      {
+       "id": "lambent-plume",
+       "name": "Lambent Plume",
+       "note": "From Hermes"
+      },
+      {
+       "id": "frostbitten-horn",
+       "name": "Frostbitten Horn",
+       "note": "From Demeter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "companions",
+   "name": "Companions",
+   "about": "Get each one by gifting Ambrosia",
+   "achievement": "Complete Set",
+   "groups": [
+    {
+     "name": "Chthonic Companions",
+     "items": [
+      {
+       "id": "battie",
+       "name": "Battie",
+       "note": "From Megaera"
+      },
+      {
+       "id": "mort",
+       "name": "Mort",
+       "note": "From Thanatos"
+      },
+      {
+       "id": "rib",
+       "name": "Rib",
+       "note": "From Skelly"
+      },
+      {
+       "id": "shady",
+       "name": "Shady",
+       "note": "From Sisyphus"
+      },
+      {
+       "id": "fidi",
+       "name": "Fidi",
+       "note": "From Dusa"
+      },
+      {
+       "id": "antos",
+       "name": "Antos",
+       "note": "From Achilles"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

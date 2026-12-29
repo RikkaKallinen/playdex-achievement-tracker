@@ -1,0 +1,5702 @@
+{
+ "game": "Disney Dreamlight Valley",
+ "source": "https://disneydreamlightvalley.fandom.com/wiki/Collection",
+ "lists": [
+  {
+   "id": "characters",
+   "name": "Characters",
+   "about": "Bring every character to the Valley",
+   "groups": [
+    {
+     "name": "Dreamlight Valley",
+     "items": [
+      {
+       "id": "aladdin",
+       "name": "Aladdin",
+       "note": "Aladdin · Realm"
+      },
+      {
+       "id": "jasmine",
+       "name": "Jasmine",
+       "note": "Aladdin · Realm"
+      },
+      {
+       "id": "alice",
+       "name": "Alice",
+       "note": "Alice in Wonderland · Realm"
+      },
+      {
+       "id": "cheshire-cat",
+       "name": "Cheshire Cat",
+       "note": "Alice in Wonderland · Realm"
+      },
+      {
+       "id": "belle",
+       "name": "Belle",
+       "note": "Beauty and the Beast · Realm"
+      },
+      {
+       "id": "cogsworth",
+       "name": "Cogsworth",
+       "note": "Beauty and the Beast · Realm"
+      },
+      {
+       "id": "lumiere",
+       "name": "Lumiere",
+       "note": "Beauty and the Beast · Realm"
+      },
+      {
+       "id": "the-beast",
+       "name": "The Beast",
+       "note": "Beauty and the Beast · Realm"
+      },
+      {
+       "id": "cinderella",
+       "name": "Cinderella",
+       "note": "Cinderella"
+      },
+      {
+       "id": "the-fairy-godmother",
+       "name": "The Fairy Godmother",
+       "note": "Cinderella"
+      },
+      {
+       "id": "the-forgotten",
+       "name": "The Forgotten",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "mirabel",
+       "name": "Mirabel",
+       "note": "Encanto"
+      },
+      {
+       "id": "anna",
+       "name": "Anna",
+       "note": "Frozen · Realm"
+      },
+      {
+       "id": "elsa",
+       "name": "Elsa",
+       "note": "Frozen · Realm"
+      },
+      {
+       "id": "kristoff",
+       "name": "Kristoff",
+       "note": "Frozen"
+      },
+      {
+       "id": "olaf",
+       "name": "Olaf",
+       "note": "Frozen"
+      },
+      {
+       "id": "hercules",
+       "name": "Hercules",
+       "note": "Hercules · Realm"
+      },
+      {
+       "id": "phil",
+       "name": "Phil",
+       "note": "Hercules · Realm"
+      },
+      {
+       "id": "joy",
+       "name": "Joy",
+       "note": "Inside Out · Realm"
+      },
+      {
+       "id": "sadness",
+       "name": "Sadness",
+       "note": "Inside Out · Realm"
+      },
+      {
+       "id": "lady",
+       "name": "Lady",
+       "note": "Lady and the Tramp · Realm"
+      },
+      {
+       "id": "tramp",
+       "name": "Tramp",
+       "note": "Lady and the Tramp · Realm"
+      },
+      {
+       "id": "lilo",
+       "name": "Lilo",
+       "note": "Lilo & Stitch"
+      },
+      {
+       "id": "stitch",
+       "name": "Stitch",
+       "note": "Lilo & Stitch"
+      },
+      {
+       "id": "daisy",
+       "name": "Daisy",
+       "note": "Mickey & Friends"
+      },
+      {
+       "id": "donald-duck",
+       "name": "Donald Duck",
+       "note": "Mickey & Friends"
+      },
+      {
+       "id": "goofy",
+       "name": "Goofy",
+       "note": "Mickey & Friends"
+      },
+      {
+       "id": "mickey-mouse",
+       "name": "Mickey Mouse",
+       "note": "Mickey & Friends"
+      },
+      {
+       "id": "minnie-mouse",
+       "name": "Minnie Mouse",
+       "note": "Mickey & Friends"
+      },
+      {
+       "id": "scrooge-mcduck",
+       "name": "Scrooge McDuck",
+       "note": "Mickey & Friends"
+      },
+      {
+       "id": "maui",
+       "name": "Maui",
+       "note": "Moana · Realm"
+      },
+      {
+       "id": "moana",
+       "name": "Moana",
+       "note": "Moana · Realm"
+      },
+      {
+       "id": "mike-wazowski",
+       "name": "Mike Wazowski",
+       "note": "Monsters, Inc. · Realm"
+      },
+      {
+       "id": "sulley",
+       "name": "Sulley",
+       "note": "Monsters, Inc. · Realm"
+      },
+      {
+       "id": "mulan",
+       "name": "Mulan",
+       "note": "Mulan · Realm"
+      },
+      {
+       "id": "mushu",
+       "name": "Mushu",
+       "note": "Mulan · Realm"
+      },
+      {
+       "id": "peter-pan",
+       "name": "Peter Pan",
+       "note": "Peter Pan"
+      },
+      {
+       "id": "pocahontas",
+       "name": "Pocahontas",
+       "note": "Pocahontas"
+      },
+      {
+       "id": "remy",
+       "name": "Remy",
+       "note": "Ratatouille · Realm"
+      },
+      {
+       "id": "mother-gothel",
+       "name": "Mother Gothel",
+       "note": "Tangled"
+      },
+      {
+       "id": "nala",
+       "name": "Nala",
+       "note": "The Lion King · Realm"
+      },
+      {
+       "id": "pumbaa",
+       "name": "Pumbaa",
+       "note": "The Lion King · Realm"
+      },
+      {
+       "id": "scar",
+       "name": "Scar",
+       "note": "The Lion King"
+      },
+      {
+       "id": "simba",
+       "name": "Simba",
+       "note": "The Lion King · Realm"
+      },
+      {
+       "id": "timon",
+       "name": "Timon",
+       "note": "The Lion King · Realm"
+      },
+      {
+       "id": "ariel",
+       "name": "Ariel",
+       "note": "The Little Mermaid"
+      },
+      {
+       "id": "prince-eric",
+       "name": "Prince Eric",
+       "note": "The Little Mermaid"
+      },
+      {
+       "id": "ursula",
+       "name": "Ursula",
+       "note": "The Little Mermaid"
+      },
+      {
+       "id": "tiana",
+       "name": "Tiana",
+       "note": "The Princess and the Frog"
+      },
+      {
+       "id": "merlin",
+       "name": "Merlin",
+       "note": "The Sword in the Stone"
+      },
+      {
+       "id": "jack-skellington",
+       "name": "Jack Skellington",
+       "note": "Tim Burton's The Nightmare Before Christmas"
+      },
+      {
+       "id": "oogie-boogie",
+       "name": "Oogie Boogie",
+       "note": "Tim Burton's The Nightmare Before Christmas"
+      },
+      {
+       "id": "sally",
+       "name": "Sally",
+       "note": "Tim Burton's The Nightmare Before Christmas"
+      },
+      {
+       "id": "buzz-lightyear",
+       "name": "Buzz Lightyear",
+       "note": "Toy Story · Realm"
+      },
+      {
+       "id": "woody",
+       "name": "Woody",
+       "note": "Toy Story · Realm"
+      },
+      {
+       "id": "wall-e",
+       "name": "WALL•E",
+       "note": "WALL•E · Realm"
+      },
+      {
+       "id": "ralph",
+       "name": "Ralph",
+       "note": "Wreck-It Ralph"
+      },
+      {
+       "id": "vanellope",
+       "name": "Vanellope",
+       "note": "Wreck-It Ralph"
+      }
+     ]
+    },
+    {
+     "name": "Eternity Isle",
+     "items": [
+      {
+       "id": "jafar",
+       "name": "Jafar",
+       "note": "Aladdin"
+      },
+      {
+       "id": "gaston",
+       "name": "Gaston",
+       "note": "Beauty and the Beast"
+      },
+      {
+       "id": "oswald",
+       "name": "Oswald",
+       "note": "Oswald the Lucky Rabbit"
+      },
+      {
+       "id": "rapunzel",
+       "name": "Rapunzel",
+       "note": "Tangled"
+      },
+      {
+       "id": "eve",
+       "name": "EVE",
+       "note": "WALL•E"
+      }
+     ]
+    },
+    {
+     "name": "Storybook Vale",
+     "items": [
+      {
+       "id": "merida",
+       "name": "Merida",
+       "note": "Brave"
+      },
+      {
+       "id": "hades",
+       "name": "Hades",
+       "note": "Hercules"
+      },
+      {
+       "id": "aurora",
+       "name": "Aurora",
+       "note": "Sleeping Beauty"
+      },
+      {
+       "id": "maleficent",
+       "name": "Maleficent",
+       "note": "Sleeping Beauty"
+      },
+      {
+       "id": "flynn",
+       "name": "Flynn",
+       "note": "Tangled"
+      }
+     ]
+    },
+    {
+     "name": "Wishblossom Mountains",
+     "items": [
+      {
+       "id": "cruella",
+       "name": "Cruella",
+       "note": "One Hundred and One Dalmatians"
+      },
+      {
+       "id": "tinker-bell",
+       "name": "Tinker Bell",
+       "note": "Peter Pan"
+      },
+      {
+       "id": "snow-white",
+       "name": "Snow White",
+       "note": "Snow White"
+      },
+      {
+       "id": "tigger",
+       "name": "Tigger",
+       "note": "Winnie the Pooh"
+      }
+     ]
+    },
+    {
+     "name": "Honeyglow Woods",
+     "items": [
+      {
+       "id": "eeyore",
+       "name": "Eeyore",
+       "note": "Winnie the Pooh"
+      },
+      {
+       "id": "piglet",
+       "name": "Piglet",
+       "note": "Winnie the Pooh"
+      },
+      {
+       "id": "winnie-the-pooh",
+       "name": "Winnie the Pooh",
+       "note": "Winnie the Pooh"
+      }
+     ]
+    },
+    {
+     "name": "Keepsake Sea",
+     "items": [
+      {
+       "id": "milo",
+       "name": "Milo",
+       "note": "Atlantis"
+      },
+      {
+       "id": "megara",
+       "name": "Megara",
+       "note": "Hercules"
+      },
+      {
+       "id": "captain-hook",
+       "name": "Captain Hook",
+       "note": "Peter Pan"
+      },
+      {
+       "id": "wendy",
+       "name": "Wendy",
+       "note": "Peter Pan"
+      },
+      {
+       "id": "captain-jack-sparrow",
+       "name": "Captain Jack Sparrow",
+       "note": "Pirates of the Caribbean"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "critters",
+   "name": "Critters",
+   "about": "Befriend every critter, in every colour",
+   "groups": [
+    {
+     "name": "Crocodiles",
+     "items": [
+      {
+       "id": "blue-crocodile",
+       "name": "Blue Crocodile",
+       "note": "Glade of Trust · Mon, Wed, Fri, Sun"
+      },
+      {
+       "id": "classic-crocodile",
+       "name": "Classic Crocodile",
+       "note": "Glade of Trust · Mon, Thu, Sat, Sun"
+      },
+      {
+       "id": "golden-crocodile",
+       "name": "Golden Crocodile",
+       "note": "Glade of Trust · Tue, Thu, Fri, Sun"
+      },
+      {
+       "id": "pink-crocodile",
+       "name": "Pink Crocodile",
+       "note": "Glade of Trust · Sat"
+      },
+      {
+       "id": "red-crocodile",
+       "name": "Red Crocodile",
+       "note": "Glade of Trust · Tue, Wed, Sat, Sun"
+      },
+      {
+       "id": "white-crocodile",
+       "name": "White Crocodile",
+       "note": "Glade of Trust · Sun"
+      }
+     ]
+    },
+    {
+     "name": "Foxes",
+     "items": [
+      {
+       "id": "black-fox",
+       "name": "Black Fox",
+       "note": "Frosted Heights · Tue, Wed, Sat, Sun"
+      },
+      {
+       "id": "blue-fox",
+       "name": "Blue Fox",
+       "note": "Frosted Heights · Tue, Thu, Fri, Sun"
+      },
+      {
+       "id": "classic-fox",
+       "name": "Classic Fox",
+       "note": "Frosted Heights · Mon, Wed, Fri, Sun"
+      },
+      {
+       "id": "red-fox",
+       "name": "Red Fox",
+       "note": "Frosted Heights · Sat"
+      },
+      {
+       "id": "white-fox",
+       "name": "White Fox",
+       "note": "Frosted Heights · Mon, Thu, Sat, Sun"
+      }
+     ]
+    },
+    {
+     "name": "Rabbits",
+     "items": [
+      {
+       "id": "black-rabbit",
+       "name": "Black Rabbit",
+       "note": "Peaceful Meadow · Mon, Wed, Fri, Sun"
+      },
+      {
+       "id": "brown-rabbit",
+       "name": "Brown Rabbit",
+       "note": "Peaceful Meadow · Tue, Wed, Sat, Sun"
+      },
+      {
+       "id": "calico-rabbit",
+       "name": "Calico Rabbit",
+       "note": "Peaceful Meadow · Thu"
+      },
+      {
+       "id": "classic-rabbit",
+       "name": "Classic Rabbit",
+       "note": "Peaceful Meadow · Mon, Thu, Sat, Sun"
+      },
+      {
+       "id": "white-rabbit",
+       "name": "White Rabbit",
+       "note": "Peaceful Meadow · Tue, Thu, Fri, Sun"
+      }
+     ]
+    },
+    {
+     "name": "Raccoons",
+     "items": [
+      {
+       "id": "black-raccoon",
+       "name": "Black Raccoon",
+       "note": "Forest of Valor · Tue, Wed, Sat, Sun"
+      },
+      {
+       "id": "blue-raccoon",
+       "name": "Blue Raccoon",
+       "note": "Forest of Valor · Wed"
+      },
+      {
+       "id": "classic-raccoon",
+       "name": "Classic Raccoon",
+       "note": "Forest of Valor · Mon, Thu, Sat, Sun"
+      },
+      {
+       "id": "red-raccoon",
+       "name": "Red Raccoon",
+       "note": "Forest of Valor · Mon, Wed, Fri, Sun"
+      },
+      {
+       "id": "white-raccoon",
+       "name": "White Raccoon",
+       "note": "Forest of Valor · Tue, Thu, Fri, Sun"
+      }
+     ]
+    },
+    {
+     "name": "Ravens",
+     "items": [
+      {
+       "id": "blue-raven",
+       "name": "Blue Raven",
+       "note": "Forgotten Lands · Tue, Thu, Fri, Sun"
+      },
+      {
+       "id": "brown-raven",
+       "name": "Brown Raven",
+       "note": "Forgotten Lands · Tue"
+      },
+      {
+       "id": "classic-raven",
+       "name": "Classic Raven",
+       "note": "Forgotten Lands · Mon, Thu, Sat, Sun"
+      },
+      {
+       "id": "red-raven",
+       "name": "Red Raven",
+       "note": "Forgotten Lands · Mon, Wed, Fri, Sun"
+      },
+      {
+       "id": "white-raven",
+       "name": "White Raven",
+       "note": "Forgotten Lands · Tue, Wed, Sat, Sun"
+      }
+     ]
+    },
+    {
+     "name": "Sea Turtles",
+     "items": [
+      {
+       "id": "black-sea-turtle",
+       "name": "Black Sea Turtle",
+       "note": "Dazzle Beach · Mon"
+      },
+      {
+       "id": "brown-sea-turtle",
+       "name": "Brown Sea Turtle",
+       "note": "Dazzle Beach · Mon, Wed, Fri, Sun"
+      },
+      {
+       "id": "classic-sea-turtle",
+       "name": "Classic Sea Turtle",
+       "note": "Dazzle Beach · Mon, Thu, Sat, Sun"
+      },
+      {
+       "id": "purple-sea-turtle",
+       "name": "Purple Sea Turtle",
+       "note": "Dazzle Beach · Tue, Thu, Fri, Sun"
+      },
+      {
+       "id": "white-sea-turtle",
+       "name": "White Sea Turtle",
+       "note": "Dazzle Beach · Tue, Wed, Sat, Sun"
+      }
+     ]
+    },
+    {
+     "name": "Squirrels",
+     "items": [
+      {
+       "id": "black-squirrel",
+       "name": "Black Squirrel",
+       "note": "Plaza · Tue, Thu, Fri, Sun"
+      },
+      {
+       "id": "classic-squirrel",
+       "name": "Classic Squirrel",
+       "note": "Plaza · Mon, Thu, Sat, Sun"
+      },
+      {
+       "id": "gray-squirrel",
+       "name": "Gray Squirrel",
+       "note": "Plaza · Tue, Wed, Sat, Sun"
+      },
+      {
+       "id": "red-squirrel",
+       "name": "Red Squirrel",
+       "note": "Plaza · Mon, Wed, Fri, Sun"
+      },
+      {
+       "id": "white-squirrel",
+       "name": "White Squirrel",
+       "note": "Plaza · Sun"
+      }
+     ]
+    },
+    {
+     "name": "Sunbirds",
+     "items": [
+      {
+       "id": "emerald-sunbird",
+       "name": "Emerald Sunbird",
+       "note": "Sunlit Plateau · Tue, Wed, Sat, Sun"
+      },
+      {
+       "id": "golden-sunbird",
+       "name": "Golden Sunbird",
+       "note": "Sunlit Plateau · Tue, Thu, Fri, Sun"
+      },
+      {
+       "id": "orchid-sunbird",
+       "name": "Orchid Sunbird",
+       "note": "Sunlit Plateau · Fri"
+      },
+      {
+       "id": "red-sunbird",
+       "name": "Red Sunbird",
+       "note": "Sunlit Plateau · Mon, Thu, Sat, Sun"
+      },
+      {
+       "id": "turquoise-sunbird",
+       "name": "Turquoise Sunbird",
+       "note": "Sunlit Plateau · Mon, Wed, Fri, Sun"
+      }
+     ]
+    },
+    {
+     "name": "Baby Dragons",
+     "items": [
+      {
+       "id": "blue-baby-dragon",
+       "name": "Blue Baby Dragon",
+       "note": "The Wild Woods · Tue, Wed, Thu, Fri"
+      },
+      {
+       "id": "green-baby-dragon",
+       "name": "Green Baby Dragon",
+       "note": "The Fallen Fortress · Mon, Tue, Wed, Thu, Sun"
+      },
+      {
+       "id": "purple-baby-dragon",
+       "name": "Purple Baby Dragon",
+       "note": "The Beanstalk Marshes · Every day"
+      },
+      {
+       "id": "red-baby-dragon",
+       "name": "Red Baby Dragon",
+       "note": "Teapot Falls · Mon, Sat, Sun"
+      }
+     ]
+    },
+    {
+     "name": "Owls",
+     "items": [
+      {
+       "id": "brown-owl",
+       "name": "Brown Owl",
+       "note": "The Library of Lore · Mon, Tue, Wed, Thu, Fri"
+      },
+      {
+       "id": "dark-owl",
+       "name": "Dark Owl",
+       "note": "The Library of Lore · Sat, Sun"
+      },
+      {
+       "id": "white-owl",
+       "name": "White Owl",
+       "note": "The Bind · Every day"
+      },
+      {
+       "id": "purple-owl",
+       "name": "Purple Owl",
+       "note": "The Bind · Every day"
+      }
+     ]
+    },
+    {
+     "name": "Pegasi",
+     "items": [
+      {
+       "id": "blue-pegasus",
+       "name": "Blue Pegasus",
+       "note": "The Fiery Plains · Mon, Tue, Wed"
+      },
+      {
+       "id": "peach-pegasus",
+       "name": "Peach Pegasus",
+       "note": "Mount Olympus · Every day"
+      },
+      {
+       "id": "pink-pegasus",
+       "name": "Pink Pegasus",
+       "note": "The Elysian Fields · Thu, Fri, Sat, Sun"
+      },
+      {
+       "id": "yellow-pegasus",
+       "name": "Yellow Pegasus",
+       "note": "The Statue's Shadow · Tue, Wed, Thu, Fri, Sat, Sun"
+      }
+     ]
+    },
+    {
+     "name": "Capybaras",
+     "items": [
+      {
+       "id": "black-and-white-capybara",
+       "name": "Black and White Capybara",
+       "note": "The Promenade · Tue, Thu, Fri, Sat, Sun"
+      },
+      {
+       "id": "blue-striped-capybara",
+       "name": "Blue Striped Capybara",
+       "note": "The Grove · Mon, Tue, Wed, Thu, Sat"
+      },
+      {
+       "id": "classic-capybara",
+       "name": "Classic Capybara",
+       "note": "The Grasslands · Every day"
+      },
+      {
+       "id": "gray-spotted-capybara",
+       "name": "Gray Spotted Capybara",
+       "note": "The Lagoon · Mon, Tue, Wed, Fri, Sun"
+      },
+      {
+       "id": "red-and-white-striped-capybara",
+       "name": "Red and White Striped Capybara",
+       "note": "The Lagoon · Sat, Sun"
+      }
+     ]
+    },
+    {
+     "name": "Cobras",
+     "items": [
+      {
+       "id": "blue-and-red-striped-cobra",
+       "name": "Blue and Red Striped Cobra",
+       "note": "The Wastes · Mon, Tue, Thu, Sat, Sun"
+      },
+      {
+       "id": "classic-cobra",
+       "name": "Classic Cobra",
+       "note": "The Plains · Every day"
+      },
+      {
+       "id": "green-and-white-striped-cobra",
+       "name": "Green and White Striped Cobra",
+       "note": "The Borderlands · Thu"
+      },
+      {
+       "id": "pink-spotted-cobra",
+       "name": "Pink Spotted Cobra",
+       "note": "The Oasis · Mon, Wed, Thu, Fri, Sun"
+      },
+      {
+       "id": "yellow-and-purple-striped-cobra",
+       "name": "Yellow and Purple Striped Cobra",
+       "note": "The Borderlands · Tue, Wed, Thu, Sat, Sun"
+      }
+     ]
+    },
+    {
+     "name": "Monkeys",
+     "items": [
+      {
+       "id": "beige-monkey",
+       "name": "Beige Monkey",
+       "note": "The Ruins · Mon, Wed, Thu, Fri, Sun"
+      },
+      {
+       "id": "black-and-brown-monkey",
+       "name": "Black and Brown Monkey",
+       "note": "The Courtyard · Tue, Wed, Thu, Sat, Sun"
+      },
+      {
+       "id": "black-and-gray-monkey",
+       "name": "Black and Gray Monkey",
+       "note": "The Ruins · Tue"
+      },
+      {
+       "id": "classic-monkey",
+       "name": "Classic Monkey",
+       "note": "The Docks · Every day"
+      },
+      {
+       "id": "red-and-beige-monkey",
+       "name": "Red and Beige Monkey",
+       "note": "The Overlook · Mon, Tue, Wed, Fri, Sat, Sun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fish",
+   "name": "Fish",
+   "about": "Catch one of each",
+   "groups": [
+    {
+     "name": "Fish",
+     "items": [
+      {
+       "id": "anglerfish",
+       "name": "Anglerfish",
+       "note": "Forgotten Lands · Golden Ripples"
+      },
+      {
+       "id": "balloon-fish",
+       "name": "Balloon Fish",
+       "note": "Sundae Shores, Pixie Flats, Hunny Falls, Hundred-Acre Fields"
+      },
+      {
+       "id": "bass",
+       "name": "Bass",
+       "note": "Peaceful Meadow, Forest of Valor, Sunlit Plateau, Frosted Heights, The Oasis, The Grasslands, The Promenade, The Grove, The Lagoon"
+      },
+      {
+       "id": "bream",
+       "name": "Bream",
+       "note": "Peaceful Meadow · Blue Ripples"
+      },
+      {
+       "id": "brilliant-blue-starfish",
+       "name": "Brilliant Blue Starfish",
+       "note": "The Oasis · Golden Ripples at night (from 6 PM to 5 AM)"
+      },
+      {
+       "id": "carp",
+       "name": "Carp",
+       "note": "Forest of Valor, Sunlit Plateau · Blue Ripples"
+      },
+      {
+       "id": "catfish",
+       "name": "Catfish",
+       "note": "Peaceful Meadow · Golden Ripples"
+      },
+      {
+       "id": "cod",
+       "name": "Cod",
+       "note": "Dazzle Beach, Glade of Trust, Forgotten Lands, The Docks, The Overlook"
+      },
+      {
+       "id": "crab",
+       "name": "Crab",
+       "note": "Frosted Heights · Blue Ripples"
+      },
+      {
+       "id": "dunebopper",
+       "name": "Dunebopper",
+       "note": "The Oasis · Blue Ripples"
+      },
+      {
+       "id": "electric-eel",
+       "name": "Electric Eel",
+       "note": "The Grasslands, The Promenade · Golden Ripples"
+      },
+      {
+       "id": "festive-anglerfish",
+       "name": "Festive Anglerfish",
+       "note": "Forgotten Lands · In the Green-Red Ripples at night (from 6 PM to 5 AM) from December 18 to December 31."
+      },
+      {
+       "id": "festive-bass",
+       "name": "Festive Bass",
+       "note": "Peaceful Meadow · In the Green-Red Ripples from December 18 to December 31."
+      },
+      {
+       "id": "festive-fugu",
+       "name": "Festive Fugu",
+       "note": "Dazzle Beach · In the Green-Red Ripples during the rain from December 18 to December 31."
+      },
+      {
+       "id": "festive-salmon",
+       "name": "Festive Salmon",
+       "note": "Sunlit Plateau · In the Green-Red Ripples from December 18 to December 31."
+      },
+      {
+       "id": "festive-squid",
+       "name": "Festive Squid",
+       "note": "Glade of Trust · In the Green-Red Ripples from December 18 to December 31."
+      },
+      {
+       "id": "flying-fish",
+       "name": "Flying Fish",
+       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+      },
+      {
+       "id": "fugu",
+       "name": "Fugu",
+       "note": "Dazzle Beach · Golden Ripples during the rain"
+      },
+      {
+       "id": "goose-feathers",
+       "name": "Goose Feathers",
+       "note": "Sundae Shores, Pixie Flats, Hunny Falls, Hundred-Acre Fields"
+      },
+      {
+       "id": "here-and-there-fish",
+       "name": "Here and There Fish",
+       "note": "Everywhere · In any Ripple in the morning (from 6 AM to 10 AM) and evening (from 6 PM to 10 PM), after completing the \"Here and There and Back Again\" quest."
+      },
+      {
+       "id": "herring",
+       "name": "Herring",
+       "note": "Dazzle Beach, Glade of Trust · White Ripples"
+      },
+      {
+       "id": "hippocampus",
+       "name": "Hippocampus",
+       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+      },
+      {
+       "id": "honey-coral",
+       "name": "Honey Coral",
+       "note": "Sundae Shores, Pixie Flats, Hunny Falls, Hundred-Acre Fields"
+      },
+      {
+       "id": "jellied-fish",
+       "name": "Jellied Fish",
+       "note": "Runway River, Paisley Park, Modish Marsh, Haute Plateau"
+      },
+      {
+       "id": "kingfish",
+       "name": "Kingfish",
+       "note": "Dazzle Beach · Blue Ripples at night (from 6 PM to 5 AM)"
+      },
+      {
+       "id": "koi",
+       "name": "Koi",
+       "note": "The Bind · Beyond the Ripples, White Ripples"
+      },
+      {
+       "id": "lamprey",
+       "name": "Lamprey",
+       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+      },
+      {
+       "id": "lancetfish",
+       "name": "Lancetfish",
+       "note": "Forgotten Lands · Blue Ripple"
+      },
+      {
+       "id": "lobster",
+       "name": "Lobster",
+       "note": "Glade of Trust · Golden Ripples"
+      },
+      {
+       "id": "measuring-tape-snail",
+       "name": "Measuring-Tape Snail",
+       "note": "Runway River, Paisley Park, Modish Marsh, Haute Plateau"
+      },
+      {
+       "id": "mountain-whitefish",
+       "name": "Mountain Whitefish",
+       "note": "Wishblossom Ranch, Ranch Highlands, Silver Summit, Delver Dale, Wishing Way"
+      },
+      {
+       "id": "mussel",
+       "name": "Mussel",
+       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+      },
+      {
+       "id": "octopus",
+       "name": "Octopus",
+       "note": "The Docks, The Overlook · Blue Ripple"
+      },
+      {
+       "id": "old-braided-rope",
+       "name": "Old Braided Rope",
+       "note": "Wishblossom Ranch, Ranch Highlands, Silver Summit, Delver Dale, Wishing Way"
+      },
+      {
+       "id": "perch",
+       "name": "Perch",
+       "note": "Forest of Valor, Sunlit Plateau, The Grove, The Lagoon · White Ripple"
+      },
+      {
+       "id": "pike",
+       "name": "Pike",
+       "note": "Forest of Valor · Golden Ripples"
+      },
+      {
+       "id": "piranha",
+       "name": "Piranha",
+       "note": "The Lagoon · Golden Ripples"
+      },
+      {
+       "id": "pirarucu",
+       "name": "Pirarucu",
+       "note": "The Grasslands, The Promenade, The Grove, The Lagoon · Blue Ripples"
+      },
+      {
+       "id": "pretty-pink-starfish",
+       "name": "Pretty Pink Starfish",
+       "note": "The Oasis · Golden Ripples"
+      },
+      {
+       "id": "prisma-shrimp",
+       "name": "Prisma Shrimp",
+       "note": "The Grove · Golden Ripples"
+      },
+      {
+       "id": "rainbow-trout",
+       "name": "Rainbow Trout",
+       "note": "Peaceful Meadow, Forest of Valor, The Oasis · White Ripples"
+      },
+      {
+       "id": "red-alpine-bass",
+       "name": "Red Alpine Bass",
+       "note": "Wishblossom Ranch, Ranch Highlands, Silver Summit, Delver Dale, Wishing Way"
+      },
+      {
+       "id": "robot-fish",
+       "name": "Robot Fish",
+       "note": "The Docks, The Overlook · Golden Ripples"
+      },
+      {
+       "id": "salmon",
+       "name": "Salmon",
+       "note": "Sunlit Plateau, Frosted Heights, The Grasslands, The Promenade · White Ripples"
+      },
+      {
+       "id": "sand-fish",
+       "name": "Sand Fish",
+       "note": "The Plains, The Wasted, The Borderlands · White Ripples"
+      },
+      {
+       "id": "sand-worm",
+       "name": "Sand Worm",
+       "note": "The Plains, The Wasted, The Borderlands · Golden Ripples"
+      },
+      {
+       "id": "satin-finned-betta",
+       "name": "Satin-Finned Betta",
+       "note": "Runway River, Paisley Park, Modish Marsh, Haute Plateau"
+      },
+      {
+       "id": "scorpion",
+       "name": "Scorpion",
+       "note": "The Plains, The Wasted, The Borderlands · Blue Ripples"
+      },
+      {
+       "id": "sea-snail",
+       "name": "Sea Snail",
+       "note": "The Docks, The Overlook · Blue Ripples"
+      },
+      {
+       "id": "sea-wolf",
+       "name": "Sea Wolf",
+       "note": "The Bind · White Ripples, Blue Ripples"
+      },
+      {
+       "id": "seaweed",
+       "name": "Seaweed",
+       "note": "Everywhere in the Village, as well as in, The Grasslands, The Promenade, The Grove, The Lagoon · Beyond the Ripples"
+      },
+      {
+       "id": "shad",
+       "name": "Shad",
+       "note": "The Docks, The Overlook · White Ripples"
+      },
+      {
+       "id": "shrimp",
+       "name": "Shrimp",
+       "note": "Dazzle Beach · Blue Ripples"
+      },
+      {
+       "id": "skeleton-fish",
+       "name": "Skeleton Fish",
+       "note": "The Plains, The Wasted, The Borderlands · Blue Ripples"
+      },
+      {
+       "id": "sole",
+       "name": "Sole",
+       "note": "Forgotten Lands, The Docks, The Overlook · White Ripples"
+      },
+      {
+       "id": "sorcerer-hat-hermit-crab",
+       "name": "Sorcerer Hat Hermit Crab",
+       "note": "The Bind · Golden Ripples"
+      },
+      {
+       "id": "squid",
+       "name": "Squid",
+       "note": "Glade of Trust, Forgotten Lands · Blue Ripples"
+      },
+      {
+       "id": "stygian-mudskipper",
+       "name": "Stygian Mudskipper",
+       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+      },
+      {
+       "id": "swordfish",
+       "name": "Swordfish",
+       "note": "Dazzle Beach · Golden Ripples"
+      },
+      {
+       "id": "tigger-fish",
+       "name": "Tigger Fish",
+       "note": "Sundae Shores, Pixie Flats, Hunny Falls, Hundred-Acre Fields"
+      },
+      {
+       "id": "tilapia",
+       "name": "Tilapia",
+       "note": "Sunlit Plateau, Frosted Heights · Blue Ripples"
+      },
+      {
+       "id": "tuna",
+       "name": "Tuna",
+       "note": "Glade of Trust, Forgotten Lands · White Ripples"
+      },
+      {
+       "id": "walleye",
+       "name": "Walleye",
+       "note": "Sunlit Plateau · Golden Ripples"
+      },
+      {
+       "id": "white-sturgeon",
+       "name": "White Sturgeon",
+       "note": "Frosted Heights · Golden Ripples"
+      },
+      {
+       "id": "wire-coat-hanger",
+       "name": "Wire Coat Hanger",
+       "note": "Runway River, Paisley Park, Modish Marsh, Haute Plateau"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "foraging",
+   "name": "Foraging",
+   "about": "Gather one of each",
+   "groups": [
+    {
+     "name": "Crafting Materials",
+     "items": [
+      {
+       "id": "amber",
+       "name": "Amber",
+       "note": "Digging · The Grasslands, The Promenade, The Grove, The Lagoon"
+      },
+      {
+       "id": "blue-button",
+       "name": "Blue Button",
+       "note": "Fishing only during the Dreamlight Parks Fest · Peaceful Meadow, Dazzle Beach"
+      },
+      {
+       "id": "bones",
+       "name": "Bones",
+       "note": "Digging · The Plains, The Wastes, The Oasis, The Borderlands"
+      },
+      {
+       "id": "broken-weapon",
+       "name": "Broken Weapon",
+       "note": "Digging · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+      },
+      {
+       "id": "clay",
+       "name": "Clay",
+       "note": "Digging, Kristoff's Stall · Glade of Trust, Sunlit Plateau, Forgotten Lands"
+      },
+      {
+       "id": "common-club-rush",
+       "name": "Common Club Rush",
+       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+      },
+      {
+       "id": "copper",
+       "name": "Copper",
+       "note": "Everywhere on Eternity Isle"
+      },
+      {
+       "id": "cotton",
+       "name": "Cotton",
+       "note": "Gardening with Cotton Seed · Sunlit Plateau"
+      },
+      {
+       "id": "crystal",
+       "name": "Crystal",
+       "note": "Foraging · Forgotten Lands"
+      },
+      {
+       "id": "dark-wood",
+       "name": "Dark Wood",
+       "note": "Foraging · Forgotten Lands"
+      },
+      {
+       "id": "dream-shard",
+       "name": "Dream Shard",
+       "note": "Feeding Critters, Digging, Night Thorns · Everywhere"
+      },
+      {
+       "id": "dry-wood",
+       "name": "Dry Wood",
+       "note": "Foraging, Kristoff's Stall · Forgotten Lands, Frosted Heights, Sunlit Plateau"
+      },
+      {
+       "id": "fairy-bubbles",
+       "name": "Fairy Bubbles",
+       "note": "Digging · The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+      },
+      {
+       "id": "festive-wrapping-paper",
+       "name": "Festive Wrapping Paper",
+       "note": "Foraging only during the The Gift of Giving Event · Plaza near Scrooge's Store"
+      },
+      {
+       "id": "gravel",
+       "name": "Gravel",
+       "note": "Digging · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+      },
+      {
+       "id": "green-button",
+       "name": "Green Button",
+       "note": "Event Quests · Everywhere"
+      },
+      {
+       "id": "hardwood",
+       "name": "Hardwood",
+       "note": "Foraging, Kristoff's Stall · Forgotten Lands, Frosted Heights, Sunlit Plateau, Glade of Trust, Forest of Valor"
+      },
+      {
+       "id": "iron-ore",
+       "name": "Iron Ore",
+       "note": "Mining · Forgotten Lands, Frosted Heights, Sunlit Plateau, Glade of Trust, Forest of Valor, Vitalys Mines"
+      },
+      {
+       "id": "marble",
+       "name": "Marble",
+       "note": "Mining · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+      },
+      {
+       "id": "moss",
+       "name": "Moss",
+       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes, The Bind"
+      },
+      {
+       "id": "mud",
+       "name": "Mud",
+       "note": "Digging · The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes, The Bind"
+      },
+      {
+       "id": "night-shard",
+       "name": "Night Shard",
+       "note": "Feeding Critters, Digging, Night Thorns · Everywhere"
+      },
+      {
+       "id": "oasis-glass",
+       "name": "Oasis Glass",
+       "note": "The Plains, The Wastes, The Oasis, The Borderlands"
+      },
+      {
+       "id": "pearl",
+       "name": "Pearl",
+       "note": "Digging · The Docks, The Courtyard, The Overlook, The Ruins"
+      },
+      {
+       "id": "pebbles",
+       "name": "Pebbles",
+       "note": "Foraging, Kristoff's Stall · Dazzle Beach, Forest of Valor, Sunlit Plateau, Forgotten Lands"
+      },
+      {
+       "id": "petrified-wood",
+       "name": "Petrified Wood",
+       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes, The Library of Lore, The Bind"
+      },
+      {
+       "id": "pine-cone",
+       "name": "Pine Cone",
+       "note": "Foraging · The Bind"
+      },
+      {
+       "id": "pixel-shard",
+       "name": "Pixel Shard",
+       "note": "Multiplayer · Everywhere"
+      },
+      {
+       "id": "posidonia",
+       "name": "Posidonia",
+       "note": "Fishing · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+      },
+      {
+       "id": "purple-button",
+       "name": "Purple Button",
+       "note": "Crafting · Everywhere"
+      },
+      {
+       "id": "quartz",
+       "name": "Quartz",
+       "note": "The Docks, The Courtyard, The Overlook, The Ruins"
+      },
+      {
+       "id": "rainbow-rose-bouquet",
+       "name": "Rainbow Rose Bouquet",
+       "note": ""
+      },
+      {
+       "id": "red-algae",
+       "name": "Red Algae",
+       "note": "Fishing · Everywhere"
+      },
+      {
+       "id": "red-button",
+       "name": "Red Button",
+       "note": "Foraging only during the Dreamlight Parks Fest · Villager houses"
+      },
+      {
+       "id": "rich-soil",
+       "name": "Rich Soil",
+       "note": "Gardening · Everywhere"
+      },
+      {
+       "id": "sand",
+       "name": "Sand",
+       "note": "Digging, Kristoff's Stall · Dazzle Beach"
+      },
+      {
+       "id": "sea-monster-tooth",
+       "name": "Sea Monster Tooth",
+       "note": "Fishing · The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+      },
+      {
+       "id": "snowball",
+       "name": "Snowball",
+       "note": "Foraging, Kristoff’s Stall · Frosted Heights"
+      },
+      {
+       "id": "softwood",
+       "name": "Softwood",
+       "note": "Foraging, Kristoff’s Stall · Forgotten Lands, Frosted Heights, Sunlit Plateau, Glade of Trust, Forest of Valor, Peaceful Meadow, Plaza"
+      },
+      {
+       "id": "soil",
+       "name": "Soil",
+       "note": "Digging · Forgotten Lands, Frosted Heights, Sunlit Plateau, Glade of Trust, Forest of Valor, Peaceful Meadow, Plaza"
+      },
+      {
+       "id": "stone",
+       "name": "Stone",
+       "note": "Mining, Kristoff’s Stall · Dreamlight Valley, The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+      },
+      {
+       "id": "three-leaf-clover",
+       "name": "Three-Leaf Clover",
+       "note": "Foraging only during the Lucky You! · Dreamlight Valley"
+      },
+      {
+       "id": "tin",
+       "name": "Tin",
+       "note": "Mining · The Plains, The Wastes, The Oasis, The Borderlands"
+      },
+      {
+       "id": "tropical-wood",
+       "name": "Tropical Wood",
+       "note": "Foraging · The Grasslands, The Promenade, The Grove, The Lagoon"
+      },
+      {
+       "id": "volcanic-rock",
+       "name": "Volcanic Rock",
+       "note": "Digging · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus, The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+      },
+      {
+       "id": "wrought-iron",
+       "name": "Wrought Iron",
+       "note": "Crafting · Everywhere"
+      },
+      {
+       "id": "zinc",
+       "name": "Zinc",
+       "note": "The Grasslands, The Promenade, The Grove, The Lagoon"
+      }
+     ]
+    },
+    {
+     "name": "Flowers",
+     "items": [
+      {
+       "id": "beige-tale-cone-flower",
+       "name": "Beige Tale Cone Flower",
+       "note": "The Bind"
+      },
+      {
+       "id": "black-glass-like-flowers",
+       "name": "Black Glass-Like Flowers",
+       "note": "The Plains, The Wastes"
+      },
+      {
+       "id": "black-passion-lily",
+       "name": "Black Passion Lily",
+       "note": "Frosted Heights"
+      },
+      {
+       "id": "blue-falling-penstemon",
+       "name": "Blue Falling Penstemon",
+       "note": "Plaza"
+      },
+      {
+       "id": "blue-glass-like-flowers",
+       "name": "Blue Glass-Like Flowers",
+       "note": "The Plains, The Wastes"
+      },
+      {
+       "id": "blue-hydrangea",
+       "name": "Blue Hydrangea",
+       "note": "Dazzle Beach"
+      },
+      {
+       "id": "blue-luminescent-flower",
+       "name": "Blue Luminescent Flower",
+       "note": "The Overlook, The Ruins"
+      },
+      {
+       "id": "blue-marsh-milkweed",
+       "name": "Blue Marsh Milkweed",
+       "note": "Glade of Trust"
+      },
+      {
+       "id": "blue-passion-lily",
+       "name": "Blue Passion Lily",
+       "note": "Frosted Heights"
+      },
+      {
+       "id": "blue-star-lily",
+       "name": "Blue Star Lily",
+       "note": "Forest of Valor"
+      },
+      {
+       "id": "blue-tale-cone-flower",
+       "name": "Blue Tale Cone Flower",
+       "note": "The Bind"
+      },
+      {
+       "id": "crimson-eternal-poppies",
+       "name": "Crimson Eternal Poppies",
+       "note": "The Elysian Fields, Mount Olympus"
+      },
+      {
+       "id": "dandelion",
+       "name": "Dandelion",
+       "note": "Plaza"
+      },
+      {
+       "id": "dusty-violet-rose",
+       "name": "Dusty Violet Rose",
+       "note": "The Wild Woods, The Beanstalk Marshes"
+      },
+      {
+       "id": "fuchsia-eternal-poppies",
+       "name": "Fuchsia Eternal Poppies",
+       "note": "The Fiery Plains, Mount Olympus"
+      },
+      {
+       "id": "goldenrod-eternal-poppies",
+       "name": "Goldenrod Eternal Poppies",
+       "note": "The Fiery Plains, The Statue's Shadow"
+      },
+      {
+       "id": "green-fly-trap",
+       "name": "Green Fly Trap",
+       "note": "The Grasslands, The Promenade"
+      },
+      {
+       "id": "green-glass-like-flowers",
+       "name": "Green Glass-Like Flowers",
+       "note": "The Plains, The Wastes"
+      },
+      {
+       "id": "green-luminescent-flower",
+       "name": "Green Luminescent Flower",
+       "note": "The Overlook, The Ruins"
+      },
+      {
+       "id": "green-passion-lily",
+       "name": "Green Passion Lily",
+       "note": "Frosted Heights"
+      },
+      {
+       "id": "green-rising-penstemon",
+       "name": "Green Rising Penstemon",
+       "note": "Peaceful Meadow"
+      },
+      {
+       "id": "olive-green-tale-cone-flower",
+       "name": "Olive Green Tale Cone Flower",
+       "note": "The Bind"
+      },
+      {
+       "id": "orange-red-marsh-milkweed",
+       "name": "Orange & Red Marsh Milkweed",
+       "note": "Glade of Trust"
+      },
+      {
+       "id": "orange-bird-of-paradise",
+       "name": "Orange Bird of Paradise",
+       "note": "The Docks, The Courtyars"
+      },
+      {
+       "id": "orange-glass-like-flowers",
+       "name": "Orange Glass-Like Flowers",
+       "note": "The Plains, The Wastes"
+      },
+      {
+       "id": "orange-houseleek",
+       "name": "Orange Houseleek",
+       "note": "Sunlit Plateau"
+      },
+      {
+       "id": "orange-marsh-milkweed",
+       "name": "Orange Marsh Milkweed",
+       "note": "Glade of Trust"
+      },
+      {
+       "id": "orange-nasturtium",
+       "name": "Orange Nasturtium",
+       "note": "Forgotten Lands"
+      },
+      {
+       "id": "orange-pitcher-plant",
+       "name": "Orange Pitcher Plant",
+       "note": "The Grove, The Lagoon"
+      },
+      {
+       "id": "orange-star-lily",
+       "name": "Orange Star Lily",
+       "note": "Forest of Valor"
+      },
+      {
+       "id": "pink-bromeliad",
+       "name": "Pink Bromeliad",
+       "note": "Sunlit Plateau"
+      },
+      {
+       "id": "pink-cactus-flower",
+       "name": "Pink Cactus Flower",
+       "note": "The Oasis, The Borderlands"
+      },
+      {
+       "id": "pink-houseleek",
+       "name": "Pink Houseleek",
+       "note": "Sunlit Plateau"
+      },
+      {
+       "id": "pink-hydrangea",
+       "name": "Pink Hydrangea",
+       "note": "Dazzle Beach"
+      },
+      {
+       "id": "pink-luminescent-flower",
+       "name": "Pink Luminescent Flower",
+       "note": "The Overlook, The Ruins"
+      },
+      {
+       "id": "pink-rose",
+       "name": "Pink Rose",
+       "note": "Teapot Falls, The Beanstalk Marshes"
+      },
+      {
+       "id": "purple-bell-flower",
+       "name": "Purple Bell Flower",
+       "note": "Forest of Valor"
+      },
+      {
+       "id": "purple-cactus-flower",
+       "name": "Purple Cactus Flower",
+       "note": "The Oasis, The Borderlands"
+      },
+      {
+       "id": "purple-falling-penstemon",
+       "name": "Purple Falling Penstemon",
+       "note": "Plaza"
+      },
+      {
+       "id": "purple-fly-trap",
+       "name": "Purple Fly Trap",
+       "note": "The Grasslands, The Promenade"
+      },
+      {
+       "id": "purple-hydrangea",
+       "name": "Purple Hydrangea",
+       "note": "Dazzle Beach"
+      },
+      {
+       "id": "purple-impatiens",
+       "name": "Purple Impatiens",
+       "note": "Forgotten Lands"
+      },
+      {
+       "id": "purple-marsh-milkweed",
+       "name": "Purple Marsh Milkweed",
+       "note": "Glade of Trust"
+      },
+      {
+       "id": "purple-rising-penstemon",
+       "name": "Purple Rising Penstemon",
+       "note": "Peaceful Meadow"
+      },
+      {
+       "id": "red-bell-flower",
+       "name": "Red Bell Flower",
+       "note": "Forest of Valor"
+      },
+      {
+       "id": "red-bromeliad",
+       "name": "Red Bromeliad",
+       "note": "Sunlit Plateau"
+      },
+      {
+       "id": "red-daisy",
+       "name": "Red Daisy",
+       "note": "Peaceful Meadow"
+      },
+      {
+       "id": "red-falling-penstemon",
+       "name": "Red Falling Penstemon",
+       "note": "Plaza"
+      },
+      {
+       "id": "red-luminescent-flower",
+       "name": "Red Luminescent Flower",
+       "note": "The Overlook, The Ruins"
+      },
+      {
+       "id": "red-nasturtium",
+       "name": "Red Nasturtium",
+       "note": "Forgotten Lands"
+      },
+      {
+       "id": "red-passion-lily",
+       "name": "Red Passion Lily",
+       "note": "Frosted Heights"
+      },
+      {
+       "id": "red-pitcher-plant",
+       "name": "Red Pitcher Plant",
+       "note": "The Grove, The Lagoon"
+      },
+      {
+       "id": "red-rose",
+       "name": "Red Rose",
+       "note": ""
+      },
+      {
+       "id": "slate-gray-rose",
+       "name": "Slate Gray Rose",
+       "note": "Teapot Falls, The Fallen Fortress"
+      },
+      {
+       "id": "sunflower",
+       "name": "Sunflower",
+       "note": "Dazzle Beach"
+      },
+      {
+       "id": "teal-eternal-poppies",
+       "name": "Teal Eternal Poppies",
+       "note": "The Elysian Fields, The Statue's Shadow"
+      },
+      {
+       "id": "white-pink-falling-penstemon",
+       "name": "White & Pink Falling Penstemon",
+       "note": "Plaza"
+      },
+      {
+       "id": "white-red-hydrangea",
+       "name": "White & Red Hydrangea",
+       "note": "Dazzle Beach"
+      },
+      {
+       "id": "white-bell-flower",
+       "name": "White Bell Flower",
+       "note": "Forest of Valor"
+      },
+      {
+       "id": "white-bird-of-paradise",
+       "name": "White Bird of Paradise",
+       "note": "The Docks, The Courtyard"
+      },
+      {
+       "id": "white-cactus-flower",
+       "name": "White Cactus Flower",
+       "note": "The Oasis, The Borderlands"
+      },
+      {
+       "id": "white-daisy",
+       "name": "White Daisy",
+       "note": "Peaceful Meadow"
+      },
+      {
+       "id": "white-impatiens",
+       "name": "White Impatiens",
+       "note": "Forgotten Lands"
+      },
+      {
+       "id": "white-marsh-milkweed",
+       "name": "White Marsh Milkweed",
+       "note": "Glade of Trust"
+      },
+      {
+       "id": "white-passion-lily",
+       "name": "White Passion Lily",
+       "note": "Frosted Heights"
+      },
+      {
+       "id": "white-rose",
+       "name": "White Rose",
+       "note": "The Wild Woods, The Fallen Fortress"
+      },
+      {
+       "id": "yellow-bird-of-paradise",
+       "name": "Yellow Bird of Paradise",
+       "note": "The Docks, The Courtyard"
+      },
+      {
+       "id": "yellow-bromeliad",
+       "name": "Yellow Bromeliad",
+       "note": "Sunlit Plateau"
+      },
+      {
+       "id": "yellow-cactus-flower",
+       "name": "Yellow Cactus Flower",
+       "note": "The Oasis, The Borderlands"
+      },
+      {
+       "id": "yellow-daisy",
+       "name": "Yellow Daisy",
+       "note": "Peaceful Meadow"
+      },
+      {
+       "id": "yellow-nasturtium",
+       "name": "Yellow Nasturtium",
+       "note": "Forgotten Lands"
+      },
+      {
+       "id": "yellow-pitcher-plant",
+       "name": "Yellow Pitcher Plant",
+       "note": "The Grove, The Lagoon"
+      },
+      {
+       "id": "yellow-tale-cone-flowers",
+       "name": "Yellow Tale Cone Flowers",
+       "note": "The Bind"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ingredients",
+   "name": "Ingredients",
+   "about": "Grow, forage or buy one of each",
+   "groups": [
+    {
+     "name": "Vegetables",
+     "items": [
+      {
+       "id": "asparagus",
+       "name": "Asparagus",
+       "note": "Gardening, Frosted Heights"
+      },
+      {
+       "id": "bamboo",
+       "name": "Bamboo",
+       "note": "Foraging"
+      },
+      {
+       "id": "beans",
+       "name": "Beans",
+       "note": "Foraging"
+      },
+      {
+       "id": "beetroot",
+       "name": "Beetroot",
+       "note": ""
+      },
+      {
+       "id": "bell-pepper",
+       "name": "Bell Pepper",
+       "note": "Gardening, Forest of Valor"
+      },
+      {
+       "id": "broccoli",
+       "name": "Broccoli",
+       "note": "Gardening"
+      },
+      {
+       "id": "brussels-sprout",
+       "name": "Brussels Sprout",
+       "note": "Foraging"
+      },
+      {
+       "id": "cabbage",
+       "name": "Cabbage",
+       "note": "Gardening"
+      },
+      {
+       "id": "carrot",
+       "name": "Carrot",
+       "note": "Gardening, Peaceful Meadow"
+      },
+      {
+       "id": "cauliflower",
+       "name": "Cauliflower",
+       "note": "Gardening"
+      },
+      {
+       "id": "celery",
+       "name": "Celery",
+       "note": "Gardening"
+      },
+      {
+       "id": "chili-pepper",
+       "name": "Chili Pepper",
+       "note": "Gardening, Sunlit Plateau"
+      },
+      {
+       "id": "cucumber",
+       "name": "Cucumber",
+       "note": "Gardening, Frosted Heights"
+      },
+      {
+       "id": "eggplant",
+       "name": "Eggplant",
+       "note": "Gardening, Frosted Heights"
+      },
+      {
+       "id": "flute-root",
+       "name": "Flute Root",
+       "note": "Gardening"
+      },
+      {
+       "id": "green-beans",
+       "name": "Green Beans",
+       "note": "Gardening"
+      },
+      {
+       "id": "leek",
+       "name": "Leek",
+       "note": "Gardening, Forgotten Lands"
+      },
+      {
+       "id": "lettuce",
+       "name": "Lettuce",
+       "note": "Gardening, Peaceful Meadow"
+      },
+      {
+       "id": "okra",
+       "name": "Okra",
+       "note": "Gardening, Glade of Trust"
+      },
+      {
+       "id": "onion",
+       "name": "Onion",
+       "note": "Gardening, Forest of Valor"
+      },
+      {
+       "id": "porcini-mushrooms",
+       "name": "Porcini Mushrooms",
+       "note": "Foraging"
+      },
+      {
+       "id": "potato",
+       "name": "Potato",
+       "note": "Gardening, Forgotten Lands"
+      },
+      {
+       "id": "pumpkin",
+       "name": "Pumpkin",
+       "note": "Gardening, Forgotten Lands"
+      },
+      {
+       "id": "radicchio",
+       "name": "Radicchio",
+       "note": "Gardening"
+      },
+      {
+       "id": "radish",
+       "name": "Radish",
+       "note": "Gardening"
+      },
+      {
+       "id": "ring-squash",
+       "name": "Ring Squash",
+       "note": "Gardening"
+      },
+      {
+       "id": "ruby-lentils",
+       "name": "Ruby Lentils",
+       "note": ""
+      },
+      {
+       "id": "scarlet-kale",
+       "name": "Scarlet Kale",
+       "note": ""
+      },
+      {
+       "id": "spinach",
+       "name": "Spinach",
+       "note": "Gardening, Glade of Trust"
+      },
+      {
+       "id": "tomato",
+       "name": "Tomato",
+       "note": "Gardening, Dazzle Beach"
+      },
+      {
+       "id": "turnip",
+       "name": "Turnip",
+       "note": "Gardening"
+      },
+      {
+       "id": "yam",
+       "name": "Yam",
+       "note": "Gardening"
+      },
+      {
+       "id": "zucchini",
+       "name": "Zucchini",
+       "note": "Gardening, Sunlit Plateau"
+      }
+     ]
+    },
+    {
+     "name": "Fruit",
+     "items": [
+      {
+       "id": "almonds",
+       "name": "Almonds",
+       "note": ""
+      },
+      {
+       "id": "apple",
+       "name": "Apple",
+       "note": "Foraging, Peaceful Meadow"
+      },
+      {
+       "id": "banana",
+       "name": "Banana",
+       "note": "Foraging, Dazzle Beach"
+      },
+      {
+       "id": "blueberry",
+       "name": "Blueberry",
+       "note": "Foraging, Forest of Valor"
+      },
+      {
+       "id": "bonsai-star-fruit",
+       "name": "Bonsai Star Fruit",
+       "note": ""
+      },
+      {
+       "id": "cactoberries",
+       "name": "Cactoberries",
+       "note": ""
+      },
+      {
+       "id": "cape-gooseberry",
+       "name": "Cape Gooseberry",
+       "note": "Foraging"
+      },
+      {
+       "id": "cherry",
+       "name": "Cherry",
+       "note": "Foraging, Frosted Heights"
+      },
+      {
+       "id": "cocoa-bean",
+       "name": "Cocoa Bean",
+       "note": ""
+      },
+      {
+       "id": "coconut",
+       "name": "Coconut",
+       "note": "Foraging, Dazzle Beach"
+      },
+      {
+       "id": "coffee-bean",
+       "name": "Coffee Bean",
+       "note": ""
+      },
+      {
+       "id": "cosmic-figs",
+       "name": "Cosmic Figs",
+       "note": ""
+      },
+      {
+       "id": "dark-chocolate-coffee-beans",
+       "name": "Dark Chocolate Coffee Beans",
+       "note": ""
+      },
+      {
+       "id": "dates",
+       "name": "Dates",
+       "note": ""
+      },
+      {
+       "id": "dreamango",
+       "name": "Dreamango",
+       "note": ""
+      },
+      {
+       "id": "dreamlight-fruit",
+       "name": "Dreamlight Fruit",
+       "note": ""
+      },
+      {
+       "id": "golden-apple",
+       "name": "Golden Apple",
+       "note": ""
+      },
+      {
+       "id": "gooseberry",
+       "name": "Gooseberry",
+       "note": "Foraging, Forgotten Lands"
+      },
+      {
+       "id": "grapes",
+       "name": "Grapes",
+       "note": ""
+      },
+      {
+       "id": "honeydew-melon",
+       "name": "Honeydew Melon",
+       "note": "Gardening"
+      },
+      {
+       "id": "lemon",
+       "name": "Lemon",
+       "note": "Foraging, Glade of Trust"
+      },
+      {
+       "id": "lollipop-fruit",
+       "name": "Lollipop Fruit",
+       "note": ""
+      },
+      {
+       "id": "melon",
+       "name": "Melon",
+       "note": ""
+      },
+      {
+       "id": "nestling-pear",
+       "name": "Nestling Pear",
+       "note": ""
+      },
+      {
+       "id": "persimmon",
+       "name": "Persimmon",
+       "note": "Foraging"
+      },
+      {
+       "id": "pincushion-peach",
+       "name": "Pincushion Peach",
+       "note": ""
+      },
+      {
+       "id": "pineapple",
+       "name": "Pineapple",
+       "note": "Gardening, The Grassland"
+      },
+      {
+       "id": "raspberry",
+       "name": "Raspberry",
+       "note": "Foraging, Peaceful Meadow"
+      },
+      {
+       "id": "red-currants",
+       "name": "Red Currants",
+       "note": ""
+      },
+      {
+       "id": "rhubarb",
+       "name": "Rhubarb",
+       "note": "Gardening"
+      },
+      {
+       "id": "sea-grapes",
+       "name": "Sea Grapes",
+       "note": "Fishing"
+      },
+      {
+       "id": "sour-berries",
+       "name": "Sour Berries",
+       "note": "Foraging"
+      },
+      {
+       "id": "spiral-strawberries",
+       "name": "Spiral Strawberries",
+       "note": ""
+      },
+      {
+       "id": "strawberry",
+       "name": "Strawberry",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Protein",
+     "items": [
+      {
+       "id": "chia-seeds",
+       "name": "Chia Seeds",
+       "note": "Gardening"
+      },
+      {
+       "id": "flyleaf-feta",
+       "name": "Flyleaf Feta",
+       "note": "The Bind"
+      },
+      {
+       "id": "olives",
+       "name": "Olives",
+       "note": ""
+      },
+      {
+       "id": "plain-yogurt",
+       "name": "Plain Yogurt",
+       "note": ""
+      },
+      {
+       "id": "pork",
+       "name": "Pork",
+       "note": "Gaston's Stall"
+      },
+      {
+       "id": "poultry",
+       "name": "Poultry",
+       "note": "Gaston's Stall"
+      },
+      {
+       "id": "shovel-bird-eggs",
+       "name": "Shovel Bird Eggs",
+       "note": "The Bind"
+      },
+      {
+       "id": "venison",
+       "name": "Venison",
+       "note": "Gaston's Stall"
+      }
+     ]
+    },
+    {
+     "name": "Grains",
+     "items": [
+      {
+       "id": "barley",
+       "name": "Barley",
+       "note": "Gardening"
+      },
+      {
+       "id": "canola",
+       "name": "Canola",
+       "note": "Gardening, Forest of Valor, The Docks, The Courtyard, The Overlook, The Ruins"
+      },
+      {
+       "id": "corn",
+       "name": "Corn",
+       "note": "Gardening, The Plains, The Wasted, The Oasis, The Borderlands"
+      },
+      {
+       "id": "elysian-grain",
+       "name": "Elysian Grain",
+       "note": "Gardening"
+      },
+      {
+       "id": "faerie-rye",
+       "name": "Faerie Rye",
+       "note": "Gardening"
+      },
+      {
+       "id": "fairy-kamut",
+       "name": "Fairy Kamut",
+       "note": ""
+      },
+      {
+       "id": "oats",
+       "name": "Oats",
+       "note": "Gardening"
+      },
+      {
+       "id": "pearly-barley",
+       "name": "Pearly Barley",
+       "note": ""
+      },
+      {
+       "id": "rice",
+       "name": "Rice",
+       "note": "Gardening, Glade of Trust"
+      },
+      {
+       "id": "soya",
+       "name": "Soya",
+       "note": "Gardening, Sunlit Plateau"
+      },
+      {
+       "id": "sugarcane",
+       "name": "Sugarcane",
+       "note": "Gardening, Dazzle Beach"
+      },
+      {
+       "id": "wheat",
+       "name": "Wheat",
+       "note": "Gardening, Peaceful Meadow, The Docks, The Courtyard, The Overlook, The Ruins"
+      }
+     ]
+    },
+    {
+     "name": "Chez Remy's Pantry",
+     "items": [
+      {
+       "id": "butter",
+       "name": "Butter",
+       "note": ""
+      },
+      {
+       "id": "cheese",
+       "name": "Cheese",
+       "note": ""
+      },
+      {
+       "id": "egg",
+       "name": "Egg",
+       "note": ""
+      },
+      {
+       "id": "milk",
+       "name": "Milk",
+       "note": ""
+      },
+      {
+       "id": "peanut",
+       "name": "Peanut",
+       "note": ""
+      },
+      {
+       "id": "slush-ice",
+       "name": "Slush Ice",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Spices & Herbs",
+     "items": [
+      {
+       "id": "agave",
+       "name": "Agave",
+       "note": ""
+      },
+      {
+       "id": "ambrosia",
+       "name": "Ambrosia",
+       "note": ""
+      },
+      {
+       "id": "basil",
+       "name": "Basil",
+       "note": "Forgaging"
+      },
+      {
+       "id": "black-pepper",
+       "name": "Black Pepper",
+       "note": ""
+      },
+      {
+       "id": "button-mushroom",
+       "name": "Button Mushroom",
+       "note": ""
+      },
+      {
+       "id": "chrysanthemum-tea-leaves",
+       "name": "Chrysanthemum Tea Leaves",
+       "note": "Mulan's Stall"
+      },
+      {
+       "id": "cinnamon",
+       "name": "Cinnamon",
+       "note": "Foraging"
+      },
+      {
+       "id": "cumin",
+       "name": "Cumin",
+       "note": ""
+      },
+      {
+       "id": "dill",
+       "name": "Dill",
+       "note": ""
+      },
+      {
+       "id": "fairy-sprinkles",
+       "name": "Fairy Sprinkles",
+       "note": ""
+      },
+      {
+       "id": "garlic",
+       "name": "Garlic",
+       "note": "Foraging"
+      },
+      {
+       "id": "ginger",
+       "name": "Ginger",
+       "note": "Foraging"
+      },
+      {
+       "id": "jasmine-tea-leaves",
+       "name": "Jasmine Tea Leaves",
+       "note": "Mulan's Stall"
+      },
+      {
+       "id": "lightning-spice",
+       "name": "Lightning Spice",
+       "note": "Foraging"
+      },
+      {
+       "id": "majestea",
+       "name": "Majestea",
+       "note": "Foraging"
+      },
+      {
+       "id": "mint",
+       "name": "Mint",
+       "note": "Foraging"
+      },
+      {
+       "id": "mushroom",
+       "name": "Mushroom",
+       "note": "Foraging"
+      },
+      {
+       "id": "nutmeg",
+       "name": "Nutmeg",
+       "note": ""
+      },
+      {
+       "id": "oolong-tea-leaves",
+       "name": "Oolong Tea Leaves",
+       "note": "Mulan's Stall"
+      },
+      {
+       "id": "oregano",
+       "name": "Oregano",
+       "note": "Foraging"
+      },
+      {
+       "id": "paprika",
+       "name": "Paprika",
+       "note": ""
+      },
+      {
+       "id": "salt-crystal",
+       "name": "Salt Crystal",
+       "note": "Fishing"
+      },
+      {
+       "id": "trumpet-snail",
+       "name": "Trumpet Snail",
+       "note": "Foraging"
+      },
+      {
+       "id": "vanilla",
+       "name": "Vanilla",
+       "note": "Foraging"
+      }
+     ]
+    },
+    {
+     "name": "Seafood",
+     "items": [
+      {
+       "id": "clam",
+       "name": "Clam",
+       "note": ""
+      },
+      {
+       "id": "oyster",
+       "name": "Oyster",
+       "note": ""
+      },
+      {
+       "id": "scallop",
+       "name": "Scallop",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meals",
+   "name": "Meals",
+   "about": "Cook every recipe",
+   "groups": [
+    {
+     "name": "Appetizers",
+     "items": [
+      {
+       "id": "alpine-fishcakes",
+       "name": "Alpine Fishcakes",
+       "note": "Red Alpine Bass, Dill"
+      },
+      {
+       "id": "ambrosia-smoothie",
+       "name": "Ambrosia Smoothie",
+       "note": "Ambrosia, Plain Yogurt"
+      },
+      {
+       "id": "arendellian-pickled-herring",
+       "name": "Arendellian Pickled Herring",
+       "note": "Herring, Lemon, Onion, Garlic, Spices & Herbs"
+      },
+      {
+       "id": "arepas-con-queso",
+       "name": "Arepas Con Queso",
+       "note": "Corn, Cheese, Agave"
+      },
+      {
+       "id": "baked-feta-olives",
+       "name": "Baked Feta & Olives",
+       "note": "Flyleaf Feta, Olives"
+      },
+      {
+       "id": "baozi",
+       "name": "Baozi",
+       "note": "Pork, Wheat, Soya, Spices & Herbs"
+      },
+      {
+       "id": "barbecued-brilliant-blue-starfish",
+       "name": "Barbecued Brilliant Blue Starfish",
+       "note": "Brilliant Blue Starfish, Mint"
+      },
+      {
+       "id": "barbecued-pretty-pink-starfish",
+       "name": "Barbecued Pretty Pink Starfish",
+       "note": "Pretty Pink Starfish, Paprika"
+      },
+      {
+       "id": "bell-pepper-puffs",
+       "name": "Bell Pepper Puffs",
+       "note": "Bell Pepper, Egg, Cheese"
+      },
+      {
+       "id": "bulgur-salad",
+       "name": "Bulgur Salad",
+       "note": "Wheat, Cucumber, Tomato, Mint, Spices & Herbs"
+      },
+      {
+       "id": "bu-uelos",
+       "name": "Buñuelos",
+       "note": "Wheat, Egg, Cheese, Milk"
+      },
+      {
+       "id": "buttermilk-borscht",
+       "name": "Buttermilk Borscht",
+       "note": "Beetroot, Dill, Milk, Egg"
+      },
+      {
+       "id": "cape-gooseberry-smoothie",
+       "name": "Cape Gooseberry Smoothie",
+       "note": "Cape Gooseberry, Plain Yogurt"
+      },
+      {
+       "id": "cheese-platter",
+       "name": "Cheese Platter",
+       "note": "Cheese"
+      },
+      {
+       "id": "chili-pepper-puffs",
+       "name": "Chili Pepper Puffs",
+       "note": "Chili Pepper, Egg, Cheese"
+      },
+      {
+       "id": "chrysanthemum-tea",
+       "name": "Chrysanthemum Tea",
+       "note": "Chrysanthemum Tea Leaves, Blueberry"
+      },
+      {
+       "id": "clam-juice",
+       "name": "Clam Juice",
+       "note": "Clam, Tomato"
+      },
+      {
+       "id": "coffee",
+       "name": "Coffee",
+       "note": "Coffee Bean"
+      },
+      {
+       "id": "coleslaw",
+       "name": "Coleslaw",
+       "note": "Cabbage, Carrot"
+      },
+      {
+       "id": "conch-ceviche",
+       "name": "Conch Ceviche",
+       "note": "Sea Snail, Onion, Tomato, Lemon"
+      },
+      {
+       "id": "crab-melts",
+       "name": "Crab Melts",
+       "note": "Crab, Cheese"
+      },
+      {
+       "id": "crackers",
+       "name": "Crackers",
+       "note": "Wheat"
+      },
+      {
+       "id": "creamy-soup",
+       "name": "Creamy Soup",
+       "note": "Milk, Potato, Vegetables, Spices & Herbs"
+      },
+      {
+       "id": "crudites",
+       "name": "Crudites",
+       "note": "nw=Suitable:, Bell Pepper, Carrot, Cucumber, Mushroom, Zucchini"
+      },
+      {
+       "id": "dream-fizz",
+       "name": "Dream Fizz",
+       "note": "Dreamlight Fruit, Slush Ice, Sugarcane, Wheat"
+      },
+      {
+       "id": "dumplings",
+       "name": "Dumplings",
+       "note": "Wheat, Soya, Protein, Vegetables"
+      },
+      {
+       "id": "eggplant-puffs",
+       "name": "Eggplant Puffs",
+       "note": "Eggplant, Egg, Cheese"
+      },
+      {
+       "id": "faerie-rye-crackers",
+       "name": "Faerie Rye Crackers",
+       "note": "Faerie Rye"
+      },
+      {
+       "id": "falafel",
+       "name": "Falafel",
+       "note": "Beans, Cumin, Garlic"
+      },
+      {
+       "id": "fizzy-nectar-soda",
+       "name": "Fizzy Nectar Soda",
+       "note": "Bonsai Star Fruit, Slush Ice"
+      },
+      {
+       "id": "french-fries",
+       "name": "French Fries",
+       "note": "Potato, Canola"
+      },
+      {
+       "id": "gazpacho",
+       "name": "Gazpacho",
+       "note": "Onion, Tomato, Cucumber, Spices & Herbs"
+      },
+      {
+       "id": "golden-apple-smoothie",
+       "name": "Golden Apple Smoothie",
+       "note": "Golden Apple, Plain Yogurt"
+      },
+      {
+       "id": "greek-potatoes",
+       "name": "Greek Potatoes",
+       "note": "Potato, Salt Crystal, Garlic, Fruit, Spices & Herbs"
+      },
+      {
+       "id": "green-salad",
+       "name": "Green Salad",
+       "note": "Lettuce, Vegetables"
+      },
+      {
+       "id": "grilled-vegetables",
+       "name": "Grilled Vegetables",
+       "note": "Vegetables"
+      },
+      {
+       "id": "grilled-veggie-platter",
+       "name": "Grilled Veggie Platter",
+       "note": "Vegetables, Vegetables, Vegetables"
+      },
+      {
+       "id": "hard-boiled-eggs",
+       "name": "Hard-Boiled Eggs",
+       "note": "Egg"
+      },
+      {
+       "id": "honeydew-smoothie",
+       "name": "Honeydew Smoothie",
+       "note": "Honeydew Melon, Plain Yogurt"
+      },
+      {
+       "id": "jasmine-tea",
+       "name": "Jasmine Tea",
+       "note": "Jasmine Tea Leaves, Sugarcane"
+      },
+      {
+       "id": "large-seafood-platter",
+       "name": "Large Seafood Platter",
+       "note": "Seafood, Seafood, Seafood, Seafood, Lemon"
+      },
+      {
+       "id": "latte",
+       "name": "Latte",
+       "note": "Coffee Bean, Milk"
+      },
+      {
+       "id": "lightning-bolt",
+       "name": "Lightning Bolt",
+       "note": "Stygian Mudskipper, Lamprey, Lightning Spice, Lightning Spice, Sweets"
+      },
+      {
+       "id": "mocha",
+       "name": "Mocha",
+       "note": "Coffee Bean, Milk, Cocoa Bean"
+      },
+      {
+       "id": "nuts-bolts",
+       "name": "Nuts & Bolts",
+       "note": "Robot Fish, Almonds"
+      },
+      {
+       "id": "okra-soup",
+       "name": "Okra Soup",
+       "note": "Okra"
+      },
+      {
+       "id": "olympian-tapenade",
+       "name": "Olympian Tapenade",
+       "note": "Elysian Grain, Olives, Honeydew Melon, Spices & Herbs"
+      },
+      {
+       "id": "onion-puffs",
+       "name": "Onion Puffs",
+       "note": "Onion, Egg, Cheese"
+      },
+      {
+       "id": "oolong-tea",
+       "name": "Oolong Tea",
+       "note": "Oolong Tea Leaves, Raspberry"
+      },
+      {
+       "id": "oyster-platter",
+       "name": "Oyster Platter",
+       "note": "Oyster, Lemon"
+      },
+      {
+       "id": "peppermint-tea",
+       "name": "Peppermint Tea",
+       "note": "Lemon, Mint"
+      },
+      {
+       "id": "persimmon-smoothie",
+       "name": "Persimmon Smoothie",
+       "note": "Persimmon, Plain Yogurt"
+      },
+      {
+       "id": "pickled-herring",
+       "name": "Pickled Herring",
+       "note": "Herring, Lemon, Onion, Spices & Herbs"
+      },
+      {
+       "id": "potato-leek-soup",
+       "name": "Potato Leek Soup",
+       "note": "Potato, Leek, Milk, Onion, Garlic"
+      },
+      {
+       "id": "potato-puffs",
+       "name": "Potato Puffs",
+       "note": "Potato, Egg, Cheese"
+      },
+      {
+       "id": "pottage",
+       "name": "Pottage",
+       "note": "Potato, Vegetables, Spices & Herbs"
+      },
+      {
+       "id": "pumpkin-puffs",
+       "name": "Pumpkin Puffs",
+       "note": "Pumpkin, Egg, Cheese"
+      },
+      {
+       "id": "pumpkin-soup",
+       "name": "Pumpkin Soup",
+       "note": "Pumpkin, Ginger, Milk, Vegetables"
+      },
+      {
+       "id": "pur-e",
+       "name": "Purée",
+       "note": "Potato"
+      },
+      {
+       "id": "radicchio-slaw",
+       "name": "Radicchio Slaw",
+       "note": "Radicchio, Green Beans, Cauliflower, Radish"
+      },
+      {
+       "id": "roasted-almonds",
+       "name": "Roasted Almonds",
+       "note": "Almonds, Agave"
+      },
+      {
+       "id": "roasted-asparagus",
+       "name": "Roasted Asparagus",
+       "note": "Asparagus, Canola"
+      },
+      {
+       "id": "rosehip-honey-tea",
+       "name": "Rosehip Honey Tea",
+       "note": "Honey Coral"
+      },
+      {
+       "id": "royal-ice-tea",
+       "name": "Royal Ice Tea",
+       "note": "Slush Ice, Majestea"
+      },
+      {
+       "id": "royal-latte",
+       "name": "Royal Latte",
+       "note": "Milk, Majestea"
+      },
+      {
+       "id": "royal-tea",
+       "name": "Royal Tea",
+       "note": "Majestea"
+      },
+      {
+       "id": "salad",
+       "name": "Salad",
+       "note": "Lettuce"
+      },
+      {
+       "id": "sand-worm-carpaccio-plate",
+       "name": "Sand Worm Carpaccio Plate",
+       "note": "Sand Worm, Melon"
+      },
+      {
+       "id": "saut-ed-mushrooms",
+       "name": "Sautéed Mushrooms",
+       "note": "Mushroom, Butter"
+      },
+      {
+       "id": "saut-ed-porcini",
+       "name": "Sautéed Porcini",
+       "note": "Porcini Mushrooms, Garlic"
+      },
+      {
+       "id": "scarlet-bouquet-salad",
+       "name": "Scarlet Bouquet Salad",
+       "note": "Scarlet Kale"
+      },
+      {
+       "id": "seafood-appetizer",
+       "name": "Seafood Appetizer",
+       "note": "Seafood"
+      },
+      {
+       "id": "seafood-platter",
+       "name": "Seafood Platter",
+       "note": "Seafood, Seafood"
+      },
+      {
+       "id": "sesame-balls",
+       "name": "Sesame Balls",
+       "note": "Wheat, Ginger, Rice, Soya, Seaweed"
+      },
+      {
+       "id": "shad-ceviche",
+       "name": "Shad Ceviche",
+       "note": "Shad, Onion, Tomato, Lemon"
+      },
+      {
+       "id": "simple-chia-pudding",
+       "name": "Simple Chia Pudding",
+       "note": "Chia Seeds"
+      },
+      {
+       "id": "smoked-fish-charcuterie-spread",
+       "name": "Smoked Fish Charcuterie Spread",
+       "note": "Mountain Whitefish, Tuna, Wheat, Fish"
+      },
+      {
+       "id": "souffl",
+       "name": "Soufflé",
+       "note": "Cheese, Milk, Egg, Butter"
+      },
+      {
+       "id": "sparkling-ambrosia",
+       "name": "Sparkling Ambrosia",
+       "note": "Lightning Spice, Ambrosia"
+      },
+      {
+       "id": "spicy-scorpion-skewer",
+       "name": "Spicy Scorpion Skewer",
+       "note": "Scorpion, Paprika"
+      },
+      {
+       "id": "spiral-strawberry-smoothie",
+       "name": "Spiral Strawberry Smoothie",
+       "note": "Spiral Strawberries, Plain Yogurt"
+      },
+      {
+       "id": "sweet-herring",
+       "name": "Sweet Herring",
+       "note": "Herring, Onion"
+      },
+      {
+       "id": "takoyaki-stick",
+       "name": "Takoyaki Stick",
+       "note": "Octopus, Seaweed, Egg, Soya"
+      },
+      {
+       "id": "tea-sandwiches",
+       "name": "Tea Sandwiches",
+       "note": "Wheat, Corn, Cherry, Fish"
+      },
+      {
+       "id": "thousand-needles",
+       "name": "Thousand Needles",
+       "note": "Brilliant Blue Starfish, Pretty Pink Starfish, Cactoberries"
+      },
+      {
+       "id": "tomato-basil-soup",
+       "name": "Tomato Basil Soup",
+       "note": "Tomato, Basil"
+      },
+      {
+       "id": "tomato-soup",
+       "name": "Tomato Soup",
+       "note": "Tomato"
+      },
+      {
+       "id": "tzatziki",
+       "name": "Tzatziki",
+       "note": "Cucumber, Plain Yogurt, Garlic"
+      },
+      {
+       "id": "vegetable-soup",
+       "name": "Vegetable Soup",
+       "note": "Vegetables, Vegetables"
+      },
+      {
+       "id": "vegetarian-dumplings",
+       "name": "Vegetarian Dumplings",
+       "note": "Wheat, Soya, Vegetables"
+      },
+      {
+       "id": "zucchini-puffs",
+       "name": "Zucchini Puffs",
+       "note": "Zucchini, Egg, Cheese"
+      }
+     ]
+    },
+    {
+     "name": "Entrees",
+     "items": [
+      {
+       "id": "101-teeny-tiny-dalmatian-cupcakes",
+       "name": "101 Teeny Tiny Dalmatian Cupcakes",
+       "note": "Dark Chocolate Coffee Beans, Wheat, Egg, Sugarcane"
+      },
+      {
+       "id": "a-very-unusual-tea-time",
+       "name": "A Very Unusual Tea Time",
+       "note": "Plain Yogurt, Spiral Strawberries, Sour Berries, Salt Crystal"
+      },
+      {
+       "id": "afternoon-tea-set",
+       "name": "Afternoon Tea Set",
+       "note": "Dark Chocolate Coffee Beans, Pearly Barley, Pincushion Peach, Vegetables"
+      },
+      {
+       "id": "ajiaco",
+       "name": "Ajiaco",
+       "note": "Poultry, Corn, Potato"
+      },
+      {
+       "id": "apple-cider-glazed-salmon",
+       "name": "Apple Cider Glazed Salmon",
+       "note": "Apple, Salmon, Sugarcane"
+      },
+      {
+       "id": "aquatic-escargot",
+       "name": "Aquatic Escargot",
+       "note": "Trumpet Snail, Salt Crystal, Garlic"
+      },
+      {
+       "id": "arcane-garlic-crab",
+       "name": "Arcane Garlic Crab",
+       "note": "Sorcerer Hat Hermit Crab, Salt Crystal, Garlic, Spices & Herbs"
+      },
+      {
+       "id": "argossian-pizza",
+       "name": "Argossian Pizza",
+       "note": "Elysian Grain, Onion, Flyleaf Feta, Olives, Vegetables"
+      },
+      {
+       "id": "baked-beans",
+       "name": "Baked Beans",
+       "note": "Pork, Beans"
+      },
+      {
+       "id": "baked-carp",
+       "name": "Baked Carp",
+       "note": "Carp, Butter"
+      },
+      {
+       "id": "baked-whitefish-and-roasted-beets",
+       "name": "Baked Whitefish and Roasted Beets",
+       "note": "Beetroot, Mountain Whitefish"
+      },
+      {
+       "id": "barley-salad",
+       "name": "Barley Salad",
+       "note": "Barley, Cauliflower, Radish, Spices & Herbs"
+      },
+      {
+       "id": "basil-omelet",
+       "name": "Basil Omelet",
+       "note": "Basil, Egg, Cheese, Milk"
+      },
+      {
+       "id": "beet-iful-spaetzle",
+       "name": "Beet-iful Spaetzle",
+       "note": "Beetroot, Egg, Wheat"
+      },
+      {
+       "id": "best-fish-forever",
+       "name": "Best Fish Forever",
+       "note": "Robot Fish, Sea Snail, Celery, Cumin"
+      },
+      {
+       "id": "biryani",
+       "name": "Biryani",
+       "note": "Poultry, Rice, Cinnamon, Cumin, Mint"
+      },
+      {
+       "id": "blend-of-the-bayou",
+       "name": "Blend of the Bayou",
+       "note": "Prisma Shrimp, Rice, Celery, Butter, Spices & Herbs"
+      },
+      {
+       "id": "bony-osso-buco",
+       "name": "Bony Osso Buco",
+       "note": "Skeleton Fish, Celery, Vegetables, Grapes"
+      },
+      {
+       "id": "bouillabaisse",
+       "name": "Bouillabaisse",
+       "note": "Shrimp, Tomato, Seafood, Seafood, Vegetables"
+      },
+      {
+       "id": "braised-abalone",
+       "name": "Braised Abalone",
+       "note": "Oyster, Sea Snail, Mushroom, Garlic"
+      },
+      {
+       "id": "braised-bamboo-shoots",
+       "name": "Braised Bamboo Shoots",
+       "note": "Bamboo, Canola, Soya, Ginger"
+      },
+      {
+       "id": "brandade-de-morue",
+       "name": "Brandade de Morue",
+       "note": "Cod, Potato, Milk, Lemon, Garlic"
+      },
+      {
+       "id": "bread-bowl-pumpkin-soup",
+       "name": "Bread Bowl Pumpkin Soup",
+       "note": "Tigger Fish, Fairy Kamut, Milk, Pumpkin"
+      },
+      {
+       "id": "burrito",
+       "name": "Burrito",
+       "note": "Protein, Wheat, Beans, Cumin"
+      },
+      {
+       "id": "butter-chicken",
+       "name": "Butter Chicken",
+       "note": "Poultry, Tomato, Butter, Lemon, Cumin"
+      },
+      {
+       "id": "button-stew",
+       "name": "Button Stew",
+       "note": "Button Mushroom, Carrot"
+      },
+      {
+       "id": "cacio-e-pepe",
+       "name": "Cacio e Pepe",
+       "note": "Elysian Grain, Flyleaf Feta, Black Pepper"
+      },
+      {
+       "id": "cape-gooseberry-chia-pancakes",
+       "name": "Cape Gooseberry Chia Pancakes",
+       "note": "Cape Gooseberry, Chia Seeds, Shovel Bird Eggs, Wheat"
+      },
+      {
+       "id": "caprese-salad",
+       "name": "Caprese Salad",
+       "note": "Flyleaf Feta, Olives, Salt Crystal, Vegetables, Spices & Herbs"
+      },
+      {
+       "id": "carp-salad",
+       "name": "Carp Salad",
+       "note": "Carp, Lettuce, Lemon"
+      },
+      {
+       "id": "cauliflower-steak",
+       "name": "Cauliflower Steak",
+       "note": "Cauliflower"
+      },
+      {
+       "id": "cheeseburger",
+       "name": "Cheeseburger",
+       "note": "Venison, Wheat, Cheese, Vegetables"
+      },
+      {
+       "id": "cheesy-crispy-baked-cod",
+       "name": "Cheesy Crispy Baked Cod",
+       "note": "Cod, Wheat, Cheese"
+      },
+      {
+       "id": "chia-pudding",
+       "name": "Chia Pudding",
+       "note": "Chia Seeds, Rhubarb, Cinnamon, Sweets"
+      },
+      {
+       "id": "chia-seed-bread",
+       "name": "Chia Seed Bread",
+       "note": "Chia Seeds, Wheat, Shovel Bird Eggs"
+      },
+      {
+       "id": "chicken-souvlaki",
+       "name": "Chicken Souvlaki",
+       "note": "Poultry, Lemon, Mint, Paprika"
+      },
+      {
+       "id": "chimera-skewer",
+       "name": "Chimera Skewer",
+       "note": "Hippocampus, Trumpet Snail, Flying Fish, Brussels Sprout, Fish"
+      },
+      {
+       "id": "chowder",
+       "name": "Chowder",
+       "note": "Potato, Seafood, Vegetables"
+      },
+      {
+       "id": "classic-frankfurter",
+       "name": "Classic Frankfurter",
+       "note": "Venison, Poultry, Pork, Wheat"
+      },
+      {
+       "id": "classic-mac-cheese",
+       "name": "Classic Mac & Cheese",
+       "note": "Wheat, Cheese"
+      },
+      {
+       "id": "club-sandwich",
+       "name": "Club Sandwich",
+       "note": "Pork, Poultry, Wheat, Tomato"
+      },
+      {
+       "id": "coq-en-barbouille",
+       "name": "Coq en Barbouille",
+       "note": "Poultry, Onion, Grapes, Vegetables"
+      },
+      {
+       "id": "cream-cheese-bagel",
+       "name": "Cream Cheese Bagel",
+       "note": "Wheat, Cheese, Sweets"
+      },
+      {
+       "id": "creamy-garlic-scallops",
+       "name": "Creamy Garlic Scallops",
+       "note": "Scallop, Lemon, Butter, Garlic"
+      },
+      {
+       "id": "crimson-burger",
+       "name": "Crimson Burger",
+       "note": "Wheat, Ruby Lentils, Vegetables"
+      },
+      {
+       "id": "crispy-baked-cod",
+       "name": "Crispy Baked Cod",
+       "note": "Cod, Wheat"
+      },
+      {
+       "id": "dragon-roll-maki",
+       "name": "Dragon Roll Maki",
+       "note": "Electric Eel, Rice, Seaweed, Vegetables"
+      },
+      {
+       "id": "electric-radicchio-persimmon-salad",
+       "name": "Electric Radicchio & Persimmon Salad",
+       "note": "Radicchio, Persimmon, Lightning Spice"
+      },
+      {
+       "id": "eton-mess",
+       "name": "Eton Mess",
+       "note": "Red Currants, Pincushion Peach, Egg"
+      },
+      {
+       "id": "fabulous-fajitas",
+       "name": "Fabulous Fajitas",
+       "note": "Poultry, Wheat, Cumin, Vegetables, Vegetables"
+      },
+      {
+       "id": "felted-breakfast-spread",
+       "name": "Felted Breakfast Spread",
+       "note": "Button Mushroom, Egg, Satin-Finned Betta"
+      },
+      {
+       "id": "fish-creole",
+       "name": "Fish Creole",
+       "note": "Fish, Vegetables, Garlic, Rice, Tomato"
+      },
+      {
+       "id": "fish-n-chips",
+       "name": "Fish 'n' Chips",
+       "note": "Wheat, Canola, Potato, Fish"
+      },
+      {
+       "id": "fish-pasta",
+       "name": "Fish Pasta",
+       "note": "Fish, Garlic, Wheat, Milk"
+      },
+      {
+       "id": "fish-pie",
+       "name": "Fish Pie",
+       "note": "Fish, Wheat, Butter"
+      },
+      {
+       "id": "fish-risotto",
+       "name": "Fish Risotto",
+       "note": "Fish, Rice, Butter"
+      },
+      {
+       "id": "fish-salad",
+       "name": "Fish Salad",
+       "note": "Fish, Lettuce, Lemon"
+      },
+      {
+       "id": "fish-sandwiches",
+       "name": "Fish Sandwiches",
+       "note": "Fish, Wheat"
+      },
+      {
+       "id": "fish-soup",
+       "name": "Fish Soup",
+       "note": "Fish, Vegetables, Milk"
+      },
+      {
+       "id": "fish-steak",
+       "name": "Fish Steak",
+       "note": "Fish, Tomato, Basil"
+      },
+      {
+       "id": "fish-tacos",
+       "name": "Fish Tacos",
+       "note": "Fish, Corn, Chili Pepper, Cheese"
+      },
+      {
+       "id": "fishy-pineapple-jelly",
+       "name": "Fishy Pineapple Jelly",
+       "note": "Jellied Fish, Measuring-Tape Snail, Crab, Scarlet Kale, Fish"
+      },
+      {
+       "id": "flying-fish-quenelles",
+       "name": "Flying Fish Quenelles",
+       "note": "Flying Fish, Porcini Mushrooms, Flyleaf Feta, Vegetables, Protein"
+      },
+      {
+       "id": "friendly-bento",
+       "name": "Friendly Bento",
+       "note": "Tigger Fish, Scarlet Kale, Honey Coral, Vegetables"
+      },
+      {
+       "id": "fugu-sushi",
+       "name": "Fugu Sushi",
+       "note": "Fugu, Rice, Seaweed"
+      },
+      {
+       "id": "garlic-steam-mussels",
+       "name": "Garlic Steam Mussels",
+       "note": "Mussel, Onion, Garlic"
+      },
+      {
+       "id": "ghostly-fish-steak",
+       "name": "Ghostly Fish Steak",
+       "note": "Here and There Fish, Lemon, Asparagus, Bell Pepper, Oregano"
+      },
+      {
+       "id": "good-ol-fashioned-burger",
+       "name": "Good Ol' Fashioned Burger",
+       "note": "Venison, Wheat, Lettuce"
+      },
+      {
+       "id": "grecian-baked-fish",
+       "name": "Grecian Baked Fish",
+       "note": "Stygian Mudskipper, Elysian Grain, Olives, Ambrosia, Salt Crystal"
+      },
+      {
+       "id": "greek-pizza",
+       "name": "Greek Pizza",
+       "note": "Spices & Herbs, Wheat, Cheese, Tomato, Onion"
+      },
+      {
+       "id": "greek-salad",
+       "name": "Greek Salad",
+       "note": "Cucumber, Radish, Olives, Flyleaf Feta, Vegetables"
+      },
+      {
+       "id": "green-bean-casserole",
+       "name": "Green Bean Casserole",
+       "note": "Green Beans, Porcini Mushrooms, Onion"
+      },
+      {
+       "id": "grilled-fish",
+       "name": "Grilled Fish",
+       "note": "Fish"
+      },
+      {
+       "id": "grilled-fish-entree",
+       "name": "Grilled Fish Entree",
+       "note": "Fish, Vegetables"
+      },
+      {
+       "id": "grilled-koi-gyro",
+       "name": "Grilled Koi Gyro",
+       "note": "Koi, Wheat, Cucumber, Olives, Spices & Herbs"
+      },
+      {
+       "id": "gumbo",
+       "name": "Gumbo",
+       "note": "Okra, Shrimp, Chili Pepper, Tomato, Onion"
+      },
+      {
+       "id": "hamburger-steak",
+       "name": "Hamburger Steak",
+       "note": "Venison, Potato, Beans, Vegetables"
+      },
+      {
+       "id": "hawaiian-pizza",
+       "name": "Hawaiian Pizza",
+       "note": "Pork, Wheat, Tomato, Cheese, Pineapple"
+      },
+      {
+       "id": "hearty-salad",
+       "name": "Hearty Salad",
+       "note": "Vegetables, Vegetables, Lettuce"
+      },
+      {
+       "id": "hermit-crab-pasta",
+       "name": "Hermit Crab Pasta",
+       "note": "Sorcerer Hat Hermit Crab, Wheat, Spices & Herbs"
+      },
+      {
+       "id": "hippocampus-cepelinai-dumplings",
+       "name": "Hippocampus Cepelinai Dumplings",
+       "note": "Hippocampus, Potato, Spiral Strawberries, Onion, Black Pepper"
+      },
+      {
+       "id": "honey-pancakes",
+       "name": "Honey Pancakes",
+       "note": "Honey Coral, Wheat, Egg"
+      },
+      {
+       "id": "honey-glazed-carrots",
+       "name": "Honey-Glazed Carrots",
+       "note": "Carrot, Honey Coral, Dill"
+      },
+      {
+       "id": "horace-s-ham-sandwich",
+       "name": "Horace's Ham Sandwich",
+       "note": "Pearly Barley, Cheese, Vegetables"
+      },
+      {
+       "id": "hors-d-oeuvres",
+       "name": "Hors d'Oeuvres",
+       "note": "Spices & Herbs"
+      },
+      {
+       "id": "jellied-fish-terrine",
+       "name": "Jellied Fish Terrine",
+       "note": "Jellied Fish"
+      },
+      {
+       "id": "jellied-salad",
+       "name": "Jellied Salad",
+       "note": "Jellied Fish, Scarlet Kale"
+      },
+      {
+       "id": "jerk-chicken",
+       "name": "Jerk Chicken",
+       "note": "Poultry, Onion, Garlic, Spices & Herbs"
+      },
+      {
+       "id": "kanine-krunchies-cereal",
+       "name": "Kanine Krunchies Cereal",
+       "note": "Pearly Barley, Pincushion Peach"
+      },
+      {
+       "id": "kappa-maki",
+       "name": "Kappa Maki",
+       "note": "Seaweed, Cucumber, Rice"
+      },
+      {
+       "id": "koi-sashimi",
+       "name": "Koi Sashimi",
+       "note": "Koi"
+      },
+      {
+       "id": "kronk-s-spinach-puffs",
+       "name": "Kronk's Spinach Puffs",
+       "note": "Spinach, Cheese, Canola"
+      },
+      {
+       "id": "lamprey-sashimi",
+       "name": "Lamprey Sashimi",
+       "note": "Lamprey"
+      },
+      {
+       "id": "lancetfish-paella",
+       "name": "Lancetfish Paella",
+       "note": "Lancetfish, Shrimp, Tomato, Rice, Seafood"
+      },
+      {
+       "id": "latkes",
+       "name": "Latkes",
+       "note": "Potato, Onion, Canola, Egg"
+      },
+      {
+       "id": "leek-soup",
+       "name": "Leek Soup",
+       "note": "Leek"
+      },
+      {
+       "id": "lemon-garlic-swordfish",
+       "name": "Lemon Garlic Swordfish",
+       "note": "Swordfish, Lemon, Garlic"
+      },
+      {
+       "id": "lioness-feast",
+       "name": "Lioness Feast",
+       "note": "Here and There Fish, Mushroom, Tomato, Oregano"
+      },
+      {
+       "id": "loaded-breakfast-yogurt",
+       "name": "Loaded Breakfast Yogurt",
+       "note": "Plain Yogurt, Oats, Spiral Strawberries, Ambrosia"
+      },
+      {
+       "id": "loaded-golden-apple-porridge",
+       "name": "Loaded Golden Apple Porridge",
+       "note": "Golden Apple, Oats, Oats, Ambrosia"
+      },
+      {
+       "id": "loaded-honeydew-porridge",
+       "name": "Loaded Honeydew Porridge",
+       "note": "Honeydew Melon, Oats, Oats, Ambrosia"
+      },
+      {
+       "id": "loaded-persimmon-porridge",
+       "name": "Loaded Persimmon Porridge",
+       "note": "Persimmon, Oats, Oats, Ambrosia"
+      },
+      {
+       "id": "loaded-rhubarb-porridge",
+       "name": "Loaded Rhubarb Porridge",
+       "note": "Rhubarb, Oats, Oats, Ambrosia"
+      },
+      {
+       "id": "loaded-sea-grape-porridge",
+       "name": "Loaded Sea Grape Porridge",
+       "note": "Sea Grapes, Oats, Oats, Ambrosia"
+      },
+      {
+       "id": "lobster-roll",
+       "name": "Lobster Roll",
+       "note": "Lobster, Wheat, Lemon, Butter, Garlic"
+      },
+      {
+       "id": "lo-fries",
+       "name": "Lo-Fries",
+       "note": "Flute Root, Yam, Canola"
+      },
+      {
+       "id": "lupine-cullen-skink",
+       "name": "Lupine Cullen Skink",
+       "note": "Sea Wolf, Onion, Potato, Plain Yogurt"
+      },
+      {
+       "id": "maguro-sushi",
+       "name": "Maguro Sushi",
+       "note": "Tuna, Rice, Seaweed, Ginger"
+      },
+      {
+       "id": "maki",
+       "name": "Maki",
+       "note": "Fish, Rice, Seaweed"
+      },
+      {
+       "id": "margherita-pizza",
+       "name": "Margherita Pizza",
+       "note": "Wheat, Cheese, Tomato, Spices & Herbs"
+      },
+      {
+       "id": "marvelous-jam",
+       "name": "Marvelous Jam",
+       "note": "Dreamlight Fruit, Wheat"
+      },
+      {
+       "id": "meat-pie",
+       "name": "Meat Pie",
+       "note": "Protein, Butter, Wheat"
+      },
+      {
+       "id": "meaty-taco",
+       "name": "Meaty Taco",
+       "note": "Venison, Chili Pepper, Corn, Cumin, Vegetables"
+      },
+      {
+       "id": "mediterranean-salad",
+       "name": "Mediterranean Salad",
+       "note": "Lettuce, Cucumber, Tomato, Onion, Spices & Herbs"
+      },
+      {
+       "id": "milky-way-stew",
+       "name": "Milky Way Stew",
+       "note": "Rainbow Trout, Turnip, Milk, Cosmic Figs"
+      },
+      {
+       "id": "moqueca-de-pirarucu",
+       "name": "Moqueca de Pirarucu",
+       "note": "Pirarucu, Coconut, Vegetables, Vegetables"
+      },
+      {
+       "id": "mushroom-pizza",
+       "name": "Mushroom Pizza",
+       "note": "Mushroom, Wheat, Tomato, Cheese"
+      },
+      {
+       "id": "mushu-s-congee",
+       "name": "Mushu's Congee",
+       "note": "Rice, Egg, Ginger, Garlic, Mushroom"
+      },
+      {
+       "id": "mussel-risotto",
+       "name": "Mussel Risotto",
+       "note": "Mussel, Onion, Olives, Garlic, Spices & Herbs"
+      },
+      {
+       "id": "nachos",
+       "name": "Nachos",
+       "note": "Corn, Chili Pepper, Cheese"
+      },
+      {
+       "id": "oatmeal",
+       "name": "Oatmeal",
+       "note": "Oats"
+      },
+      {
+       "id": "olive-plate",
+       "name": "Olive Plate",
+       "note": "Olives"
+      },
+      {
+       "id": "omelet",
+       "name": "Omelet",
+       "note": "Egg, Cheese, Milk"
+      },
+      {
+       "id": "pan-fried-angler-fish",
+       "name": "Pan-Fried Angler Fish",
+       "note": "Anglerfish, Tomato, Zucchini, Potato"
+      },
+      {
+       "id": "pan-seared-bass-vegetables",
+       "name": "Pan-Seared Bass & Vegetables",
+       "note": "Bass, Vegetables, Vegetables"
+      },
+      {
+       "id": "pan-seared-tilapia-vegetables",
+       "name": "Pan-Seared Tilapia & Vegetables",
+       "note": "Tilapia, Vegetables, Vegetables"
+      },
+      {
+       "id": "pasta",
+       "name": "Pasta",
+       "note": "Wheat, Tomato"
+      },
+      {
+       "id": "pasta-with-herbs",
+       "name": "Pasta with Herbs",
+       "note": "Wheat, Butter, Spices & Herbs"
+      },
+      {
+       "id": "peanut-butter-sandwich",
+       "name": "Peanut Butter Sandwich",
+       "note": "Wheat, Peanut"
+      },
+      {
+       "id": "persimmon-chia-pancakes",
+       "name": "Persimmon Chia Pancakes",
+       "note": "Persimmon, Wheat, Chia Seeds, Shovel Bird Eggs"
+      },
+      {
+       "id": "pesto-with-linguine",
+       "name": "Pesto with Linguine",
+       "note": "Wheat, Butter, Garlic, Oregano"
+      },
+      {
+       "id": "piquant-piranha-soup",
+       "name": "Piquant Piranha Soup",
+       "note": "Piranha, Bamboo, Chili Pepper"
+      },
+      {
+       "id": "pixie-pizza",
+       "name": "Pixie Pizza",
+       "note": "Fairy Kamut, Fairy Sprinkles, Button Mushroom, Cheese, Tomato"
+      },
+      {
+       "id": "pizza",
+       "name": "Pizza",
+       "note": "Tomato, Cheese, Wheat"
+      },
+      {
+       "id": "poached-basil-butter-sturgeon",
+       "name": "Poached Basil-Butter Sturgeon",
+       "note": "White Sturgeon, Basil, Lemon, Butter"
+      },
+      {
+       "id": "poutine",
+       "name": "Poutine",
+       "note": "Potato, Cheese, Canola"
+      },
+      {
+       "id": "pulled-pork",
+       "name": "Pulled Pork",
+       "note": "Pork, Onion, Tomato, Oregano"
+      },
+      {
+       "id": "pupusas-revueltas",
+       "name": "Pupusas Revueltas",
+       "note": "Poultry, Corn, Beans"
+      },
+      {
+       "id": "radicchio-stuffed-porcini",
+       "name": "Radicchio-Stuffed Porcini",
+       "note": "Radicchio, Porcini Mushrooms, Black Pepper"
+      },
+      {
+       "id": "rainbouillabaisse",
+       "name": "Rainbouillabaisse",
+       "note": "Prisma Shrimp, Rainbow Trout, Tomato, Vegetables, Seafood"
+      },
+      {
+       "id": "ramen",
+       "name": "Ramen",
+       "note": "Pork, Wheat, Egg"
+      },
+      {
+       "id": "ranch-salad",
+       "name": "Ranch Salad",
+       "note": "Lettuce, Bell Pepper, Corn, Tomato, Onion"
+      },
+      {
+       "id": "ratatouille",
+       "name": "Ratatouille",
+       "note": "Tomato, Eggplant, Onion, Zucchini, Spices & Herbs"
+      },
+      {
+       "id": "rhapsody-roll",
+       "name": "Rhapsody Roll",
+       "note": "Rice, Flute Root, Seaweed, Vegetables"
+      },
+      {
+       "id": "roast",
+       "name": "Roast",
+       "note": "Protein"
+      },
+      {
+       "id": "roasted-barley-veggies",
+       "name": "Roasted Barley & Veggies",
+       "note": "Barley, Brussels Sprout, Onion, Flyleaf Feta, Vegetables"
+      },
+      {
+       "id": "roasted-brussel-sprouts",
+       "name": "Roasted Brussel Sprouts",
+       "note": "Brussels Sprout, Garlic"
+      },
+      {
+       "id": "roasted-green-beans",
+       "name": "Roasted Green Beans",
+       "note": "Green Beans, Garlic"
+      },
+      {
+       "id": "royal-burger",
+       "name": "Royal Burger",
+       "note": "Pork, Venison, Wheat, Cheese, Vegetables"
+      },
+      {
+       "id": "ruby-masoor-dal",
+       "name": "Ruby Masoor Dal",
+       "note": "Chili Pepper, Ruby Lentils, Tomato"
+      },
+      {
+       "id": "sake-maki",
+       "name": "Sake Maki",
+       "note": "Salmon, Rice, Seaweed"
+      },
+      {
+       "id": "sake-sushi",
+       "name": "Sake Sushi",
+       "note": "Salmon, Rice"
+      },
+      {
+       "id": "salt-baked-sea-wolf",
+       "name": "Salt-Baked Sea Wolf",
+       "note": "Sea Wolf, Salt Crystal"
+      },
+      {
+       "id": "salt-pickled-cauliflower",
+       "name": "Salt-Pickled Cauliflower",
+       "note": "Cauliflower, Salt Crystal, Spices & Herbs"
+      },
+      {
+       "id": "salt-pickled-garlic",
+       "name": "Salt-Pickled Garlic",
+       "note": "Garlic, Salt Crystal, Spices & Herbs"
+      },
+      {
+       "id": "salt-pickled-green-beans",
+       "name": "Salt-Pickled Green Beans",
+       "note": "Green Beans, Salt Crystal, Spices & Herbs"
+      },
+      {
+       "id": "salt-pickled-radicchio",
+       "name": "Salt-Pickled Radicchio",
+       "note": "Radicchio, Salt Crystal, Spices & Herbs"
+      },
+      {
+       "id": "salt-pickled-radish",
+       "name": "Salt-Pickled Radish",
+       "note": "Radish, Salt Crystal, Spices & Herbs"
+      },
+      {
+       "id": "salt-pickled-sea-grapes",
+       "name": "Salt-Pickled Sea Grapes",
+       "note": "Sea Grapes, Salt Crystal, Spices & Herbs"
+      },
+      {
+       "id": "sand-stew",
+       "name": "Sand Stew",
+       "note": "Dunebopper, Sand Fish, Sand Worm, Vegetables, Spices & Herbs"
+      },
+      {
+       "id": "sausage-and-sauerkraut-platter",
+       "name": "Sausage and Sauerkraut Platter",
+       "note": "Pork, Cabbage, Potato"
+      },
+      {
+       "id": "savory-fish",
+       "name": "Savory Fish",
+       "note": "Fish, Lemon"
+      },
+      {
+       "id": "scarlet-kale-and-cheese-pinwheels",
+       "name": "Scarlet Kale and Cheese Pinwheels",
+       "note": "Scarlet Kale, Cheese, Wheat"
+      },
+      {
+       "id": "schnitzel",
+       "name": "Schnitzel",
+       "note": "Poultry, Wheat, Canola"
+      },
+      {
+       "id": "scottish-porridge",
+       "name": "Scottish Porridge",
+       "note": "Oats, Fruit"
+      },
+      {
+       "id": "scrambled-egg",
+       "name": "Scrambled Egg",
+       "note": "Egg, Cheese"
+      },
+      {
+       "id": "sea-grape-chia-pancakes",
+       "name": "Sea Grape Chia Pancakes",
+       "note": "Sea Grapes, Chia Seeds, Shovel Bird Eggs, Wheat"
+      },
+      {
+       "id": "seafood-boil",
+       "name": "Seafood Boil",
+       "note": "Corn, Potato, Seafood, Spices & Herbs"
+      },
+      {
+       "id": "seafood-pasta",
+       "name": "Seafood Pasta",
+       "note": "Seafood, Wheat, Milk"
+      },
+      {
+       "id": "seafood-pie",
+       "name": "Seafood Pie",
+       "note": "Seafood, Wheat, Butter"
+      },
+      {
+       "id": "seafood-salad",
+       "name": "Seafood Salad",
+       "note": "Seafood, Lettuce"
+      },
+      {
+       "id": "seafood-soup",
+       "name": "Seafood Soup",
+       "note": "Seafood, Vegetables, Vegetables"
+      },
+      {
+       "id": "seared-rainbow-trout",
+       "name": "Seared Rainbow Trout",
+       "note": "Rainbow Trout, Tomato, Onion"
+      },
+      {
+       "id": "seaweed-salad",
+       "name": "Seaweed Salad",
+       "note": "Sea Grapes, Radish, Black Pepper, Vegetables"
+      },
+      {
+       "id": "sesame-seed-bagel",
+       "name": "Sesame Seed Bagel",
+       "note": "Wheat, Sweets"
+      },
+      {
+       "id": "shawarma",
+       "name": "Shawarma",
+       "note": "Venison, Rice, Lemon, Cinnamon, Garlic"
+      },
+      {
+       "id": "shish-taouk",
+       "name": "Shish Taouk",
+       "note": "Poultry, Rice, Lemon, Garlic, Oregano"
+      },
+      {
+       "id": "shovel-bird-eggs-benedict",
+       "name": "Shovel Bird Eggs Benedict",
+       "note": "Shovel Bird Eggs, Elysian Grain, Spiral Strawberries, Salt Crystal"
+      },
+      {
+       "id": "simple-fried-perch",
+       "name": "Simple Fried Perch",
+       "note": "Perch, Wheat, Butter"
+      },
+      {
+       "id": "smoked-peanuts-and-anglerfish",
+       "name": "Smoked Peanuts and Anglerfish",
+       "note": "Anglerfish, Peanut"
+      },
+      {
+       "id": "soda-bread-feta",
+       "name": "Soda Bread & Feta",
+       "note": "Wheat, Flyleaf Feta, Salt Crystal"
+      },
+      {
+       "id": "sole-meuni-re",
+       "name": "Sole Meuniére",
+       "note": "Sole, Wheat, Butter, Lemon"
+      },
+      {
+       "id": "spaghetti-arrabbiata",
+       "name": "Spaghetti Arrabbiata",
+       "note": "Wheat, Tomato, Chili Pepper"
+      },
+      {
+       "id": "spanakopita",
+       "name": "Spanakopita",
+       "note": "Spinach, Onion, Flyleaf Feta, Garlic, Spices & Herbs"
+      },
+      {
+       "id": "spicy-baked-bream",
+       "name": "Spicy Baked Bream",
+       "note": "Bream, Chili Pepper, Butter"
+      },
+      {
+       "id": "spiral-strawberry-chia-pancakes",
+       "name": "Spiral Strawberry Chia Pancakes",
+       "note": "Spiral Strawberries, Chia Seeds, Wheat, Shovel Bird Eggs"
+      },
+      {
+       "id": "sprout-stuffed-porcini",
+       "name": "Sprout-Stuffed Porcini",
+       "note": "Brussels Sprout, Porcini Mushrooms, Black Pepper"
+      },
+      {
+       "id": "squash-stuffed-porcini",
+       "name": "Squash-Stuffed Porcini",
+       "note": "Ring Squash, Porcini Mushrooms, Black Pepper"
+      },
+      {
+       "id": "squid-sashimi",
+       "name": "Squid Sashimi",
+       "note": "Squid"
+      },
+      {
+       "id": "stargazy-pie",
+       "name": "Stargazy Pie",
+       "note": "Measuring-Tape Snail, Satin-Finned Betta, Red Alpine Bass, Wheat"
+      },
+      {
+       "id": "steamed-fugu",
+       "name": "Steamed Fugu",
+       "note": "Fugu, Ginger, Garlic"
+      },
+      {
+       "id": "steamed-mussels",
+       "name": "Steamed Mussels",
+       "note": "Mussel"
+      },
+      {
+       "id": "stuffed-ring-squash",
+       "name": "Stuffed Ring Squash",
+       "note": "Ring Squash, Garlic, Ambrosia"
+      },
+      {
+       "id": "sushi",
+       "name": "Sushi",
+       "note": "Fish, Rice"
+      },
+      {
+       "id": "sweet-sour-kingfish-steak",
+       "name": "Sweet & Sour Kingfish Steak",
+       "note": "Kingfish, Lemon, Sugarcane"
+      },
+      {
+       "id": "sweet-and-sour-stir-fry",
+       "name": "Sweet and Sour Stir-Fry",
+       "note": "Poultry, Broccoli, Canola, Dreamango, Pineapple"
+      },
+      {
+       "id": "sweet-udon",
+       "name": "Sweet Udon",
+       "note": "Dreamlight Fruit, Rice, Seafood, Sweets"
+      },
+      {
+       "id": "tamagoyaki",
+       "name": "Tamagoyaki",
+       "note": "Egg, Sugarcane"
+      },
+      {
+       "id": "tandoori-chicken",
+       "name": "Tandoori Chicken",
+       "note": "Poultry, Chili Pepper, Cumin, Paprika"
+      },
+      {
+       "id": "tasty-salad",
+       "name": "Tasty Salad",
+       "note": "Lettuce, Cucumber, Vegetables, Spices & Herbs"
+      },
+      {
+       "id": "tasty-veggies",
+       "name": "Tasty Veggies",
+       "note": "Vegetables, Spices & Herbs"
+      },
+      {
+       "id": "tekka-maki",
+       "name": "Tekka Maki",
+       "note": "Tuna, Soya, Rice, Seaweed"
+      },
+      {
+       "id": "teriyaki-salmon",
+       "name": "Teriyaki Salmon",
+       "note": "Salmon, Soya, Rice, Ginger, Sugarcane"
+      },
+      {
+       "id": "tofu",
+       "name": "Tofu",
+       "note": "Soya"
+      },
+      {
+       "id": "tourti-re",
+       "name": "Tourtière",
+       "note": "Venison, Wheat, Potato, Vegetables"
+      },
+      {
+       "id": "tuna-burger",
+       "name": "Tuna Burger",
+       "note": "Tuna, Wheat, Lemon, Onion, Vegetables"
+      },
+      {
+       "id": "tuna-sashimi",
+       "name": "Tuna Sashimi",
+       "note": "Tuna"
+      },
+      {
+       "id": "turkey-leg",
+       "name": "Turkey Leg",
+       "note": "Poultry, Cumin, Paprika, Agave"
+      },
+      {
+       "id": "turnip-tartiflette",
+       "name": "Turnip Tartiflette",
+       "note": "Pork, Turnip, Cheese"
+      },
+      {
+       "id": "vegetarian-pizza",
+       "name": "Vegetarian Pizza",
+       "note": "Wheat, Tomato, Cheese, Vegetables, Vegetables"
+      },
+      {
+       "id": "vegetarian-stew",
+       "name": "Vegetarian Stew",
+       "note": "Potato, Carrot, Onion"
+      },
+      {
+       "id": "vegetarian-taco",
+       "name": "Vegetarian Taco",
+       "note": "Corn, Chili Pepper, Cheese, Vegetables"
+      },
+      {
+       "id": "vegetarian-turnip-tartiflette",
+       "name": "Vegetarian Turnip Tartiflette",
+       "note": "Mushroom, Turnip, Soya"
+      },
+      {
+       "id": "veggie-casserole",
+       "name": "Veggie Casserole",
+       "note": "Cheese, Vegetables, Vegetables, Spices & Herbs"
+      },
+      {
+       "id": "veggie-pasta",
+       "name": "Veggie Pasta",
+       "note": "Tomato, Wheat, Vegetables"
+      },
+      {
+       "id": "veggie-pie",
+       "name": "Veggie Pie",
+       "note": "Wheat, Butter, Vegetables"
+      },
+      {
+       "id": "veggie-skewers",
+       "name": "Veggie Skewers",
+       "note": "Mushroom, Onion, Zucchini, Bell Pepper"
+      },
+      {
+       "id": "vintage-peach-trifle",
+       "name": "Vintage Peach Trifle",
+       "note": "Pincushion Peach, Pearly Barley, Milk, Sugarcane, Fruit"
+      },
+      {
+       "id": "walleye-en-papillote",
+       "name": "Walleye en Papillote",
+       "note": "Walleye, Oregano, Basil, Vegetables"
+      },
+      {
+       "id": "wheat-porridge",
+       "name": "Wheat Porridge",
+       "note": "Milk, Wheat"
+      },
+      {
+       "id": "wheat-porridge-with-fruit",
+       "name": "Wheat Porridge with Fruit",
+       "note": "Milk, Wheat, Fruit"
+      },
+      {
+       "id": "wonton-soup",
+       "name": "Wonton Soup",
+       "note": "Egg, Wheat, Onion, Shrimp"
+      },
+      {
+       "id": "yakisoba",
+       "name": "Yakisoba",
+       "note": "Pork, Wheat, Cabbage"
+      }
+     ]
+    },
+    {
+     "name": "Desserts",
+     "items": [
+      {
+       "id": "my-hero-cookie",
+       "name": "\"My Hero\" Cookie",
+       "note": "Wheat, Butter, Sweets"
+      },
+      {
+       "id": "aphrodite-s-delight",
+       "name": "Aphrodite's Delight",
+       "note": "Golden Apple, Ambrosia"
+      },
+      {
+       "id": "apple-pie",
+       "name": "Apple Pie",
+       "note": "Apple, Wheat, Butter"
+      },
+      {
+       "id": "apple-sauce",
+       "name": "Apple Sauce",
+       "note": "Apple, Cinnamon"
+      },
+      {
+       "id": "apple-sorbet",
+       "name": "Apple Sorbet",
+       "note": "Apple, Sugarcane, Slush Ice"
+      },
+      {
+       "id": "aurora-s-cake",
+       "name": "Aurora's Cake",
+       "note": "Wheat, Egg, Sugarcane, Milk, Raspberry"
+      },
+      {
+       "id": "banana-ice-cream",
+       "name": "Banana Ice Cream",
+       "note": "Banana, Sugarcane, Milk, Slush Ice"
+      },
+      {
+       "id": "banana-pie",
+       "name": "Banana Pie",
+       "note": "Banana, Wheat, Butter"
+      },
+      {
+       "id": "banana-split",
+       "name": "Banana Split",
+       "note": "Banana, Milk, Sugarcane, Slush Ice, Sweets"
+      },
+      {
+       "id": "basil-berry-salad",
+       "name": "Basil Berry Salad",
+       "note": "Blueberry, Strawberry, Basil"
+      },
+      {
+       "id": "beauty-and-the-beets-napoleon",
+       "name": "Beauty and the Beets Napoleon",
+       "note": "Red Currants, Beetroot, Butter, Egg, Milk"
+      },
+      {
+       "id": "beet-brownie-stack",
+       "name": "Beet Brownie Stack",
+       "note": "Beetroot, Egg, Sweets"
+      },
+      {
+       "id": "beet-sugar-sculpture",
+       "name": "Beet Sugar Sculpture",
+       "note": "Beetroot, Sugarcane"
+      },
+      {
+       "id": "beignets",
+       "name": "Beignets",
+       "note": "Canola, Wheat, Egg, Sugarcane"
+      },
+      {
+       "id": "berry-salad",
+       "name": "Berry Salad",
+       "note": "Raspberry, Blueberry, Gooseberry"
+      },
+      {
+       "id": "birthday-cake",
+       "name": "Birthday Cake",
+       "note": "Egg, Butter, Sugarcane, Wheat, Cocoa Bean"
+      },
+      {
+       "id": "biscuit",
+       "name": "Biscuit",
+       "note": "Sugarcane, Wheat, Butter"
+      },
+      {
+       "id": "blueberry-pie",
+       "name": "Blueberry Pie",
+       "note": "Wheat, Blueberry, Butter"
+      },
+      {
+       "id": "boba-tea",
+       "name": "Boba Tea",
+       "note": "Milk, Sugarcane"
+      },
+      {
+       "id": "candy",
+       "name": "Candy",
+       "note": "Sweets"
+      },
+      {
+       "id": "cannoli",
+       "name": "Cannoli",
+       "note": "Wheat, Cheese, Egg, Vanilla"
+      },
+      {
+       "id": "cape-gooseberry-sour-fondue",
+       "name": "Cape Gooseberry Sour Fondue",
+       "note": "Cape Gooseberry, Sour Berries"
+      },
+      {
+       "id": "caramel-apples",
+       "name": "Caramel Apples",
+       "note": "Apple, Sugarcane"
+      },
+      {
+       "id": "caramel-macarons",
+       "name": "Caramel Macarons",
+       "note": "Almonds, Agave, Egg"
+      },
+      {
+       "id": "carrot-cake",
+       "name": "Carrot Cake",
+       "note": "Carrot, Sugarcane, Wheat, Egg"
+      },
+      {
+       "id": "charlotte-cake",
+       "name": "Charlotte Cake",
+       "note": "Strawberry, Agave, Wheat"
+      },
+      {
+       "id": "cheesecake",
+       "name": "Cheesecake",
+       "note": "Cheese, Wheat, Sugarcane, Fruit"
+      },
+      {
+       "id": "cherry-pie",
+       "name": "Cherry Pie",
+       "note": "Cherry, Wheat, Butter"
+      },
+      {
+       "id": "cheshire-cat-tail",
+       "name": "Cheshire Cat Tail",
+       "note": "Cocoa Bean, Egg, Wheat, Sugarcane"
+      },
+      {
+       "id": "chocolate-chip-cookies",
+       "name": "Chocolate Chip Cookies",
+       "note": "Cocoa Bean, Butter, Wheat, Sugarcane"
+      },
+      {
+       "id": "chocolate-ice-cream",
+       "name": "Chocolate Ice Cream",
+       "note": "Milk, Slush Ice, Sugarcane, Cocoa Bean"
+      },
+      {
+       "id": "chocolate-macarons",
+       "name": "Chocolate Macarons",
+       "note": "Cocoa Bean, Almonds, Egg"
+      },
+      {
+       "id": "chocolate-waffles",
+       "name": "Chocolate Waffles",
+       "note": "Cocoa Bean, Milk, Wheat, Egg"
+      },
+      {
+       "id": "cinnamon-cake",
+       "name": "Cinnamon Cake",
+       "note": "Cinnamon, Plain Yogurt, Shovel Bird Eggs, Wheat"
+      },
+      {
+       "id": "cinnamon-cookies",
+       "name": "Cinnamon Cookies",
+       "note": "Cinnamon, Plain Yogurt, Wheat, Sweets"
+      },
+      {
+       "id": "cinnamon-donut",
+       "name": "Cinnamon Donut",
+       "note": "Cinnamon, Wheat, Egg, Sweets"
+      },
+      {
+       "id": "coconut-boba-tea",
+       "name": "Coconut Boba Tea",
+       "note": "Coconut, Sugarcane, Milk"
+      },
+      {
+       "id": "coconut-cake",
+       "name": "Coconut Cake",
+       "note": "Coconut, Wheat, Egg"
+      },
+      {
+       "id": "coconut-ice-cream",
+       "name": "Coconut Ice Cream",
+       "note": "Milk, Slush Ice, Coconut, Sugarcane"
+      },
+      {
+       "id": "cotton-candy",
+       "name": "Cotton Candy",
+       "note": "Agave, Sugarcane"
+      },
+      {
+       "id": "crepe",
+       "name": "Crepe",
+       "note": "Milk, Vanilla, Wheat, Egg"
+      },
+      {
+       "id": "croissant",
+       "name": "Croissant",
+       "note": "Wheat, Butter"
+      },
+      {
+       "id": "cupcakes",
+       "name": "Cupcakes",
+       "note": "Cherry, Agave, Wheat, Egg"
+      },
+      {
+       "id": "danish",
+       "name": "Danish",
+       "note": "Wheat, Butter, Fruit, Fruit"
+      },
+      {
+       "id": "dream-ice-cream",
+       "name": "Dream Ice Cream",
+       "note": "Dreamlight Fruit, Milk, Slush Ice"
+      },
+      {
+       "id": "dreamango-boba-tea",
+       "name": "Dreamango Boba Tea",
+       "note": "Dreamango, Milk, Sugarcane"
+      },
+      {
+       "id": "fairy-boot-cake",
+       "name": "Fairy Boot Cake",
+       "note": "Fairy Kamut, Honey Coral, Dark Chocolate Coffee Beans, Egg, Butter"
+      },
+      {
+       "id": "fairy-bread",
+       "name": "Fairy Bread",
+       "note": "Fairy Kamut, Fairy Sprinkles"
+      },
+      {
+       "id": "fairy-wands",
+       "name": "Fairy Wands",
+       "note": "Bonsai Star Fruit, Lollipop Fruit, Fruit"
+      },
+      {
+       "id": "french-macarons",
+       "name": "French Macarons",
+       "note": "Almonds, Egg"
+      },
+      {
+       "id": "fruit-milkshake",
+       "name": "Fruit Milkshake",
+       "note": "Slush Ice, Milk, Fruit"
+      },
+      {
+       "id": "fruit-pie",
+       "name": "Fruit Pie",
+       "note": "Wheat, Butter, Fruit"
+      },
+      {
+       "id": "fruit-salad",
+       "name": "Fruit Salad",
+       "note": "Fruit"
+      },
+      {
+       "id": "fruit-sorbet",
+       "name": "Fruit Sorbet",
+       "note": "Slush Ice, Fruit"
+      },
+      {
+       "id": "fruitcake",
+       "name": "Fruitcake",
+       "note": "Wheat, Fruit, Fruit, Fruit"
+      },
+      {
+       "id": "garlic-chocolate-tart",
+       "name": "Garlic Chocolate Tart",
+       "note": "Cheese, Cocoa Bean, Garlic, Egg, Wheat"
+      },
+      {
+       "id": "gingerbread-house",
+       "name": "Gingerbread House",
+       "note": "Wheat, Ginger, Sugarcane, Egg, Vanilla"
+      },
+      {
+       "id": "glazed-donut",
+       "name": "Glazed Donut",
+       "note": "Wheat, Egg, Sweets"
+      },
+      {
+       "id": "golden-apple-pie",
+       "name": "Golden Apple Pie",
+       "note": "Golden Apple, Wheat, Shovel Bird Eggs"
+      },
+      {
+       "id": "gooseberry-boba-tea",
+       "name": "Gooseberry Boba Tea",
+       "note": "Gooseberry, Sugarcane, Milk"
+      },
+      {
+       "id": "gourmet-grubs",
+       "name": "Gourmet Grubs",
+       "note": "Sea Snail, Sand Worm, Scorpion"
+      },
+      {
+       "id": "gray-stuff",
+       "name": "Gray Stuff",
+       "note": "Sugarcane, Cocoa Bean, Pantry Ingredients"
+      },
+      {
+       "id": "halloween-gingerbread-cookies",
+       "name": "Halloween Gingerbread Cookies",
+       "note": "Wheat, Pumpkin, Ginger"
+      },
+      {
+       "id": "honeydew-sour-fondue",
+       "name": "Honeydew Sour Fondue",
+       "note": "Honeydew Melon, Sour Berries"
+      },
+      {
+       "id": "hot-cocoa",
+       "name": "Hot Cocoa",
+       "note": "Cocoa Bean, Sugarcane, Milk"
+      },
+      {
+       "id": "ice-cream",
+       "name": "Ice Cream",
+       "note": "Milk, Slush Ice, Sugarcane"
+      },
+      {
+       "id": "jam-macarons",
+       "name": "Jam Macarons",
+       "note": "Almonds, Egg, Fruit"
+      },
+      {
+       "id": "jam-waffles",
+       "name": "Jam Waffles",
+       "note": "Wheat, Egg, Milk, Fruit"
+      },
+      {
+       "id": "kanelbulle",
+       "name": "Kanelbulle",
+       "note": "Wheat, Butter, Cinnamon, Egg"
+      },
+      {
+       "id": "kouign-amann",
+       "name": "Kouign-Amann",
+       "note": "Wheat, Agave, Butter, Butter"
+      },
+      {
+       "id": "lemon-sorbet",
+       "name": "Lemon Sorbet",
+       "note": "Lemon, Slush Ice"
+      },
+      {
+       "id": "lightning-cake",
+       "name": "Lightning Cake",
+       "note": "Lightning Spice, Wheat, Plain Yogurt, Shovel Bird Eggs"
+      },
+      {
+       "id": "lightning-cookies",
+       "name": "Lightning Cookies",
+       "note": "Lightning Spice, Wheat, Plain Yogurt, Sweets"
+      },
+      {
+       "id": "maamouls",
+       "name": "Maamouls",
+       "note": "Wheat, Almonds, Dates"
+      },
+      {
+       "id": "makrout",
+       "name": "Makrout",
+       "note": "Wheat, Canola, Dates, Cinnamon"
+      },
+      {
+       "id": "melon-boba-tea",
+       "name": "Melon Boba Tea",
+       "note": "Melon, Milk, Sugarcane"
+      },
+      {
+       "id": "meringue-pie",
+       "name": "Meringue Pie",
+       "note": "Lemon, Wheat, Egg, Butter"
+      },
+      {
+       "id": "mermaid-cupcake",
+       "name": "Mermaid Cupcake",
+       "note": "Milk, Wheat, Butter, Sugarcane, Scallop"
+      },
+      {
+       "id": "merryweather-s-gingersnaps",
+       "name": "Merryweather's Gingersnaps",
+       "note": "Faerie Rye, Shovel Bird Eggs, Nutmeg, Ginger, Sour Berries"
+      },
+      {
+       "id": "minnie-cupcake",
+       "name": "Minnie Cupcake",
+       "note": "Milk, Wheat, Butter, Sugarcane, Apple"
+      },
+      {
+       "id": "minnie-s-gingerbread-cookies",
+       "name": "Minnie's Gingerbread Cookies",
+       "note": "Wheat, Ginger"
+      },
+      {
+       "id": "mint-boba-tea",
+       "name": "Mint Boba Tea",
+       "note": "Mint, Sugarcane, Milk"
+      },
+      {
+       "id": "mint-candy",
+       "name": "Mint Candy",
+       "note": "Mint, Sugarcane"
+      },
+      {
+       "id": "mint-chocolate",
+       "name": "Mint Chocolate",
+       "note": "Mint, Sugarcane, Cocoa Bean, Butter"
+      },
+      {
+       "id": "mint-sorbet",
+       "name": "Mint Sorbet",
+       "note": "Mint, Slush Ice"
+      },
+      {
+       "id": "mooncake",
+       "name": "Mooncake",
+       "note": "Wheat, Canola, Agave, Beans"
+      },
+      {
+       "id": "nestling-crepe",
+       "name": "Nestling Crepe",
+       "note": "Nestling Pear, Milk, Wheat, Egg"
+      },
+      {
+       "id": "nutmeg-cake",
+       "name": "Nutmeg Cake",
+       "note": "Nutmeg, Wheat, Plain Yogurt, Shovel Bird Eggs"
+      },
+      {
+       "id": "nutmeg-cookies",
+       "name": "Nutmeg Cookies",
+       "note": "Nutmeg, Wheat, Plain Yogurt, Sweets"
+      },
+      {
+       "id": "past-is-de-nata",
+       "name": "Pastéis de Nata",
+       "note": "Corn, Egg, Milk, Vanilla"
+      },
+      {
+       "id": "pastry-cream-and-fruits",
+       "name": "Pastry Cream and Fruits",
+       "note": "Milk, Sugarcane, Fruit, Fruit, Fruit"
+      },
+      {
+       "id": "pawpsicle",
+       "name": "Pawpsicle",
+       "note": "Slush Ice, Sugarcane, Fruit"
+      },
+      {
+       "id": "peanut-butter-waffles",
+       "name": "Peanut Butter Waffles",
+       "note": "Peanut, Wheat, Egg, Milk"
+      },
+      {
+       "id": "pear-upside-down-cake",
+       "name": "Pear Upside-Down Cake",
+       "note": "Nestling Pear, Wheat, Egg"
+      },
+      {
+       "id": "persimmon-pie",
+       "name": "Persimmon Pie",
+       "note": "Persimmon, Shovel Bird Eggs, Wheat"
+      },
+      {
+       "id": "persimmon-sour-fondue",
+       "name": "Persimmon Sour Fondue",
+       "note": "Sour Berries, Persimmon"
+      },
+      {
+       "id": "pineapple-soft-serve",
+       "name": "Pineapple Soft Serve",
+       "note": "Pineapple, Slush Ice"
+      },
+      {
+       "id": "pixie-ice-cream-dome-cake",
+       "name": "Pixie Ice Cream Dome Cake",
+       "note": "Fairy Kamut, Fairy Sprinkles, Red Currants, Slush Ice"
+      },
+      {
+       "id": "plain-snow-cones",
+       "name": "Plain Snow Cones",
+       "note": "Slush Ice"
+      },
+      {
+       "id": "popcorn",
+       "name": "Popcorn",
+       "note": "Corn, Canola"
+      },
+      {
+       "id": "princess-aurora-raspberry-cupcake",
+       "name": "Princess Aurora Raspberry Cupcake",
+       "note": "Milk, Wheat, Butter, Sugarcane, Raspberry"
+      },
+      {
+       "id": "raspberry-boba-tea",
+       "name": "Raspberry Boba Tea",
+       "note": "Raspberry, Sugarcane, Milk"
+      },
+      {
+       "id": "raspberry-jam-sandwich",
+       "name": "Raspberry Jam Sandwich",
+       "note": "Raspberry, Wheat"
+      },
+      {
+       "id": "red-currant-linzer-cookies",
+       "name": "Red Currant Linzer Cookies",
+       "note": "Red Currants, Butter, Wheat, Sugarcane"
+      },
+      {
+       "id": "red-currant-valley-cakes",
+       "name": "Red Currant Valley Cakes",
+       "note": "Red Currants, Milk, Egg"
+      },
+      {
+       "id": "red-fruit-sorbet",
+       "name": "Red Fruit Sorbet",
+       "note": "Raspberry, Gooseberry, Slush Ice, Sugarcane"
+      },
+      {
+       "id": "red-velvet",
+       "name": "Red Velvet",
+       "note": "Wheat, Cheese, Egg, Cocoa Bean, Vanilla"
+      },
+      {
+       "id": "rice-pudding",
+       "name": "Rice Pudding",
+       "note": "Rice, Vanilla, Oats"
+      },
+      {
+       "id": "roasted-marshmallows",
+       "name": "Roasted Marshmallows",
+       "note": "Pink Marshmallow, Pink Marshmallow, Blue Marshmallow, Blue Marshmallow"
+      },
+      {
+       "id": "root-beer",
+       "name": "Root Beer",
+       "note": "Ginger, Sugarcane, Vanilla"
+      },
+      {
+       "id": "shake",
+       "name": "Shake",
+       "note": "Pantry Ingredients"
+      },
+      {
+       "id": "s-mores",
+       "name": "S'mores",
+       "note": "Pink Marshmallow, Blue Marshmallow, Wheat, Wheat"
+      },
+      {
+       "id": "snow-white-s-gooseberry-pie",
+       "name": "Snow White's Gooseberry Pie",
+       "note": "Gooseberry, Wheat, Butter"
+      },
+      {
+       "id": "sour-berry-dessert",
+       "name": "Sour Berry Dessert",
+       "note": "Ambrosia, Sour Berries"
+      },
+      {
+       "id": "sour-berry-pie",
+       "name": "Sour Berry Pie",
+       "note": "Sour Berries, Wheat, Shovel Bird Eggs"
+      },
+      {
+       "id": "sour-snow-cones",
+       "name": "Sour Snow Cones",
+       "note": "Slush Ice, Lemon, Sugarcane"
+      },
+      {
+       "id": "spaceship-earth-cupcake",
+       "name": "Spaceship Earth Cupcake",
+       "note": "Milk, Wheat, Butter, Sugarcane, Coconut"
+      },
+      {
+       "id": "spicy-macarons",
+       "name": "Spicy Macarons",
+       "note": "Chili Pepper, Almonds, Egg"
+      },
+      {
+       "id": "spicy-yogurt",
+       "name": "Spicy Yogurt",
+       "note": "Plain Yogurt, Spices & Herbs"
+      },
+      {
+       "id": "spiky-berry-pie",
+       "name": "Spiky Berry Pie",
+       "note": "Wheat, Butter, Strawberry, Cactoberries, Spices & Herbs"
+      },
+      {
+       "id": "spiral-strawberry-pie",
+       "name": "Spiral Strawberry Pie",
+       "note": "Spiral Strawberries, Shovel Bird Eggs, Wheat"
+      },
+      {
+       "id": "spiral-strawberry-sour-fondue",
+       "name": "Spiral Strawberry Sour Fondue",
+       "note": "Spiral Strawberries, Sour Berries"
+      },
+      {
+       "id": "spring-chocolate",
+       "name": "Spring Chocolate",
+       "note": "Spring V-EGG-etable, Sugarcane, Cocoa Bean"
+      },
+      {
+       "id": "spring-egg-bowl",
+       "name": "Spring Egg Bowl",
+       "note": "Spring V-EGG-etable, Egg-cellent Fruit, Wild Spring Egg, Sugarcane, Cocoa Bean"
+      },
+      {
+       "id": "spring-mimosa-eggs",
+       "name": "Spring Mimosa Eggs",
+       "note": "Spring V-EGG-etable, Egg-cellent Fruit, Wild Spring Egg, Basil"
+      },
+      {
+       "id": "stellar-milkshake",
+       "name": "Stellar Milkshake",
+       "note": "Cosmic Figs, Milk, Slush Ice"
+      },
+      {
+       "id": "stitch-cupcake",
+       "name": "Stitch Cupcake",
+       "note": "Milk, Wheat, Butter, Sugarcane, Blueberry"
+      },
+      {
+       "id": "strawberry-pie",
+       "name": "Strawberry Pie",
+       "note": "Strawberry, Wheat, Butter"
+      },
+      {
+       "id": "strawberry-rhubarb-pie",
+       "name": "Strawberry Rhubarb Pie",
+       "note": "Plain Yogurt, Spiral Strawberries, Rhubarb, Wheat"
+      },
+      {
+       "id": "strawberry-shortcake",
+       "name": "Strawberry Shortcake",
+       "note": "Strawberry, Wheat, Egg"
+      },
+      {
+       "id": "stuffed-dates",
+       "name": "Stuffed Dates",
+       "note": "Almonds, Dates"
+      },
+      {
+       "id": "sugar-free-banana-muffin",
+       "name": "Sugar-Free Banana Muffin",
+       "note": "Wheat, Banana"
+      },
+      {
+       "id": "sugar-free-blueberry-muffin",
+       "name": "Sugar-Free Blueberry Muffin",
+       "note": "Wheat, Blueberry"
+      },
+      {
+       "id": "sugar-free-fruit-explosion-muffin",
+       "name": "Sugar-Free Fruit Explosion Muffin",
+       "note": "Wheat, Agave, Fruit, Fruit"
+      },
+      {
+       "id": "sugar-free-fruit-muffin",
+       "name": "Sugar-Free Fruit Muffin",
+       "note": "Wheat, Fruit"
+      },
+      {
+       "id": "sweet-popcorn",
+       "name": "Sweet Popcorn",
+       "note": "Corn, Canola, Agave"
+      },
+      {
+       "id": "sweet-slush",
+       "name": "Sweet Slush",
+       "note": "Slush Ice, Sweets"
+      },
+      {
+       "id": "sweet-tofu",
+       "name": "Sweet Tofu",
+       "note": "Soya, Fruit"
+      },
+      {
+       "id": "taiyaki",
+       "name": "Taiyaki",
+       "note": "Sand Fish, Beans"
+      },
+      {
+       "id": "tigger-tails",
+       "name": "Tigger Tails",
+       "note": "Lollipop Fruit, Fairy Sprinkles"
+      },
+      {
+       "id": "tropical-pop",
+       "name": "Tropical Pop",
+       "note": "Coconut, Sugarcane, Slush Ice, Fruit"
+      },
+      {
+       "id": "underworld-cake",
+       "name": "Underworld Cake",
+       "note": "Plain Yogurt, Faerie Rye, Shovel Bird Eggs, Nutmeg, Ambrosia"
+      },
+      {
+       "id": "vanilla-ice-cream",
+       "name": "Vanilla Ice Cream",
+       "note": "Vanilla, Sugarcane, Milk, Slush Ice"
+      },
+      {
+       "id": "vanilla-macarons",
+       "name": "Vanilla Macarons",
+       "note": "Almonds, Egg, Vanilla"
+      },
+      {
+       "id": "vanilla-yogurt",
+       "name": "Vanilla Yogurt",
+       "note": "Plain Yogurt, Vanilla"
+      },
+      {
+       "id": "waffles",
+       "name": "Waffles",
+       "note": "Egg, Milk, Wheat, Sweets"
+      },
+      {
+       "id": "wedding-cake",
+       "name": "Wedding Cake",
+       "note": "Vanilla, Sugarcane, Butter, Wheat, Egg"
+      },
+      {
+       "id": "whimsical-pie",
+       "name": "Whimsical Pie",
+       "note": "Dreamlight Fruit, Wheat, Butter"
+      },
+      {
+       "id": "wonderland-cookies",
+       "name": "Wonderland Cookies",
+       "note": "Vanilla, Sugarcane, Butter, Wheat"
+      },
+      {
+       "id": "yule-log",
+       "name": "Yule Log",
+       "note": "Wheat, Cocoa Bean, Vanilla, Cherry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gems",
+   "name": "Gems",
+   "about": "Mine every gem, and its Shiny version",
+   "groups": [
+    {
+     "name": "Gems",
+     "items": [
+      {
+       "id": "alexandrite",
+       "name": "Alexandrite",
+       "note": "The Wastes, The Oasis"
+      },
+      {
+       "id": "shiny-alexandrite",
+       "name": "Shiny Alexandrite",
+       "note": ""
+      },
+      {
+       "id": "amethyst",
+       "name": "Amethyst",
+       "note": "Forgotten Lands, Frosted Heights"
+      },
+      {
+       "id": "shiny-amethyst",
+       "name": "Shiny Amethyst",
+       "note": ""
+      },
+      {
+       "id": "aquamarine",
+       "name": "Aquamarine",
+       "note": "Dazzle Beach, Forest of Valor"
+      },
+      {
+       "id": "shiny-aquamarine",
+       "name": "Shiny Aquamarine",
+       "note": ""
+      },
+      {
+       "id": "blue-zircon",
+       "name": "Blue Zircon",
+       "note": "The Lagoon"
+      },
+      {
+       "id": "shiny-blue-zircon",
+       "name": "Shiny Blue Zircon",
+       "note": ""
+      },
+      {
+       "id": "bumblestone",
+       "name": "Bumblestone",
+       "note": "The Borderlands"
+      },
+      {
+       "id": "shiny-bumblestone",
+       "name": "Shiny Bumblestone",
+       "note": ""
+      },
+      {
+       "id": "citrine",
+       "name": "Citrine",
+       "note": "Sunlit Plateau, Glade of Trust"
+      },
+      {
+       "id": "shiny-citrine",
+       "name": "Shiny Citrine",
+       "note": ""
+      },
+      {
+       "id": "diamond",
+       "name": "Diamond",
+       "note": "Forgotten Lands"
+      },
+      {
+       "id": "shiny-diamond",
+       "name": "Shiny Diamond",
+       "note": ""
+      },
+      {
+       "id": "emerald",
+       "name": "Emerald",
+       "note": "Forest of Valor, Glade of Trust"
+      },
+      {
+       "id": "shiny-emerald",
+       "name": "Shiny Emerald",
+       "note": ""
+      },
+      {
+       "id": "evergem",
+       "name": "Evergem",
+       "note": "The Ruins"
+      },
+      {
+       "id": "shiny-evergem",
+       "name": "Shiny Evergem",
+       "note": ""
+      },
+      {
+       "id": "garnet",
+       "name": "Garnet",
+       "note": "Plaza, Peaceful Meadow, The Plains, The Wastes"
+      },
+      {
+       "id": "shiny-garnet",
+       "name": "Shiny Garnet",
+       "note": ""
+      },
+      {
+       "id": "jade",
+       "name": "Jade",
+       "note": "The Courtyard, The Overlook"
+      },
+      {
+       "id": "shiny-jade",
+       "name": "Shiny Jade",
+       "note": ""
+      },
+      {
+       "id": "magma",
+       "name": "Magma",
+       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+      },
+      {
+       "id": "shiny-magma",
+       "name": "Shiny Magma",
+       "note": ""
+      },
+      {
+       "id": "onyx",
+       "name": "Onyx",
+       "note": "Everywhere"
+      },
+      {
+       "id": "opal",
+       "name": "Opal",
+       "note": "Thi Bind"
+      },
+      {
+       "id": "shiny-opal",
+       "name": "Shiny Opal",
+       "note": ""
+      },
+      {
+       "id": "peridot",
+       "name": "Peridot",
+       "note": "Peaceful Meadow, Dazzle Beach, The Grasslands, The Promenade"
+      },
+      {
+       "id": "shiny-peridot",
+       "name": "Shiny Peridot",
+       "note": ""
+      },
+      {
+       "id": "pure-ice",
+       "name": "Pure Ice",
+       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+      },
+      {
+       "id": "shiny-pure-ice",
+       "name": "Shiny Pure Ice",
+       "note": ""
+      },
+      {
+       "id": "ruby",
+       "name": "Ruby",
+       "note": "Vitalys Mines"
+      },
+      {
+       "id": "shiny-ruby",
+       "name": "Shiny Ruby",
+       "note": ""
+      },
+      {
+       "id": "sapphire",
+       "name": "Sapphire",
+       "note": ""
+      },
+      {
+       "id": "shiny-sapphire",
+       "name": "Shiny Sapphire",
+       "note": ""
+      },
+      {
+       "id": "spinel",
+       "name": "Spinel",
+       "note": "The Promenade, The Grove"
+      },
+      {
+       "id": "shiny-spinel",
+       "name": "Shiny Spinel",
+       "note": ""
+      },
+      {
+       "id": "star-sapphire",
+       "name": "Star Sapphire",
+       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+      },
+      {
+       "id": "shiny-star-sapphire",
+       "name": "Shiny Star Sapphire",
+       "note": ""
+      },
+      {
+       "id": "topaz",
+       "name": "Topaz",
+       "note": "Plaza, The Docks, The Courtyard"
+      },
+      {
+       "id": "shiny-topaz",
+       "name": "Shiny Topaz",
+       "note": ""
+      },
+      {
+       "id": "tourmaline",
+       "name": "Tourmaline",
+       "note": "Frosted Heights, Sunlit Plateau"
+      },
+      {
+       "id": "shiny-tourmaline",
+       "name": "Shiny Tourmaline",
+       "note": ""
+      },
+      {
+       "id": "vitalys-crystal",
+       "name": "Vitalys Crystal",
+       "note": "Vitalys Mines"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crafting",
+   "name": "Crafting",
+   "about": "Craft one of each",
+   "groups": [
+    {
+     "name": "Refined Materials",
+     "items": [
+      {
+       "id": "blue-bird-snippet",
+       "name": "Blue Bird Snippet",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "brass-ingot",
+       "name": "Brass Ingot",
+       "note": "Eternity Isle"
+      },
+      {
+       "id": "brick",
+       "name": "Brick",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "bronze-ingot",
+       "name": "Bronze Ingot",
+       "note": "Eternity Isle"
+      },
+      {
+       "id": "coal-ore",
+       "name": "Coal Ore",
+       "note": "Everyone"
+      },
+      {
+       "id": "delicious-gift",
+       "name": "Delicious Gift",
+       "note": "Dreamlight Valley (During The Gift of Giving Event)"
+      },
+      {
+       "id": "electric-power",
+       "name": "Electric Power",
+       "note": "Eternity Isle"
+      },
+      {
+       "id": "empty-vial",
+       "name": "Empty Vial",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "fabric",
+       "name": "Fabric",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "fiber",
+       "name": "Fiber",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "four-leaf-clover",
+       "name": "Four-Leaf Clover",
+       "note": "Dreamlight Valley (During Lucky You!)"
+      },
+      {
+       "id": "glass",
+       "name": "Glass",
+       "note": "Dreamlight Valley, Forgotten Lands"
+      },
+      {
+       "id": "gold-ingot",
+       "name": "Gold Ingot",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "gold-nugget",
+       "name": "Gold Nugget",
+       "note": "Sunlit Plateau, Frosted Heights, Forgotten Lands, The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+      },
+      {
+       "id": "green-bird-snippet",
+       "name": "Green Bird Snippet",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "green-demon-snippet",
+       "name": "Green Demon Snippet",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "green-frog-snippet",
+       "name": "Green Frog Snippet",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "handcrafted-gift",
+       "name": "Handcrafted Gift",
+       "note": "Dreamlight Valley (During The Gift of Giving Event)"
+      },
+      {
+       "id": "iron-ingot",
+       "name": "Iron Ingot",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "mechanical-parts",
+       "name": "Mechanical Parts",
+       "note": "Eternity Isle"
+      },
+      {
+       "id": "naughty-gift",
+       "name": "Naughty Gift",
+       "note": "Dreamlight Valley (During The Gift of Giving Event)"
+      },
+      {
+       "id": "night-shard",
+       "name": "Night Shard",
+       "note": "Dreamlight Valley, Eternity Isle, The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus, The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes, The Bind"
+      },
+      {
+       "id": "pink-frog-snippet",
+       "name": "Pink Frog Snippet",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "pixel-shard-duplicates",
+       "name": "Pixel Shard Duplicates",
+       "note": "Multiplayer"
+      },
+      {
+       "id": "purified-night-shard",
+       "name": "Purified Night Shard",
+       "note": "Everyone"
+      },
+      {
+       "id": "purple-frog-snippet",
+       "name": "Purple Frog Snippet",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "red-bird-snippet",
+       "name": "Red Bird Snippet",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "red-demon-snippet",
+       "name": "Red Demon Snippet",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "rope",
+       "name": "Rope",
+       "note": "Everyone"
+      },
+      {
+       "id": "seaweed",
+       "name": "Seaweed",
+       "note": "Everyone"
+      },
+      {
+       "id": "shadowy-bird-snippet",
+       "name": "Shadowy Bird Snippet",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "shadowy-demon-snippet",
+       "name": "Shadowy Demon Snippet",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "shadowy-frog-snippet",
+       "name": "Shadowy Frog Snippet",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "shiny-gift",
+       "name": "Shiny Gift",
+       "note": "Dreamlight Valley (During The Gift of Giving Event)"
+      },
+      {
+       "id": "soil",
+       "name": "Soil",
+       "note": "Everyone"
+      },
+      {
+       "id": "tinkering-parts",
+       "name": "Tinkering Parts",
+       "note": "Eternity Isle"
+      },
+      {
+       "id": "yellow-bird-snippet",
+       "name": "Yellow Bird Snippet",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "yellow-frog-snippet",
+       "name": "Yellow Frog Snippet",
+       "note": "Storybook Vale"
+      }
+     ]
+    },
+    {
+     "name": "Enchantments",
+     "items": [
+      {
+       "id": "digging-training-manual",
+       "name": "Digging Training Manual",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "even-more-miraculous-fishing-bait",
+       "name": "Even More Miraculous Fishing Bait",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "even-more-miraculous-growth-elixir",
+       "name": "Even More Miraculous Growth Elixir",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "even-more-miraculous-pickaxe-polish",
+       "name": "Even More Miraculous Pickaxe Polish",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "even-more-miraculous-shovel-varnish",
+       "name": "Even More Miraculous Shovel Varnish",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "fishing-training-manual",
+       "name": "Fishing Training Manual",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "foraging-training-manual",
+       "name": "Foraging Training Manual",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "gardening-training-manual",
+       "name": "Gardening Training Manual",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "honeyed-memory",
+       "name": "Honeyed Memory",
+       "note": ""
+      },
+      {
+       "id": "honeyglow-flower-elixir",
+       "name": "Honeyglow Flower Elixir",
+       "note": ""
+      },
+      {
+       "id": "mining-training-manual",
+       "name": "Mining Training Manual",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "miracle-fishing-bait",
+       "name": "Miracle Fishing Bait",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "miracle-growth-elixir",
+       "name": "Miracle Growth Elixir",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "miracle-pickaxe-polish",
+       "name": "Miracle Pickaxe Polish",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "miracle-shovel-varnish",
+       "name": "Miracle Shovel Varnish",
+       "note": "Dreamlight Valley"
+      },
+      {
+       "id": "pixelized-cooking-flame",
+       "name": "Pixelized Cooking Flame",
+       "note": "Multiplayer"
+      },
+      {
+       "id": "snippet-catching-training-manual",
+       "name": "Snippet-Catching Training Manual",
+       "note": "Storybook Vale"
+      },
+      {
+       "id": "superior-pixelized-cooking-flame",
+       "name": "Superior Pixelized Cooking Flame",
+       "note": "Multiplayer"
+      },
+      {
+       "id": "timebending-training-manual",
+       "name": "Timebending Training Manual",
+       "note": "Eternity Isle"
+      }
+     ]
+    },
+    {
+     "name": "Fences & Paving",
+     "items": [
+      {
+       "id": "alpine-cobblestone-path",
+       "name": "Alpine Cobblestone Path",
+       "note": "Wishblossom Ranch"
+      },
+      {
+       "id": "alpine-cobblestone-road",
+       "name": "Alpine Cobblestone Road",
+       "note": "Wishblossom Ranch"
+      },
+      {
+       "id": "ancient-fence",
+       "name": "Ancient Fence",
+       "note": "Eternity Isle"
+      },
+      {
+       "id": "ancient-gear-corner-tile",
+       "name": "Ancient Gear Corner Tile",
+       "note": "Eternity Isle"
+      },
+      {
+       "id": "ancient-gear-tile",
+       "name": "Ancient Gear Tile",
+       "note": "Eternity Isle"
+      },
+      {
+       "id": "ancient-tile-path",
+       "name": "Ancient Tile Path",
+       "note": "Eternity Isle"
+      },
+      {
+       "id": "ancient-tile-road",
+       "name": "Ancient Tile Road",
+       "note": "Eternity Isle"
+      },
+      {
+       "id": "ancient-s-bamboo-fence",
+       "name": "Ancient's Bamboo Fence",
+       "note": "Eternity Isle"
+      },
+      {
+       "id": "ancient-s-path",
+       "name": "Ancient's Path",
+       "note": ""
+      },
+      {
+       "id": "ancient-s-road",
+       "name": "Ancient's Road",
+       "note": ""
+      },
+      {
+       "id": "asphalt",
+       "name": "Asphalt",
+       "note": ""
+      },
+      {
+       "id": "asphalt-with-border",
+       "name": "Asphalt with Border",
+       "note": ""
+      },
+      {
+       "id": "black-metal-barrier",
+       "name": "Black Metal Barrier",
+       "note": ""
+      },
+      {
+       "id": "blue-bronze-pathway",
+       "name": "Blue Bronze Pathway",
+       "note": ""
+      },
+      {
+       "id": "brick-road",
+       "name": "Brick Road",
+       "note": ""
+      },
+      {
+       "id": "brick-road-with-border",
+       "name": "Brick Road with Border",
+       "note": ""
+      },
+      {
+       "id": "classic-farm-fence",
+       "name": "Classic Farm Fence",
+       "note": ""
+      },
+      {
+       "id": "dark-wire-mesh-fence",
+       "name": "Dark Wire Mesh Fence",
+       "note": ""
+      },
+      {
+       "id": "dark-wood-fence",
+       "name": "Dark Wood Fence",
+       "note": ""
+      },
+      {
+       "id": "deluxe-sugar-cookie-pavement",
+       "name": "Deluxe Sugar Cookie Pavement",
+       "note": ""
+      },
+      {
+       "id": "driftwood-path",
+       "name": "Driftwood Path",
+       "note": ""
+      },
+      {
+       "id": "driftwood-path-corner",
+       "name": "Driftwood Path Corner",
+       "note": ""
+      },
+      {
+       "id": "elegant-white-fence",
+       "name": "Elegant White Fence",
+       "note": ""
+      },
+      {
+       "id": "feathered-fence",
+       "name": "Feathered Fence",
+       "note": ""
+      },
+      {
+       "id": "flowering-wood-fencing",
+       "name": "Flowering Wood Fencing",
+       "note": ""
+      },
+      {
+       "id": "gem-opal-road",
+       "name": "Gem & Opal Road",
+       "note": ""
+      },
+      {
+       "id": "gem-opal-road-with-border",
+       "name": "Gem & Opal Road with Border",
+       "note": ""
+      },
+      {
+       "id": "gold-opal-road",
+       "name": "Gold & Opal Road",
+       "note": ""
+      },
+      {
+       "id": "gold-opal-road-with-border",
+       "name": "Gold & Opal Road with Border",
+       "note": ""
+      },
+      {
+       "id": "gold-bumblestone-path",
+       "name": "Gold Bumblestone Path",
+       "note": ""
+      },
+      {
+       "id": "golden-brick-road",
+       "name": "Golden Brick Road",
+       "note": ""
+      },
+      {
+       "id": "golden-brick-road-with-border",
+       "name": "Golden Brick Road with Border",
+       "note": ""
+      },
+      {
+       "id": "green-and-purple-speckled-path",
+       "name": "Green and Purple Speckled Path",
+       "note": ""
+      },
+      {
+       "id": "green-bamboo-fence",
+       "name": "Green Bamboo Fence",
+       "note": ""
+      },
+      {
+       "id": "green-bumblestone-path",
+       "name": "Green Bumblestone Path",
+       "note": ""
+      },
+      {
+       "id": "honey-limestone-path",
+       "name": "Honey Limestone Path",
+       "note": ""
+      },
+      {
+       "id": "honeyglow-limestone-fence",
+       "name": "Honeyglow Limestone Fence",
+       "note": ""
+      },
+      {
+       "id": "iron-spike-and-brick-fence-base",
+       "name": "Iron Spike and Brick Fence – Base",
+       "note": ""
+      },
+      {
+       "id": "leaf-strewn-path",
+       "name": "Leaf-Strewn Path",
+       "note": ""
+      },
+      {
+       "id": "leaf-strewn-path-with-border",
+       "name": "Leaf-Strewn Path with Border",
+       "note": ""
+      },
+      {
+       "id": "loose-gravel-path",
+       "name": "Loose Gravel Path",
+       "note": ""
+      },
+      {
+       "id": "loose-gravel-path-with-border",
+       "name": "Loose Gravel Path with Border",
+       "note": ""
+      },
+      {
+       "id": "main-street-path",
+       "name": "Main Street Path",
+       "note": ""
+      },
+      {
+       "id": "marble-fence",
+       "name": "Marble Fence",
+       "note": ""
+      },
+      {
+       "id": "metal-spike-fence",
+       "name": "Metal Spike Fence",
+       "note": ""
+      },
+      {
+       "id": "muddy-path",
+       "name": "Muddy Path",
+       "note": ""
+      },
+      {
+       "id": "muddy-path-with-border",
+       "name": "Muddy Path with Border",
+       "note": ""
+      },
+      {
+       "id": "natural-rock-path",
+       "name": "Natural Rock Path",
+       "note": ""
+      },
+      {
+       "id": "natural-rock-path-with-border",
+       "name": "Natural Rock Path with Border",
+       "note": ""
+      },
+      {
+       "id": "pale-wood-fence",
+       "name": "Pale Wood Fence",
+       "note": ""
+      },
+      {
+       "id": "precious-amber-pebble-path",
+       "name": "Precious Amber Pebble Path",
+       "note": ""
+      },
+      {
+       "id": "precious-pebble-path",
+       "name": "Precious Pebble Path",
+       "note": ""
+      },
+      {
+       "id": "red-bronze-pathway",
+       "name": "Red Bronze Pathway",
+       "note": ""
+      },
+      {
+       "id": "rustic-log-fence",
+       "name": "Rustic Log Fence",
+       "note": ""
+      },
+      {
+       "id": "savanna-wooden-fence",
+       "name": "Savanna Wooden Fence",
+       "note": ""
+      },
+      {
+       "id": "sinister-brick-road",
+       "name": "Sinister Brick Road",
+       "note": ""
+      },
+      {
+       "id": "sinister-brick-road-with-border",
+       "name": "Sinister Brick Road with Border",
+       "note": ""
+      },
+      {
+       "id": "slate-stone-path",
+       "name": "Slate Stone Path",
+       "note": ""
+      },
+      {
+       "id": "snowy-brick-road",
+       "name": "Snowy Brick Road",
+       "note": ""
+      },
+      {
+       "id": "snowy-brick-road-with-border",
+       "name": "Snowy Brick Road with Border",
+       "note": ""
+      },
+      {
+       "id": "snowy-classic-farm-fence",
+       "name": "Snowy Classic Farm Fence",
+       "note": ""
+      },
+      {
+       "id": "snowy-rustic-log-fence",
+       "name": "Snowy Rustic Log Fence",
+       "note": ""
+      },
+      {
+       "id": "snowy-stones",
+       "name": "Snowy Stones",
+       "note": ""
+      },
+      {
+       "id": "stone-slab-path",
+       "name": "Stone Slab Path",
+       "note": ""
+      },
+      {
+       "id": "stone-slab-road",
+       "name": "Stone Slab Road",
+       "note": ""
+      },
+      {
+       "id": "sugar-cookie-pavement",
+       "name": "Sugar Cookie Pavement",
+       "note": ""
+      },
+      {
+       "id": "sun-baked-earthen-road",
+       "name": "Sun-Baked Earthen Road",
+       "note": ""
+      },
+      {
+       "id": "sun-baked-earthen-road-with-border",
+       "name": "Sun-Baked Earthen Road with Border",
+       "note": ""
+      },
+      {
+       "id": "white-bamboo-fence",
+       "name": "White Bamboo Fence",
+       "note": ""
+      },
+      {
+       "id": "wire-mesh-fence",
+       "name": "Wire Mesh Fence",
+       "note": ""
+      },
+      {
+       "id": "woodland-homestead-fence",
+       "name": "Woodland Homestead Fence",
+       "note": ""
+      },
+      {
+       "id": "wrought-iron-fence",
+       "name": "Wrought Iron Fence",
+       "note": ""
+      },
+      {
+       "id": "yellow-and-blue-speckled-path",
+       "name": "Yellow and Blue Speckled Path",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

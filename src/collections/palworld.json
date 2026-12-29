@@ -1,0 +1,1478 @@
+{
+ "game": "Palworld",
+ "source": "https://palworld.wiki.gg/wiki/Palpedia",
+ "lists": [
+  {
+   "id": "paldeck",
+   "name": "Paldeck",
+   "about": "Catch one of each Pal",
+   "groups": [
+    {
+     "name": "No. 1–50",
+     "items": [
+      {
+       "id": "1",
+       "name": "Lamball",
+       "note": "No. 1 · Neutral"
+      },
+      {
+       "id": "2",
+       "name": "Cattiva",
+       "note": "No. 2 · Neutral"
+      },
+      {
+       "id": "3",
+       "name": "Chikipi",
+       "note": "No. 3 · Neutral"
+      },
+      {
+       "id": "4",
+       "name": "Lifmunk",
+       "note": "No. 4 · Grass"
+      },
+      {
+       "id": "5",
+       "name": "Fuack",
+       "note": "No. 5 · Water"
+      },
+      {
+       "id": "5B",
+       "name": "Fuack Ignis",
+       "note": "No. 5B · Water · Fire"
+      },
+      {
+       "id": "6",
+       "name": "Vixy",
+       "note": "No. 6 · Neutral"
+      },
+      {
+       "id": "7",
+       "name": "Celaray",
+       "note": "No. 7 · Water"
+      },
+      {
+       "id": "7B",
+       "name": "Celaray Lux",
+       "note": "No. 7B · Water · Electric"
+      },
+      {
+       "id": "8",
+       "name": "Cremis",
+       "note": "No. 8 · Neutral"
+      },
+      {
+       "id": "9",
+       "name": "Croajiro",
+       "note": "No. 9 · Water"
+      },
+      {
+       "id": "9B",
+       "name": "Croajiro Noct",
+       "note": "No. 9B · Water · Dark"
+      },
+      {
+       "id": "10",
+       "name": "Herbil",
+       "note": "No. 10 · Grass · Neutral"
+      },
+      {
+       "id": "11",
+       "name": "Teafant",
+       "note": "No. 11 · Water"
+      },
+      {
+       "id": "12",
+       "name": "Gumoss",
+       "note": "No. 12 · Grass · Ground"
+      },
+      {
+       "id": "13",
+       "name": "Pupperai",
+       "note": "No. 13 · Ground"
+      },
+      {
+       "id": "14",
+       "name": "Clovee",
+       "note": "No. 14 · Grass · Neutral"
+      },
+      {
+       "id": "15",
+       "name": "Jolthog",
+       "note": "No. 15 · Electric"
+      },
+      {
+       "id": "15B",
+       "name": "Jolthog Cryst",
+       "note": "No. 15B · Ice"
+      },
+      {
+       "id": "16",
+       "name": "Depresso",
+       "note": "No. 16 · Dark"
+      },
+      {
+       "id": "17",
+       "name": "Pengullet",
+       "note": "No. 17 · Water · Ice"
+      },
+      {
+       "id": "17B",
+       "name": "Pengullet Lux",
+       "note": "No. 17B · Water · Electric"
+      },
+      {
+       "id": "18",
+       "name": "Penking",
+       "note": "No. 18 · Water · Ice"
+      },
+      {
+       "id": "18B",
+       "name": "Penking Lux",
+       "note": "No. 18B · Water · Electric"
+      },
+      {
+       "id": "19",
+       "name": "Hoocrates",
+       "note": "No. 19 · Dark"
+      },
+      {
+       "id": "20",
+       "name": "Melpaca",
+       "note": "No. 20 · Neutral"
+      },
+      {
+       "id": "21",
+       "name": "Kingpaca",
+       "note": "No. 21 · Neutral"
+      },
+      {
+       "id": "21B",
+       "name": "Kingpaca Cryst",
+       "note": "No. 21B · Ice"
+      },
+      {
+       "id": "22",
+       "name": "Daedream",
+       "note": "No. 22 · Dark"
+      },
+      {
+       "id": "23",
+       "name": "Tanzee",
+       "note": "No. 23 · Grass"
+      },
+      {
+       "id": "23B",
+       "name": "Tanzee Ignis",
+       "note": "No. 23B · Fire"
+      },
+      {
+       "id": "24",
+       "name": "Nox",
+       "note": "No. 24 · Dark"
+      },
+      {
+       "id": "25",
+       "name": "Flambelle",
+       "note": "No. 25 · Fire"
+      },
+      {
+       "id": "26",
+       "name": "Rooby",
+       "note": "No. 26 · Fire"
+      },
+      {
+       "id": "27",
+       "name": "Mau",
+       "note": "No. 27 · Dark"
+      },
+      {
+       "id": "27B",
+       "name": "Mau Cryst",
+       "note": "No. 27B · Ice"
+      },
+      {
+       "id": "28",
+       "name": "Rushoar",
+       "note": "No. 28 · Ground"
+      },
+      {
+       "id": "29",
+       "name": "Foxparks",
+       "note": "No. 29 · Fire"
+      },
+      {
+       "id": "29B",
+       "name": "Foxparks Cryst",
+       "note": "No. 29B · Ice"
+      },
+      {
+       "id": "30",
+       "name": "Killamari",
+       "note": "No. 30 · Dark · Water"
+      },
+      {
+       "id": "30B",
+       "name": "Killamari Primo",
+       "note": "No. 30B · Neutral · Water"
+      },
+      {
+       "id": "31",
+       "name": "Fuddler",
+       "note": "No. 31 · Ground"
+      },
+      {
+       "id": "32",
+       "name": "Eikthyrdeer",
+       "note": "No. 32 · Neutral"
+      },
+      {
+       "id": "32B",
+       "name": "Eikthyrdeer Terra",
+       "note": "No. 32B · Ground"
+      },
+      {
+       "id": "33",
+       "name": "Direhowl",
+       "note": "No. 33 · Neutral"
+      },
+      {
+       "id": "34",
+       "name": "Caprity",
+       "note": "No. 34 · Grass"
+      },
+      {
+       "id": "34B",
+       "name": "Caprity Noct",
+       "note": "No. 34B · Dark"
+      },
+      {
+       "id": "35",
+       "name": "Swee",
+       "note": "No. 35 · Ice"
+      },
+      {
+       "id": "36",
+       "name": "Sweepa",
+       "note": "No. 36 · Ice"
+      },
+      {
+       "id": "37",
+       "name": "Turtacle",
+       "note": "No. 37 · Water"
+      },
+      {
+       "id": "37B",
+       "name": "Turtacle Terra",
+       "note": "No. 37B · Water · Ground"
+      },
+      {
+       "id": "38",
+       "name": "Hangyu",
+       "note": "No. 38 · Ground"
+      },
+      {
+       "id": "38B",
+       "name": "Hangyu Cryst",
+       "note": "No. 38B · Ice"
+      },
+      {
+       "id": "39",
+       "name": "Woolipop",
+       "note": "No. 39 · Neutral"
+      },
+      {
+       "id": "39B",
+       "name": "Woolipop Terra",
+       "note": "No. 39B · Ground"
+      },
+      {
+       "id": "40",
+       "name": "Mozzarina",
+       "note": "No. 40 · Neutral"
+      },
+      {
+       "id": "41",
+       "name": "Azurobe",
+       "note": "No. 41 · Water · Dragon"
+      },
+      {
+       "id": "41B",
+       "name": "Azurobe Cryst",
+       "note": "No. 41B · Ice · Dragon"
+      },
+      {
+       "id": "42",
+       "name": "Sparkit",
+       "note": "No. 42 · Electric"
+      },
+      {
+       "id": "43",
+       "name": "Kelpsea",
+       "note": "No. 43 · Water"
+      },
+      {
+       "id": "43B",
+       "name": "Kelpsea Ignis",
+       "note": "No. 43B · Fire"
+      },
+      {
+       "id": "44",
+       "name": "Ribbuny",
+       "note": "No. 44 · Neutral"
+      },
+      {
+       "id": "44B",
+       "name": "Ribbuny Botan",
+       "note": "No. 44B · Grass"
+      },
+      {
+       "id": "45",
+       "name": "Jelliette",
+       "note": "No. 45 · Water"
+      },
+      {
+       "id": "46",
+       "name": "Jellroy",
+       "note": "No. 46 · Water · Dark"
+      },
+      {
+       "id": "47",
+       "name": "Amione",
+       "note": "No. 47 · Water"
+      },
+      {
+       "id": "48",
+       "name": "Gloopie",
+       "note": "No. 48 · Water · Dark"
+      },
+      {
+       "id": "48B",
+       "name": "Gloopie Primo",
+       "note": "No. 48B · Water · Neutral"
+      },
+      {
+       "id": "49",
+       "name": "Galeclaw",
+       "note": "No. 49 · Neutral"
+      },
+      {
+       "id": "50",
+       "name": "Wispaw",
+       "note": "No. 50 · Dark"
+      }
+     ]
+    },
+    {
+     "name": "No. 51–100",
+     "items": [
+      {
+       "id": "51",
+       "name": "Nitewing",
+       "note": "No. 51 · Neutral"
+      },
+      {
+       "id": "52",
+       "name": "Tombat",
+       "note": "No. 52 · Dark"
+      },
+      {
+       "id": "53",
+       "name": "Tocotoco",
+       "note": "No. 53 · Neutral"
+      },
+      {
+       "id": "54",
+       "name": "Univolt",
+       "note": "No. 54 · Electric"
+      },
+      {
+       "id": "54B",
+       "name": "Univolt Cryst",
+       "note": "No. 54B · Ice"
+      },
+      {
+       "id": "55",
+       "name": "Gobfin",
+       "note": "No. 55 · Water"
+      },
+      {
+       "id": "55B",
+       "name": "Gobfin Ignis",
+       "note": "No. 55B · Fire"
+      },
+      {
+       "id": "56",
+       "name": "Loupmoon",
+       "note": "No. 56 · Dark"
+      },
+      {
+       "id": "56B",
+       "name": "Loupmoon Cryst",
+       "note": "No. 56B · Ice"
+      },
+      {
+       "id": "57",
+       "name": "Cawgnito",
+       "note": "No. 57 · Dark"
+      },
+      {
+       "id": "58",
+       "name": "Arsox",
+       "note": "No. 58 · Fire"
+      },
+      {
+       "id": "59",
+       "name": "Muffly",
+       "note": "No. 59 · Ice"
+      },
+      {
+       "id": "60",
+       "name": "Bristla",
+       "note": "No. 60 · Grass"
+      },
+      {
+       "id": "61",
+       "name": "Cinnamoth",
+       "note": "No. 61 · Grass"
+      },
+      {
+       "id": "62",
+       "name": "Puffolt",
+       "note": "No. 62 · Electric"
+      },
+      {
+       "id": "63",
+       "name": "Elphidran",
+       "note": "No. 63 · Dragon"
+      },
+      {
+       "id": "63B",
+       "name": "Elphidran Aqua",
+       "note": "No. 63B · Dragon · Water"
+      },
+      {
+       "id": "64",
+       "name": "Vanwyrm",
+       "note": "No. 64 · Fire · Dark"
+      },
+      {
+       "id": "64B",
+       "name": "Vanwyrm Cryst",
+       "note": "No. 64B · Ice · Dark"
+      },
+      {
+       "id": "65",
+       "name": "Felbat",
+       "note": "No. 65 · Dark"
+      },
+      {
+       "id": "66",
+       "name": "Vaelet",
+       "note": "No. 66 · Grass"
+      },
+      {
+       "id": "67",
+       "name": "Beegarde",
+       "note": "No. 67 · Grass"
+      },
+      {
+       "id": "68",
+       "name": "Elizabee",
+       "note": "No. 68 · Grass"
+      },
+      {
+       "id": "69",
+       "name": "Lovander",
+       "note": "No. 69 · Dark"
+      },
+      {
+       "id": "70",
+       "name": "Grintale",
+       "note": "No. 70 · Neutral"
+      },
+      {
+       "id": "71",
+       "name": "Tarantriss",
+       "note": "No. 71 · Dark"
+      },
+      {
+       "id": "72",
+       "name": "Polapup",
+       "note": "No. 72 · Ice · Water"
+      },
+      {
+       "id": "72B",
+       "name": "Polapup Terra",
+       "note": "No. 72B · Ice · Ground"
+      },
+      {
+       "id": "73",
+       "name": "Leezpunk",
+       "note": "No. 73 · Dark"
+      },
+      {
+       "id": "73B",
+       "name": "Leezpunk Ignis",
+       "note": "No. 73B · Fire"
+      },
+      {
+       "id": "74",
+       "name": "Gorirat",
+       "note": "No. 74 · Neutral"
+      },
+      {
+       "id": "74B",
+       "name": "Gorirat Terra",
+       "note": "No. 74B · Ground"
+      },
+      {
+       "id": "75",
+       "name": "Surfent",
+       "note": "No. 75 · Water"
+      },
+      {
+       "id": "75B",
+       "name": "Surfent Terra",
+       "note": "No. 75B · Ground"
+      },
+      {
+       "id": "76",
+       "name": "Robinquill",
+       "note": "No. 76 · Grass"
+      },
+      {
+       "id": "76B",
+       "name": "Robinquill Terra",
+       "note": "No. 76B · Grass · Ground"
+      },
+      {
+       "id": "77",
+       "name": "Flopie",
+       "note": "No. 77 · Grass"
+      },
+      {
+       "id": "78",
+       "name": "Wixen",
+       "note": "No. 78 · Fire"
+      },
+      {
+       "id": "78B",
+       "name": "Wixen Noct",
+       "note": "No. 78B · Fire · Dark"
+      },
+      {
+       "id": "79",
+       "name": "Katress",
+       "note": "No. 79 · Dark"
+      },
+      {
+       "id": "79B",
+       "name": "Katress Ignis",
+       "note": "No. 79B · Dark · Fire"
+      },
+      {
+       "id": "80",
+       "name": "Helzephyr",
+       "note": "No. 80 · Dark"
+      },
+      {
+       "id": "80B",
+       "name": "Helzephyr Lux",
+       "note": "No. 80B · Dark · Electric"
+      },
+      {
+       "id": "81",
+       "name": "Elgrove",
+       "note": "No. 81 · Grass"
+      },
+      {
+       "id": "81B",
+       "name": "Elgrove Cryst",
+       "note": "No. 81B · Ice"
+      },
+      {
+       "id": "82",
+       "name": "Lunaris",
+       "note": "No. 82 · Neutral"
+      },
+      {
+       "id": "83",
+       "name": "Fenglope",
+       "note": "No. 83 · Neutral"
+      },
+      {
+       "id": "83B",
+       "name": "Fenglope Lux",
+       "note": "No. 83B · Electric"
+      },
+      {
+       "id": "84",
+       "name": "Dinossom",
+       "note": "No. 84 · Grass · Dragon"
+      },
+      {
+       "id": "84B",
+       "name": "Dinossom Lux",
+       "note": "No. 84B · Electric · Dragon"
+      },
+      {
+       "id": "85",
+       "name": "Bushi",
+       "note": "No. 85 · Fire"
+      },
+      {
+       "id": "85B",
+       "name": "Bushi Noct",
+       "note": "No. 85B · Fire · Dark"
+      },
+      {
+       "id": "86",
+       "name": "Munchill",
+       "note": "No. 86 · Ice · Water"
+      },
+      {
+       "id": "87",
+       "name": "Mammorest",
+       "note": "No. 87 · Grass · Ground"
+      },
+      {
+       "id": "87B",
+       "name": "Mammorest Cryst",
+       "note": "No. 87B · Ice · Ground"
+      },
+      {
+       "id": "88",
+       "name": "Finsider",
+       "note": "No. 88 · Water"
+      },
+      {
+       "id": "88B",
+       "name": "Finsider Ignis",
+       "note": "No. 88B · Water · Fire"
+      },
+      {
+       "id": "89",
+       "name": "Petallia",
+       "note": "No. 89 · Grass"
+      },
+      {
+       "id": "89B",
+       "name": "Petallia Ignis",
+       "note": "No. 89B · Grass · Fire"
+      },
+      {
+       "id": "90",
+       "name": "Leafan",
+       "note": "No. 90 · Grass"
+      },
+      {
+       "id": "91",
+       "name": "Incineram",
+       "note": "No. 91 · Fire · Dark"
+      },
+      {
+       "id": "91B",
+       "name": "Incineram Noct",
+       "note": "No. 91B · Dark"
+      },
+      {
+       "id": "92",
+       "name": "Dazzi",
+       "note": "No. 92 · Electric"
+      },
+      {
+       "id": "92B",
+       "name": "Dazzi Noct",
+       "note": "No. 92B · Dark · Electric"
+      },
+      {
+       "id": "93",
+       "name": "Pyrin",
+       "note": "No. 93 · Fire"
+      },
+      {
+       "id": "93B",
+       "name": "Pyrin Noct",
+       "note": "No. 93B · Fire · Dark"
+      },
+      {
+       "id": "94",
+       "name": "Relaxaurus",
+       "note": "No. 94 · Dragon · Water"
+      },
+      {
+       "id": "94B",
+       "name": "Relaxaurus Lux",
+       "note": "No. 94B · Dragon · Electric"
+      },
+      {
+       "id": "95",
+       "name": "Foxcicle",
+       "note": "No. 95 · Ice"
+      },
+      {
+       "id": "96",
+       "name": "Beakon",
+       "note": "No. 96 · Electric"
+      },
+      {
+       "id": "96B",
+       "name": "Beakon Cryst",
+       "note": "No. 96B · Ice"
+      },
+      {
+       "id": "97",
+       "name": "Ghangler",
+       "note": "No. 97 · Dark · Water"
+      },
+      {
+       "id": "97B",
+       "name": "Ghangler Ignis",
+       "note": "No. 97B · Fire · Water"
+      },
+      {
+       "id": "98",
+       "name": "Rayhound",
+       "note": "No. 98 · Electric"
+      },
+      {
+       "id": "98B",
+       "name": "Rayhound Cryst",
+       "note": "No. 98B · Ice"
+      },
+      {
+       "id": "99",
+       "name": "Menasting",
+       "note": "No. 99 · Dark · Ground"
+      },
+      {
+       "id": "99B",
+       "name": "Menasting Terra",
+       "note": "No. 99B · Ground"
+      },
+      {
+       "id": "100",
+       "name": "Needoll",
+       "note": "No. 100 · Grass"
+      },
+      {
+       "id": "100B",
+       "name": "Needoll Noct",
+       "note": "No. 100B · Dark · Grass"
+      }
+     ]
+    },
+    {
+     "name": "No. 101–150",
+     "items": [
+      {
+       "id": "101",
+       "name": "Reindrix",
+       "note": "No. 101 · Ice"
+      },
+      {
+       "id": "102",
+       "name": "Mossanda",
+       "note": "No. 102 · Grass"
+      },
+      {
+       "id": "102B",
+       "name": "Mossanda Lux",
+       "note": "No. 102B · Electric"
+      },
+      {
+       "id": "103",
+       "name": "Chillet",
+       "note": "No. 103 · Ice · Dragon"
+      },
+      {
+       "id": "103B",
+       "name": "Chillet Ignis",
+       "note": "No. 103B · Fire · Dragon"
+      },
+      {
+       "id": "104",
+       "name": "Ragnahawk",
+       "note": "No. 104 · Fire"
+      },
+      {
+       "id": "105",
+       "name": "Moldron",
+       "note": "No. 105 · Fire · Ground"
+      },
+      {
+       "id": "105B",
+       "name": "Moldron Cryst",
+       "note": "No. 105B · Ice · Ground"
+      },
+      {
+       "id": "106",
+       "name": "Palumba",
+       "note": "No. 106 · Grass"
+      },
+      {
+       "id": "107",
+       "name": "Digtoise",
+       "note": "No. 107 · Ground"
+      },
+      {
+       "id": "108",
+       "name": "Broncherry",
+       "note": "No. 108 · Grass"
+      },
+      {
+       "id": "108B",
+       "name": "Broncherry Aqua",
+       "note": "No. 108B · Grass · Water"
+      },
+      {
+       "id": "109",
+       "name": "Dumud",
+       "note": "No. 109 · Ground · Water"
+      },
+      {
+       "id": "109B",
+       "name": "Dumud Gild",
+       "note": "No. 109B · Ground · Water"
+      },
+      {
+       "id": "110",
+       "name": "Braloha",
+       "note": "No. 110 · Grass · Ground"
+      },
+      {
+       "id": "111",
+       "name": "Kitsun",
+       "note": "No. 111 · Fire"
+      },
+      {
+       "id": "111B",
+       "name": "Kitsun Noct",
+       "note": "No. 111B · Dark"
+      },
+      {
+       "id": "112",
+       "name": "Blazehowl",
+       "note": "No. 112 · Fire"
+      },
+      {
+       "id": "112B",
+       "name": "Blazehowl Noct",
+       "note": "No. 112B · Fire · Dark"
+      },
+      {
+       "id": "113",
+       "name": "Warsect",
+       "note": "No. 113 · Ground · Grass"
+      },
+      {
+       "id": "113B",
+       "name": "Warsect Terra",
+       "note": "No. 113B · Ground"
+      },
+      {
+       "id": "114",
+       "name": "Frostplume",
+       "note": "No. 114 · Ice"
+      },
+      {
+       "id": "115",
+       "name": "Majex",
+       "note": "No. 115 · Dark · Fire"
+      },
+      {
+       "id": "116",
+       "name": "Sibelyx",
+       "note": "No. 116 · Ice"
+      },
+      {
+       "id": "116B",
+       "name": "Sibelyx Primo",
+       "note": "No. 116B · Neutral"
+      },
+      {
+       "id": "117",
+       "name": "Maraith",
+       "note": "No. 117 · Dark"
+      },
+      {
+       "id": "118",
+       "name": "Shroomer",
+       "note": "No. 118 · Grass"
+      },
+      {
+       "id": "118B",
+       "name": "Shroomer Noct",
+       "note": "No. 118B · Grass · Dark"
+      },
+      {
+       "id": "119",
+       "name": "Icelyn",
+       "note": "No. 119 · Ice"
+      },
+      {
+       "id": "120",
+       "name": "Gildra",
+       "note": "No. 120 · Dark · Ground"
+      },
+      {
+       "id": "121",
+       "name": "Jormuntide",
+       "note": "No. 121 · Dragon · Water"
+      },
+      {
+       "id": "121B",
+       "name": "Jormuntide Ignis",
+       "note": "No. 121B · Dragon · Fire"
+      },
+      {
+       "id": "122",
+       "name": "Suzaku",
+       "note": "No. 122 · Fire"
+      },
+      {
+       "id": "122B",
+       "name": "Suzaku Aqua",
+       "note": "No. 122B · Water"
+      },
+      {
+       "id": "123",
+       "name": "Dazemu",
+       "note": "No. 123 · Ground"
+      },
+      {
+       "id": "124",
+       "name": "Quivern",
+       "note": "No. 124 · Dragon"
+      },
+      {
+       "id": "124B",
+       "name": "Quivern Botan",
+       "note": "No. 124B · Dragon · Grass"
+      },
+      {
+       "id": "125",
+       "name": "Lullu",
+       "note": "No. 125 · Grass"
+      },
+      {
+       "id": "126",
+       "name": "Kikit",
+       "note": "No. 126 · Ground"
+      },
+      {
+       "id": "127",
+       "name": "Yakumo",
+       "note": "No. 127 · Neutral"
+      },
+      {
+       "id": "128",
+       "name": "Skutlass",
+       "note": "No. 128 · Water"
+      },
+      {
+       "id": "128B",
+       "name": "Skutlass Ignis",
+       "note": "No. 128B · Water · Fire"
+      },
+      {
+       "id": "129",
+       "name": "Reptyro",
+       "note": "No. 129 · Fire · Ground"
+      },
+      {
+       "id": "129B",
+       "name": "Reptyro Cryst",
+       "note": "No. 129B · Ice · Ground"
+      },
+      {
+       "id": "130",
+       "name": "Starryon",
+       "note": "No. 130 · Dark"
+      },
+      {
+       "id": "130B",
+       "name": "Starryon Primo",
+       "note": "No. 130B · Neutral"
+      },
+      {
+       "id": "131",
+       "name": "Pierdon",
+       "note": "No. 131 · Ground"
+      },
+      {
+       "id": "131B",
+       "name": "Pierdon Cryst",
+       "note": "No. 131B · Ice"
+      },
+      {
+       "id": "132",
+       "name": "Cryolinx",
+       "note": "No. 132 · Ice"
+      },
+      {
+       "id": "132B",
+       "name": "Cryolinx Terra",
+       "note": "No. 132B · Ground"
+      },
+      {
+       "id": "133",
+       "name": "Snugloo",
+       "note": "No. 133 · Ice"
+      },
+      {
+       "id": "134",
+       "name": "Wumpo",
+       "note": "No. 134 · Ice"
+      },
+      {
+       "id": "134B",
+       "name": "Wumpo Botan",
+       "note": "No. 134B · Grass"
+      },
+      {
+       "id": "135",
+       "name": "Sootseer",
+       "note": "No. 135 · Dark · Fire"
+      },
+      {
+       "id": "136",
+       "name": "Carnibora",
+       "note": "No. 136 · Grass"
+      },
+      {
+       "id": "137",
+       "name": "Blazamut",
+       "note": "No. 137 · Fire"
+      },
+      {
+       "id": "137B",
+       "name": "Blazamut Ryu",
+       "note": "No. 137B · Dragon · Fire"
+      },
+      {
+       "id": "138",
+       "name": "Dualith",
+       "note": "No. 138 · Ground · Grass"
+      },
+      {
+       "id": "138B",
+       "name": "Dualith Noct",
+       "note": "No. 138B · Ground · Dark"
+      },
+      {
+       "id": "139",
+       "name": "Anubis",
+       "note": "No. 139 · Ground"
+      },
+      {
+       "id": "140",
+       "name": "Sekhmet",
+       "note": "No. 140 · Ground"
+      },
+      {
+       "id": "141",
+       "name": "Prixter",
+       "note": "No. 141 · Dark · Ground"
+      },
+      {
+       "id": "141B",
+       "name": "Prixter Lux",
+       "note": "No. 141B · Electric · Ground"
+      },
+      {
+       "id": "142",
+       "name": "Tetroise",
+       "note": "No. 142 · Ground"
+      },
+      {
+       "id": "142B",
+       "name": "Tetroise Primo",
+       "note": "No. 142B · Neutral"
+      },
+      {
+       "id": "143",
+       "name": "Nyafia",
+       "note": "No. 143 · Dark"
+      },
+      {
+       "id": "144",
+       "name": "Mimog",
+       "note": "No. 144 · Neutral"
+      },
+      {
+       "id": "145",
+       "name": "Xenovader",
+       "note": "No. 145 · Dark"
+      },
+      {
+       "id": "146",
+       "name": "Xenogard",
+       "note": "No. 146 · Dragon"
+      },
+      {
+       "id": "147",
+       "name": "Prunelia",
+       "note": "No. 147 · Grass · Dark"
+      },
+      {
+       "id": "148",
+       "name": "Nitemary",
+       "note": "No. 148 · Dark"
+      },
+      {
+       "id": "148B",
+       "name": "Nitemary Botan",
+       "note": "No. 148B · Grass"
+      },
+      {
+       "id": "149",
+       "name": "Smokie",
+       "note": "No. 149 · Dark"
+      },
+      {
+       "id": "149B",
+       "name": "Smokie Cryst",
+       "note": "No. 149B · Dark · Ice"
+      },
+      {
+       "id": "150",
+       "name": "Omascul",
+       "note": "No. 150 · Dark"
+      }
+     ]
+    },
+    {
+     "name": "No. 151–200",
+     "items": [
+      {
+       "id": "151",
+       "name": "Whalaska",
+       "note": "No. 151 · Ice · Water"
+      },
+      {
+       "id": "151B",
+       "name": "Whalaska Ignis",
+       "note": "No. 151B · Ice · Fire"
+      },
+      {
+       "id": "152",
+       "name": "Verdash",
+       "note": "No. 152 · Grass"
+      },
+      {
+       "id": "153",
+       "name": "Splatterina",
+       "note": "No. 153 · Dark"
+      },
+      {
+       "id": "154",
+       "name": "Gildane",
+       "note": "No. 154 · Ground"
+      },
+      {
+       "id": "155",
+       "name": "Dogen",
+       "note": "No. 155 · Neutral"
+      },
+      {
+       "id": "156",
+       "name": "Bulldosu",
+       "note": "No. 156 · Ground"
+      },
+      {
+       "id": "157",
+       "name": "Celesdir",
+       "note": "No. 157 · Neutral"
+      },
+      {
+       "id": "157B",
+       "name": "Celesdir Noct",
+       "note": "No. 157B · Dark"
+      },
+      {
+       "id": "158",
+       "name": "Astegon",
+       "note": "No. 158 · Dragon · Dark"
+      },
+      {
+       "id": "159",
+       "name": "Knocklem",
+       "note": "No. 159 · Ground"
+      },
+      {
+       "id": "159B",
+       "name": "Knocklem Ignis",
+       "note": "No. 159B · Fire"
+      },
+      {
+       "id": "160",
+       "name": "Silvegis",
+       "note": "No. 160 · Dragon"
+      },
+      {
+       "id": "161",
+       "name": "Azurmane",
+       "note": "No. 161 · Electric"
+      },
+      {
+       "id": "162",
+       "name": "Valentail",
+       "note": "No. 162 · Neutral"
+      },
+      {
+       "id": "163",
+       "name": "Snock",
+       "note": "No. 163 · Electric"
+      },
+      {
+       "id": "163B",
+       "name": "Snock Terra",
+       "note": "No. 163B · Electric · Ground"
+      },
+      {
+       "id": "164",
+       "name": "Souffline",
+       "note": "No. 164 · Grass"
+      },
+      {
+       "id": "165",
+       "name": "Lapiron",
+       "note": "No. 165 · Ground"
+      },
+      {
+       "id": "166",
+       "name": "Hoodle",
+       "note": "No. 166 · Dark"
+      },
+      {
+       "id": "167",
+       "name": "Slowatt",
+       "note": "No. 167 · Electric"
+      },
+      {
+       "id": "168",
+       "name": "Bakemi",
+       "note": "No. 168 · Dark"
+      },
+      {
+       "id": "169",
+       "name": "Solmora",
+       "note": "No. 169 · Water"
+      },
+      {
+       "id": "169B",
+       "name": "Solmora Lux",
+       "note": "No. 169B · Water · Electric"
+      },
+      {
+       "id": "170",
+       "name": "Lapure",
+       "note": "No. 170 · Neutral"
+      },
+      {
+       "id": "171",
+       "name": "Eidrolon",
+       "note": "No. 171 · Dragon · Dark"
+      },
+      {
+       "id": "171B",
+       "name": "Eidrolon Ignis",
+       "note": "No. 171B · Dragon · Fire"
+      },
+      {
+       "id": "172",
+       "name": "Dynamoff",
+       "note": "No. 172 · Electric"
+      },
+      {
+       "id": "173",
+       "name": "Tropicaw",
+       "note": "No. 173 · Grass"
+      },
+      {
+       "id": "174",
+       "name": "Flaracle",
+       "note": "No. 174 · Fire"
+      },
+      {
+       "id": "175",
+       "name": "Ophydia",
+       "note": "No. 175 · Grass · Water"
+      },
+      {
+       "id": "176",
+       "name": "Dupin",
+       "note": "No. 176 · Fire"
+      },
+      {
+       "id": "177",
+       "name": "Roujay",
+       "note": "No. 177 · Dark"
+      },
+      {
+       "id": "178",
+       "name": "Venusa",
+       "note": "No. 178 · Dark"
+      },
+      {
+       "id": "179",
+       "name": "Mycora",
+       "note": "No. 179 · Grass"
+      },
+      {
+       "id": "180",
+       "name": "Loomen",
+       "note": "No. 180 · Dark · Fire"
+      },
+      {
+       "id": "181",
+       "name": "Wistella",
+       "note": "No. 181 · Dark"
+      },
+      {
+       "id": "182",
+       "name": "Solenne",
+       "note": "No. 182 · Dark · Neutral"
+      },
+      {
+       "id": "183",
+       "name": "Renjishi",
+       "note": "No. 183 · Fire"
+      },
+      {
+       "id": "184",
+       "name": "Aegidron",
+       "note": "No. 184 · Dragon · Ground"
+      },
+      {
+       "id": "185",
+       "name": "Grizzbolt",
+       "note": "No. 185 · Electric"
+      },
+      {
+       "id": "186",
+       "name": "Lyleen",
+       "note": "No. 186 · Grass"
+      },
+      {
+       "id": "186B",
+       "name": "Lyleen Noct",
+       "note": "No. 186B · Dark"
+      },
+      {
+       "id": "187",
+       "name": "Orserk",
+       "note": "No. 187 · Dragon · Electric"
+      },
+      {
+       "id": "188",
+       "name": "Faleris",
+       "note": "No. 188 · Fire"
+      },
+      {
+       "id": "188B",
+       "name": "Faleris Aqua",
+       "note": "No. 188B · Water"
+      },
+      {
+       "id": "189",
+       "name": "Shadowbeak",
+       "note": "No. 189 · Dark"
+      },
+      {
+       "id": "190",
+       "name": "Selyne",
+       "note": "No. 190 · Dark · Neutral"
+      },
+      {
+       "id": "191",
+       "name": "Bastigor",
+       "note": "No. 191 · Ice"
+      },
+      {
+       "id": "192",
+       "name": "Shaolong",
+       "note": "No. 192 · Dragon · Water"
+      },
+      {
+       "id": "193",
+       "name": "Silvance",
+       "note": "No. 193 · Grass"
+      },
+      {
+       "id": "194",
+       "name": "Dandilord",
+       "note": "No. 194 · Grass · Dark"
+      },
+      {
+       "id": "195",
+       "name": "Bellanoir",
+       "note": "No. 195 · Dark"
+      },
+      {
+       "id": "195B",
+       "name": "Bellanoir Libero",
+       "note": "No. 195B · Dark"
+      },
+      {
+       "id": "196",
+       "name": "Xenolord",
+       "note": "No. 196 · Dark · Dragon"
+      },
+      {
+       "id": "197",
+       "name": "Hartalis",
+       "note": "No. 197 · Neutral"
+      },
+      {
+       "id": "198",
+       "name": "Paladius",
+       "note": "No. 198 · Neutral"
+      },
+      {
+       "id": "199",
+       "name": "Necromus",
+       "note": "No. 199 · Dark"
+      },
+      {
+       "id": "200",
+       "name": "Frostallion",
+       "note": "No. 200 · Ice"
+      },
+      {
+       "id": "200B",
+       "name": "Frostallion Noct",
+       "note": "No. 200B · Dark"
+      }
+     ]
+    },
+    {
+     "name": "No. 201–250",
+     "items": [
+      {
+       "id": "201",
+       "name": "Neptilius",
+       "note": "No. 201 · Water"
+      },
+      {
+       "id": "202",
+       "name": "Jetragon",
+       "note": "No. 202 · Dragon"
+      },
+      {
+       "id": "203",
+       "name": "Panthalus",
+       "note": "No. 203 · Water"
+      },
+      {
+       "id": "204",
+       "name": "Astralym",
+       "note": "No. 204"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
