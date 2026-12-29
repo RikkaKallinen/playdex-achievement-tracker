@@ -1,5 +1,5 @@
 import { Fragment, useState } from "react";
-import { Check, Search, Trophy } from "lucide-react";
+import { Check, Map as MapIcon, Search, Trophy } from "lucide-react";
 import { earnedAchievement, groupNeeds, isAscended, listProgress, pickedMaps, shownLists, tickedIds, useCollections } from "./collections";
 import SlidingHighlight from "./SlidingHighlight";
 import { formatDate } from "./formatDate";
@@ -28,6 +28,7 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
     const [chosenId, setChosenId] = useState(null);
     const [filter, setFilter] = useState("");
     const [show, setShow] = useState("all");
+    const [isChoosingMaps, setIsChoosingMaps] = useState(false);
 
     if (!file) {
         return <p className="stat-detail">Loading {game.title}'s collections...</p>;
@@ -127,28 +128,36 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
     return (
         <div className={compact ? "collections compact" : "collections"}>
             {file.maps && (
-                <details className="collection-maps">
-                    <summary>
-                        Maps you play: <strong>{picked.join(", ")}</strong>
-                    </summary>
-                    <p className="stat-detail">
-                        {file.maps.base} is always in. Switch on the other maps and DLC you play, and their creatures, artifacts and bosses join the lists.
-                    </p>
-                    <div className="filter-chips">
-                        {mapChoices.map((map) => (
-                            <button
-                                key={map.name}
-                                type="button"
-                                className={picked.includes(map.name) ? "chip selected" : "chip"}
-                                aria-pressed={picked.includes(map.name)}
-                                disabled={map.name === file.maps.base}
-                                onClick={() => toggleMap(map.name)}
-                            >
-                                {map.name}
-                            </button>
-                        ))}
+                <div className="collection-maps">
+                    <div className="collection-maps-summary">
+                        <MapIcon size={18} aria-hidden="true" />
+                        <p>
+                            Showing what's on <strong>{picked.join(", ")}</strong>
+                            {picked.length === 1 && <span className="stat-detail"> · Play other maps or DLC? Add them and their creatures, artifacts and bosses join the lists.</span>}
+                        </p>
+                        <button type="button" className="button-quiet" aria-expanded={isChoosingMaps} onClick={() => setIsChoosingMaps(!isChoosingMaps)}>
+                            {isChoosingMaps ? "Done" : "Choose maps"}
+                        </button>
                     </div>
-                </details>
+                    {isChoosingMaps && (
+                        <div className="filter-chips">
+                            {mapChoices.map((map) => (
+                                <button
+                                    key={map.name}
+                                    type="button"
+                                    className={picked.includes(map.name) ? "chip selected" : "chip"}
+                                    aria-pressed={picked.includes(map.name)}
+                                    disabled={map.name === file.maps.base}
+                                    title={map.name === file.maps.base ? "The base game, always on" : undefined}
+                                    onClick={() => toggleMap(map.name)}
+                                >
+                                    {picked.includes(map.name) && <Check size={12} aria-hidden="true" />}
+                                    {map.name}
+                                </button>
+                            ))}
+                        </div>
+                    )}
+                </div>
             )}
 
             <div className={lists.length > 1 ? "collection-layout" : undefined}>

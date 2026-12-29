@@ -4947,7 +4947,7 @@ body::before {
     height: 18px;
 }
 
-/* ARK: which maps you play, folded away until you open it */
+/* ARK: which maps the lists cover, with a button to pick more */
 .collection-maps {
     margin-bottom: 14px;
     padding: 10px 14px;
@@ -4956,23 +4956,37 @@ body::before {
     border-radius: var(--radius);
 }
 
-.collection-maps summary {
-    cursor: pointer;
+.collection-maps-summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--accent);
+}
+
+.collection-maps-summary p {
+    flex: 1;
+    margin: 0;
     color: var(--text-muted);
 }
 
-.collection-maps summary strong {
+.collection-maps-summary strong {
     font-weight: 600;
     color: var(--text);
 }
 
-.collection-maps .stat-detail {
-    margin: 10px 0;
+.collection-maps-summary button {
+    flex-shrink: 0;
 }
 
 /* Several maps can be on at once, so these chips light up themselves instead of sharing one sliding highlight */
 .collection-maps .filter-chips {
-    margin-bottom: 4px;
+    margin: 12px 0 2px;
+}
+
+.collection-maps .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
 }
 
 .collection-maps .chip.selected {
