@@ -5007,31 +5007,46 @@ body::before {
     font-weight: normal;
 }
 
-/* Narrow screens and a live session: the lists move into a row above the items, scrolling sideways */
-@media (max-width: 900px) {
+/* When the collections area itself is narrow (a phone, a small window, a live session beside other panels), the lists
+wrap into rows of same-size tabs above the items instead of a column beside them */
+.collections {
+    container-type: inline-size;
+}
+
+@container (max-width: 699px) {
     .collection-layout {
         grid-template-columns: minmax(0, 1fr);
     }
 
     .collection-nav {
         position: static;
-        grid-auto-columns: max-content;
-        grid-auto-flow: column;
-        overflow-x: auto;
-        padding-bottom: 4px;
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
     }
-}
 
-.collections.compact .collection-layout {
-    grid-template-columns: minmax(0, 1fr);
-}
+    /* The name gets its own line, with the bar and the count beneath it */
+    .collection-tab {
+        align-items: center;
+        padding: 8px 10px;
+    }
 
-.collections.compact .collection-nav {
-    position: static;
-    grid-auto-columns: max-content;
-    grid-auto-flow: column;
-    overflow-x: auto;
-    padding-bottom: 4px;
+    .collection-tab-name {
+        grid-column: 1 / -1;
+        overflow: hidden;
+        font-size: 0.9rem;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .collection-tab .collection-bar {
+        grid-row: 2;
+        grid-column: 1;
+    }
+
+    .collection-tab-count {
+        grid-row: 2;
+        grid-column: 2;
+        font-size: 0.75rem;
+    }
 }
 
 /* Three tabs on a game page fit a phone: they share the width, with tighter spacing */
