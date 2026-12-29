@@ -4809,6 +4809,10 @@ body::before {
     color: var(--text-muted);
 }
 
+.collection-source {
+    margin: 16px 0 0;
+}
+
 /* A museum piece's row: the donate tick, then a Found button until it's donated */
 .collection-item-row {
     display: flex;

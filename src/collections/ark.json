@@ -1,0 +1,1867 @@
+{
+ "game": "ARK",
+ "source": "https://ark.wiki.gg",
+ "lists": [
+  {
+   "id": "tamed",
+   "name": "Creatures tamed",
+   "about": "Tame one of each kind",
+   "groups": [
+    {
+     "name": "Dinosaurs",
+     "items": [
+      {
+       "id": "acrocanthosaurus",
+       "name": "Acrocanthosaurus",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "allosaurus",
+       "name": "Allosaurus",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "amargasaurus",
+       "name": "Amargasaurus",
+       "note": "Herbivore · Extremely Aggressive"
+      },
+      {
+       "id": "ankylosaurus",
+       "name": "Ankylosaurus",
+       "note": "Herbivore · Docile"
+      },
+      {
+       "id": "archaeopteryx",
+       "name": "Archaeopteryx",
+       "note": "Flyer · Carnivore · Fearful"
+      },
+      {
+       "id": "baryonyx",
+       "name": "Baryonyx",
+       "note": "Amphibious · Piscivore · Territorial"
+      },
+      {
+       "id": "brontosaurus",
+       "name": "Brontosaurus",
+       "note": "Herbivore · Docile"
+      },
+      {
+       "id": "carcharodontosaurus",
+       "name": "Carcharodontosaurus",
+       "note": "Carnivore · Extremely Aggressive"
+      },
+      {
+       "id": "carnotaurus",
+       "name": "Carnotaurus",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "ceratosaurus",
+       "name": "Ceratosaurus",
+       "note": "Carnivore · Extremely Aggressive"
+      },
+      {
+       "id": "compy",
+       "name": "Compy",
+       "note": "Carnivore · Curious"
+      },
+      {
+       "id": "concavenator",
+       "name": "Concavenator",
+       "note": "Carnivore · Territorial"
+      },
+      {
+       "id": "cryolophosaurus",
+       "name": "Cryolophosaurus",
+       "note": "Carnivore · Extremely Aggressive"
+      },
+      {
+       "id": "dilophosaur",
+       "name": "Dilophosaur",
+       "note": "Carnivore · Territorial"
+      },
+      {
+       "id": "diplodocus",
+       "name": "Diplodocus",
+       "note": "Herbivore · Naive"
+      },
+      {
+       "id": "dreadnoughtus",
+       "name": "Dreadnoughtus",
+       "note": "Herbivore · Territorial"
+      },
+      {
+       "id": "gallimimus",
+       "name": "Gallimimus",
+       "note": "Herbivore · Skittish"
+      },
+      {
+       "id": "giganotosaurus",
+       "name": "Giganotosaurus",
+       "note": "Carnivore · Extremely Aggressive"
+      },
+      {
+       "id": "iguanodon",
+       "name": "Iguanodon",
+       "note": "Herbivore · Reactive"
+      },
+      {
+       "id": "kentrosaurus",
+       "name": "Kentrosaurus",
+       "note": "Herbivore · Short-Tempered"
+      },
+      {
+       "id": "megalosaurus",
+       "name": "Megalosaurus",
+       "note": "Carnivore · Nocturnally Aggressive"
+      },
+      {
+       "id": "megaraptor",
+       "name": "Megaraptor",
+       "note": "Carnivore · Extremely Aggressive"
+      },
+      {
+       "id": "microraptor",
+       "name": "Microraptor",
+       "note": "Flyer · Carnivore · Aggressive"
+      },
+      {
+       "id": "morellatops",
+       "name": "Morellatops",
+       "note": "Herbivore · Defensive"
+      },
+      {
+       "id": "oviraptor",
+       "name": "Oviraptor",
+       "note": "Ovivore · Skittish"
+      },
+      {
+       "id": "pachy",
+       "name": "Pachy",
+       "note": "Herbivore · Docile"
+      },
+      {
+       "id": "pachyrhinosaurus",
+       "name": "Pachyrhinosaurus",
+       "note": "Herbivore · Evasive"
+      },
+      {
+       "id": "parasaur",
+       "name": "Parasaur",
+       "note": "Herbivore · Skittish"
+      },
+      {
+       "id": "pegomastax",
+       "name": "Pegomastax",
+       "note": "Herbivore · Aggressive"
+      },
+      {
+       "id": "raptor",
+       "name": "Raptor",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "rex",
+       "name": "Rex",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "spino",
+       "name": "Spino",
+       "note": "Amphibious · Carnivore · Territorial"
+      },
+      {
+       "id": "stegosaurus",
+       "name": "Stegosaurus",
+       "note": "Herbivore · Docile"
+      },
+      {
+       "id": "therizinosaur",
+       "name": "Therizinosaur",
+       "note": "Herbivore · Territorial"
+      },
+      {
+       "id": "titanosaur",
+       "name": "Titanosaur",
+       "note": "Herbivore · Docile"
+      },
+      {
+       "id": "triceratops",
+       "name": "Triceratops",
+       "note": "Herbivore · Docile"
+      },
+      {
+       "id": "troodon",
+       "name": "Troodon",
+       "note": "Carnivore · Nocturnally Aggressive"
+      },
+      {
+       "id": "velonasaur",
+       "name": "Velonasaur",
+       "note": "Carnivore · Territorial"
+      },
+      {
+       "id": "yi-ling",
+       "name": "Yi Ling",
+       "note": "Flyer · Omnivore · Extremely Aggressive"
+      },
+      {
+       "id": "yutyrannus",
+       "name": "Yutyrannus",
+       "note": "Carnivore · Aggressive"
+      }
+     ]
+    },
+    {
+     "name": "Mammals",
+     "items": [
+      {
+       "id": "andrewsarchus",
+       "name": "Andrewsarchus",
+       "note": "Omnivore · Opportunistic"
+      },
+      {
+       "id": "armadoggo",
+       "name": "Armadoggo",
+       "note": "Omnivore · Curious"
+      },
+      {
+       "id": "astrocetus",
+       "name": "Astrocetus",
+       "note": "Flyer · Carnivore · Territorial"
+      },
+      {
+       "id": "astrodelphis",
+       "name": "Astrodelphis",
+       "note": "Carnivore · Curious"
+      },
+      {
+       "id": "basilosaurus",
+       "name": "Basilosaurus",
+       "note": "Carnivore · Passive"
+      },
+      {
+       "id": "bison",
+       "name": "Bison",
+       "note": "Herbivore · Territorial"
+      },
+      {
+       "id": "boaratos",
+       "name": "Boaratos",
+       "note": "Omnivore · Extremely Aggressive"
+      },
+      {
+       "id": "bulbdog",
+       "name": "Bulbdog",
+       "note": "Omnivore · Passive"
+      },
+      {
+       "id": "burrowbuck",
+       "name": "Burrowbuck",
+       "note": "Herbivore · Skittish"
+      },
+      {
+       "id": "castoroides",
+       "name": "Castoroides",
+       "note": "Amphibious · Herbivore · Friendly"
+      },
+      {
+       "id": "cat",
+       "name": "Cat",
+       "note": "Carnivore · Cat"
+      },
+      {
+       "id": "cerberax",
+       "name": "Cerberax",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "chalicotherium",
+       "name": "Chalicotherium",
+       "note": "Herbivore · Territorial"
+      },
+      {
+       "id": "daeodon",
+       "name": "Daeodon",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "deinotherium",
+       "name": "Deinotherium",
+       "note": "Herbivore · Territorial"
+      },
+      {
+       "id": "desmodus",
+       "name": "Desmodus",
+       "note": "Flyer · Sanguinivore · Aggressive"
+      },
+      {
+       "id": "dire-bear",
+       "name": "Dire Bear",
+       "note": "Omnivore · Territorial"
+      },
+      {
+       "id": "dire-polar-bear",
+       "name": "Dire Polar Bear",
+       "note": "Omnivore · Territorial"
+      },
+      {
+       "id": "direwolf",
+       "name": "Direwolf",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "doedicurus",
+       "name": "Doedicurus",
+       "note": "Herbivore · Docile"
+      },
+      {
+       "id": "dreadmare",
+       "name": "Dreadmare",
+       "note": "Flyer · Carnivore · Reactive"
+      },
+      {
+       "id": "equus",
+       "name": "Equus",
+       "note": "Herbivore · Loyal"
+      },
+      {
+       "id": "ferox",
+       "name": "Ferox",
+       "note": "Omnivore · Reactive"
+      },
+      {
+       "id": "gacha",
+       "name": "Gacha",
+       "note": "Omnivore · Docile"
+      },
+      {
+       "id": "gigantopithecus",
+       "name": "Gigantopithecus",
+       "note": "Herbivore · Territorial"
+      },
+      {
+       "id": "hyaenodon",
+       "name": "Hyaenodon",
+       "note": "Carnivore · Opportunistic"
+      },
+      {
+       "id": "jerboa",
+       "name": "Jerboa",
+       "note": "Herbivore · Cowardly"
+      },
+      {
+       "id": "maewing",
+       "name": "Maewing",
+       "note": "Flyer · Omnivore · Skittish"
+      },
+      {
+       "id": "mammoth",
+       "name": "Mammoth",
+       "note": "Herbivore · Docile"
+      },
+      {
+       "id": "managarmr",
+       "name": "Managarmr",
+       "note": "Flyer · Carnivore · Aggressive"
+      },
+      {
+       "id": "megaloceros",
+       "name": "Megaloceros",
+       "note": "Herbivore · Skittish"
+      },
+      {
+       "id": "megatherium",
+       "name": "Megatherium",
+       "note": "Omnivore · Neutral"
+      },
+      {
+       "id": "mesopithecus",
+       "name": "Mesopithecus",
+       "note": "Omnivore · Curious"
+      },
+      {
+       "id": "monodon",
+       "name": "Monodon",
+       "note": "Piscivore · Defensive"
+      },
+      {
+       "id": "onyc",
+       "name": "Onyc",
+       "note": "Flyer · Omnivore · Aggressive"
+      },
+      {
+       "id": "ossidon",
+       "name": "Ossidon",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "otter",
+       "name": "Otter",
+       "note": "Amphibious · Piscivore · Friendly"
+      },
+      {
+       "id": "ovis",
+       "name": "Ovis",
+       "note": "Herbivore · Stupid"
+      },
+      {
+       "id": "paraceratherium",
+       "name": "Paraceratherium",
+       "note": "Herbivore · Docile"
+      },
+      {
+       "id": "phiomia",
+       "name": "Phiomia",
+       "note": "Herbivore · Skittish"
+      },
+      {
+       "id": "procoptodon",
+       "name": "Procoptodon",
+       "note": "Herbivore · Reactive"
+      },
+      {
+       "id": "pyromane",
+       "name": "Pyromane",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "qilin",
+       "name": "Qilin",
+       "note": "Flyer · Herbivore · Docile"
+      },
+      {
+       "id": "ravager",
+       "name": "Ravager",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "roll-rat",
+       "name": "Roll Rat",
+       "note": "Herbivore · Neutral"
+      },
+      {
+       "id": "sabertooth",
+       "name": "Sabertooth",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "shadowmane",
+       "name": "Shadowmane",
+       "note": "Amphibious · Carnivore · Aggressive"
+      },
+      {
+       "id": "shinehorn",
+       "name": "Shinehorn",
+       "note": "Herbivore · Passive"
+      },
+      {
+       "id": "spirit-dire-bear",
+       "name": "Spirit Dire Bear",
+       "note": "Omnivore · Territorial"
+      },
+      {
+       "id": "thylacoleo",
+       "name": "Thylacoleo",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "unicorn",
+       "name": "Unicorn",
+       "note": "Herbivore · Loyal"
+      },
+      {
+       "id": "veilwyn",
+       "name": "Veilwyn",
+       "note": "Omnivore · Skittish (Aggressive in Groups)"
+      },
+      {
+       "id": "woolly-rhino",
+       "name": "Woolly Rhino",
+       "note": "Herbivore · Friendly"
+      }
+     ]
+    },
+    {
+     "name": "Reptiles",
+     "items": [
+      {
+       "id": "archelon",
+       "name": "Archelon",
+       "note": "Amphibious · Omnivore · Docile"
+      },
+      {
+       "id": "aureliax",
+       "name": "Aureliax",
+       "note": "Flyer · Carnivore · Neutral"
+      },
+      {
+       "id": "autumn-drakeling",
+       "name": "Autumn Drakeling",
+       "note": "Carnivore · Curious"
+      },
+      {
+       "id": "basilisk",
+       "name": "Basilisk",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "blood-crystal-wyvern",
+       "name": "Blood Crystal Wyvern",
+       "note": "Carnivore · Docile"
+      },
+      {
+       "id": "carbonemys",
+       "name": "Carbonemys",
+       "note": "Amphibious · Herbivore · Defensive"
+      },
+      {
+       "id": "crystal-wyvern",
+       "name": "Crystal Wyvern",
+       "note": "Carnivore · Docile"
+      },
+      {
+       "id": "dakosaurus",
+       "name": "Dakosaurus",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "deinosuchus",
+       "name": "Deinosuchus",
+       "note": "Amphibious · Carnivore · Aggressive"
+      },
+      {
+       "id": "dimorphodon",
+       "name": "Dimorphodon",
+       "note": "Flyer · Carnivore · Reactive"
+      },
+      {
+       "id": "drakeling",
+       "name": "Drakeling",
+       "note": "Flyer · Carnivore · Curious"
+      },
+      {
+       "id": "ember-crystal-wyvern",
+       "name": "Ember Crystal Wyvern",
+       "note": "Carnivore · Docile"
+      },
+      {
+       "id": "enigmasaur",
+       "name": "Enigmasaur",
+       "note": "Insectivore · Evasive"
+      },
+      {
+       "id": "fasolasuchus",
+       "name": "Fasolasuchus",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "gargantar",
+       "name": "Gargantar",
+       "note": "Flyer · Omnivore · Neutral"
+      },
+      {
+       "id": "glowtail",
+       "name": "Glowtail",
+       "note": "Omnivore · Passive"
+      },
+      {
+       "id": "grand-tortugar",
+       "name": "Grand Tortugar",
+       "note": "Amphibious · Omnivore · Aggressive"
+      },
+      {
+       "id": "ichthyosaurus",
+       "name": "Ichthyosaurus",
+       "note": "Carnivore · Curious"
+      },
+      {
+       "id": "kaprosuchus",
+       "name": "Kaprosuchus",
+       "note": "Carnivore · Patient"
+      },
+      {
+       "id": "khoron",
+       "name": "Khoron",
+       "note": "Flyer · Carnivore · Extremely Territorial"
+      },
+      {
+       "id": "liopleurodon",
+       "name": "Liopleurodon",
+       "note": "Omnivore · Elusive"
+      },
+      {
+       "id": "lumina",
+       "name": "Lumina",
+       "note": "Flyer · Carnivore · Neutral"
+      },
+      {
+       "id": "maeguana",
+       "name": "Maeguana",
+       "note": "Flyer · Omnivore · Skittish"
+      },
+      {
+       "id": "megachelon",
+       "name": "Megachelon",
+       "note": "Amphibious · Omnivore · Docile"
+      },
+      {
+       "id": "megalania",
+       "name": "Megalania",
+       "note": "Carnivore · Territorial"
+      },
+      {
+       "id": "mosasaurus",
+       "name": "Mosasaurus",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "nanuqo",
+       "name": "Nanuqo",
+       "note": "Flyer · Carnivore · Aggressive"
+      },
+      {
+       "id": "ocepechelon",
+       "name": "Ocepechelon",
+       "note": "Amphibious · Piscivore · Defensive"
+      },
+      {
+       "id": "plesiosaur",
+       "name": "Plesiosaur",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "pteranodon",
+       "name": "Pteranodon",
+       "note": "Carnivore · Skittish"
+      },
+      {
+       "id": "pyraxus",
+       "name": "Pyraxus",
+       "note": "Flyer · Carnivore · Aggressive"
+      },
+      {
+       "id": "quetzal",
+       "name": "Quetzal",
+       "note": "Carnivore · Skittish"
+      },
+      {
+       "id": "sarco",
+       "name": "Sarco",
+       "note": "Carnivore · Patient"
+      },
+      {
+       "id": "shastasaurus",
+       "name": "Shastasaurus",
+       "note": "Water · Piscivore · Curious"
+      },
+      {
+       "id": "silvanor",
+       "name": "Silvanor",
+       "note": "Flyer · Herbivore · Neutral"
+      },
+      {
+       "id": "sinomacrops",
+       "name": "Sinomacrops",
+       "note": "Flyer · Insectivore · Docile... usually"
+      },
+      {
+       "id": "spring-drakeling",
+       "name": "Spring Drakeling",
+       "note": "Carnivore · Curious"
+      },
+      {
+       "id": "summer-drakeling",
+       "name": "Summer Drakeling",
+       "note": "Carnivore · Curious"
+      },
+      {
+       "id": "tapejara",
+       "name": "Tapejara",
+       "note": "Carnivore · Skittish"
+      },
+      {
+       "id": "thorny-dragon",
+       "name": "Thorny Dragon",
+       "note": "Carnivore · Territorial"
+      },
+      {
+       "id": "titanoboa",
+       "name": "Titanoboa",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "tropeognathus",
+       "name": "Tropeognathus",
+       "note": "Piscivore · Neutral"
+      },
+      {
+       "id": "tropical-crystal-wyvern",
+       "name": "Tropical Crystal Wyvern",
+       "note": "Carnivore · Docile"
+      },
+      {
+       "id": "umbra",
+       "name": "Umbra",
+       "note": "Flyer · Carnivore · Neutral"
+      },
+      {
+       "id": "vitryon",
+       "name": "Vitryon",
+       "note": "Flyer · Carnivore · Aggressive"
+      },
+      {
+       "id": "winter-drakeling",
+       "name": "Winter Drakeling",
+       "note": "Carnivore · Curious"
+      },
+      {
+       "id": "xeranox",
+       "name": "Xeranox",
+       "note": "Flyer · Carnivore · Extremely Aggressive"
+      },
+      {
+       "id": "zuffin",
+       "name": "Zuffin",
+       "note": "Flyer · Carnivore · Evasive"
+      }
+     ]
+    },
+    {
+     "name": "Birds",
+     "items": [
+      {
+       "id": "argentavis",
+       "name": "Argentavis",
+       "note": "Flyer · Carrion feeder · Territorial"
+      },
+      {
+       "id": "dodo",
+       "name": "Dodo",
+       "note": "Herbivore · Oblivious"
+      },
+      {
+       "id": "featherlight",
+       "name": "Featherlight",
+       "note": "Flyer · Omnivore · Passive"
+      },
+      {
+       "id": "fjordhawk",
+       "name": "Fjordhawk",
+       "note": "Flyer · Carnivore · Calculating"
+      },
+      {
+       "id": "griffin",
+       "name": "Griffin",
+       "note": "Flyer · Carnivore · Aggressive"
+      },
+      {
+       "id": "hesperornis",
+       "name": "Hesperornis",
+       "note": "Amphibious · Piscivore · Flippant"
+      },
+      {
+       "id": "ichthyornis",
+       "name": "Ichthyornis",
+       "note": "Flyer · Piscivore · Aggressive"
+      },
+      {
+       "id": "kairuku",
+       "name": "Kairuku",
+       "note": "Amphibious · Carnivore · Friendly"
+      },
+      {
+       "id": "parrot",
+       "name": "Parrot",
+       "note": "Flyer · Omnivore · Curious"
+      },
+      {
+       "id": "pelagornis",
+       "name": "Pelagornis",
+       "note": "Piscivore · Skittish"
+      },
+      {
+       "id": "phoenix",
+       "name": "Phoenix",
+       "note": "Flame Eater · Elusive"
+      },
+      {
+       "id": "snow-owl",
+       "name": "Snow Owl",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "terror-bird",
+       "name": "Terror Bird",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "vulture",
+       "name": "Vulture",
+       "note": "Flyer · Carrion feeder · Docile"
+      }
+     ]
+    },
+    {
+     "name": "Fish",
+     "items": [
+      {
+       "id": "anglerfish",
+       "name": "Anglerfish",
+       "note": "Carnivore · Opportunistic"
+      },
+      {
+       "id": "coelacanth",
+       "name": "Coelacanth",
+       "note": "Water · Omnivore · Reactive"
+      },
+      {
+       "id": "dunkleosteus",
+       "name": "Dunkleosteus",
+       "note": "Carnivore · Territorial"
+      },
+      {
+       "id": "electrophorus",
+       "name": "Electrophorus",
+       "note": "Water · Carnivore · Extremely Territorial"
+      },
+      {
+       "id": "helicoprion",
+       "name": "Helicoprion",
+       "note": "Carnivore · Docile"
+      },
+      {
+       "id": "istiophorus",
+       "name": "Istiophorus",
+       "note": "Water · Piscivore · Defensive"
+      },
+      {
+       "id": "lamprey",
+       "name": "Lamprey",
+       "note": "Water · Carnivore · Aggressive"
+      },
+      {
+       "id": "malleocephalus",
+       "name": "Malleocephalus",
+       "note": "Piscivore · Aggressive"
+      },
+      {
+       "id": "manta",
+       "name": "Manta",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "megalodon",
+       "name": "Megalodon",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "onchopristis",
+       "name": "Onchopristis",
+       "note": "Piscivore · Defensive"
+      },
+      {
+       "id": "piranha",
+       "name": "Piranha",
+       "note": "Water · Carnivore · Aggressive"
+      },
+      {
+       "id": "qarmoutus",
+       "name": "Qarmoutus",
+       "note": "Water · Carrion feeder · Skittish"
+      },
+      {
+       "id": "sabertooth-salmon",
+       "name": "Sabertooth Salmon",
+       "note": "Water · Carnivore · Evasive, Aggressive when attacked"
+      },
+      {
+       "id": "seahorse",
+       "name": "Seahorse",
+       "note": "Herbivore · Defensive"
+      },
+      {
+       "id": "shark",
+       "name": "Shark",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "stereolepis",
+       "name": "Stereolepis",
+       "note": "Water · Piscivore · Skittish"
+      },
+      {
+       "id": "thunnus",
+       "name": "Thunnus",
+       "note": "Water · Piscivore · Defensive"
+      },
+      {
+       "id": "tiktaalik",
+       "name": "Tiktaalik",
+       "note": "Amphibious · Piscivore · Skittish"
+      },
+      {
+       "id": "xiphactinus",
+       "name": "Xiphactinus",
+       "note": "Water · Carnivore · Frenzied"
+      }
+     ]
+    },
+    {
+     "name": "Invertebrates",
+     "items": [
+      {
+       "id": "achatina",
+       "name": "Achatina",
+       "note": "Herbivore · Passive"
+      },
+      {
+       "id": "araneo",
+       "name": "Araneo",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "arthropluera",
+       "name": "Arthropluera",
+       "note": "Carrion feeder · Aggressive"
+      },
+      {
+       "id": "bloodstalker",
+       "name": "Bloodstalker",
+       "note": "Sanguinivore · Aggressive"
+      },
+      {
+       "id": "chrysaora",
+       "name": "Chrysaora",
+       "note": "Piscivore · Aggressive"
+      },
+      {
+       "id": "cosmo",
+       "name": "Cosmo",
+       "note": "Carnivore · Skittish"
+      },
+      {
+       "id": "diseased-leech",
+       "name": "Diseased Leech",
+       "note": "Sanguinivore · Passive-Aggressive"
+      },
+      {
+       "id": "dung-beetle",
+       "name": "Dung Beetle",
+       "note": "Coprophagic · Neutral"
+      },
+      {
+       "id": "gasbags",
+       "name": "Gasbags",
+       "note": "Herbivore · Docile"
+      },
+      {
+       "id": "giant-bee",
+       "name": "Giant Bee",
+       "note": "Flyer · Herbivore · Territorial"
+      },
+      {
+       "id": "giant-queen-bee",
+       "name": "Giant Queen Bee",
+       "note": "Herbivore · Territorial"
+      },
+      {
+       "id": "homarus",
+       "name": "Homarus",
+       "note": "Amphibious · Piscivore · Aggressive"
+      },
+      {
+       "id": "karkinos",
+       "name": "Karkinos",
+       "note": "Amphibious · Carnivore · Aggressive"
+      },
+      {
+       "id": "kathreptis",
+       "name": "Kathreptis",
+       "note": "Piscivore · Skittish"
+      },
+      {
+       "id": "leech",
+       "name": "Leech",
+       "note": "Amphibious · Sanguinivore · Aggressive"
+      },
+      {
+       "id": "lymantria",
+       "name": "Lymantria",
+       "note": "Herbivore · Evasive"
+      },
+      {
+       "id": "mantis",
+       "name": "Mantis",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "mantis-shrimp",
+       "name": "Mantis Shrimp",
+       "note": "Water · Piscivore · Territorial"
+      },
+      {
+       "id": "oasisaur",
+       "name": "Oasisaur",
+       "note": "Flyer · Herbivore · Friendly"
+      },
+      {
+       "id": "palaeoctopus",
+       "name": "Palaeoctopus",
+       "note": "Amphibious · Carnivore · Patient"
+      },
+      {
+       "id": "pulmonoscorpius",
+       "name": "Pulmonoscorpius",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "riftcrawler",
+       "name": "Riftcrawler",
+       "note": "Amphibious · Herbivore · Defensive"
+      },
+      {
+       "id": "squid",
+       "name": "Squid",
+       "note": "Carnivore · Aggressive"
+      },
+      {
+       "id": "tridacna",
+       "name": "Tridacna",
+       "note": "Water · Carnivore · Territorial"
+      },
+      {
+       "id": "trilobite",
+       "name": "Trilobite",
+       "note": "Amphibious · Carnivore · Evasive"
+      },
+      {
+       "id": "tusoteuthis",
+       "name": "Tusoteuthis",
+       "note": "Carnivore · Aggressive"
+      }
+     ]
+    },
+    {
+     "name": "Amphibians",
+     "items": [
+      {
+       "id": "beelzebufo",
+       "name": "Beelzebufo",
+       "note": "Amphibious · Carnivore · Languorous"
+      },
+      {
+       "id": "diplocaulus",
+       "name": "Diplocaulus",
+       "note": "Piscivore · Skittish"
+      },
+      {
+       "id": "gloon",
+       "name": "Gloon",
+       "note": "Flyer · Omnivore · Aggressive"
+      },
+      {
+       "id": "mudpuppy",
+       "name": "Mudpuppy",
+       "note": "Amphibious · Piscivore · Defensive"
+      },
+      {
+       "id": "tidepup",
+       "name": "Tidepup",
+       "note": "Amphibious · Carnivore · Curious"
+      }
+     ]
+    },
+    {
+     "name": "Synapsids",
+     "items": [
+      {
+       "id": "dimetrodon",
+       "name": "Dimetrodon",
+       "note": "Carnivore · Reactive"
+      },
+      {
+       "id": "lystrosaurus",
+       "name": "Lystrosaurus",
+       "note": "Herbivore · Loyal"
+      },
+      {
+       "id": "moschops",
+       "name": "Moschops",
+       "note": "Omnivore · Cowardly"
+      },
+      {
+       "id": "noglin",
+       "name": "Noglin",
+       "note": "Free Will · Aggressive"
+      },
+      {
+       "id": "purlovia",
+       "name": "Purlovia",
+       "note": "Carnivore · Patient"
+      }
+     ]
+    },
+    {
+     "name": "Other",
+     "items": [
+      {
+       "id": "chalk-golem",
+       "name": "Chalk Golem",
+       "note": "Minerals · Extremely Territorial"
+      },
+      {
+       "id": "dinopithecus",
+       "name": "Dinopithecus",
+       "note": "Omnivore · Aggressive in large groups, Skittish in small groups"
+      },
+      {
+       "id": "ice-golem",
+       "name": "Ice Golem",
+       "note": "Minerals · Extremely Territorial"
+      },
+      {
+       "id": "rock-elemental",
+       "name": "Rock Elemental",
+       "note": "Minerals · Extremely Territorial"
+      },
+      {
+       "id": "voidwyrm",
+       "name": "Voidwyrm",
+       "note": "Carnivore · Aggressive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "artifacts",
+   "name": "Artifacts",
+   "about": "Collect each map's artifacts from its caves (used to summon the bosses)",
+   "groups": [
+    {
+     "name": "The Island",
+     "items": [
+      {
+       "id": "the-island-artifact-of-the-brute",
+       "name": "Artifact of the Brute",
+       "note": ""
+      },
+      {
+       "id": "the-island-artifact-of-the-clever",
+       "name": "Artifact of the Clever",
+       "note": ""
+      },
+      {
+       "id": "the-island-artifact-of-the-cunning",
+       "name": "Artifact of the Cunning",
+       "note": ""
+      },
+      {
+       "id": "the-island-artifact-of-the-devourer",
+       "name": "Artifact of the Devourer",
+       "note": ""
+      },
+      {
+       "id": "the-island-artifact-of-the-hunter",
+       "name": "Artifact of the Hunter",
+       "note": ""
+      },
+      {
+       "id": "the-island-artifact-of-the-immune",
+       "name": "Artifact of the Immune",
+       "note": ""
+      },
+      {
+       "id": "the-island-artifact-of-the-massive",
+       "name": "Artifact of the Massive",
+       "note": ""
+      },
+      {
+       "id": "the-island-artifact-of-the-pack",
+       "name": "Artifact of the Pack",
+       "note": ""
+      },
+      {
+       "id": "the-island-artifact-of-the-skylord",
+       "name": "Artifact of the Skylord",
+       "note": ""
+      },
+      {
+       "id": "the-island-artifact-of-the-strong",
+       "name": "Artifact of the Strong",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "The Center",
+     "items": [
+      {
+       "id": "the-center-artifact-of-the-brute",
+       "name": "Artifact of the Brute",
+       "note": ""
+      },
+      {
+       "id": "the-center-artifact-of-the-clever",
+       "name": "Artifact of the Clever",
+       "note": ""
+      },
+      {
+       "id": "the-center-artifact-of-the-cunning",
+       "name": "Artifact of the Cunning",
+       "note": ""
+      },
+      {
+       "id": "the-center-artifact-of-the-devious",
+       "name": "Artifact of the Devious",
+       "note": ""
+      },
+      {
+       "id": "the-center-artifact-of-the-devourer",
+       "name": "Artifact of the Devourer",
+       "note": ""
+      },
+      {
+       "id": "the-center-artifact-of-the-hunter",
+       "name": "Artifact of the Hunter",
+       "note": ""
+      },
+      {
+       "id": "the-center-artifact-of-the-immune",
+       "name": "Artifact of the Immune",
+       "note": ""
+      },
+      {
+       "id": "the-center-artifact-of-the-massive",
+       "name": "Artifact of the Massive",
+       "note": ""
+      },
+      {
+       "id": "the-center-artifact-of-the-pack",
+       "name": "Artifact of the Pack",
+       "note": ""
+      },
+      {
+       "id": "the-center-artifact-of-the-skylord",
+       "name": "Artifact of the Skylord",
+       "note": ""
+      },
+      {
+       "id": "the-center-artifact-of-the-strong",
+       "name": "Artifact of the Strong",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Scorched Earth",
+     "items": [
+      {
+       "id": "scorched-earth-artifact-of-the-crag",
+       "name": "Artifact of the Crag",
+       "note": ""
+      },
+      {
+       "id": "scorched-earth-artifact-of-the-destroyer",
+       "name": "Artifact of the Destroyer",
+       "note": ""
+      },
+      {
+       "id": "scorched-earth-artifact-of-the-gatekeeper",
+       "name": "Artifact of the Gatekeeper",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Ragnarok",
+     "items": [
+      {
+       "id": "ragnarok-artifact-of-the-brute",
+       "name": "Artifact of the Brute",
+       "note": ""
+      },
+      {
+       "id": "ragnarok-artifact-of-the-clever",
+       "name": "Artifact of the Clever",
+       "note": ""
+      },
+      {
+       "id": "ragnarok-artifact-of-the-cunning",
+       "name": "Artifact of the Cunning",
+       "note": ""
+      },
+      {
+       "id": "ragnarok-artifact-of-the-devious",
+       "name": "Artifact of the Devious",
+       "note": ""
+      },
+      {
+       "id": "ragnarok-artifact-of-the-devourer",
+       "name": "Artifact of the Devourer",
+       "note": ""
+      },
+      {
+       "id": "ragnarok-artifact-of-the-hunter",
+       "name": "Artifact of the Hunter",
+       "note": ""
+      },
+      {
+       "id": "ragnarok-artifact-of-the-immune",
+       "name": "Artifact of the Immune",
+       "note": ""
+      },
+      {
+       "id": "ragnarok-artifact-of-the-massive",
+       "name": "Artifact of the Massive",
+       "note": ""
+      },
+      {
+       "id": "ragnarok-artifact-of-the-pack",
+       "name": "Artifact of the Pack",
+       "note": ""
+      },
+      {
+       "id": "ragnarok-artifact-of-the-skylord",
+       "name": "Artifact of the Skylord",
+       "note": ""
+      },
+      {
+       "id": "ragnarok-artifact-of-the-strong",
+       "name": "Artifact of the Strong",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Aberration",
+     "items": [
+      {
+       "id": "aberration-artifact-of-the-depths",
+       "name": "Artifact of the Depths",
+       "note": ""
+      },
+      {
+       "id": "aberration-artifact-of-the-shadows",
+       "name": "Artifact of the Shadows",
+       "note": ""
+      },
+      {
+       "id": "aberration-artifact-of-the-stalker",
+       "name": "Artifact of the Stalker",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Extinction",
+     "items": [
+      {
+       "id": "extinction-artifact-of-chaos",
+       "name": "Artifact of Chaos",
+       "note": ""
+      },
+      {
+       "id": "extinction-artifact-of-growth",
+       "name": "Artifact of Growth",
+       "note": ""
+      },
+      {
+       "id": "extinction-artifact-of-the-void",
+       "name": "Artifact of the Void",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Valguero",
+     "items": [
+      {
+       "id": "valguero-artifact-of-the-brute",
+       "name": "Artifact of the Brute",
+       "note": ""
+      },
+      {
+       "id": "valguero-artifact-of-the-crag",
+       "name": "Artifact of the Crag",
+       "note": ""
+      },
+      {
+       "id": "valguero-artifact-of-the-cunning",
+       "name": "Artifact of the Cunning",
+       "note": ""
+      },
+      {
+       "id": "valguero-artifact-of-the-destroyer",
+       "name": "Artifact of the Destroyer",
+       "note": ""
+      },
+      {
+       "id": "valguero-artifact-of-the-devourer",
+       "name": "Artifact of the Devourer",
+       "note": ""
+      },
+      {
+       "id": "valguero-artifact-of-the-gatekeeper",
+       "name": "Artifact of the Gatekeeper",
+       "note": ""
+      },
+      {
+       "id": "valguero-artifact-of-the-immune",
+       "name": "Artifact of the Immune",
+       "note": ""
+      },
+      {
+       "id": "valguero-artifact-of-the-pack",
+       "name": "Artifact of the Pack",
+       "note": ""
+      },
+      {
+       "id": "valguero-artifact-of-the-skylord",
+       "name": "Artifact of the Skylord",
+       "note": ""
+      },
+      {
+       "id": "valguero-artifact-of-the-strong",
+       "name": "Artifact of the Strong",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Crystal Isles",
+     "items": [
+      {
+       "id": "crystal-isles-artifact-of-the-brute",
+       "name": "Artifact of the Brute",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-clever",
+       "name": "Artifact of the Clever",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-crag",
+       "name": "Artifact of the Crag",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-cunning",
+       "name": "Artifact of the Cunning",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-depths",
+       "name": "Artifact of the Depths",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-destroyer",
+       "name": "Artifact of the Destroyer",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-devious",
+       "name": "Artifact of the Devious",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-devourer",
+       "name": "Artifact of the Devourer",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-gatekeeper",
+       "name": "Artifact of the Gatekeeper",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-hunter",
+       "name": "Artifact of the Hunter",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-immune",
+       "name": "Artifact of the Immune",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-lost",
+       "name": "Artifact of the Lost",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-massive",
+       "name": "Artifact of the Massive",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-pack",
+       "name": "Artifact of the Pack",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-shadows",
+       "name": "Artifact of the Shadows",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-skylord",
+       "name": "Artifact of the Skylord",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-stalker",
+       "name": "Artifact of the Stalker",
+       "note": ""
+      },
+      {
+       "id": "crystal-isles-artifact-of-the-strong",
+       "name": "Artifact of the Strong",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Lost Island",
+     "items": [
+      {
+       "id": "lost-island-artifact-of-the-brute",
+       "name": "Artifact of the Brute",
+       "note": ""
+      },
+      {
+       "id": "lost-island-artifact-of-the-clever",
+       "name": "Artifact of the Clever",
+       "note": ""
+      },
+      {
+       "id": "lost-island-artifact-of-the-cunning",
+       "name": "Artifact of the Cunning",
+       "note": ""
+      },
+      {
+       "id": "lost-island-artifact-of-the-devious",
+       "name": "Artifact of the Devious",
+       "note": ""
+      },
+      {
+       "id": "lost-island-artifact-of-the-devourer",
+       "name": "Artifact of the Devourer",
+       "note": ""
+      },
+      {
+       "id": "lost-island-artifact-of-the-hunter",
+       "name": "Artifact of the Hunter",
+       "note": ""
+      },
+      {
+       "id": "lost-island-artifact-of-the-immune",
+       "name": "Artifact of the Immune",
+       "note": ""
+      },
+      {
+       "id": "lost-island-artifact-of-the-massive",
+       "name": "Artifact of the Massive",
+       "note": ""
+      },
+      {
+       "id": "lost-island-artifact-of-the-pack",
+       "name": "Artifact of the Pack",
+       "note": ""
+      },
+      {
+       "id": "lost-island-artifact-of-the-skylord",
+       "name": "Artifact of the Skylord",
+       "note": ""
+      },
+      {
+       "id": "lost-island-artifact-of-the-strong",
+       "name": "Artifact of the Strong",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fjordur",
+     "items": [
+      {
+       "id": "fjordur-artifact-of-the-brute",
+       "name": "Artifact of the Brute",
+       "note": ""
+      },
+      {
+       "id": "fjordur-artifact-of-the-clever",
+       "name": "Artifact of the Clever",
+       "note": ""
+      },
+      {
+       "id": "fjordur-artifact-of-the-cunning",
+       "name": "Artifact of the Cunning",
+       "note": ""
+      },
+      {
+       "id": "fjordur-artifact-of-the-devourer",
+       "name": "Artifact of the Devourer",
+       "note": ""
+      },
+      {
+       "id": "fjordur-artifact-of-the-hunter",
+       "name": "Artifact of the Hunter",
+       "note": ""
+      },
+      {
+       "id": "fjordur-artifact-of-the-immune",
+       "name": "Artifact of the Immune",
+       "note": ""
+      },
+      {
+       "id": "fjordur-artifact-of-the-massive",
+       "name": "Artifact of the Massive",
+       "note": ""
+      },
+      {
+       "id": "fjordur-artifact-of-the-pack",
+       "name": "Artifact of the Pack",
+       "note": ""
+      },
+      {
+       "id": "fjordur-artifact-of-the-skylord",
+       "name": "Artifact of the Skylord",
+       "note": ""
+      },
+      {
+       "id": "fjordur-artifact-of-the-strong",
+       "name": "Artifact of the Strong",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Aquatica",
+     "items": [
+      {
+       "id": "aquatica-artifact-of-the-fallen",
+       "name": "Artifact of the Fallen",
+       "note": ""
+      },
+      {
+       "id": "aquatica-artifact-of-the-mighty",
+       "name": "Artifact of the Mighty",
+       "note": ""
+      },
+      {
+       "id": "aquatica-artifact-of-the-seeking",
+       "name": "Artifact of the Seeking",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bosses",
+   "name": "Bosses beaten",
+   "about": "The story bosses on each map, at each difficulty",
+   "groups": [
+    {
+     "name": "The Island",
+     "items": [
+      {
+       "id": "the-island-broodmother-lysrix-gamma",
+       "name": "Broodmother Lysrix",
+       "note": "Gamma"
+      },
+      {
+       "id": "the-island-broodmother-lysrix-beta",
+       "name": "Broodmother Lysrix",
+       "note": "Beta"
+      },
+      {
+       "id": "the-island-broodmother-lysrix-alpha",
+       "name": "Broodmother Lysrix",
+       "note": "Alpha"
+      },
+      {
+       "id": "the-island-megapithecus-gamma",
+       "name": "Megapithecus",
+       "note": "Gamma"
+      },
+      {
+       "id": "the-island-megapithecus-beta",
+       "name": "Megapithecus",
+       "note": "Beta"
+      },
+      {
+       "id": "the-island-megapithecus-alpha",
+       "name": "Megapithecus",
+       "note": "Alpha"
+      },
+      {
+       "id": "the-island-dragon-gamma",
+       "name": "Dragon",
+       "note": "Gamma"
+      },
+      {
+       "id": "the-island-dragon-beta",
+       "name": "Dragon",
+       "note": "Beta"
+      },
+      {
+       "id": "the-island-dragon-alpha",
+       "name": "Dragon",
+       "note": "Alpha"
+      },
+      {
+       "id": "the-island-overseer-gamma",
+       "name": "Overseer",
+       "note": "Gamma"
+      },
+      {
+       "id": "the-island-overseer-beta",
+       "name": "Overseer",
+       "note": "Beta"
+      },
+      {
+       "id": "the-island-overseer-alpha",
+       "name": "Overseer",
+       "note": "Alpha"
+      }
+     ]
+    },
+    {
+     "name": "Scorched Earth",
+     "items": [
+      {
+       "id": "scorched-earth-manticore-gamma",
+       "name": "Manticore",
+       "note": "Gamma"
+      },
+      {
+       "id": "scorched-earth-manticore-beta",
+       "name": "Manticore",
+       "note": "Beta"
+      },
+      {
+       "id": "scorched-earth-manticore-alpha",
+       "name": "Manticore",
+       "note": "Alpha"
+      }
+     ]
+    },
+    {
+     "name": "Aberration",
+     "items": [
+      {
+       "id": "aberration-rockwell-gamma",
+       "name": "Rockwell",
+       "note": "Gamma"
+      },
+      {
+       "id": "aberration-rockwell-beta",
+       "name": "Rockwell",
+       "note": "Beta"
+      },
+      {
+       "id": "aberration-rockwell-alpha",
+       "name": "Rockwell",
+       "note": "Alpha"
+      }
+     ]
+    },
+    {
+     "name": "Extinction",
+     "items": [
+      {
+       "id": "extinction-forest-titan",
+       "name": "Forest Titan",
+       "note": ""
+      },
+      {
+       "id": "extinction-desert-titan",
+       "name": "Desert Titan",
+       "note": ""
+      },
+      {
+       "id": "extinction-ice-titan",
+       "name": "Ice Titan",
+       "note": ""
+      },
+      {
+       "id": "extinction-king-titan-gamma",
+       "name": "King Titan",
+       "note": "Gamma"
+      },
+      {
+       "id": "extinction-king-titan-beta",
+       "name": "King Titan",
+       "note": "Beta"
+      },
+      {
+       "id": "extinction-king-titan-alpha",
+       "name": "King Titan",
+       "note": "Alpha"
+      }
+     ]
+    },
+    {
+     "name": "Genesis: Part 1",
+     "items": [
+      {
+       "id": "genesis-part-1-moeder-master-of-the-ocean-gamma",
+       "name": "Moeder, Master of the Ocean",
+       "note": "Gamma"
+      },
+      {
+       "id": "genesis-part-1-moeder-master-of-the-ocean-beta",
+       "name": "Moeder, Master of the Ocean",
+       "note": "Beta"
+      },
+      {
+       "id": "genesis-part-1-moeder-master-of-the-ocean-alpha",
+       "name": "Moeder, Master of the Ocean",
+       "note": "Alpha"
+      },
+      {
+       "id": "genesis-part-1-corrupted-master-controller-gamma",
+       "name": "Corrupted Master Controller",
+       "note": "Gamma"
+      },
+      {
+       "id": "genesis-part-1-corrupted-master-controller-beta",
+       "name": "Corrupted Master Controller",
+       "note": "Beta"
+      },
+      {
+       "id": "genesis-part-1-corrupted-master-controller-alpha",
+       "name": "Corrupted Master Controller",
+       "note": "Alpha"
+      }
+     ]
+    },
+    {
+     "name": "Genesis: Part 2",
+     "items": [
+      {
+       "id": "genesis-part-2-rockwell-prime-gamma",
+       "name": "Rockwell Prime",
+       "note": "Gamma"
+      },
+      {
+       "id": "genesis-part-2-rockwell-prime-beta",
+       "name": "Rockwell Prime",
+       "note": "Beta"
+      },
+      {
+       "id": "genesis-part-2-rockwell-prime-alpha",
+       "name": "Rockwell Prime",
+       "note": "Alpha"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,864 @@
+{
+ "game": "My Time at Portia",
+ "source": "https://mytimeatportia.fandom.com/wiki/Portia_Museum",
+ "lists": [
+  {
+   "id": "assembled",
+   "name": "Assembled items",
+   "about": "Build at the Assembly Station and donate to the museum",
+   "found": true,
+   "foundLabel": "Built",
+   "groups": [
+    {
+     "name": "Small",
+     "items": [
+      {
+       "id": "cooking-set",
+       "name": "Cooking Set",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "fish-display",
+       "name": "Fish Display",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "lara-model",
+       "name": "Lara Model",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "lift-controls",
+       "name": "Lift Controls",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "removable-battery",
+       "name": "Removable Battery",
+       "note": "10 reputation",
+       "points": 10
+      }
+     ]
+    },
+    {
+     "name": "Medium",
+     "items": [
+      {
+       "id": "advanced-skiver",
+       "name": "Advanced Skiver",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "basic-skiver",
+       "name": "Basic Skiver",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "blender",
+       "name": "Blender",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "boombox",
+       "name": "Boombox",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "civil-cutter",
+       "name": "Civil Cutter",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "civil-furnace",
+       "name": "Civil Furnace",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "comprehensive-cutter",
+       "name": "Comprehensive Cutter",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "comprehensive-grinder",
+       "name": "Comprehensive Grinder",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "dee-dee-stop",
+       "name": "Dee-Dee Stop",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "electric-furnace",
+       "name": "Electric Furnace",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "fire-powered-generator",
+       "name": "Fire Powered Generator",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "grill",
+       "name": "Grill",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "grinder",
+       "name": "Grinder",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "industrial-cutter",
+       "name": "Industrial Cutter",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "industrial-furnace",
+       "name": "Industrial Furnace",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "irrigation-tower",
+       "name": "Irrigation Tower",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "large-fish-tank",
+       "name": "Large Fish Tank",
+       "note": "20 reputation",
+       "points": 20
+      },
+      {
+       "id": "loudspeaker",
+       "name": "Loudspeaker",
+       "note": "20 reputation",
+       "points": 20
+      },
+      {
+       "id": "recycle-machine",
+       "name": "Recycle Machine",
+       "note": "20 reputation",
+       "points": 20
+      },
+      {
+       "id": "stone-furnace",
+       "name": "Stone Furnace",
+       "note": "5 reputation",
+       "points": 5
+      },
+      {
+       "id": "water-engine",
+       "name": "Water Engine",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "water-storage",
+       "name": "Water Storage",
+       "note": "15 reputation",
+       "points": 15
+      }
+     ]
+    },
+    {
+     "name": "Large",
+     "items": [
+      {
+       "id": "construction-crane",
+       "name": "Construction Crane",
+       "note": "30 reputation",
+       "points": 30
+      },
+      {
+       "id": "exhaust-fan",
+       "name": "Exhaust Fan",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "harbor-crane",
+       "name": "Harbor Crane",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "home-station",
+       "name": "Home Station",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "lift",
+       "name": "Lift",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "the-driller",
+       "name": "The Driller",
+       "note": "30 reputation",
+       "points": 30
+      }
+     ]
+    },
+    {
+     "name": "Ultra Large",
+     "items": [
+      {
+       "id": "the-dragonfly",
+       "name": "The Dragonfly",
+       "note": "25 reputation",
+       "points": 25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relics",
+   "name": "Relics",
+   "about": "Restore from relic pieces at the Recovery Machine and donate",
+   "found": true,
+   "foundLabel": "Restored",
+   "groups": [
+    {
+     "name": "Small Item",
+     "items": [
+      {
+       "id": "autumn-doll",
+       "name": "Autumn Doll",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "french-horn",
+       "name": "French Horn",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "joystick",
+       "name": "Joystick",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "keypad",
+       "name": "Keypad",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "magic-lamp",
+       "name": "Magic Lamp",
+       "note": "20 reputation",
+       "points": 20
+      },
+      {
+       "id": "monster-toy",
+       "name": "Monster Toy",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "old-thermos",
+       "name": "Old Thermos",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "owl-clock",
+       "name": "Owl Clock",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "spring-doll",
+       "name": "Spring Doll",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "summer-doll",
+       "name": "Summer Doll",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "winter-doll",
+       "name": "Winter Doll",
+       "note": "10 reputation",
+       "points": 10
+      }
+     ]
+    },
+    {
+     "name": "Small",
+     "items": [
+      {
+       "id": "ancient-computer",
+       "name": "Ancient Computer",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "bonsai",
+       "name": "Bonsai",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "clay-figure-female",
+       "name": "Clay Figure: Female",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "clay-figure-male",
+       "name": "Clay Figure: Male",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "clear-sky-doll",
+       "name": "Clear Sky Doll",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "damour-roly-poly",
+       "name": "Damour Roly-Poly",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "old-talker",
+       "name": "Old Talker",
+       "note": "20 reputation",
+       "points": 20
+      },
+      {
+       "id": "porcelain-waterholder",
+       "name": "Porcelain Waterholder",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "power-lamp",
+       "name": "Power Lamp",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "sphere-trophy",
+       "name": "Sphere Trophy",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "sunny-side",
+       "name": "Sunny Side",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "typewriter",
+       "name": "Typewriter",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "vinyl-record-player",
+       "name": "Vinyl Record Player",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "weird-glass-jar",
+       "name": "Weird Glass Jar",
+       "note": "20 reputation",
+       "points": 20
+      }
+     ]
+    },
+    {
+     "name": "Medium",
+     "items": [
+      {
+       "id": "cauldron",
+       "name": "Cauldron",
+       "note": "20 reputation",
+       "points": 20
+      },
+      {
+       "id": "duck-on-a-king",
+       "name": "Duck on a King",
+       "note": "20 reputation",
+       "points": 20
+      },
+      {
+       "id": "fan-model",
+       "name": "Fan Model",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "fortune-cat",
+       "name": "Fortune Cat",
+       "note": "20 reputation",
+       "points": 20
+      },
+      {
+       "id": "incredible-mandy",
+       "name": "Incredible Mandy",
+       "note": "20 reputation",
+       "points": 20
+      },
+      {
+       "id": "performance-center-model",
+       "name": "Performance Center Model",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "piano",
+       "name": "Piano",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "printing-press",
+       "name": "Printing Press",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "rocket-model",
+       "name": "Rocket Model",
+       "note": "20 reputation",
+       "points": 20
+      },
+      {
+       "id": "sailboat-model",
+       "name": "Sailboat Model",
+       "note": "20 reputation",
+       "points": 20
+      },
+      {
+       "id": "soldier-with-axe",
+       "name": "Soldier with Axe",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "soldier-with-blade",
+       "name": "Soldier with Blade",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "soldier-with-lance",
+       "name": "Soldier with Lance",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "soldier-with-scepter",
+       "name": "Soldier with Scepter",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "washing-machine",
+       "name": "Washing Machine",
+       "note": "10 reputation",
+       "points": 10
+      }
+     ]
+    },
+    {
+     "name": "Large",
+     "items": [
+      {
+       "id": "ai-model",
+       "name": "AI Model",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "catmaid-statue",
+       "name": "Catmaid Statue",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "goddess-statue",
+       "name": "Goddess Statue",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "monument-model",
+       "name": "Monument Model",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "plane-model",
+       "name": "Plane Model",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "sculpted-lion",
+       "name": "Sculpted Lion",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "the-thinking-can",
+       "name": "The Thinking Can",
+       "note": "20 reputation",
+       "points": 20
+      }
+     ]
+    },
+    {
+     "name": "Special",
+     "items": [
+      {
+       "id": "diving-helmet",
+       "name": "Diving Helmet",
+       "note": "15 reputation",
+       "points": 15
+      },
+      {
+       "id": "fish-sub",
+       "name": "Fish Sub",
+       "note": "20 reputation",
+       "points": 20
+      },
+      {
+       "id": "galloping-horse",
+       "name": "Galloping Horse",
+       "note": "25 reputation",
+       "points": 25
+      },
+      {
+       "id": "welding-helmet",
+       "name": "Welding Helmet",
+       "note": "15 reputation",
+       "points": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "artwork",
+   "name": "Artwork",
+   "about": "Donate to the museum",
+   "found": true,
+   "foundLabel": "Have it",
+   "groups": [
+    {
+     "name": "Small",
+     "items": [
+      {
+       "id": "busy-farm",
+       "name": "Busy Farm",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "cooking-master",
+       "name": "Cooking Master",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "heart-knot",
+       "name": "Heart Knot",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "journey-to-the-east",
+       "name": "Journey to the East",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "painting-distant-mountains",
+       "name": "Painting: Distant Mountains",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "painting-girl",
+       "name": "Painting: Girl",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "painting-redstone",
+       "name": "Painting: Redstone",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "painting-street",
+       "name": "Painting: Street",
+       "note": "10 reputation",
+       "points": 10
+      },
+      {
+       "id": "painting-the-lonely-windmill",
+       "name": "Painting: The Lonely Windmill",
+       "note": "10 reputation",
+       "points": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aquarium",
+   "name": "Aquarium",
+   "about": "Donate each fish to the museum aquarium. A rarer one counts for the commoner tiers too",
+   "groups": [
+    {
+     "name": "Common",
+     "items": [
+      {
+       "id": "banner-fish-common",
+       "name": "Banner Fish",
+       "note": "All 13: Salted Fish Sword"
+      },
+      {
+       "id": "golden-salmon-common",
+       "name": "Golden Salmon",
+       "note": "All 13: Salted Fish Sword"
+      },
+      {
+       "id": "catfish-common",
+       "name": "Catfish",
+       "note": "All 13: Salted Fish Sword"
+      },
+      {
+       "id": "firefish-common",
+       "name": "Firefish",
+       "note": "All 13: Salted Fish Sword"
+      },
+      {
+       "id": "blade-fish-common",
+       "name": "Blade Fish",
+       "note": "All 13: Salted Fish Sword"
+      },
+      {
+       "id": "bubblefish-common",
+       "name": "Bubblefish",
+       "note": "All 13: Salted Fish Sword"
+      },
+      {
+       "id": "frog-fish-common",
+       "name": "Frog Fish",
+       "note": "All 13: Salted Fish Sword"
+      },
+      {
+       "id": "koi-fish-common",
+       "name": "Koi Fish",
+       "note": "All 13: Salted Fish Sword"
+      },
+      {
+       "id": "gladiator-fish-common",
+       "name": "Gladiator Fish",
+       "note": "All 13: Salted Fish Sword"
+      },
+      {
+       "id": "lantern-fish-common",
+       "name": "Lantern Fish",
+       "note": "All 13: Salted Fish Sword"
+      },
+      {
+       "id": "goliath-common",
+       "name": "Goliath",
+       "note": "All 13: Salted Fish Sword"
+      },
+      {
+       "id": "wise-fish-common",
+       "name": "Wise Fish",
+       "note": "All 13: Salted Fish Sword"
+      },
+      {
+       "id": "blue-mackerel-common",
+       "name": "Blue Mackerel",
+       "note": "All 13: Salted Fish Sword"
+      }
+     ]
+    },
+    {
+     "name": "Emperor",
+     "items": [
+      {
+       "id": "banner-fish-emperor",
+       "name": "Banner Fish",
+       "note": "All 13: Master Fishing Rod"
+      },
+      {
+       "id": "golden-salmon-emperor",
+       "name": "Golden Salmon",
+       "note": "All 13: Master Fishing Rod"
+      },
+      {
+       "id": "catfish-emperor",
+       "name": "Catfish",
+       "note": "All 13: Master Fishing Rod"
+      },
+      {
+       "id": "firefish-emperor",
+       "name": "Firefish",
+       "note": "All 13: Master Fishing Rod"
+      },
+      {
+       "id": "blade-fish-emperor",
+       "name": "Blade Fish",
+       "note": "All 13: Master Fishing Rod"
+      },
+      {
+       "id": "bubblefish-emperor",
+       "name": "Bubblefish",
+       "note": "All 13: Master Fishing Rod"
+      },
+      {
+       "id": "frog-fish-emperor",
+       "name": "Frog Fish",
+       "note": "All 13: Master Fishing Rod"
+      },
+      {
+       "id": "koi-fish-emperor",
+       "name": "Koi Fish",
+       "note": "All 13: Master Fishing Rod"
+      },
+      {
+       "id": "gladiator-fish-emperor",
+       "name": "Gladiator Fish",
+       "note": "All 13: Master Fishing Rod"
+      },
+      {
+       "id": "lantern-fish-emperor",
+       "name": "Lantern Fish",
+       "note": "All 13: Master Fishing Rod"
+      },
+      {
+       "id": "goliath-emperor",
+       "name": "Goliath",
+       "note": "All 13: Master Fishing Rod"
+      },
+      {
+       "id": "wise-fish-emperor",
+       "name": "Wise Fish",
+       "note": "All 13: Master Fishing Rod"
+      },
+      {
+       "id": "blue-mackerel-emperor",
+       "name": "Blue Mackerel",
+       "note": "All 13: Master Fishing Rod"
+      }
+     ]
+    },
+    {
+     "name": "King",
+     "items": [
+      {
+       "id": "banner-fish-king",
+       "name": "Banner Fish",
+       "note": "All 13: Crystal Fish Tank"
+      },
+      {
+       "id": "golden-salmon-king",
+       "name": "Golden Salmon",
+       "note": "All 13: Crystal Fish Tank"
+      },
+      {
+       "id": "catfish-king",
+       "name": "Catfish",
+       "note": "All 13: Crystal Fish Tank"
+      },
+      {
+       "id": "firefish-king",
+       "name": "Firefish",
+       "note": "All 13: Crystal Fish Tank"
+      },
+      {
+       "id": "blade-fish-king",
+       "name": "Blade Fish",
+       "note": "All 13: Crystal Fish Tank"
+      },
+      {
+       "id": "bubblefish-king",
+       "name": "Bubblefish",
+       "note": "All 13: Crystal Fish Tank"
+      },
+      {
+       "id": "frog-fish-king",
+       "name": "Frog Fish",
+       "note": "All 13: Crystal Fish Tank"
+      },
+      {
+       "id": "koi-fish-king",
+       "name": "Koi Fish",
+       "note": "All 13: Crystal Fish Tank"
+      },
+      {
+       "id": "gladiator-fish-king",
+       "name": "Gladiator Fish",
+       "note": "All 13: Crystal Fish Tank"
+      },
+      {
+       "id": "lantern-fish-king",
+       "name": "Lantern Fish",
+       "note": "All 13: Crystal Fish Tank"
+      },
+      {
+       "id": "goliath-king",
+       "name": "Goliath",
+       "note": "All 13: Crystal Fish Tank"
+      },
+      {
+       "id": "wise-fish-king",
+       "name": "Wise Fish",
+       "note": "All 13: Crystal Fish Tank"
+      },
+      {
+       "id": "blue-mackerel-king",
+       "name": "Blue Mackerel",
+       "note": "All 13: Crystal Fish Tank"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

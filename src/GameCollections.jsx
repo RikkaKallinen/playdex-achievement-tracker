@@ -9,31 +9,35 @@ const plainShows = [
     { value: "collected", label: "Collected" }
 ];
 
-// The museum's lists also track what you've found but not donated yet
-const museumShows = [
-    { value: "all", label: "All" },
-    { value: "missing", label: "Not found" },
-    { value: "found", label: "To donate" },
-    { value: "collected", label: "Donated" }
-];
+// The museum's lists also track what you've found (or built, or restored) but not donated yet
+function museumShows(foundLabel) {
+    return [
+        { value: "all", label: "All" },
+        { value: "missing", label: foundLabel === "Found" ? "Not found" : "Not yet" },
+        { value: "found", label: "To donate" },
+        { value: "collected", label: "Donated" }
+    ];
+}
 
 // A game's in-game collections: a tile per list (Items shipped, Bundles, Fish, ...) with its progress, then the chosen
 // list's items to tick off, grouped like the game groups them. Used on the game page and, for each game being played,
 // in a live session (compact: the list scrolls inside its box)
 function GameCollections({ game, onUpdateGame, compact = false }) {
-    const lists = useCollections(game);
+    const file = useCollections(game);
     const [chosenId, setChosenId] = useState(null);
     const [filter, setFilter] = useState("");
     const [show, setShow] = useState("all");
 
-    if (!lists) {
+    if (!file) {
         return <p className="stat-detail">Loading {game.title}'s collections...</p>;
     }
 
+    const lists = file.lists;
     const chosen = lists.find((list) => list.id === chosenId) || lists[0];
     const ticked = new Set(game.collected?.[chosen.id] || []);
     const found = new Set(game.found?.[chosen.id] || []);
-    const shows = chosen.found ? museumShows : plainShows;
+    const foundLabel = chosen.foundLabel || "Found";
+    const shows = chosen.found ? museumShows(foundLabel) : plainShows;
     const shownShow = shows.some((option) => option.value === show) ? show : "all";
     const typed = filter.trim().toLowerCase();
     const isBundles = chosen.kind === "bundles";
@@ -104,7 +108,8 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
                         <h3>{chosen.name}</h3>
                         <p className="stat-detail">
                             {chosen.about} · {progress.count} of {progress.total} {isBundles ? "bundles done" : chosen.found ? "donated" : "collected"}
-                            {progress.found > 0 && " · " + progress.found + " found, not donated yet"}
+                            {progress.found > 0 && " · " + progress.found + " " + foundLabel.toLowerCase() + ", not donated yet"}
+                            {progress.totalPoints > 0 && " · " + progress.points.toLocaleString() + " of " + progress.totalPoints.toLocaleString() + " reputation"}
                         </p>
                     </div>
                     <input
@@ -176,7 +181,7 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
                                                     <span className="collection-item-text">
                                                         <span className="collection-item-name">{item.name}</span>
                                                         {item.note && <span className="collection-item-note">{item.note}</span>}
-                                                        {chosen.found && isFound && !isTicked && <span className="collection-item-note">Found, ready to donate</span>}
+                                                        {chosen.found && isFound && !isTicked && <span className="collection-item-note">{foundLabel}, ready to donate</span>}
                                                     </span>
                                                 </button>
                                                 {chosen.found && !isTicked && (
@@ -184,12 +189,12 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
                                                         type="button"
                                                         className={isFound ? "collection-found on" : "collection-found"}
                                                         aria-pressed={isFound}
-                                                        aria-label={(isFound ? "Unmark " : "Mark ") + item.name + " found"}
-                                                        title={isFound ? "Found" : "Mark found"}
+                                                        aria-label={(isFound ? "Unmark " : "Mark ") + item.name + " " + foundLabel.toLowerCase()}
+                                                        title={isFound ? foundLabel : "Mark " + foundLabel.toLowerCase()}
                                                         onClick={() => toggle(item.id, "found")}
                                                     >
                                                         <Search size={14} aria-hidden="true" />
-                                                        Found
+                                                        {foundLabel}
                                                     </button>
                                                 )}
                                             </li>
@@ -200,6 +205,12 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
                         );
                     })}
                 </div>
+
+                {file.source && (
+                    <p className="stat-detail collection-source">
+                        Lists from <a href={file.source} target="_blank" rel="noreferrer">{new URL(file.source).hostname}</a>
+                    </p>
+                )}
             </div>
         </div>
     );
