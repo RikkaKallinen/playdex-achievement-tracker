@@ -31,9 +31,11 @@ The screenshots are from the demo, so the games and covers are made up.
 - Shows progress on achievements that count up (like 12 / 20) and how rare each one is
 - Goals you can count up or just tick off, with tags and a filter
 - A session timer: pick the goals you're working on tonight, pause when you need to, and update your progress when you're done
+- Collections for the things a game has you find, like a museum, fish or creatures: paste a list from a wiki and tick items off, even mid-session
+- Links on every game to its Wikipedia page, its wiki and an IGN guide, plus your own links
 - A journal that puts your sessions, unlocks and your own notes in one timeline
 - A summary page with streaks, your top games, favourite genres and an activity chart
-- Xbox, PlayStation and other games can be added by hand
+- Xbox, PlayStation, Nintendo and other games can be added by hand
 - Saves to your account automatically, and you can download a backup
 - Works on phones and iPads, and opens full screen from the home screen
 - A demo with sample data for anyone without a Steam account

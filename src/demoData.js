@@ -139,6 +139,26 @@ export function createDemoData() {
             genres: ["Horror", "Adventure"],
             playtimeMinutes: 2310,
             lastPlayed: dateString(1),
+            collections: [
+                {
+                    id: "demo-fish-journal",
+                    name: "Fish journal",
+                    items: [
+                        ["Harbor Perch", "Docks, daytime", true],
+                        ["Lantern Eel", "Lighthouse rocks, night", true],
+                        ["Gloomfin", "Open bay, fog", true],
+                        ["Rust Crab", "Shipwreck, any time", true],
+                        ["Widow's Cod", "Deep water, night", true],
+                        ["Bristle Pike", "River mouth, rain", false],
+                        ["Saltbone Ray", "Sandbar, low tide", true],
+                        ["Hollow-Eyed Grouper", "Shipwreck, night", false],
+                        ["Mirror Carp", "Pond behind the chapel", true],
+                        ["Thousand-Tooth", "Trench, after the third chapter", false],
+                        ["Pale Herring", "Open bay, dawn", true],
+                        ["The Whisperer", "Trench, during a storm", false]
+                    ].map(([name, note, done]) => ({ name, note, done }))
+                }
+            ],
             achievements: [
                 steamAchievement("Dawn Patrol", "Survive a whole night out on the water.", 1, 21.6),
                 steamAchievement("Keeper of the Light", "Finish the lighthouse keeper's story.", 4, 17.3),
@@ -161,6 +181,14 @@ export function createDemoData() {
             genres: ["Simulation", "Casual"],
             playtimeMinutes: 11940,
             lastPlayed: dateString(16),
+            collections: [
+                {
+                    id: "demo-town-museum",
+                    name: "Town museum",
+                    items: ["Clay Pot Shard", "Old Horseshoe", "Fossil Fern", "Copper Bell", "Lucky Acorn", "Glass Marble", "Founder's Coin", "Moon Pearl"]
+                        .map((name, index) => ({ name, note: index < 5 ? "Artifact" : "Mineral", done: index % 3 !== 2 }))
+                }
+            ],
             achievements: [
                 steamAchievement("Full Harvest", "Grow every crop at least once.", 16, 7.6),
                 steamAchievement("Pillar of the Community", "Befriend everyone in town.", 57, 10.2),

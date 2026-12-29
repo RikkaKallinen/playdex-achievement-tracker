@@ -5,6 +5,7 @@ import AddGoalForm from "./AddGoalForm";
 import GamePicker from "./GamePicker";
 import SessionTimer from "./SessionTimer";
 import SessionAchievements from "./SessionAchievements";
+import { CollectionPanel } from "./GameCollections";
 import { getGoalStatus, groupGoalsByGame, makeAchievementGoal } from "./goalStatus";
 import { formatDate } from "./formatDate";
 
@@ -25,7 +26,8 @@ function SessionPage({
     onToggleGoal,
     onDeleteGoal,
     onUpdateGoalProgress,
-    onUpdateGoal
+    onUpdateGoal,
+    onUpdateGame
 }) {
     const [pickedGoalIds, setPickedGoalIds] = useState(lastKeptGoalIds);
     const [pickedGameIds, setPickedGameIds] = useState([]);
@@ -403,6 +405,25 @@ function SessionPage({
                             }}
                         />
                     ))}
+                </div>
+            )}
+
+            {sessionGames.some((game) => game.collections?.length > 0) && (
+                <div className="session-panel">
+                    <h3 className="label">Collections</h3>
+                    <div className="collection-stack">
+                        {sessionGames.flatMap((game) => (game.collections || []).map((collection) => (
+                            <CollectionPanel
+                                key={collection.id}
+                                collection={{ ...collection, name: game.title + ": " + collection.name }}
+                                onChange={(changed) => onUpdateGame(game.id, {
+                                    collections: game.collections.map((other) =>
+                                        other.id === collection.id ? { ...other, items: changed.items } : other
+                                    )
+                                })}
+                            />
+                        )))}
+                    </div>
                 </div>
             )}
 

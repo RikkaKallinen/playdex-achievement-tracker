@@ -1138,6 +1138,7 @@ function App() {
                                 onDeleteGoal={deleteGoal}
                                 onUpdateGoalProgress={updateGoalProgress}
                                 onUpdateGoal={updateGoal}
+                                onUpdateGame={updateGame}
                             />
                         }
                     />
