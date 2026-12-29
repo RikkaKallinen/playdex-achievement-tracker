@@ -4635,36 +4635,55 @@ body::before {
     margin: 0;
 }
 
-/* Collections: checklists of in-game collectibles, on a game's Collections tab and in a live session */
-.collection-stack {
+/* Collections: a game's in-game collections (src/collections). Tiles to pick a list, then its items to tick */
+.collection-tiles {
     display: grid;
-    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+    margin-bottom: 16px;
 }
 
-.collection {
+.collection-tile {
+    display: grid;
+    gap: 6px;
+    padding: 12px 14px;
+    text-align: left;
+    color: var(--text);
     background: var(--surface);
     border: 2px solid var(--border);
     border-radius: var(--radius);
+    transition: border-color 0.25s ease, box-shadow 0.4s ease, background-color 0.25s ease;
 }
 
-.collection summary {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 4px 12px;
-    padding: 12px 16px;
-    cursor: pointer;
+.collection-tile:hover {
+    border-color: color-mix(in srgb, var(--accent) 50%, var(--border));
 }
 
-.collection-title {
+.collection-tile.selected {
+    background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+    border-color: var(--accent);
+    box-shadow: 0 0 18px color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+.collection-tile-name {
     font-family: var(--font-heading);
     font-weight: 700;
 }
 
+.collection-tile-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.collection-tile.selected .collection-tile-count {
+    color: var(--accent);
+}
+
 .collection-bar {
-    flex: 1;
-    min-width: 80px;
-    max-width: 240px;
+    display: block;
     height: 6px;
     overflow: hidden;
     background: var(--surface-raised);
@@ -4679,106 +4698,82 @@ body::before {
     transition: width 0.4s ease;
 }
 
-.collection-controls {
+.collection-panel {
+    padding: 16px;
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.collection-panel-header {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 8px;
-    padding: 0 16px 12px;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
 }
 
-.collection-controls input {
-    flex: 1;
-    min-width: 160px;
+.collection-panel-header h3 {
     margin: 0;
 }
 
-.collection .chip.on {
-    color: var(--text);
-    background: color-mix(in srgb, var(--accent) 20%, transparent);
-    border-color: var(--accent);
+.collection-panel-header .stat-detail {
+    margin: 2px 0 0;
 }
 
-.collection-edit-button {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
+.collection-panel-header input {
+    flex: 0 1 280px;
+    min-width: 0;
+    margin: 0;
 }
 
-.collection-edit,
-.collection-new {
+.collection-group .goal-group-title {
+    margin-top: 16px;
+}
+
+.collection-group:first-child .goal-group-title {
+    margin-top: 0;
+}
+
+.collection-items {
     display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
     gap: 6px;
-}
-
-.collection-edit {
-    padding: 0 16px 12px;
-}
-
-.collection-new h3 {
-    margin: 0 0 4px;
-}
-
-.collection-new .button-row,
-.collection-edit .button-row {
-    margin-top: 6px;
-}
-
-.collection-ready-made {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 4px;
-}
-
-.collection-ready-made .stat-detail {
-    flex-basis: 100%;
     margin: 0;
-}
-
-/* Long lists scroll inside the box; wide screens get columns */
-.collection-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 2px 8px;
-    max-height: 480px;
-    overflow-y: auto;
-    margin: 0;
-    padding: 0 8px 8px;
+    padding: 0;
     list-style: none;
 }
 
-.collection-list > .stat-detail {
-    grid-column: 1 / -1;
-    padding: 8px;
+/* In a live session the lists scroll inside their box, so End session stays in reach */
+.collections.compact .collection-groups {
+    max-height: 420px;
+    overflow-y: auto;
 }
 
 .collection-item {
     display: flex;
     align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: 100%;
+    padding: 8px 10px;
+    font-weight: normal;
+    text-align: left;
+    color: var(--text);
+    background: var(--surface-raised);
+    border: 1px solid transparent;
     border-radius: 8px;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .collection-item:hover {
-    background: var(--surface-raised);
+    border-color: var(--border);
 }
 
-.collection-item label {
-    display: flex;
-    flex: 1;
-    align-items: center;
-    gap: 10px;
-    min-width: 0;
-    padding: 6px 8px;
-    cursor: pointer;
-}
-
-/* The real checkbox stays for keyboards and screen readers; the square beside it is what shows */
-.collection-item input {
-    position: absolute;
-    opacity: 0;
-    pointer-events: none;
+.collection-item.collected {
+    background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
 }
 
 .collection-check {
@@ -4793,14 +4788,9 @@ body::before {
     transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
-.collection-item.done .collection-check {
+.collection-item.collected .collection-check {
     background: var(--accent);
     border-color: var(--accent);
-}
-
-.collection-item input:focus-visible + .collection-check {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
 }
 
 .collection-item-text {
@@ -4814,11 +4804,6 @@ body::before {
     white-space: nowrap;
 }
 
-.collection-item.done .collection-item-name {
-    color: var(--text-muted);
-    text-decoration: line-through;
-}
-
 .collection-item-note {
     font-size: 0.75rem;
     color: var(--text-muted);
@@ -4828,6 +4813,24 @@ body::before {
 @media (max-width: 600px) {
     .section-tabs {
         gap: 0;
+    }
+
+    .collection-tiles {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    .collection-tile {
+        gap: 4px;
+        padding: 8px 10px;
+    }
+
+    .collection-tile-name {
+        font-size: 0.85rem;
+    }
+
+    .collection-tile-count {
+        font-size: 0.75rem;
     }
 
     .section-tab {

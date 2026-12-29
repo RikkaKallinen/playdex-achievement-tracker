@@ -1,233 +1,152 @@
 import { useState } from "react";
-import { Check, Pencil, X } from "lucide-react";
-import { countCollected, findReadyMadeLists, makeCollection, parseItems } from "./collections";
+import { Check } from "lucide-react";
+import { countCollected, listItems, useCollections } from "./collections";
+import SlidingHighlight from "./SlidingHighlight";
 
-// One collection: progress, a filter, and the items to tick off. On the game page (canEdit) it can also be renamed,
-// added to, have items removed, or be deleted. onChange(newCollection or null when deleted)
-export function CollectionPanel({ collection, canEdit = false, onChange }) {
+const shows = [
+    { value: "all", label: "All" },
+    { value: "missing", label: "Still to get" },
+    { value: "collected", label: "Collected" }
+];
+
+// A game's in-game collections: a tile per list (Items shipped, Fish, ...) with its progress, then the chosen list's
+// items to tick off, grouped like the game groups them. Used on the game page and, for each game being played, in a
+// live session (compact: the list scrolls inside its box)
+function GameCollections({ game, onUpdateGame, compact = false }) {
+    const lists = useCollections(game);
+    const [chosenId, setChosenId] = useState(null);
     const [filter, setFilter] = useState("");
-    const [hideCollected, setHideCollected] = useState(false);
-    const [isEditing, setIsEditing] = useState(false);
-    const [name, setName] = useState(collection.name);
-    const [pasted, setPasted] = useState("");
+    const [show, setShow] = useState("all");
 
-    const collected = countCollected(collection);
-    const total = collection.items.length;
-    const percent = total > 0 ? Math.round((collected / total) * 100) : 0;
+    if (!lists) {
+        return <p className="stat-detail">Loading {game.title}'s collections...</p>;
+    }
+
+    const collected = game.collected || {};
+    const chosen = lists.find((list) => list.id === chosenId) || lists[0];
+    const ticked = new Set(collected[chosen.id] || []);
     const typed = filter.trim().toLowerCase();
-    const shown = collection.items.filter((item) =>
-        !(hideCollected && item.done)
-        && (!typed || item.name.toLowerCase().includes(typed) || item.note.toLowerCase().includes(typed))
-    );
 
-    function changeItems(items) {
-        onChange({ ...collection, items });
+    function toggle(itemId) {
+        const nowTicked = ticked.has(itemId)
+            ? [...ticked].filter((id) => id !== itemId)
+            : [...ticked, itemId];
+        onUpdateGame(game.id, { collected: { ...collected, [chosen.id]: nowTicked } });
     }
 
-    function toggle(itemName) {
-        changeItems(collection.items.map((item) => item.name === itemName ? { ...item, done: !item.done } : item));
-    }
-
-    function finishEditing(event) {
-        event.preventDefault();
-        onChange({
-            ...collection,
-            name: name.trim() || collection.name,
-            items: [...collection.items, ...parseItems(pasted, collection.items)]
-        });
-        setPasted("");
-        setIsEditing(false);
-    }
-
-    function deleteCollection() {
-        if (confirm("Delete the " + collection.name + " collection and its " + total + " items?")) {
-            onChange(null);
-        }
-    }
+    const groups = chosen.groups
+        .map((group) => ({
+            ...group,
+            shown: group.items.filter((item) =>
+                (show === "all" || (show === "collected") === ticked.has(item.id))
+                && (!typed || item.name.toLowerCase().includes(typed) || item.note.toLowerCase().includes(typed))
+            )
+        }))
+        .filter((group) => group.shown.length > 0);
+    const chosenCount = countCollected(chosen, collected);
+    const chosenTotal = listItems(chosen).length;
 
     return (
-        <details className="collection" open>
-            <summary>
-                <span className="collection-title">{collection.name}</span>
-                <span className="stat-detail">{collected} / {total} collected</span>
-                <span className="collection-bar" aria-hidden="true">
-                    <span style={{ width: percent + "%" }} />
-                </span>
-            </summary>
-
-            {isEditing && (
-                <form className="collection-edit" onSubmit={finishEditing}>
-                    <label htmlFor={"collection-name-" + collection.id}>Name</label>
-                    <input id={"collection-name-" + collection.id} value={name} onChange={(event) => setName(event.target.value)} />
-                    <label htmlFor={"collection-add-" + collection.id}>Add more, one per line</label>
-                    <textarea
-                        id={"collection-add-" + collection.id}
-                        rows={4}
-                        placeholder={"Paste from a wiki, e.g.\nAmethyst | Mines, floors 1-39"}
-                        value={pasted}
-                        onChange={(event) => setPasted(event.target.value)}
-                    />
-                    <div className="button-row">
-                        <button type="submit">Save</button>
-                        <button type="button" className="button-quiet" onClick={() => setIsEditing(false)}>Cancel</button>
-                        <button type="button" className="button-quiet" onClick={deleteCollection}>Delete collection</button>
-                    </div>
-                </form>
+        <div className={compact ? "collections compact" : "collections"}>
+            {lists.length > 1 && (
+                <div className="collection-tiles">
+                    {lists.map((list) => {
+                        const count = countCollected(list, collected);
+                        const total = listItems(list).length;
+                        return (
+                            <button
+                                key={list.id}
+                                type="button"
+                                className={list.id === chosen.id ? "collection-tile selected" : "collection-tile"}
+                                aria-pressed={list.id === chosen.id}
+                                onClick={() => setChosenId(list.id)}
+                            >
+                                <span className="collection-tile-name">{list.name}</span>
+                                <span className="collection-tile-count">
+                                    {count === total ? <><Check size={14} aria-hidden="true" /> Done</> : count + " / " + total}
+                                </span>
+                                <span className="collection-bar" aria-hidden="true">
+                                    <span style={{ width: (total > 0 ? (count / total) * 100 : 0) + "%" }} />
+                                </span>
+                            </button>
+                        );
+                    })}
+                </div>
             )}
 
-            <div className="collection-controls">
-                <input
-                    type="search"
-                    aria-label={"Filter " + collection.name}
-                    placeholder="Filter..."
-                    value={filter}
-                    onChange={(event) => setFilter(event.target.value)}
-                />
-                {collected > 0 && (
-                    <button
-                        type="button"
-                        className={hideCollected ? "chip on" : "chip"}
-                        aria-pressed={hideCollected}
-                        onClick={() => setHideCollected(!hideCollected)}
-                    >
-                        Hide collected ({collected})
-                    </button>
-                )}
-                {canEdit && !isEditing && (
-                    <button type="button" className="button-quiet collection-edit-button" onClick={() => { setName(collection.name); setIsEditing(true); }}>
-                        <Pencil size={14} aria-hidden="true" /> Edit
-                    </button>
-                )}
-            </div>
+            <div className="collection-panel">
+                <div className="collection-panel-header">
+                    <div>
+                        <h3>{chosen.name}</h3>
+                        <p className="stat-detail">{chosen.about} · {chosenCount} of {chosenTotal} collected</p>
+                    </div>
+                    <input
+                        type="search"
+                        aria-label={"Filter " + chosen.name}
+                        placeholder={"Filter " + chosen.name.toLowerCase() + "..."}
+                        value={filter}
+                        onChange={(event) => setFilter(event.target.value)}
+                    />
+                </div>
 
-            <ul className="collection-list">
-                {shown.length === 0 && (
-                    <li className="stat-detail">
-                        {total === 0 ? "Nothing in this collection yet." : typed ? "Nothing matches \"" + filter.trim() + "\"" : "All collected. Nice!"}
-                    </li>
-                )}
-                {shown.map((item) => (
-                    <li key={item.name} className={item.done ? "collection-item done" : "collection-item"}>
-                        <label>
-                            <input type="checkbox" checked={item.done} onChange={() => toggle(item.name)} />
-                            <span className="collection-check" aria-hidden="true">{item.done && <Check size={14} />}</span>
-                            <span className="collection-item-text">
-                                <span className="collection-item-name">{item.name}</span>
-                                {item.note && <span className="collection-item-note">{item.note}</span>}
-                            </span>
-                        </label>
-                        {isEditing && (
-                            <button
-                                type="button"
-                                className="icon-button"
-                                aria-label={"Remove " + item.name}
-                                onClick={() => changeItems(collection.items.filter((other) => other.name !== item.name))}
-                            >
-                                <X size={14} aria-hidden="true" />
-                            </button>
-                        )}
-                    </li>
-                ))}
-            </ul>
-        </details>
-    );
-}
-
-// "+ New collection": a name and a pasted list, or a ready-made list for this game
-function NewCollectionForm({ game, onAdd, onCancel }) {
-    const [name, setName] = useState("");
-    const [pasted, setPasted] = useState("");
-    const takenNames = (game.collections || []).map((collection) => collection.name);
-    const readyMade = findReadyMadeLists(game).filter((list) => !takenNames.includes(list.name));
-    const items = parseItems(pasted);
-
-    function add(event) {
-        event.preventDefault();
-        onAdd(makeCollection(name, items));
-    }
-
-    return (
-        <form className="collection-new" onSubmit={add}>
-            <h3>New collection</h3>
-            {readyMade.length > 0 && (
-                <div className="collection-ready-made">
-                    <p className="stat-detail">Ready-made for {game.title}:</p>
-                    {readyMade.map((list) => (
-                        <button key={list.name} type="button" className="chip" onClick={() => onAdd(makeCollection(list.name, list.items))}>
-                            + {list.name} ({list.items.length})
+                <div className="filter-chips">
+                    {shows.map((option) => (
+                        <button
+                            key={option.value}
+                            type="button"
+                            className={option.value === show ? "chip selected" : "chip"}
+                            onClick={() => setShow(option.value)}
+                        >
+                            {option.label}
                         </button>
                     ))}
-                    <p className="stat-detail">Or make your own:</p>
+                    <SlidingHighlight className="chip-highlight" />
                 </div>
-            )}
-            <label htmlFor="collection-name">Name</label>
-            <input id="collection-name" placeholder="e.g. Museum, Fish, Creatures tamed" value={name} onChange={(event) => setName(event.target.value)} />
-            <label htmlFor="collection-items">Items, one per line</label>
-            <textarea
-                id="collection-items"
-                rows={6}
-                placeholder={"Paste a list from a wiki, e.g.\nAmethyst | Mines, floors 1-39\nFrozen Tear\nRuby"}
-                value={pasted}
-                onChange={(event) => setPasted(event.target.value)}
-            />
-            <p className="stat-detail">
-                {items.length > 0 ? items.length + " items. " : ""}Anything after a | or a tab becomes the item's note. You can add more later.
-            </p>
-            <div className="button-row">
-                <button type="submit" disabled={!name.trim()}>Add collection</button>
-                <button type="button" className="button-quiet" onClick={onCancel}>Cancel</button>
+
+                <div className="collection-groups">
+                    {groups.length === 0 && (
+                        <p className="stat-detail">
+                            {typed ? "Nothing matches \"" + filter.trim() + "\"." : show === "missing" ? "All collected. Nice!" : "Nothing ticked yet."}
+                        </p>
+                    )}
+                    {groups.map((group) => (
+                        <div key={group.name} className="collection-group">
+                            {chosen.groups.length > 1 && (
+                                <h4 className="goal-group-title">
+                                    {group.name}
+                                    <span className="goal-group-count">
+                                        {group.items.filter((item) => ticked.has(item.id)).length} / {group.items.length}
+                                    </span>
+                                </h4>
+                            )}
+                            <ul className="collection-items">
+                                {group.shown.map((item) => {
+                                    const isTicked = ticked.has(item.id);
+                                    return (
+                                        <li key={item.id}>
+                                            <button
+                                                type="button"
+                                                className={isTicked ? "collection-item collected" : "collection-item"}
+                                                aria-pressed={isTicked}
+                                                onClick={() => toggle(item.id)}
+                                            >
+                                                <span className="collection-check" aria-hidden="true">
+                                                    {isTicked && <Check size={14} />}
+                                                </span>
+                                                <span className="collection-item-text">
+                                                    <span className="collection-item-name">{item.name}</span>
+                                                    {item.note && <span className="collection-item-note">{item.note}</span>}
+                                                </span>
+                                            </button>
+                                        </li>
+                                    );
+                                })}
+                            </ul>
+                        </div>
+                    ))}
+                </div>
             </div>
-        </form>
-    );
-}
-
-// The Collections tab on a game's page
-function GameCollections({ game, onUpdateGame }) {
-    const collections = game.collections || [];
-    const [isAdding, setIsAdding] = useState(collections.length === 0);
-
-    function changeCollection(id, changed) {
-        onUpdateGame(game.id, {
-            collections: changed
-                ? collections.map((collection) => collection.id === id ? changed : collection)
-                : collections.filter((collection) => collection.id !== id)
-        });
-    }
-
-    return (
-        <>
-            {isAdding ? (
-                <div className="add-panel">
-                    <NewCollectionForm
-                        game={game}
-                        onAdd={(collection) => {
-                            onUpdateGame(game.id, { collections: [...collections, collection] });
-                            setIsAdding(false);
-                        }}
-                        onCancel={() => setIsAdding(false)}
-                    />
-                </div>
-            ) : (
-                <div className="game-header-actions">
-                    <button type="button" onClick={() => setIsAdding(true)}>+ New collection</button>
-                </div>
-            )}
-
-            {collections.length === 0 && !isAdding && (
-                <p className="stat-detail">Keep track of things to find in {game.title}, like museum pieces, fish or creatures.</p>
-            )}
-
-            <div className="collection-stack">
-                {collections.map((collection) => (
-                    <CollectionPanel
-                        key={collection.id}
-                        collection={collection}
-                        canEdit
-                        onChange={(changed) => changeCollection(collection.id, changed)}
-                    />
-                ))}
-            </div>
-        </>
+        </div>
     );
 }
 

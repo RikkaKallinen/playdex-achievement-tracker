@@ -31,7 +31,7 @@ The screenshots are from the demo, so the games and covers are made up.
 - Shows progress on achievements that count up (like 12 / 20) and how rare each one is
 - Goals you can count up or just tick off, with tags and a filter
 - A session timer: pick the goals you're working on tonight, pause when you need to, and update your progress when you're done
-- Collections for the things a game has you find, like a museum, fish or creatures: paste a list from a wiki and tick items off, even mid-session
+- A game's own in-game collections to tick off, even mid-session. Stardew Valley comes first: items shipped, fish (with season, weather and time), the museum's artifacts and minerals, cooking and crafting recipes
 - Links on every game to its Wikipedia page, its wiki and an IGN guide, plus your own links
 - A journal that puts your sessions, unlocks and your own notes in one timeline
 - A summary page with streaks, your top games, favourite genres and an activity chart

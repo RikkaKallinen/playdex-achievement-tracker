@@ -5,7 +5,8 @@ import AddGoalForm from "./AddGoalForm";
 import GamePicker from "./GamePicker";
 import SessionTimer from "./SessionTimer";
 import SessionAchievements from "./SessionAchievements";
-import { CollectionPanel } from "./GameCollections";
+import GameCollections from "./GameCollections";
+import { hasCollections } from "./collections";
 import { getGoalStatus, groupGoalsByGame, makeAchievementGoal } from "./goalStatus";
 import { formatDate } from "./formatDate";
 
@@ -408,24 +409,12 @@ function SessionPage({
                 </div>
             )}
 
-            {sessionGames.some((game) => game.collections?.length > 0) && (
-                <div className="session-panel">
-                    <h3 className="label">Collections</h3>
-                    <div className="collection-stack">
-                        {sessionGames.flatMap((game) => (game.collections || []).map((collection) => (
-                            <CollectionPanel
-                                key={collection.id}
-                                collection={{ ...collection, name: game.title + ": " + collection.name }}
-                                onChange={(changed) => onUpdateGame(game.id, {
-                                    collections: game.collections.map((other) =>
-                                        other.id === collection.id ? { ...other, items: changed.items } : other
-                                    )
-                                })}
-                            />
-                        )))}
-                    </div>
+            {sessionGames.filter(hasCollections).map((game) => (
+                <div key={game.id} className="session-panel">
+                    <h3 className="label">{game.title} collections</h3>
+                    <GameCollections game={game} onUpdateGame={onUpdateGame} compact />
                 </div>
-            )}
+            ))}
 
             <div className="button-row">
                 <button type="button" onClick={() => setIsEnding(true)}>End session</button>

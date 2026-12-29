@@ -16,14 +16,13 @@ import JournalFeedList from "./JournalFeedList";
 import SlidingHighlight from "./SlidingHighlight";
 import GameCollections from "./GameCollections";
 import { GameLinks, LinkSettings } from "./GameLinks";
-import { countCollected } from "./collections";
+import { hasCollections } from "./collections";
 
 function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, onToggleAchievement, onDeleteAchievement, onUpdateAchievement, onUpdateGame, onAddJournalEntry, onDeleteJournalEntry, onUpdateJournalEntry, onDeleteSession, onAddSessionNote, onUpdateSessionSummaries, onDeleteGoal, onSetScreenshots }) {
     const { gameId } = useParams();
     const [searchParams, setSearchParams] = useSearchParams();
     const game = games.find((game) => game.id === gameId);
     const highlightName = searchParams.get("achievement");
-    const shownSection = ["journal", "collections"].includes(searchParams.get("tab")) ? searchParams.get("tab") : "achievements";
     const [isAdding, setIsAdding] = useState(false);
     const [isAddingEntry, setIsAddingEntry] = useState(false);
     const [failedBanner, setFailedBanner] = useState(null);
@@ -66,10 +65,9 @@ function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, on
     }
 
     const counts = countAchievements([game]);
-    // The tab's number: collections still being filled in (all of them when every one is finished)
-    const collections = game.collections || [];
-    const unfinished = collections.filter((collection) => countCollected(collection) < collection.items.length).length;
-    const collectionCount = unfinished || collections.length;
+    const showsCollections = hasCollections(game);
+    const asked = searchParams.get("tab");
+    const shownSection = asked === "journal" || (asked === "collections" && showsCollections) ? asked : "achievements";
     const words = listWords(game.platform);
     const percent = counts.total > 0 ? Math.round((counts.unlocked / counts.total) * 100) : 0;
 
@@ -149,15 +147,17 @@ function GamePage({ games, goals, sessions, journalEntries, onAddAchievement, on
                     >
                         Journal <span className="section-tab-count">{journalFeed.length}</span>
                     </button>
-                    <button
-                        type="button"
-                        role="tab"
-                        aria-selected={shownSection === "collections"}
-                        className={shownSection === "collections" ? "section-tab selected" : "section-tab"}
-                        onClick={() => setSearchParams({ tab: "collections" }, { replace: true })}
-                    >
-                        Collections <span className="section-tab-count">{collectionCount}</span>
-                    </button>
+                    {showsCollections && (
+                        <button
+                            type="button"
+                            role="tab"
+                            aria-selected={shownSection === "collections"}
+                            className={shownSection === "collections" ? "section-tab selected" : "section-tab"}
+                            onClick={() => setSearchParams({ tab: "collections" }, { replace: true })}
+                        >
+                            Collections
+                        </button>
+                    )}
                     <SlidingHighlight className="tab-highlight" />
                 </div>
             </section>

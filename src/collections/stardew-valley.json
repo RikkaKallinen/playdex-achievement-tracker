@@ -1,0 +1,2883 @@
+{
+ "game": "Stardew Valley",
+ "version": "1.6",
+ "lists": [
+  {
+   "id": "shipped",
+   "name": "Items shipped",
+   "about": "Ship one of each (Full Shipment)",
+   "groups": [
+    {
+     "name": "Vegetables",
+     "items": [
+      {
+       "id": "24",
+       "name": "Parsnip",
+       "note": "Spring"
+      },
+      {
+       "id": "188",
+       "name": "Green Bean",
+       "note": "Spring"
+      },
+      {
+       "id": "190",
+       "name": "Cauliflower",
+       "note": "Spring"
+      },
+      {
+       "id": "192",
+       "name": "Potato",
+       "note": "Spring"
+      },
+      {
+       "id": "248",
+       "name": "Garlic",
+       "note": "Spring"
+      },
+      {
+       "id": "250",
+       "name": "Kale",
+       "note": "Spring"
+      },
+      {
+       "id": "256",
+       "name": "Tomato",
+       "note": "Summer"
+      },
+      {
+       "id": "259",
+       "name": "Fiddlehead Fern",
+       "note": ""
+      },
+      {
+       "id": "262",
+       "name": "Wheat",
+       "note": "Summer, Fall"
+      },
+      {
+       "id": "264",
+       "name": "Radish",
+       "note": "Summer"
+      },
+      {
+       "id": "266",
+       "name": "Red Cabbage",
+       "note": "Summer"
+      },
+      {
+       "id": "270",
+       "name": "Corn",
+       "note": "Summer, Fall"
+      },
+      {
+       "id": "271",
+       "name": "Unmilled Rice",
+       "note": "Spring"
+      },
+      {
+       "id": "272",
+       "name": "Eggplant",
+       "note": "Fall"
+      },
+      {
+       "id": "274",
+       "name": "Artichoke",
+       "note": "Fall"
+      },
+      {
+       "id": "276",
+       "name": "Pumpkin",
+       "note": "Fall"
+      },
+      {
+       "id": "278",
+       "name": "Bok Choy",
+       "note": "Fall"
+      },
+      {
+       "id": "280",
+       "name": "Yam",
+       "note": "Fall"
+      },
+      {
+       "id": "284",
+       "name": "Beet",
+       "note": "Fall"
+      },
+      {
+       "id": "300",
+       "name": "Amaranth",
+       "note": "Fall"
+      },
+      {
+       "id": "304",
+       "name": "Hops",
+       "note": "Summer"
+      },
+      {
+       "id": "433",
+       "name": "Coffee Bean",
+       "note": "Spring, Summer"
+      },
+      {
+       "id": "815",
+       "name": "Tea Leaves",
+       "note": ""
+      },
+      {
+       "id": "830",
+       "name": "Taro Root",
+       "note": "Summer"
+      },
+      {
+       "id": "Carrot",
+       "name": "Carrot",
+       "note": "Spring"
+      },
+      {
+       "id": "SummerSquash",
+       "name": "Summer Squash",
+       "note": "Summer"
+      },
+      {
+       "id": "Broccoli",
+       "name": "Broccoli",
+       "note": "Fall"
+      }
+     ]
+    },
+    {
+     "name": "Fruit",
+     "items": [
+      {
+       "id": "88",
+       "name": "Coconut",
+       "note": ""
+      },
+      {
+       "id": "90",
+       "name": "Cactus Fruit",
+       "note": "Any season"
+      },
+      {
+       "id": "252",
+       "name": "Rhubarb",
+       "note": "Spring"
+      },
+      {
+       "id": "254",
+       "name": "Melon",
+       "note": "Summer"
+      },
+      {
+       "id": "258",
+       "name": "Blueberry",
+       "note": "Summer"
+      },
+      {
+       "id": "260",
+       "name": "Hot Pepper",
+       "note": "Summer"
+      },
+      {
+       "id": "268",
+       "name": "Starfruit",
+       "note": "Summer"
+      },
+      {
+       "id": "282",
+       "name": "Cranberries",
+       "note": "Fall"
+      },
+      {
+       "id": "296",
+       "name": "Salmonberry",
+       "note": ""
+      },
+      {
+       "id": "396",
+       "name": "Spice Berry",
+       "note": "Summer"
+      },
+      {
+       "id": "398",
+       "name": "Grape",
+       "note": "Fall"
+      },
+      {
+       "id": "400",
+       "name": "Strawberry",
+       "note": "Spring"
+      },
+      {
+       "id": "406",
+       "name": "Wild Plum",
+       "note": ""
+      },
+      {
+       "id": "410",
+       "name": "Blackberry",
+       "note": ""
+      },
+      {
+       "id": "414",
+       "name": "Crystal Fruit",
+       "note": ""
+      },
+      {
+       "id": "454",
+       "name": "Ancient Fruit",
+       "note": "Spring, Summer, Fall"
+      },
+      {
+       "id": "613",
+       "name": "Apple",
+       "note": "Fall (fruit tree)"
+      },
+      {
+       "id": "634",
+       "name": "Apricot",
+       "note": "Spring (fruit tree)"
+      },
+      {
+       "id": "635",
+       "name": "Orange",
+       "note": "Summer (fruit tree)"
+      },
+      {
+       "id": "636",
+       "name": "Peach",
+       "note": "Summer (fruit tree)"
+      },
+      {
+       "id": "637",
+       "name": "Pomegranate",
+       "note": "Fall (fruit tree)"
+      },
+      {
+       "id": "638",
+       "name": "Cherry",
+       "note": "Spring (fruit tree)"
+      },
+      {
+       "id": "91",
+       "name": "Banana",
+       "note": "Summer (fruit tree)"
+      },
+      {
+       "id": "832",
+       "name": "Pineapple",
+       "note": "Summer"
+      },
+      {
+       "id": "834",
+       "name": "Mango",
+       "note": "Summer (fruit tree)"
+      },
+      {
+       "id": "Powdermelon",
+       "name": "Powdermelon",
+       "note": "Winter"
+      }
+     ]
+    },
+    {
+     "name": "Flowers",
+     "items": [
+      {
+       "id": "402",
+       "name": "Sweet Pea",
+       "note": ""
+      },
+      {
+       "id": "418",
+       "name": "Crocus",
+       "note": ""
+      },
+      {
+       "id": "421",
+       "name": "Sunflower",
+       "note": "Summer, Fall"
+      },
+      {
+       "id": "591",
+       "name": "Tulip",
+       "note": "Spring"
+      },
+      {
+       "id": "593",
+       "name": "Summer Spangle",
+       "note": "Summer"
+      },
+      {
+       "id": "595",
+       "name": "Fairy Rose",
+       "note": "Fall"
+      },
+      {
+       "id": "597",
+       "name": "Blue Jazz",
+       "note": "Spring"
+      },
+      {
+       "id": "376",
+       "name": "Poppy",
+       "note": "Summer"
+      }
+     ]
+    },
+    {
+     "name": "Forage",
+     "items": [
+      {
+       "id": "16",
+       "name": "Wild Horseradish",
+       "note": "Spring"
+      },
+      {
+       "id": "18",
+       "name": "Daffodil",
+       "note": ""
+      },
+      {
+       "id": "20",
+       "name": "Leek",
+       "note": ""
+      },
+      {
+       "id": "22",
+       "name": "Dandelion",
+       "note": ""
+      },
+      {
+       "id": "78",
+       "name": "Cave Carrot",
+       "note": ""
+      },
+      {
+       "id": "92",
+       "name": "Sap",
+       "note": ""
+      },
+      {
+       "id": "257",
+       "name": "Morel",
+       "note": ""
+      },
+      {
+       "id": "281",
+       "name": "Chanterelle",
+       "note": ""
+      },
+      {
+       "id": "283",
+       "name": "Holly",
+       "note": ""
+      },
+      {
+       "id": "392",
+       "name": "Nautilus Shell",
+       "note": ""
+      },
+      {
+       "id": "393",
+       "name": "Coral",
+       "note": ""
+      },
+      {
+       "id": "394",
+       "name": "Rainbow Shell",
+       "note": ""
+      },
+      {
+       "id": "397",
+       "name": "Sea Urchin",
+       "note": ""
+      },
+      {
+       "id": "399",
+       "name": "Spring Onion",
+       "note": ""
+      },
+      {
+       "id": "404",
+       "name": "Common Mushroom",
+       "note": "Fall"
+      },
+      {
+       "id": "408",
+       "name": "Hazelnut",
+       "note": ""
+      },
+      {
+       "id": "412",
+       "name": "Winter Root",
+       "note": "Winter"
+      },
+      {
+       "id": "416",
+       "name": "Snow Yam",
+       "note": ""
+      },
+      {
+       "id": "420",
+       "name": "Red Mushroom",
+       "note": ""
+      },
+      {
+       "id": "422",
+       "name": "Purple Mushroom",
+       "note": ""
+      },
+      {
+       "id": "812",
+       "name": "Roe",
+       "note": ""
+      },
+      {
+       "id": "814",
+       "name": "Squid Ink",
+       "note": ""
+      },
+      {
+       "id": "829",
+       "name": "Ginger",
+       "note": ""
+      },
+      {
+       "id": "851",
+       "name": "Magma Cap",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Animal products",
+     "items": [
+      {
+       "id": "176",
+       "name": "Egg (white)",
+       "note": ""
+      },
+      {
+       "id": "174",
+       "name": "Large Egg (white)",
+       "note": ""
+      },
+      {
+       "id": "180",
+       "name": "Egg (brown)",
+       "note": ""
+      },
+      {
+       "id": "182",
+       "name": "Large Egg (brown)",
+       "note": ""
+      },
+      {
+       "id": "184",
+       "name": "Milk",
+       "note": ""
+      },
+      {
+       "id": "186",
+       "name": "Large Milk",
+       "note": ""
+      },
+      {
+       "id": "305",
+       "name": "Void Egg",
+       "note": ""
+      },
+      {
+       "id": "417",
+       "name": "Sweet Gem Berry",
+       "note": "Fall"
+      },
+      {
+       "id": "430",
+       "name": "Truffle",
+       "note": ""
+      },
+      {
+       "id": "436",
+       "name": "Goat Milk",
+       "note": ""
+      },
+      {
+       "id": "438",
+       "name": "L. Goat Milk",
+       "note": ""
+      },
+      {
+       "id": "440",
+       "name": "Wool",
+       "note": ""
+      },
+      {
+       "id": "442",
+       "name": "Duck Egg",
+       "note": ""
+      },
+      {
+       "id": "444",
+       "name": "Duck Feather",
+       "note": ""
+      },
+      {
+       "id": "446",
+       "name": "Rabbit's Foot",
+       "note": ""
+      },
+      {
+       "id": "289",
+       "name": "Ostrich Egg",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Artisan goods",
+     "items": [
+      {
+       "id": "303",
+       "name": "Pale Ale",
+       "note": ""
+      },
+      {
+       "id": "306",
+       "name": "Mayonnaise",
+       "note": ""
+      },
+      {
+       "id": "307",
+       "name": "Duck Mayonnaise",
+       "note": ""
+      },
+      {
+       "id": "308",
+       "name": "Void Mayonnaise",
+       "note": ""
+      },
+      {
+       "id": "340",
+       "name": "Honey",
+       "note": ""
+      },
+      {
+       "id": "342",
+       "name": "Pickles",
+       "note": ""
+      },
+      {
+       "id": "344",
+       "name": "Jelly",
+       "note": ""
+      },
+      {
+       "id": "346",
+       "name": "Beer",
+       "note": ""
+      },
+      {
+       "id": "348",
+       "name": "Wine",
+       "note": ""
+      },
+      {
+       "id": "350",
+       "name": "Juice",
+       "note": ""
+      },
+      {
+       "id": "424",
+       "name": "Cheese",
+       "note": ""
+      },
+      {
+       "id": "426",
+       "name": "Goat Cheese",
+       "note": ""
+      },
+      {
+       "id": "428",
+       "name": "Cloth",
+       "note": ""
+      },
+      {
+       "id": "432",
+       "name": "Truffle Oil",
+       "note": ""
+      },
+      {
+       "id": "447",
+       "name": "Aged Roe",
+       "note": ""
+      },
+      {
+       "id": "459",
+       "name": "Mead",
+       "note": ""
+      },
+      {
+       "id": "614",
+       "name": "Green Tea",
+       "note": ""
+      },
+      {
+       "id": "724",
+       "name": "Maple Syrup",
+       "note": ""
+      },
+      {
+       "id": "725",
+       "name": "Oak Resin",
+       "note": ""
+      },
+      {
+       "id": "726",
+       "name": "Pine Tar",
+       "note": ""
+      },
+      {
+       "id": "807",
+       "name": "Dinosaur Mayonnaise",
+       "note": ""
+      },
+      {
+       "id": "445",
+       "name": "Caviar",
+       "note": ""
+      },
+      {
+       "id": "MysticSyrup",
+       "name": "Mystic Syrup",
+       "note": ""
+      },
+      {
+       "id": "Raisins",
+       "name": "Raisins",
+       "note": ""
+      },
+      {
+       "id": "DriedFruit",
+       "name": "Dried Fruit",
+       "note": ""
+      },
+      {
+       "id": "DriedMushrooms",
+       "name": "Dried Mushrooms",
+       "note": ""
+      },
+      {
+       "id": "SmokedFish",
+       "name": "Smoked Fish",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Monster loot",
+     "items": [
+      {
+       "id": "684",
+       "name": "Bug Meat",
+       "note": ""
+      },
+      {
+       "id": "766",
+       "name": "Slime",
+       "note": ""
+      },
+      {
+       "id": "767",
+       "name": "Bat Wing",
+       "note": ""
+      },
+      {
+       "id": "768",
+       "name": "Solar Essence",
+       "note": ""
+      },
+      {
+       "id": "769",
+       "name": "Void Essence",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Resources",
+     "items": [
+      {
+       "id": "330",
+       "name": "Clay",
+       "note": ""
+      },
+      {
+       "id": "334",
+       "name": "Copper Bar",
+       "note": ""
+      },
+      {
+       "id": "335",
+       "name": "Iron Bar",
+       "note": ""
+      },
+      {
+       "id": "336",
+       "name": "Gold Bar",
+       "note": ""
+      },
+      {
+       "id": "337",
+       "name": "Iridium Bar",
+       "note": ""
+      },
+      {
+       "id": "338",
+       "name": "Refined Quartz",
+       "note": ""
+      },
+      {
+       "id": "378",
+       "name": "Copper Ore",
+       "note": ""
+      },
+      {
+       "id": "380",
+       "name": "Iron Ore",
+       "note": ""
+      },
+      {
+       "id": "382",
+       "name": "Coal",
+       "note": ""
+      },
+      {
+       "id": "384",
+       "name": "Gold Ore",
+       "note": ""
+      },
+      {
+       "id": "386",
+       "name": "Iridium Ore",
+       "note": ""
+      },
+      {
+       "id": "388",
+       "name": "Wood",
+       "note": ""
+      },
+      {
+       "id": "390",
+       "name": "Stone",
+       "note": ""
+      },
+      {
+       "id": "709",
+       "name": "Hardwood",
+       "note": ""
+      },
+      {
+       "id": "771",
+       "name": "Fiber",
+       "note": "Any season"
+      },
+      {
+       "id": "787",
+       "name": "Battery Pack",
+       "note": ""
+      },
+      {
+       "id": "848",
+       "name": "Cinder Shard",
+       "note": ""
+      },
+      {
+       "id": "881",
+       "name": "Bone Fragment",
+       "note": ""
+      },
+      {
+       "id": "909",
+       "name": "Radioactive Ore",
+       "note": ""
+      },
+      {
+       "id": "910",
+       "name": "Radioactive Bar",
+       "note": ""
+      },
+      {
+       "id": "Moss",
+       "name": "Moss",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fish",
+   "name": "Fish",
+   "about": "Catch one of each (Master Angler)",
+   "groups": [
+    {
+     "name": "Fishing rod",
+     "items": [
+      {
+       "id": "128",
+       "name": "Pufferfish",
+       "note": "Summer · Sun · 12pm-4pm"
+      },
+      {
+       "id": "129",
+       "name": "Anchovy",
+       "note": "Spring, Fall"
+      },
+      {
+       "id": "130",
+       "name": "Tuna",
+       "note": "Summer, Winter · 6am-7pm"
+      },
+      {
+       "id": "131",
+       "name": "Sardine",
+       "note": "Any season · 6am-7pm"
+      },
+      {
+       "id": "132",
+       "name": "Bream",
+       "note": "Any season · 6pm-2am"
+      },
+      {
+       "id": "136",
+       "name": "Largemouth Bass",
+       "note": "Any season · 6am-7pm"
+      },
+      {
+       "id": "137",
+       "name": "Smallmouth Bass",
+       "note": "Spring, Fall"
+      },
+      {
+       "id": "138",
+       "name": "Rainbow Trout",
+       "note": "Summer · Sun · 6am-7pm"
+      },
+      {
+       "id": "139",
+       "name": "Salmon",
+       "note": "Fall · 6am-7pm"
+      },
+      {
+       "id": "140",
+       "name": "Walleye",
+       "note": "Fall, Winter · Rain · 12pm-2am"
+      },
+      {
+       "id": "141",
+       "name": "Perch",
+       "note": "Winter"
+      },
+      {
+       "id": "142",
+       "name": "Carp",
+       "note": "Spring, Summer, Fall"
+      },
+      {
+       "id": "143",
+       "name": "Catfish",
+       "note": "Spring, Fall, Winter · Rain · 6am-12am"
+      },
+      {
+       "id": "144",
+       "name": "Pike",
+       "note": "Summer, Winter"
+      },
+      {
+       "id": "145",
+       "name": "Sunfish",
+       "note": "Spring, Summer · Sun · 6am-7pm"
+      },
+      {
+       "id": "146",
+       "name": "Red Mullet",
+       "note": "Summer, Winter · 6am-7pm"
+      },
+      {
+       "id": "147",
+       "name": "Herring",
+       "note": "Spring, Winter"
+      },
+      {
+       "id": "148",
+       "name": "Eel",
+       "note": "Spring, Fall · Rain · 4pm-2am"
+      },
+      {
+       "id": "149",
+       "name": "Octopus",
+       "note": "Summer · 6am-1pm"
+      },
+      {
+       "id": "150",
+       "name": "Red Snapper",
+       "note": "Summer, Fall, Winter · Rain · 6am-7pm"
+      },
+      {
+       "id": "151",
+       "name": "Squid",
+       "note": "Winter · 6pm-2am"
+      },
+      {
+       "id": "152",
+       "name": "Seaweed",
+       "note": "Any season"
+      },
+      {
+       "id": "153",
+       "name": "Green Algae",
+       "note": "Any season"
+      },
+      {
+       "id": "154",
+       "name": "Sea Cucumber",
+       "note": "Fall, Winter · 6am-7pm"
+      },
+      {
+       "id": "155",
+       "name": "Super Cucumber",
+       "note": "Summer, Winter · 6pm-2am"
+      },
+      {
+       "id": "156",
+       "name": "Ghostfish",
+       "note": "Any season"
+      },
+      {
+       "id": "157",
+       "name": "White Algae",
+       "note": "Any season"
+      },
+      {
+       "id": "158",
+       "name": "Stonefish",
+       "note": "Any season"
+      },
+      {
+       "id": "161",
+       "name": "Ice Pip",
+       "note": "Any season"
+      },
+      {
+       "id": "162",
+       "name": "Lava Eel",
+       "note": "Any season"
+      },
+      {
+       "id": "164",
+       "name": "Sandfish",
+       "note": "Any season · 6am-8pm"
+      },
+      {
+       "id": "165",
+       "name": "Scorpion Carp",
+       "note": "Any season · 6am-8pm"
+      },
+      {
+       "id": "698",
+       "name": "Sturgeon",
+       "note": "Summer, Winter · 6am-7pm"
+      },
+      {
+       "id": "699",
+       "name": "Tiger Trout",
+       "note": "Any season · 6am-7pm"
+      },
+      {
+       "id": "700",
+       "name": "Bullhead",
+       "note": "Any season"
+      },
+      {
+       "id": "701",
+       "name": "Tilapia",
+       "note": "Summer, Fall · 6am-2pm"
+      },
+      {
+       "id": "702",
+       "name": "Chub",
+       "note": "Any season"
+      },
+      {
+       "id": "704",
+       "name": "Dorado",
+       "note": "Summer · 6am-7pm"
+      },
+      {
+       "id": "705",
+       "name": "Albacore",
+       "note": "Fall, Winter · 6am-11am, 6pm-2am"
+      },
+      {
+       "id": "706",
+       "name": "Shad",
+       "note": "Spring, Summer, Fall · Rain · 9am-2am"
+      },
+      {
+       "id": "707",
+       "name": "Lingcod",
+       "note": "Winter"
+      },
+      {
+       "id": "708",
+       "name": "Halibut",
+       "note": "Spring, Summer, Winter · 6am-11am, 7pm-2am"
+      },
+      {
+       "id": "734",
+       "name": "Woodskip",
+       "note": "Any season"
+      },
+      {
+       "id": "795",
+       "name": "Void Salmon",
+       "note": "Any season"
+      },
+      {
+       "id": "796",
+       "name": "Slimejack",
+       "note": "Any season"
+      },
+      {
+       "id": "798",
+       "name": "Midnight Squid",
+       "note": "Any season"
+      },
+      {
+       "id": "799",
+       "name": "Spook Fish",
+       "note": "Any season"
+      },
+      {
+       "id": "800",
+       "name": "Blobfish",
+       "note": "Any season"
+      },
+      {
+       "id": "267",
+       "name": "Flounder",
+       "note": "Spring, Summer · 6am-8pm"
+      },
+      {
+       "id": "269",
+       "name": "Midnight Carp",
+       "note": "Fall, Winter · 10pm-2am"
+      },
+      {
+       "id": "836",
+       "name": "Stingray",
+       "note": "Any season"
+      },
+      {
+       "id": "837",
+       "name": "Lionfish",
+       "note": "Any season"
+      },
+      {
+       "id": "838",
+       "name": "Blue Discus",
+       "note": "Any season"
+      },
+      {
+       "id": "SeaJelly",
+       "name": "Sea Jelly",
+       "note": ""
+      },
+      {
+       "id": "CaveJelly",
+       "name": "Cave Jelly",
+       "note": ""
+      },
+      {
+       "id": "RiverJelly",
+       "name": "River Jelly",
+       "note": ""
+      },
+      {
+       "id": "Goby",
+       "name": "Goby",
+       "note": "Spring, Summer, Fall · 8am-6pm"
+      }
+     ]
+    },
+    {
+     "name": "Crab pot",
+     "items": [
+      {
+       "id": "372",
+       "name": "Clam",
+       "note": "Crab pot, ocean"
+      },
+      {
+       "id": "715",
+       "name": "Lobster",
+       "note": "Crab pot, ocean"
+      },
+      {
+       "id": "716",
+       "name": "Crayfish",
+       "note": "Crab pot, fresh water"
+      },
+      {
+       "id": "717",
+       "name": "Crab",
+       "note": "Crab pot, ocean"
+      },
+      {
+       "id": "718",
+       "name": "Cockle",
+       "note": "Crab pot, ocean"
+      },
+      {
+       "id": "719",
+       "name": "Mussel",
+       "note": "Crab pot, ocean"
+      },
+      {
+       "id": "720",
+       "name": "Shrimp",
+       "note": "Crab pot, ocean"
+      },
+      {
+       "id": "721",
+       "name": "Snail",
+       "note": "Crab pot, fresh water"
+      },
+      {
+       "id": "722",
+       "name": "Periwinkle",
+       "note": "Crab pot, fresh water"
+      },
+      {
+       "id": "723",
+       "name": "Oyster",
+       "note": "Crab pot, ocean"
+      }
+     ]
+    },
+    {
+     "name": "Legendary",
+     "items": [
+      {
+       "id": "159",
+       "name": "Crimsonfish",
+       "note": "Winter · 6am-8pm"
+      },
+      {
+       "id": "160",
+       "name": "Angler",
+       "note": "Any season"
+      },
+      {
+       "id": "163",
+       "name": "Legend",
+       "note": "Any season · Rain · 6am-8pm"
+      },
+      {
+       "id": "682",
+       "name": "Mutant Carp",
+       "note": "Any season"
+      },
+      {
+       "id": "775",
+       "name": "Glacierfish",
+       "note": "Winter · Sun · 6am-8pm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "artifacts",
+   "name": "Artifacts",
+   "about": "Donate to the museum",
+   "groups": [
+    {
+     "name": "Artifacts",
+     "items": [
+      {
+       "id": "96",
+       "name": "Dwarf Scroll I",
+       "note": ""
+      },
+      {
+       "id": "97",
+       "name": "Dwarf Scroll II",
+       "note": ""
+      },
+      {
+       "id": "98",
+       "name": "Dwarf Scroll III",
+       "note": ""
+      },
+      {
+       "id": "99",
+       "name": "Dwarf Scroll IV",
+       "note": ""
+      },
+      {
+       "id": "100",
+       "name": "Chipped Amphora",
+       "note": ""
+      },
+      {
+       "id": "101",
+       "name": "Arrowhead",
+       "note": ""
+      },
+      {
+       "id": "103",
+       "name": "Ancient Doll",
+       "note": ""
+      },
+      {
+       "id": "104",
+       "name": "Elvish Jewelry",
+       "note": ""
+      },
+      {
+       "id": "105",
+       "name": "Chewing Stick",
+       "note": ""
+      },
+      {
+       "id": "106",
+       "name": "Ornamental Fan",
+       "note": ""
+      },
+      {
+       "id": "107",
+       "name": "Dinosaur Egg",
+       "note": ""
+      },
+      {
+       "id": "108",
+       "name": "Rare Disc",
+       "note": ""
+      },
+      {
+       "id": "109",
+       "name": "Ancient Sword",
+       "note": ""
+      },
+      {
+       "id": "110",
+       "name": "Rusty Spoon",
+       "note": ""
+      },
+      {
+       "id": "111",
+       "name": "Rusty Spur",
+       "note": ""
+      },
+      {
+       "id": "112",
+       "name": "Rusty Cog",
+       "note": ""
+      },
+      {
+       "id": "113",
+       "name": "Chicken Statue",
+       "note": ""
+      },
+      {
+       "id": "114",
+       "name": "Ancient Seed",
+       "note": ""
+      },
+      {
+       "id": "115",
+       "name": "Prehistoric Tool",
+       "note": ""
+      },
+      {
+       "id": "116",
+       "name": "Dried Starfish",
+       "note": ""
+      },
+      {
+       "id": "117",
+       "name": "Anchor",
+       "note": ""
+      },
+      {
+       "id": "118",
+       "name": "Glass Shards",
+       "note": ""
+      },
+      {
+       "id": "119",
+       "name": "Bone Flute",
+       "note": ""
+      },
+      {
+       "id": "120",
+       "name": "Prehistoric Handaxe",
+       "note": ""
+      },
+      {
+       "id": "121",
+       "name": "Dwarvish Helm",
+       "note": ""
+      },
+      {
+       "id": "122",
+       "name": "Dwarf Gadget",
+       "note": ""
+      },
+      {
+       "id": "123",
+       "name": "Ancient Drum",
+       "note": ""
+      },
+      {
+       "id": "124",
+       "name": "Golden Mask",
+       "note": ""
+      },
+      {
+       "id": "125",
+       "name": "Golden Relic",
+       "note": ""
+      },
+      {
+       "id": "126",
+       "name": "Strange Doll (green)",
+       "note": ""
+      },
+      {
+       "id": "127",
+       "name": "Strange Doll (yellow)",
+       "note": ""
+      },
+      {
+       "id": "579",
+       "name": "Prehistoric Scapula",
+       "note": ""
+      },
+      {
+       "id": "580",
+       "name": "Prehistoric Tibia",
+       "note": ""
+      },
+      {
+       "id": "581",
+       "name": "Prehistoric Skull",
+       "note": ""
+      },
+      {
+       "id": "582",
+       "name": "Skeletal Hand",
+       "note": ""
+      },
+      {
+       "id": "583",
+       "name": "Prehistoric Rib",
+       "note": ""
+      },
+      {
+       "id": "584",
+       "name": "Prehistoric Vertebra",
+       "note": ""
+      },
+      {
+       "id": "585",
+       "name": "Skeletal Tail",
+       "note": ""
+      },
+      {
+       "id": "586",
+       "name": "Nautilus Fossil",
+       "note": ""
+      },
+      {
+       "id": "587",
+       "name": "Amphibian Fossil",
+       "note": ""
+      },
+      {
+       "id": "588",
+       "name": "Palm Fossil",
+       "note": ""
+      },
+      {
+       "id": "589",
+       "name": "Trilobite",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "minerals",
+   "name": "Minerals",
+   "about": "Donate to the museum",
+   "groups": [
+    {
+     "name": "Gems",
+     "items": [
+      {
+       "id": "60",
+       "name": "Emerald",
+       "note": ""
+      },
+      {
+       "id": "62",
+       "name": "Aquamarine",
+       "note": ""
+      },
+      {
+       "id": "64",
+       "name": "Ruby",
+       "note": ""
+      },
+      {
+       "id": "66",
+       "name": "Amethyst",
+       "note": ""
+      },
+      {
+       "id": "68",
+       "name": "Topaz",
+       "note": ""
+      },
+      {
+       "id": "70",
+       "name": "Jade",
+       "note": ""
+      },
+      {
+       "id": "72",
+       "name": "Diamond",
+       "note": ""
+      },
+      {
+       "id": "74",
+       "name": "Prismatic Shard",
+       "note": ""
+      },
+      {
+       "id": "80",
+       "name": "Quartz",
+       "note": ""
+      },
+      {
+       "id": "82",
+       "name": "Fire Quartz",
+       "note": ""
+      },
+      {
+       "id": "84",
+       "name": "Frozen Tear",
+       "note": ""
+      },
+      {
+       "id": "86",
+       "name": "Earth Crystal",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Geode minerals",
+     "items": [
+      {
+       "id": "538",
+       "name": "Alamite",
+       "note": ""
+      },
+      {
+       "id": "539",
+       "name": "Bixite",
+       "note": ""
+      },
+      {
+       "id": "540",
+       "name": "Baryte",
+       "note": ""
+      },
+      {
+       "id": "541",
+       "name": "Aerinite",
+       "note": ""
+      },
+      {
+       "id": "542",
+       "name": "Calcite",
+       "note": ""
+      },
+      {
+       "id": "543",
+       "name": "Dolomite",
+       "note": ""
+      },
+      {
+       "id": "544",
+       "name": "Esperite",
+       "note": ""
+      },
+      {
+       "id": "545",
+       "name": "Fluorapatite",
+       "note": ""
+      },
+      {
+       "id": "546",
+       "name": "Geminite",
+       "note": ""
+      },
+      {
+       "id": "547",
+       "name": "Helvite",
+       "note": ""
+      },
+      {
+       "id": "548",
+       "name": "Jamborite",
+       "note": ""
+      },
+      {
+       "id": "549",
+       "name": "Jagoite",
+       "note": ""
+      },
+      {
+       "id": "550",
+       "name": "Kyanite",
+       "note": ""
+      },
+      {
+       "id": "551",
+       "name": "Lunarite",
+       "note": ""
+      },
+      {
+       "id": "552",
+       "name": "Malachite",
+       "note": ""
+      },
+      {
+       "id": "553",
+       "name": "Neptunite",
+       "note": ""
+      },
+      {
+       "id": "554",
+       "name": "Lemon Stone",
+       "note": ""
+      },
+      {
+       "id": "555",
+       "name": "Nekoite",
+       "note": ""
+      },
+      {
+       "id": "556",
+       "name": "Orpiment",
+       "note": ""
+      },
+      {
+       "id": "557",
+       "name": "Petrified Slime",
+       "note": ""
+      },
+      {
+       "id": "558",
+       "name": "Thunder Egg",
+       "note": ""
+      },
+      {
+       "id": "559",
+       "name": "Pyrite",
+       "note": ""
+      },
+      {
+       "id": "560",
+       "name": "Ocean Stone",
+       "note": ""
+      },
+      {
+       "id": "561",
+       "name": "Ghost Crystal",
+       "note": ""
+      },
+      {
+       "id": "562",
+       "name": "Tigerseye",
+       "note": ""
+      },
+      {
+       "id": "563",
+       "name": "Jasper",
+       "note": ""
+      },
+      {
+       "id": "564",
+       "name": "Opal",
+       "note": ""
+      },
+      {
+       "id": "565",
+       "name": "Fire Opal",
+       "note": ""
+      },
+      {
+       "id": "566",
+       "name": "Celestine",
+       "note": ""
+      },
+      {
+       "id": "567",
+       "name": "Marble",
+       "note": ""
+      },
+      {
+       "id": "568",
+       "name": "Sandstone",
+       "note": ""
+      },
+      {
+       "id": "569",
+       "name": "Granite",
+       "note": ""
+      },
+      {
+       "id": "570",
+       "name": "Basalt",
+       "note": ""
+      },
+      {
+       "id": "571",
+       "name": "Limestone",
+       "note": ""
+      },
+      {
+       "id": "572",
+       "name": "Soapstone",
+       "note": ""
+      },
+      {
+       "id": "573",
+       "name": "Hematite",
+       "note": ""
+      },
+      {
+       "id": "574",
+       "name": "Mudstone",
+       "note": ""
+      },
+      {
+       "id": "575",
+       "name": "Obsidian",
+       "note": ""
+      },
+      {
+       "id": "576",
+       "name": "Slate",
+       "note": ""
+      },
+      {
+       "id": "577",
+       "name": "Fairy Stone",
+       "note": ""
+      },
+      {
+       "id": "578",
+       "name": "Star Shards",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cooking",
+   "name": "Cooking",
+   "about": "Cook every recipe (Gourmet Chef)",
+   "groups": [
+    {
+     "name": "Recipes",
+     "items": [
+      {
+       "id": "194",
+       "name": "Fried Egg",
+       "note": "Any egg"
+      },
+      {
+       "id": "195",
+       "name": "Omelet",
+       "note": "Any egg, Any milk"
+      },
+      {
+       "id": "196",
+       "name": "Salad",
+       "note": "Leek, Dandelion, Vinegar"
+      },
+      {
+       "id": "197",
+       "name": "Cheese Cauliflower",
+       "note": "Cauliflower, Cheese"
+      },
+      {
+       "id": "198",
+       "name": "Baked Fish",
+       "note": "Sunfish, Bream, Wheat Flour"
+      },
+      {
+       "id": "199",
+       "name": "Parsnip Soup",
+       "note": "Parsnip, Any milk, Vinegar"
+      },
+      {
+       "id": "200",
+       "name": "Vegetable Medley",
+       "note": "Tomato, Beet"
+      },
+      {
+       "id": "201",
+       "name": "Complete Breakfast",
+       "note": "Fried Egg, Any milk, Hashbrowns, Pancakes"
+      },
+      {
+       "id": "202",
+       "name": "Fried Calamari",
+       "note": "Squid, Wheat Flour, Oil"
+      },
+      {
+       "id": "203",
+       "name": "Strange Bun",
+       "note": "Wheat Flour, Periwinkle, Void Mayonnaise"
+      },
+      {
+       "id": "204",
+       "name": "Lucky Lunch",
+       "note": "Sea Cucumber, Tortilla, Blue Jazz"
+      },
+      {
+       "id": "205",
+       "name": "Fried Mushroom",
+       "note": "Common Mushroom, Morel, Oil"
+      },
+      {
+       "id": "206",
+       "name": "Pizza",
+       "note": "Wheat Flour, Tomato, Cheese"
+      },
+      {
+       "id": "207",
+       "name": "Bean Hotpot",
+       "note": "Green Bean ×2"
+      },
+      {
+       "id": "208",
+       "name": "Glazed Yams",
+       "note": "Yam, Sugar"
+      },
+      {
+       "id": "209",
+       "name": "Carp Surprise",
+       "note": "Carp ×4"
+      },
+      {
+       "id": "210",
+       "name": "Hashbrowns",
+       "note": "Potato, Oil"
+      },
+      {
+       "id": "211",
+       "name": "Pancakes",
+       "note": "Wheat Flour, Any egg"
+      },
+      {
+       "id": "212",
+       "name": "Salmon Dinner",
+       "note": "Salmon, Amaranth, Kale"
+      },
+      {
+       "id": "213",
+       "name": "Fish Taco",
+       "note": "Tuna, Tortilla, Red Cabbage, Mayonnaise"
+      },
+      {
+       "id": "214",
+       "name": "Crispy Bass",
+       "note": "Largemouth Bass, Wheat Flour, Oil"
+      },
+      {
+       "id": "215",
+       "name": "Pepper Poppers",
+       "note": "Hot Pepper, Cheese"
+      },
+      {
+       "id": "216",
+       "name": "Bread",
+       "note": "Wheat Flour"
+      },
+      {
+       "id": "218",
+       "name": "Tom Kha Soup",
+       "note": "Coconut, Shrimp, Common Mushroom"
+      },
+      {
+       "id": "219",
+       "name": "Trout Soup",
+       "note": "Rainbow Trout, Green Algae"
+      },
+      {
+       "id": "220",
+       "name": "Chocolate Cake",
+       "note": "Wheat Flour, Sugar, Any egg"
+      },
+      {
+       "id": "221",
+       "name": "Pink Cake",
+       "note": "Melon, Wheat Flour, Sugar, Any egg"
+      },
+      {
+       "id": "222",
+       "name": "Rhubarb Pie",
+       "note": "Rhubarb, Wheat Flour, Sugar"
+      },
+      {
+       "id": "223",
+       "name": "Cookies",
+       "note": "Wheat Flour, Sugar, Any egg"
+      },
+      {
+       "id": "224",
+       "name": "Spaghetti",
+       "note": "Wheat Flour, Tomato"
+      },
+      {
+       "id": "225",
+       "name": "Fried Eel",
+       "note": "Eel, Oil"
+      },
+      {
+       "id": "226",
+       "name": "Spicy Eel",
+       "note": "Eel, Hot Pepper"
+      },
+      {
+       "id": "227",
+       "name": "Sashimi",
+       "note": "Any fish"
+      },
+      {
+       "id": "228",
+       "name": "Maki Roll",
+       "note": "Any fish, Seaweed, Rice"
+      },
+      {
+       "id": "229",
+       "name": "Tortilla",
+       "note": "Corn"
+      },
+      {
+       "id": "230",
+       "name": "Red Plate",
+       "note": "Red Cabbage, Radish"
+      },
+      {
+       "id": "231",
+       "name": "Eggplant Parmesan",
+       "note": "Eggplant, Tomato"
+      },
+      {
+       "id": "232",
+       "name": "Rice Pudding",
+       "note": "Any milk, Sugar, Rice"
+      },
+      {
+       "id": "233",
+       "name": "Ice Cream",
+       "note": "Any milk, Sugar"
+      },
+      {
+       "id": "234",
+       "name": "Blueberry Tart",
+       "note": "Blueberry, Wheat Flour, Sugar, Any egg"
+      },
+      {
+       "id": "235",
+       "name": "Autumn's Bounty",
+       "note": "Yam, Pumpkin"
+      },
+      {
+       "id": "236",
+       "name": "Pumpkin Soup",
+       "note": "Pumpkin, Any milk"
+      },
+      {
+       "id": "237",
+       "name": "Super Meal",
+       "note": "Bok Choy, Cranberries, Artichoke"
+      },
+      {
+       "id": "238",
+       "name": "Cranberry Sauce",
+       "note": "Cranberries, Sugar"
+      },
+      {
+       "id": "239",
+       "name": "Stuffing",
+       "note": "Bread, Cranberries, Hazelnut"
+      },
+      {
+       "id": "240",
+       "name": "Farmer's Lunch",
+       "note": "Omelet, Parsnip"
+      },
+      {
+       "id": "241",
+       "name": "Survival Burger",
+       "note": "Bread, Cave Carrot, Eggplant"
+      },
+      {
+       "id": "242",
+       "name": "Dish O' The Sea",
+       "note": "Sardine ×2, Hashbrowns"
+      },
+      {
+       "id": "243",
+       "name": "Miner's Treat",
+       "note": "Cave Carrot ×2, Sugar, Any milk"
+      },
+      {
+       "id": "244",
+       "name": "Roots Platter",
+       "note": "Cave Carrot, Winter Root"
+      },
+      {
+       "id": "456",
+       "name": "Algae Soup",
+       "note": "Green Algae ×4"
+      },
+      {
+       "id": "457",
+       "name": "Pale Broth",
+       "note": "White Algae ×2"
+      },
+      {
+       "id": "604",
+       "name": "Plum Pudding",
+       "note": "Wild Plum ×2, Wheat Flour, Sugar"
+      },
+      {
+       "id": "605",
+       "name": "Artichoke Dip",
+       "note": "Artichoke, Any milk"
+      },
+      {
+       "id": "606",
+       "name": "Stir Fry",
+       "note": "Cave Carrot, Common Mushroom, Kale, Oil"
+      },
+      {
+       "id": "607",
+       "name": "Roasted Hazelnuts",
+       "note": "Hazelnut ×3"
+      },
+      {
+       "id": "608",
+       "name": "Pumpkin Pie",
+       "note": "Pumpkin, Wheat Flour, Any milk, Sugar"
+      },
+      {
+       "id": "609",
+       "name": "Radish Salad",
+       "note": "Oil, Vinegar, Radish"
+      },
+      {
+       "id": "610",
+       "name": "Fruit Salad",
+       "note": "Blueberry, Melon, Apricot"
+      },
+      {
+       "id": "611",
+       "name": "Blackberry Cobbler",
+       "note": "Blackberry ×2, Sugar, Wheat Flour"
+      },
+      {
+       "id": "612",
+       "name": "Cranberry Candy",
+       "note": "Cranberries, Apple, Sugar"
+      },
+      {
+       "id": "618",
+       "name": "Bruschetta",
+       "note": "Bread, Oil, Tomato"
+      },
+      {
+       "id": "648",
+       "name": "Coleslaw",
+       "note": "Red Cabbage, Vinegar, Mayonnaise"
+      },
+      {
+       "id": "649",
+       "name": "Fiddlehead Risotto",
+       "note": "Oil, Fiddlehead Fern, Garlic"
+      },
+      {
+       "id": "651",
+       "name": "Poppyseed Muffin",
+       "note": "Poppy, Wheat Flour, Sugar"
+      },
+      {
+       "id": "727",
+       "name": "Chowder",
+       "note": "Clam, Any milk"
+      },
+      {
+       "id": "730",
+       "name": "Lobster Bisque",
+       "note": "Lobster, Any milk"
+      },
+      {
+       "id": "728",
+       "name": "Fish Stew",
+       "note": "Crayfish, Mussel, Periwinkle, Tomato"
+      },
+      {
+       "id": "729",
+       "name": "Escargot",
+       "note": "Snail, Garlic"
+      },
+      {
+       "id": "731",
+       "name": "Maple Bar",
+       "note": "Maple Syrup, Sugar, Wheat Flour"
+      },
+      {
+       "id": "732",
+       "name": "Crab Cakes",
+       "note": "Crab, Wheat Flour, Any egg, Oil"
+      },
+      {
+       "id": "253",
+       "name": "Triple Shot Espresso",
+       "note": "Coffee ×3"
+      },
+      {
+       "id": "733",
+       "name": "Shrimp Cocktail",
+       "note": "Shrimp, Tomato, Wild Horseradish"
+      },
+      {
+       "id": "265",
+       "name": "Seafoam Pudding",
+       "note": "Flounder, Midnight Carp, Squid Ink"
+      },
+      {
+       "id": "903",
+       "name": "Ginger Ale",
+       "note": "Ginger ×3, Sugar"
+      },
+      {
+       "id": "904",
+       "name": "Banana Pudding",
+       "note": "Banana, Any milk, Sugar"
+      },
+      {
+       "id": "905",
+       "name": "Mango Sticky Rice",
+       "note": "Mango, Coconut, Rice"
+      },
+      {
+       "id": "906",
+       "name": "Poi",
+       "note": "Taro Root ×4"
+      },
+      {
+       "id": "907",
+       "name": "Tropical Curry",
+       "note": "Coconut, Pineapple, Hot Pepper"
+      },
+      {
+       "id": "921",
+       "name": "Squid Ink Ravioli",
+       "note": "Squid Ink, Wheat Flour, Tomato"
+      },
+      {
+       "id": "MossSoup",
+       "name": "Moss Soup",
+       "note": "Moss ×20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crafting",
+   "name": "Crafting",
+   "about": "Craft every recipe (Craft Master)",
+   "groups": [
+    {
+     "name": "Recipes",
+     "items": [
+      {
+       "id": "Wood Fence",
+       "name": "Wood Fence",
+       "note": "Wood ×2"
+      },
+      {
+       "id": "Stone Fence",
+       "name": "Stone Fence",
+       "note": "Stone ×2"
+      },
+      {
+       "id": "Iron Fence",
+       "name": "Iron Fence",
+       "note": "Iron Bar"
+      },
+      {
+       "id": "Hardwood Fence",
+       "name": "Hardwood Fence",
+       "note": "Hardwood"
+      },
+      {
+       "id": "Grass Starter",
+       "name": "Grass Starter",
+       "note": "Fiber ×10"
+      },
+      {
+       "id": "Blue Grass Starter",
+       "name": "Blue Grass Starter",
+       "note": "Fiber ×25, Moss ×10, Mystic Syrup"
+      },
+      {
+       "id": "Gate",
+       "name": "Gate",
+       "note": "Wood ×10"
+      },
+      {
+       "id": "Chest",
+       "name": "Chest",
+       "note": "Wood ×50"
+      },
+      {
+       "id": "Big Chest",
+       "name": "Big Chest",
+       "note": "Wood ×120, Copper Bar ×2"
+      },
+      {
+       "id": "Stone Chest",
+       "name": "Stone Chest",
+       "note": "Stone ×50"
+      },
+      {
+       "id": "Big Stone Chest",
+       "name": "Big Stone Chest",
+       "note": "Stone ×250"
+      },
+      {
+       "id": "Torch",
+       "name": "Torch",
+       "note": "Wood, Sap ×2"
+      },
+      {
+       "id": "Scarecrow",
+       "name": "Scarecrow",
+       "note": "Wood ×50, Coal, Fiber ×20"
+      },
+      {
+       "id": "Deluxe Scarecrow",
+       "name": "Deluxe Scarecrow",
+       "note": "Wood ×50, Iridium Ore, Fiber ×40"
+      },
+      {
+       "id": "Bee House",
+       "name": "Bee House",
+       "note": "Wood ×40, Coal ×8, Iron Bar, Maple Syrup"
+      },
+      {
+       "id": "Keg",
+       "name": "Keg",
+       "note": "Wood ×30, Copper Bar, Iron Bar, Oak Resin"
+      },
+      {
+       "id": "Cask",
+       "name": "Cask",
+       "note": "Wood ×20, Hardwood"
+      },
+      {
+       "id": "Dehydrator",
+       "name": "Dehydrator",
+       "note": "Wood ×30, Clay ×2, Fire Quartz"
+      },
+      {
+       "id": "Furnace",
+       "name": "Furnace",
+       "note": "Copper Ore ×20, Stone ×25"
+      },
+      {
+       "id": "Heavy Furnace",
+       "name": "Heavy Furnace",
+       "note": "(BC)13 ×2, Iron Bar ×3, Stone ×50"
+      },
+      {
+       "id": "Anvil",
+       "name": "Anvil",
+       "note": "Iron Bar ×50"
+      },
+      {
+       "id": "Mini-Forge",
+       "name": "Mini-Forge",
+       "note": "Dragon Tooth ×5, Iron Bar ×10, Gold Bar ×10, Iridium Bar ×5"
+      },
+      {
+       "id": "Garden Pot",
+       "name": "Garden Pot",
+       "note": "Clay, Stone ×10, Refined Quartz"
+      },
+      {
+       "id": "Wood Sign",
+       "name": "Wood Sign",
+       "note": "Wood ×25"
+      },
+      {
+       "id": "Stone Sign",
+       "name": "Stone Sign",
+       "note": "Stone ×25"
+      },
+      {
+       "id": "Dark Sign",
+       "name": "Dark Sign",
+       "note": "Bat Wing ×5, Bone Fragment ×5"
+      },
+      {
+       "id": "Text Sign",
+       "name": "Text Sign",
+       "note": "Wood ×25"
+      },
+      {
+       "id": "Cheese Press",
+       "name": "Cheese Press",
+       "note": "Wood ×45, Stone ×45, Hardwood ×10, Copper Bar"
+      },
+      {
+       "id": "Mayonnaise Machine",
+       "name": "Mayonnaise Machine",
+       "note": "Wood ×15, Stone ×15, Earth Crystal, Copper Bar"
+      },
+      {
+       "id": "Seed Maker",
+       "name": "Seed Maker",
+       "note": "Wood ×25, Coal ×10, Gold Bar"
+      },
+      {
+       "id": "Loom",
+       "name": "Loom",
+       "note": "Wood ×60, Fiber ×30, Pine Tar"
+      },
+      {
+       "id": "Oil Maker",
+       "name": "Oil Maker",
+       "note": "Slime ×50, Hardwood ×20, Gold Bar"
+      },
+      {
+       "id": "Recycling Machine",
+       "name": "Recycling Machine",
+       "note": "Wood ×25, Stone ×25, Iron Bar"
+      },
+      {
+       "id": "Worm Bin",
+       "name": "Worm Bin",
+       "note": "Hardwood ×15, Gold Bar, Iron Bar, Fiber ×50"
+      },
+      {
+       "id": "Deluxe Worm Bin",
+       "name": "Deluxe Worm Bin",
+       "note": "(BC)154, Moss ×30"
+      },
+      {
+       "id": "Bait Maker",
+       "name": "Bait Maker",
+       "note": "Iron Bar ×3, Coral ×3, Sea Urchin"
+      },
+      {
+       "id": "Fish Smoker",
+       "name": "Fish Smoker",
+       "note": "Hardwood ×10, Sea Jelly, River Jelly, Cave Jelly"
+      },
+      {
+       "id": "Preserves Jar",
+       "name": "Preserves Jar",
+       "note": "Wood ×50, Stone ×40, Coal ×8"
+      },
+      {
+       "id": "Charcoal Kiln",
+       "name": "Charcoal Kiln",
+       "note": "Wood ×20, Copper Bar ×2"
+      },
+      {
+       "id": "Tapper",
+       "name": "Tapper",
+       "note": "Wood ×40, Copper Bar ×2"
+      },
+      {
+       "id": "Mushroom Log",
+       "name": "Mushroom Log",
+       "note": "Hardwood ×10, Moss ×10"
+      },
+      {
+       "id": "Lightning Rod",
+       "name": "Lightning Rod",
+       "note": "Iron Bar, Refined Quartz, Bat Wing ×5"
+      },
+      {
+       "id": "Slime Incubator",
+       "name": "Slime Incubator",
+       "note": "Iridium Bar ×2, Slime ×100"
+      },
+      {
+       "id": "Slime Egg-Press",
+       "name": "Slime Egg-Press",
+       "note": "Coal ×25, Fire Quartz, Battery Pack"
+      },
+      {
+       "id": "Crystalarium",
+       "name": "Crystalarium",
+       "note": "Stone ×99, Gold Bar ×5, Iridium Bar ×2, Battery Pack"
+      },
+      {
+       "id": "Mini-Jukebox",
+       "name": "Mini-Jukebox",
+       "note": "Iron Bar ×2, Battery Pack"
+      },
+      {
+       "id": "Sprinkler",
+       "name": "Sprinkler",
+       "note": "Copper Bar, Iron Bar"
+      },
+      {
+       "id": "Quality Sprinkler",
+       "name": "Quality Sprinkler",
+       "note": "Iron Bar, Gold Bar, Refined Quartz"
+      },
+      {
+       "id": "Iridium Sprinkler",
+       "name": "Iridium Sprinkler",
+       "note": "Gold Bar, Iridium Bar, Battery Pack"
+      },
+      {
+       "id": "Staircase",
+       "name": "Staircase",
+       "note": "Stone ×99"
+      },
+      {
+       "id": "Flute Block",
+       "name": "Flute Block",
+       "note": "Wood ×10, Copper Ore ×2, Fiber ×20"
+      },
+      {
+       "id": "Drum Block",
+       "name": "Drum Block",
+       "note": "Stone ×10, Copper Ore ×2, Fiber ×20"
+      },
+      {
+       "id": "Basic Fertilizer",
+       "name": "Basic Fertilizer",
+       "note": "Sap ×2"
+      },
+      {
+       "id": "Tree Fertilizer",
+       "name": "Tree Fertilizer",
+       "note": "Fiber ×5, Stone ×5"
+      },
+      {
+       "id": "Mystic Tree Seed",
+       "name": "Mystic Tree Seed",
+       "note": "Acorn ×5, Maple Seed ×5, Pine Cone ×5, Mahogany Seed ×5"
+      },
+      {
+       "id": "Quality Fertilizer",
+       "name": "Quality Fertilizer",
+       "note": "Sap ×4, Any fish"
+      },
+      {
+       "id": "Basic Retaining Soil",
+       "name": "Basic Retaining Soil",
+       "note": "Stone ×2"
+      },
+      {
+       "id": "Quality Retaining Soil",
+       "name": "Quality Retaining Soil",
+       "note": "Stone ×3, Clay"
+      },
+      {
+       "id": "Speed-Gro",
+       "name": "Speed-Gro",
+       "note": "Pine Tar, Moss ×5"
+      },
+      {
+       "id": "Deluxe Speed-Gro",
+       "name": "Deluxe Speed-Gro",
+       "note": "Oak Resin, Bone Fragment ×5"
+      },
+      {
+       "id": "Hyper Speed-Gro",
+       "name": "Hyper Speed-Gro",
+       "note": "Radioactive Ore, Bone Fragment ×3, Solar Essence"
+      },
+      {
+       "id": "Deluxe Fertilizer",
+       "name": "Deluxe Fertilizer",
+       "note": "Iridium Bar, Sap ×40"
+      },
+      {
+       "id": "Deluxe Retaining Soil",
+       "name": "Deluxe Retaining Soil",
+       "note": "Stone ×5, Fiber ×3, Clay"
+      },
+      {
+       "id": "Cherry Bomb",
+       "name": "Cherry Bomb",
+       "note": "Copper Ore ×4, Coal"
+      },
+      {
+       "id": "Bomb",
+       "name": "Bomb",
+       "note": "Iron Ore ×4, Coal"
+      },
+      {
+       "id": "Mega Bomb",
+       "name": "Mega Bomb",
+       "note": "Gold Ore ×4, Solar Essence, Void Essence"
+      },
+      {
+       "id": "Explosive Ammo",
+       "name": "Explosive Ammo",
+       "note": "Iron Bar, Coal ×2"
+      },
+      {
+       "id": "Transmute (Fe)",
+       "name": "Iron Bar",
+       "note": "Copper Bar ×3"
+      },
+      {
+       "id": "Transmute (Au)",
+       "name": "Gold Bar",
+       "note": "Iron Bar ×2"
+      },
+      {
+       "id": "Ancient Seeds",
+       "name": "Ancient Seeds",
+       "note": "Ancient Seed"
+      },
+      {
+       "id": "Wild Seeds (Sp)",
+       "name": "Spring Seeds",
+       "note": "Wild Horseradish, Daffodil, Leek, Dandelion"
+      },
+      {
+       "id": "Wild Seeds (Su)",
+       "name": "Summer Seeds",
+       "note": "Spice Berry, Grape, Sweet Pea"
+      },
+      {
+       "id": "Wild Seeds (Fa)",
+       "name": "Fall Seeds",
+       "note": "Common Mushroom, Wild Plum, Hazelnut, Blackberry"
+      },
+      {
+       "id": "Wild Seeds (Wi)",
+       "name": "Winter Seeds",
+       "note": "Winter Root, Crystal Fruit, Snow Yam, Crocus"
+      },
+      {
+       "id": "Fiber Seeds",
+       "name": "Fiber Seeds",
+       "note": "Mixed Seeds, Sap ×5, Clay"
+      },
+      {
+       "id": "Tea Sapling",
+       "name": "Tea Sapling",
+       "note": "Wild seeds ×2, Fiber ×5, Wood ×5"
+      },
+      {
+       "id": "Warp Totem: Farm",
+       "name": "Warp Totem: Farm",
+       "note": "Hardwood, Honey, Fiber ×20"
+      },
+      {
+       "id": "Warp Totem: Mountains",
+       "name": "Warp Totem: Mountains",
+       "note": "Hardwood, Iron Bar, Stone ×25"
+      },
+      {
+       "id": "Warp Totem: Beach",
+       "name": "Warp Totem: Beach",
+       "note": "Hardwood, Coral ×2, Fiber ×10"
+      },
+      {
+       "id": "Warp Totem: Desert",
+       "name": "Warp Totem: Desert",
+       "note": "Hardwood ×2, Coconut, Iridium Ore ×4"
+      },
+      {
+       "id": "Warp Totem: Island",
+       "name": "Warp Totem: Island",
+       "note": "Hardwood ×5, Dragon Tooth, Ginger"
+      },
+      {
+       "id": "Rain Totem",
+       "name": "Rain Totem",
+       "note": "Hardwood, Truffle Oil, Pine Tar ×5"
+      },
+      {
+       "id": "Treasure Totem",
+       "name": "Treasure Totem",
+       "note": "Hardwood ×5, Mystic Syrup, Moss ×10"
+      },
+      {
+       "id": "Cookout Kit",
+       "name": "Cookout Kit",
+       "note": "Wood ×15, Fiber ×10, Coal ×3"
+      },
+      {
+       "id": "Tent Kit",
+       "name": "Tent Kit",
+       "note": "Hardwood ×10, Fiber ×25, Cloth"
+      },
+      {
+       "id": "Field Snack",
+       "name": "Field Snack",
+       "note": "Acorn, Maple Seed, Pine Cone"
+      },
+      {
+       "id": "Statue Of Blessings",
+       "name": "Statue Of Blessings",
+       "note": "Stone ×999, Fiber ×999, Sap ×999, Moss ×333"
+      },
+      {
+       "id": "Statue Of The Dwarf King",
+       "name": "Statue Of The Dwarf King",
+       "note": "Iridium Bar ×20"
+      },
+      {
+       "id": "Jack-O-Lantern",
+       "name": "Jack-O-Lantern",
+       "note": "Pumpkin, Torch"
+      },
+      {
+       "id": "Wood Floor",
+       "name": "Wood Floor",
+       "note": "Wood"
+      },
+      {
+       "id": "Straw Floor",
+       "name": "Straw Floor",
+       "note": "Wood, Fiber"
+      },
+      {
+       "id": "Weathered Floor",
+       "name": "Weathered Floor",
+       "note": "Wood"
+      },
+      {
+       "id": "Rustic Plank Floor",
+       "name": "Rustic Plank Floor",
+       "note": "Wood"
+      },
+      {
+       "id": "Crystal Floor",
+       "name": "Crystal Floor",
+       "note": "Refined Quartz"
+      },
+      {
+       "id": "Stone Floor",
+       "name": "Stone Floor",
+       "note": "Stone"
+      },
+      {
+       "id": "Stone Walkway Floor",
+       "name": "Stone Walkway Floor",
+       "note": "Stone"
+      },
+      {
+       "id": "Brick Floor",
+       "name": "Brick Floor",
+       "note": "Clay ×2, Stone ×5"
+      },
+      {
+       "id": "Wood Path",
+       "name": "Wood Path",
+       "note": "Wood"
+      },
+      {
+       "id": "Gravel Path",
+       "name": "Gravel Path",
+       "note": "Stone"
+      },
+      {
+       "id": "Cobblestone Path",
+       "name": "Cobblestone Path",
+       "note": "Stone"
+      },
+      {
+       "id": "Stepping Stone Path",
+       "name": "Stepping Stone Path",
+       "note": "Stone"
+      },
+      {
+       "id": "Crystal Path",
+       "name": "Crystal Path",
+       "note": "Refined Quartz"
+      },
+      {
+       "id": "Bait",
+       "name": "Bait",
+       "note": "Bug Meat"
+      },
+      {
+       "id": "Deluxe Bait",
+       "name": "Deluxe Bait",
+       "note": "Bait ×5, Moss ×2"
+      },
+      {
+       "id": "Wild Bait",
+       "name": "Wild Bait",
+       "note": "Fiber ×10, Bug Meat ×5, Slime ×5"
+      },
+      {
+       "id": "Challenge Bait",
+       "name": "Challenge Bait",
+       "note": "Bone Fragment ×5, Moss ×2"
+      },
+      {
+       "id": "Magnet",
+       "name": "Magnet",
+       "note": "Iron Bar"
+      },
+      {
+       "id": "Spinner",
+       "name": "Spinner",
+       "note": "Iron Bar ×2"
+      },
+      {
+       "id": "Dressed Spinner",
+       "name": "Dressed Spinner",
+       "note": "Iron Bar ×2, Cloth"
+      },
+      {
+       "id": "Trap Bobber",
+       "name": "Trap Bobber",
+       "note": "Copper Bar, Sap ×10"
+      },
+      {
+       "id": "Sonar Bobber",
+       "name": "Sonar Bobber",
+       "note": "Iron Bar, Refined Quartz ×2"
+      },
+      {
+       "id": "Cork Bobber",
+       "name": "Cork Bobber",
+       "note": "Wood ×10, Hardwood ×5, Slime ×10"
+      },
+      {
+       "id": "Treasure Hunter",
+       "name": "Treasure Hunter",
+       "note": "Gold Bar ×2"
+      },
+      {
+       "id": "Barbed Hook",
+       "name": "Barbed Hook",
+       "note": "Copper Bar, Iron Bar, Gold Bar"
+      },
+      {
+       "id": "Oil Of Garlic",
+       "name": "Oil of Garlic",
+       "note": "Garlic ×10, Oil"
+      },
+      {
+       "id": "Life Elixir",
+       "name": "Life Elixir",
+       "note": "Red Mushroom, Purple Mushroom, Morel, Chanterelle"
+      },
+      {
+       "id": "Crab Pot",
+       "name": "Crab Pot",
+       "note": "Wood ×40, Iron Bar ×3"
+      },
+      {
+       "id": "Iridium Band",
+       "name": "Iridium Band",
+       "note": "Iridium Bar ×5, Solar Essence ×50, Void Essence ×50"
+      },
+      {
+       "id": "Ring of Yoba",
+       "name": "Ring of Yoba",
+       "note": "Gold Bar ×5, Iron Bar ×5, Diamond"
+      },
+      {
+       "id": "Sturdy Ring",
+       "name": "Sturdy Ring",
+       "note": "Copper Bar ×2, Bug Meat ×25, Slime ×25"
+      },
+      {
+       "id": "Warrior Ring",
+       "name": "Warrior Ring",
+       "note": "Iron Bar ×10, Coal ×25, Frozen Tear ×10"
+      },
+      {
+       "id": "Tub o' Flowers",
+       "name": "Tub o' Flowers",
+       "note": "Wood ×15, Tulip Bulb, Jazz Seeds, Poppy Seeds, Spangle Seeds"
+      },
+      {
+       "id": "Wooden Brazier",
+       "name": "Wooden Brazier",
+       "note": "Wood ×10, Coal, Fiber ×5"
+      },
+      {
+       "id": "Wicked Statue",
+       "name": "Wicked Statue",
+       "note": "Coal ×5, Stone ×25"
+      },
+      {
+       "id": "Stone Brazier",
+       "name": "Stone Brazier",
+       "note": "Stone ×10, Coal, Fiber ×5"
+      },
+      {
+       "id": "Gold Brazier",
+       "name": "Gold Brazier",
+       "note": "Gold Bar, Coal, Fiber ×5"
+      },
+      {
+       "id": "Campfire",
+       "name": "Campfire",
+       "note": "Stone ×10, Wood ×10, Fiber ×10"
+      },
+      {
+       "id": "Stump Brazier",
+       "name": "Stump Brazier",
+       "note": "Hardwood ×5, Coal"
+      },
+      {
+       "id": "Carved Brazier",
+       "name": "Carved Brazier",
+       "note": "Hardwood ×10, Coal"
+      },
+      {
+       "id": "Skull Brazier",
+       "name": "Skull Brazier",
+       "note": "Bone Fragment ×10"
+      },
+      {
+       "id": "Barrel Brazier",
+       "name": "Barrel Brazier",
+       "note": "Wood ×50, Solar Essence, Coal"
+      },
+      {
+       "id": "Marble Brazier",
+       "name": "Marble Brazier",
+       "note": "Marble, Aquamarine, Stone ×100"
+      },
+      {
+       "id": "Wood Lamp-post",
+       "name": "Wood Lamp-post",
+       "note": "Wood ×50, Battery Pack"
+      },
+      {
+       "id": "Iron Lamp-post",
+       "name": "Iron Lamp-post",
+       "note": "Iron Bar, Battery Pack"
+      },
+      {
+       "id": "Fairy Dust",
+       "name": "Fairy Dust",
+       "note": "Diamond, Fairy Rose"
+      },
+      {
+       "id": "Bug Steak",
+       "name": "Bug Steak",
+       "note": "Bug Meat ×10"
+      },
+      {
+       "id": "Quality Bobber",
+       "name": "Quality Bobber",
+       "note": "Copper Bar, Sap ×20, Solar Essence ×5"
+      },
+      {
+       "id": "Monster Musk",
+       "name": "Monster Musk",
+       "note": "Bat Wing ×30, Slime ×30"
+      },
+      {
+       "id": "Mini-Obelisk",
+       "name": "Mini-Obelisk",
+       "note": "Hardwood ×30, Solar Essence ×20, Gold Bar ×3"
+      },
+      {
+       "id": "Farm Computer",
+       "name": "Farm Computer",
+       "note": "Dwarf Gadget, Battery Pack, Refined Quartz ×10"
+      },
+      {
+       "id": "Ostrich Incubator",
+       "name": "Ostrich Incubator",
+       "note": "Bone Fragment ×50, Hardwood ×50, Cinder Shard ×20"
+      },
+      {
+       "id": "Geode Crusher",
+       "name": "Geode Crusher",
+       "note": "Gold Bar ×2, Stone ×50, Diamond"
+      },
+      {
+       "id": "Solar Panel",
+       "name": "Solar Panel",
+       "note": "Refined Quartz ×10, Iron Bar ×5, Gold Bar ×5"
+      },
+      {
+       "id": "Bone Mill",
+       "name": "Bone Mill",
+       "note": "Bone Fragment ×10, Clay ×3, Stone ×20"
+      },
+      {
+       "id": "Thorns Ring",
+       "name": "Thorns Ring",
+       "note": "Bone Fragment ×50, Stone ×50, Gold Bar"
+      },
+      {
+       "id": "Glowstone Ring",
+       "name": "Glowstone Ring",
+       "note": "Solar Essence ×5, Iron Bar ×5"
+      },
+      {
+       "id": "Heavy Tapper",
+       "name": "Heavy Tapper",
+       "note": "Hardwood ×30, Radioactive Bar"
+      },
+      {
+       "id": "Hopper",
+       "name": "Hopper",
+       "note": "Hardwood ×10, Iridium Bar, Radioactive Bar"
+      },
+      {
+       "id": "Magic Bait",
+       "name": "Magic Bait",
+       "note": "Radioactive Ore, Bug Meat ×3"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
