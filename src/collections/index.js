@@ -85,9 +85,17 @@ export function shownLists(file, game) {
     }));
 }
 
-// The list's achievement, once the player has earned it (Stardew's Full Shipment for items shipped, ...)
+// The list's achievement, once the player has earned it (Stardew's Full Shipment for items shipped, ...). After a new
+// playthrough (game.playthroughStarted, a day like "2026-12-28") only achievements earned since then count, since
+// Steam keeps the old ones forever
 export function earnedAchievement(list, game) {
-    return list.achievement ? game.achievements?.find((achievement) => achievement.earned && achievement.name === list.achievement) : undefined;
+    if (!list.achievement) {
+        return undefined;
+    }
+
+    return game.achievements?.find((achievement) => achievement.earned
+        && achievement.name === list.achievement
+        && (!game.playthroughStarted || (achievement.earnedDate && achievement.earnedDate > game.playthroughStarted)));
 }
 
 // What's ticked in a list: everything once its achievement is earned, so a finished list shows done without ticking it all

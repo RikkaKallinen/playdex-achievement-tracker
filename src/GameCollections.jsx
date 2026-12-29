@@ -1,8 +1,8 @@
 import { Fragment, useState } from "react";
-import { Check, Map as MapIcon, Search, Trophy } from "lucide-react";
+import { Check, Map as MapIcon, RotateCcw, Search, Trophy } from "lucide-react";
 import { earnedAchievement, groupNeeds, isAscended, listProgress, pickedMaps, shownLists, tickedIds, useCollections } from "./collections";
 import SlidingHighlight from "./SlidingHighlight";
-import { formatDate } from "./formatDate";
+import { formatDate, today } from "./formatDate";
 
 const plainShows = [
     { value: "all", label: "All" },
@@ -60,6 +60,15 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
     function toggleMap(map) {
         const current = game.collectionMaps || [];
         onUpdateGame(game.id, { collectionMaps: current.includes(map) ? current.filter((other) => other !== map) : [...current, map] });
+    }
+
+    // A new farm (or save): every list starts empty again, and achievements from before today stop counting lists done
+    function startNewPlaythrough() {
+        if (!confirm("Start a new playthrough of " + game.title + "? This clears everything you've ticked in its collections, "
+            + "and achievements you've already earned stop counting lists as done. This can't be undone.")) {
+            return;
+        }
+        onUpdateGame(game.id, { collected: {}, found: {}, playthroughStarted: today() });
     }
 
     function isShown(item, group) {
@@ -274,11 +283,20 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
                         })}
                     </div>
 
-                    {file.source && (
-                        <p className="stat-detail collection-source">
-                            Lists from <a href={file.source} target="_blank" rel="noreferrer">{new URL(file.source).hostname}</a>
-                        </p>
-                    )}
+                    <div className="collection-footer">
+                        {file.source && (
+                            <p className="stat-detail">
+                                Lists from <a href={file.source} target="_blank" rel="noreferrer">{new URL(file.source).hostname}</a>
+                            </p>
+                        )}
+                        {game.playthroughStarted && (
+                            <p className="stat-detail">New playthrough since {formatDate(game.playthroughStarted)}</p>
+                        )}
+                        <button type="button" className="button-quiet" onClick={startNewPlaythrough}>
+                            <RotateCcw size={14} aria-hidden="true" />
+                            New playthrough
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>

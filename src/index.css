@@ -4821,8 +4821,24 @@ body::before {
     color: var(--text-muted);
 }
 
-.collection-source {
-    margin: 16px 0 0;
+/* Under the lists: where they came from, and starting over for a new playthrough */
+.collection-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+    margin-top: 16px;
+}
+
+.collection-footer .stat-detail {
+    margin: 0;
+}
+
+.collection-footer button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: auto;
 }
 
 /* A museum piece's row: the donate tick, then a Found button until it's donated */
