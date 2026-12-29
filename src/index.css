@@ -4809,6 +4809,66 @@ body::before {
     color: var(--text-muted);
 }
 
+/* A museum piece's row: the donate tick, then a Found button until it's donated */
+.collection-item-row {
+    display: flex;
+    gap: 4px;
+}
+
+/* Museum pieces get wider tiles, so the name still fits beside the Found button */
+.collection-items.with-found {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.collection-found {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 4px;
+    padding: 0 8px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    background: var(--surface-raised);
+    border: 1px solid transparent;
+    border-radius: 8px;
+}
+
+.collection-found:hover {
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.collection-found.on {
+    color: var(--accent);
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+}
+
+.collection-item.found {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+    border-style: dashed;
+}
+
+/* Bundles: the room name above its first bundle, and finished bundles fade back */
+.collection-section {
+    margin: 24px 0 4px;
+    color: var(--accent);
+}
+
+.collection-group:first-child .collection-section {
+    margin-top: 0;
+}
+
+.collection-group.done .collection-items {
+    opacity: 0.6;
+}
+
+.goal-group-title .stat-detail {
+    font-family: inherit;
+    font-size: 0.8rem;
+    font-weight: normal;
+}
+
 /* Three tabs on a game page fit a phone: they share the width, with tighter spacing */
 @media (max-width: 600px) {
     .section-tabs {

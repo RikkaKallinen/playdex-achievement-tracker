@@ -49,8 +49,26 @@ export function listItems(list) {
     return list.groups.flatMap((group) => group.items);
 }
 
-// How many of a list's items are ticked. Ids no longer in the list (a game update renamed one) don't count
-export function countCollected(list, collected) {
-    const ticked = new Set(collected[list.id] || []);
-    return listItems(list).filter((item) => ticked.has(item.id)).length;
+// A group is done once "needed" of its items are ticked (a bundle that takes any 5 of 10); most groups don't say,
+// and only bundles count by group
+export function groupNeeds(group) {
+    return group.needed ?? group.items.length;
+}
+
+// { count, total, found } for a list's tile: ticked items (or finished bundles) out of all of them, and for the museum
+// how many are found but not donated yet. Ids no longer in the list (a game update renamed one) don't count
+export function listProgress(list, game) {
+    const ticked = new Set(game.collected?.[list.id] || []);
+    const found = new Set(game.found?.[list.id] || []);
+    if (list.kind === "bundles") {
+        const done = list.groups.filter((group) => group.items.filter((item) => ticked.has(item.id)).length >= groupNeeds(group));
+        return { count: done.length, total: list.groups.length, found: 0 };
+    }
+
+    const items = listItems(list);
+    return {
+        count: items.filter((item) => ticked.has(item.id)).length,
+        total: items.length,
+        found: items.filter((item) => found.has(item.id) && !ticked.has(item.id)).length
+    };
 }

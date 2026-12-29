@@ -820,6 +820,906 @@
    ]
   },
   {
+   "id": "bundles",
+   "name": "Bundles",
+   "about": "Fix up the Community Center (standard bundles, not remixed)",
+   "kind": "bundles",
+   "groups": [
+    {
+     "name": "Spring Crops Bundle",
+     "section": "Pantry",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Pantry/0:0",
+       "name": "Parsnip",
+       "note": ""
+      },
+      {
+       "id": "Pantry/0:1",
+       "name": "Green Bean",
+       "note": ""
+      },
+      {
+       "id": "Pantry/0:2",
+       "name": "Cauliflower",
+       "note": ""
+      },
+      {
+       "id": "Pantry/0:3",
+       "name": "Potato",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Summer Crops Bundle",
+     "section": "Pantry",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Pantry/1:0",
+       "name": "Tomato",
+       "note": ""
+      },
+      {
+       "id": "Pantry/1:1",
+       "name": "Hot Pepper",
+       "note": ""
+      },
+      {
+       "id": "Pantry/1:2",
+       "name": "Blueberry",
+       "note": ""
+      },
+      {
+       "id": "Pantry/1:3",
+       "name": "Melon",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fall Crops Bundle",
+     "section": "Pantry",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Pantry/2:0",
+       "name": "Corn",
+       "note": ""
+      },
+      {
+       "id": "Pantry/2:1",
+       "name": "Eggplant",
+       "note": ""
+      },
+      {
+       "id": "Pantry/2:2",
+       "name": "Pumpkin",
+       "note": ""
+      },
+      {
+       "id": "Pantry/2:3",
+       "name": "Yam",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Quality Crops Bundle",
+     "section": "Pantry",
+     "needed": 3,
+     "items": [
+      {
+       "id": "Pantry/3:0",
+       "name": "Parsnip",
+       "note": "×5 · Gold"
+      },
+      {
+       "id": "Pantry/3:1",
+       "name": "Melon",
+       "note": "×5 · Gold"
+      },
+      {
+       "id": "Pantry/3:2",
+       "name": "Pumpkin",
+       "note": "×5 · Gold"
+      },
+      {
+       "id": "Pantry/3:3",
+       "name": "Corn",
+       "note": "×5 · Gold"
+      }
+     ]
+    },
+    {
+     "name": "Animal Bundle",
+     "section": "Pantry",
+     "needed": 5,
+     "items": [
+      {
+       "id": "Pantry/4:0",
+       "name": "Large Milk",
+       "note": ""
+      },
+      {
+       "id": "Pantry/4:1",
+       "name": "Large Egg (brown)",
+       "note": ""
+      },
+      {
+       "id": "Pantry/4:2",
+       "name": "Large Egg (white)",
+       "note": ""
+      },
+      {
+       "id": "Pantry/4:3",
+       "name": "L. Goat Milk",
+       "note": ""
+      },
+      {
+       "id": "Pantry/4:4",
+       "name": "Wool",
+       "note": ""
+      },
+      {
+       "id": "Pantry/4:5",
+       "name": "Duck Egg",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Artisan Bundle",
+     "section": "Pantry",
+     "needed": 6,
+     "items": [
+      {
+       "id": "Pantry/5:0",
+       "name": "Truffle Oil",
+       "note": ""
+      },
+      {
+       "id": "Pantry/5:1",
+       "name": "Cloth",
+       "note": ""
+      },
+      {
+       "id": "Pantry/5:2",
+       "name": "Goat Cheese",
+       "note": ""
+      },
+      {
+       "id": "Pantry/5:3",
+       "name": "Cheese",
+       "note": ""
+      },
+      {
+       "id": "Pantry/5:4",
+       "name": "Honey",
+       "note": ""
+      },
+      {
+       "id": "Pantry/5:5",
+       "name": "Jelly",
+       "note": ""
+      },
+      {
+       "id": "Pantry/5:6",
+       "name": "Apple",
+       "note": ""
+      },
+      {
+       "id": "Pantry/5:7",
+       "name": "Apricot",
+       "note": ""
+      },
+      {
+       "id": "Pantry/5:8",
+       "name": "Orange",
+       "note": ""
+      },
+      {
+       "id": "Pantry/5:9",
+       "name": "Peach",
+       "note": ""
+      },
+      {
+       "id": "Pantry/5:10",
+       "name": "Pomegranate",
+       "note": ""
+      },
+      {
+       "id": "Pantry/5:11",
+       "name": "Cherry",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Spring Foraging Bundle",
+     "section": "Crafts Room",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Crafts Room/13:0",
+       "name": "Wild Horseradish",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/13:1",
+       "name": "Daffodil",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/13:2",
+       "name": "Leek",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/13:3",
+       "name": "Dandelion",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Summer Foraging Bundle",
+     "section": "Crafts Room",
+     "needed": 3,
+     "items": [
+      {
+       "id": "Crafts Room/14:0",
+       "name": "Spice Berry",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/14:1",
+       "name": "Grape",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/14:2",
+       "name": "Sweet Pea",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fall Foraging Bundle",
+     "section": "Crafts Room",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Crafts Room/15:0",
+       "name": "Common Mushroom",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/15:1",
+       "name": "Wild Plum",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/15:2",
+       "name": "Hazelnut",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/15:3",
+       "name": "Blackberry",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Winter Foraging Bundle",
+     "section": "Crafts Room",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Crafts Room/16:0",
+       "name": "Winter Root",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/16:1",
+       "name": "Crystal Fruit",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/16:2",
+       "name": "Snow Yam",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/16:3",
+       "name": "Crocus",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Construction Bundle",
+     "section": "Crafts Room",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Crafts Room/17:0",
+       "name": "Wood",
+       "note": "×99"
+      },
+      {
+       "id": "Crafts Room/17:1",
+       "name": "Wood",
+       "note": "×99"
+      },
+      {
+       "id": "Crafts Room/17:2",
+       "name": "Stone",
+       "note": "×99"
+      },
+      {
+       "id": "Crafts Room/17:3",
+       "name": "Hardwood",
+       "note": "×10"
+      }
+     ]
+    },
+    {
+     "name": "Exotic Foraging Bundle",
+     "section": "Crafts Room",
+     "needed": 5,
+     "items": [
+      {
+       "id": "Crafts Room/19:0",
+       "name": "Coconut",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/19:1",
+       "name": "Cactus Fruit",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/19:2",
+       "name": "Cave Carrot",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/19:3",
+       "name": "Red Mushroom",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/19:4",
+       "name": "Purple Mushroom",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/19:5",
+       "name": "Maple Syrup",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/19:6",
+       "name": "Oak Resin",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/19:7",
+       "name": "Pine Tar",
+       "note": ""
+      },
+      {
+       "id": "Crafts Room/19:8",
+       "name": "Morel",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "River Fish Bundle",
+     "section": "Fish Tank",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Fish Tank/6:0",
+       "name": "Sunfish",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/6:1",
+       "name": "Catfish",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/6:2",
+       "name": "Shad",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/6:3",
+       "name": "Tiger Trout",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Lake Fish Bundle",
+     "section": "Fish Tank",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Fish Tank/7:0",
+       "name": "Largemouth Bass",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/7:1",
+       "name": "Carp",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/7:2",
+       "name": "Bullhead",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/7:3",
+       "name": "Sturgeon",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Ocean Fish Bundle",
+     "section": "Fish Tank",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Fish Tank/8:0",
+       "name": "Sardine",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/8:1",
+       "name": "Tuna",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/8:2",
+       "name": "Red Snapper",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/8:3",
+       "name": "Tilapia",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Night Fishing Bundle",
+     "section": "Fish Tank",
+     "needed": 3,
+     "items": [
+      {
+       "id": "Fish Tank/9:0",
+       "name": "Walleye",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/9:1",
+       "name": "Bream",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/9:2",
+       "name": "Eel",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Specialty Fish Bundle",
+     "section": "Fish Tank",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Fish Tank/10:0",
+       "name": "Pufferfish",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/10:1",
+       "name": "Ghostfish",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/10:2",
+       "name": "Sandfish",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/10:3",
+       "name": "Woodskip",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Crab Pot Bundle",
+     "section": "Fish Tank",
+     "needed": 5,
+     "items": [
+      {
+       "id": "Fish Tank/11:0",
+       "name": "Lobster",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/11:1",
+       "name": "Crayfish",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/11:2",
+       "name": "Crab",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/11:3",
+       "name": "Cockle",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/11:4",
+       "name": "Mussel",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/11:5",
+       "name": "Shrimp",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/11:6",
+       "name": "Snail",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/11:7",
+       "name": "Periwinkle",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/11:8",
+       "name": "Oyster",
+       "note": ""
+      },
+      {
+       "id": "Fish Tank/11:9",
+       "name": "Clam",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Blacksmith's Bundle",
+     "section": "Boiler Room",
+     "needed": 3,
+     "items": [
+      {
+       "id": "Boiler Room/20:0",
+       "name": "Copper Bar",
+       "note": ""
+      },
+      {
+       "id": "Boiler Room/20:1",
+       "name": "Iron Bar",
+       "note": ""
+      },
+      {
+       "id": "Boiler Room/20:2",
+       "name": "Gold Bar",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Geologist's Bundle",
+     "section": "Boiler Room",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Boiler Room/21:0",
+       "name": "Quartz",
+       "note": ""
+      },
+      {
+       "id": "Boiler Room/21:1",
+       "name": "Earth Crystal",
+       "note": ""
+      },
+      {
+       "id": "Boiler Room/21:2",
+       "name": "Frozen Tear",
+       "note": ""
+      },
+      {
+       "id": "Boiler Room/21:3",
+       "name": "Fire Quartz",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Adventurer's Bundle",
+     "section": "Boiler Room",
+     "needed": 2,
+     "items": [
+      {
+       "id": "Boiler Room/22:0",
+       "name": "Slime",
+       "note": "×99"
+      },
+      {
+       "id": "Boiler Room/22:1",
+       "name": "Bat Wing",
+       "note": "×10"
+      },
+      {
+       "id": "Boiler Room/22:2",
+       "name": "Solar Essence",
+       "note": ""
+      },
+      {
+       "id": "Boiler Room/22:3",
+       "name": "Void Essence",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "2,500g Bundle",
+     "section": "Vault",
+     "needed": 1,
+     "items": [
+      {
+       "id": "Vault/23:0",
+       "name": "2,500g",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "5,000g Bundle",
+     "section": "Vault",
+     "needed": 1,
+     "items": [
+      {
+       "id": "Vault/24:0",
+       "name": "5,000g",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "10,000g Bundle",
+     "section": "Vault",
+     "needed": 1,
+     "items": [
+      {
+       "id": "Vault/25:0",
+       "name": "10,000g",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "25,000g Bundle",
+     "section": "Vault",
+     "needed": 1,
+     "items": [
+      {
+       "id": "Vault/26:0",
+       "name": "25,000g",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Chef's Bundle",
+     "section": "Bulletin Board",
+     "needed": 6,
+     "items": [
+      {
+       "id": "Bulletin Board/31:0",
+       "name": "Maple Syrup",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/31:1",
+       "name": "Fiddlehead Fern",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/31:2",
+       "name": "Truffle",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/31:3",
+       "name": "Poppy",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/31:4",
+       "name": "Maki Roll",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/31:5",
+       "name": "Fried Egg",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Field Research Bundle",
+     "section": "Bulletin Board",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Bulletin Board/32:0",
+       "name": "Purple Mushroom",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/32:1",
+       "name": "Nautilus Shell",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/32:2",
+       "name": "Chub",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/32:3",
+       "name": "Frozen Geode",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Enchanter's Bundle",
+     "section": "Bulletin Board",
+     "needed": 4,
+     "items": [
+      {
+       "id": "Bulletin Board/33:0",
+       "name": "Oak Resin",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/33:1",
+       "name": "Wine",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/33:2",
+       "name": "Rabbit's Foot",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/33:3",
+       "name": "Pomegranate",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Dye Bundle",
+     "section": "Bulletin Board",
+     "needed": 6,
+     "items": [
+      {
+       "id": "Bulletin Board/34:0",
+       "name": "Red Mushroom",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/34:1",
+       "name": "Sea Urchin",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/34:2",
+       "name": "Sunflower",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/34:3",
+       "name": "Duck Feather",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/34:4",
+       "name": "Aquamarine",
+       "note": ""
+      },
+      {
+       "id": "Bulletin Board/34:5",
+       "name": "Red Cabbage",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fodder Bundle",
+     "section": "Bulletin Board",
+     "needed": 3,
+     "items": [
+      {
+       "id": "Bulletin Board/35:0",
+       "name": "Wheat",
+       "note": "×10"
+      },
+      {
+       "id": "Bulletin Board/35:1",
+       "name": "Hay",
+       "note": "×10"
+      },
+      {
+       "id": "Bulletin Board/35:2",
+       "name": "Apple",
+       "note": "×3"
+      }
+     ]
+    },
+    {
+     "name": "The Missing Bundle",
+     "section": "Abandoned Joja Mart",
+     "needed": 5,
+     "items": [
+      {
+       "id": "Abandoned Joja Mart/36:0",
+       "name": "Wine",
+       "note": "Silver"
+      },
+      {
+       "id": "Abandoned Joja Mart/36:1",
+       "name": "Dinosaur Mayonnaise",
+       "note": ""
+      },
+      {
+       "id": "Abandoned Joja Mart/36:2",
+       "name": "Prismatic Shard",
+       "note": ""
+      },
+      {
+       "id": "Abandoned Joja Mart/36:3",
+       "name": "Ancient Fruit",
+       "note": "×5 · Gold"
+      },
+      {
+       "id": "Abandoned Joja Mart/36:4",
+       "name": "Void Salmon",
+       "note": "Gold"
+      },
+      {
+       "id": "Abandoned Joja Mart/36:5",
+       "name": "Caviar",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "fish",
    "name": "Fish",
    "about": "Catch one of each (Master Angler)",
@@ -1205,6 +2105,7 @@
    "id": "artifacts",
    "name": "Artifacts",
    "about": "Donate to the museum",
+   "found": true,
    "groups": [
     {
      "name": "Artifacts",
@@ -1427,6 +2328,7 @@
    "id": "minerals",
    "name": "Minerals",
    "about": "Donate to the museum",
+   "found": true,
    "groups": [
     {
      "name": "Gems",

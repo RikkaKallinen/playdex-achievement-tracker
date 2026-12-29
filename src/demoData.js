@@ -170,6 +170,10 @@ export function createDemoData() {
                 fish: ["silver-minnow", "mud-carp", "lily-bass"],
                 museum: ["clay-pot-shard", "old-horseshoe", "fossil-fern", "glass-marble"]
             },
+            // Found on the farm but not taken to the museum yet
+            found: {
+                museum: ["clay-pot-shard", "old-horseshoe", "fossil-fern", "glass-marble", "copper-bell", "moon-pearl"]
+            },
             achievements: [
                 steamAchievement("Full Harvest", "Grow every crop at least once.", 16, 7.6),
                 steamAchievement("Pillar of the Community", "Befriend everyone in town.", 57, 10.2),

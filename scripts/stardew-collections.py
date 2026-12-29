@@ -4,7 +4,7 @@
 # The data files come unpacked from https://github.com/kronosta/stardew-data. Download these into one folder, named
 # with the folder swapped for an underscore (Data/Objects.json -> Data_Objects.json):
 #   Data/Objects.json, Data/Fish.json, Data/Crops.json, Data/FruitTrees.json, Data/CookingRecipes.json,
-#   Data/CraftingRecipes.json, Data/BigCraftables.json, Strings/Objects.json, Strings/1_6_Strings.json,
+#   Data/CraftingRecipes.json, Data/BigCraftables.json, Data/Bundles.json, Strings/Objects.json, Strings/1_6_Strings.json,
 #   Strings/BigCraftables.json
 # then run: python3 scripts/stardew-collections.py <that folder>
 #
@@ -172,6 +172,31 @@ def group(name, items):
     return {"name": name, "items": items}
 
 
+# Community Center bundles (the standard set, not the remixed one), grouped by room. Each bundle is a group; it's done
+# once "needed" of its items are in (Crab Pot takes any 5 of its 10). Item ids are the bundle's key plus the slot, since
+# a bundle can ask for the same thing twice (Construction: two lots of 99 Wood)
+qualities = {"1": "Silver", "2": "Gold", "3": "Iridium"}
+bundles = []
+for key, bundle in load("Data_Bundles").items():
+    fields = bundle.split("/")
+    room = key.split("/")[0]
+    pieces = fields[2].split()
+    items = []
+    for slot in range(0, len(pieces), 3):
+        item_id, amount, quality = pieces[slot:slot + 3]
+        if item_id == "-1":
+            items.append({"id": key + ":" + str(slot // 3), "name": f"{int(amount):,}g", "note": ""})
+            continue
+        note = " · ".join(filter(None, ["×" + amount if amount != "1" else "", qualities.get(quality, "")]))
+        items.append({"id": key + ":" + str(slot // 3), "name": renamed.get(item_id) or object_name(item_id), "note": note})
+    bundles.append({
+        "name": fields[6] + " Bundle",
+        "section": room,
+        "needed": int(fields[4]) if fields[4] else len(items),
+        "items": items,
+    })
+
+
 catalog = {
     "game": "Stardew Valley",
     "version": "1.6",
@@ -183,6 +208,13 @@ catalog = {
             "groups": [group(name, items) for name, items in shipped.items() if items],
         },
         {
+            "id": "bundles",
+            "name": "Bundles",
+            "about": "Fix up the Community Center (standard bundles, not remixed)",
+            "kind": "bundles",
+            "groups": bundles,
+        },
+        {
             "id": "fish",
             "name": "Fish",
             "about": "Catch one of each (Master Angler)",
@@ -192,12 +224,14 @@ catalog = {
             "id": "artifacts",
             "name": "Artifacts",
             "about": "Donate to the museum",
+            "found": True,
             "groups": [group("Artifacts", artifacts)],
         },
         {
             "id": "minerals",
             "name": "Minerals",
             "about": "Donate to the museum",
+            "found": True,
             "groups": [
                 group("Gems", [mineral for mineral in minerals if mineral["id"] in gems]),
                 group("Geode minerals", [mineral for mineral in minerals if mineral["id"] not in gems]),
@@ -221,5 +255,5 @@ catalog = {
 output.parent.mkdir(parents=True, exist_ok=True)
 output.write_text(json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")
 for collection in catalog["lists"]:
-    counts = ", ".join(f"{g['name']} {len(g['items'])}" for g in collection["groups"])
+    counts = ", ".join(f"{g['name']} {len(g['items'])}" for g in collection["groups"][:8])
     print(collection["name"], sum(len(g["items"]) for g in collection["groups"]), "-", counts)

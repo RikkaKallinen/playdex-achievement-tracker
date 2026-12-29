@@ -1,9 +1,10 @@
 // In-game collections for the demo's made-up games, so the Collections tab has something to show. Made-up items too
-function list(id, name, about, groups) {
+function list(id, name, about, groups, extra = {}) {
     return {
         id,
         name,
         about,
+        ...extra,
         groups: Object.entries(groups).map(([groupName, items]) => ({
             name: groupName,
             items: items.map(([itemName, note = ""]) => ({ id: itemName.toLowerCase().replace(/[^a-z0-9]+/g, "-"), name: itemName, note }))
@@ -25,7 +26,7 @@ export const demoCollections = {
             list("museum", "Museum", "Donate to the town museum", {
                 Artifacts: [["Clay Pot Shard"], ["Old Horseshoe"], ["Fossil Fern"], ["Copper Bell"], ["Founder's Coin"]],
                 Minerals: [["Glass Marble"], ["Moon Pearl"], ["Rose Quartz"]]
-            })
+            }, { found: true })
         ]
     },
     "reel-bad-idea": {
