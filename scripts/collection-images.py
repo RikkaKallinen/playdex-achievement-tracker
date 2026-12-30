@@ -104,10 +104,12 @@ def add_pictures(file_stem):
     items = [entry for collection in catalog["lists"] for group in collection["groups"] for entry in group["items"]]
     picture = pictures(wiki, patterns, sorted({entry["name"] for entry in items}), *use_pages)
     shared = [address for address in set(picture.values()) if list(picture.values()).count(address) > 1]
-    for entry in items:
-        entry.pop("image", None)
-        if entry["name"] in picture and picture[entry["name"]] not in shared:
-            entry["image"] = picture[entry["name"]]
+    # A list can say it has no pictures (Stardew's walnut finds, named "Exploration" or "Puzzle", aren't things)
+    for collection in catalog["lists"]:
+        for entry in [entry for group in collection["groups"] for entry in group["items"]]:
+            entry.pop("image", None)
+            if collection.get("pictures", True) and entry["name"] in picture and picture[entry["name"]] not in shared:
+                entry["image"] = picture[entry["name"]]
     for collection in catalog["lists"]:
         listed = [entry for group in collection["groups"] for entry in group["items"]]
         if sum("image" in entry for entry in listed) < len(listed) / 2:

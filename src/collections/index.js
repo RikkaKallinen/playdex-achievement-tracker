@@ -6,7 +6,10 @@ import { demoCollections } from "./demo";
 //
 // A game's file: { game, source (where the lists came from, credited under them), maps (ARK maps, Dreamlight Valley expansions: see shownLists), lists }
 // A list: { id, name, about, achievement (the one for finishing it), found (also track found before donating), foundLabel,
-//   kind ("bundles"), groupWord (what a card is called when it isn't a bundle: Fields of Mistria's "sets"), groups: [{ name, section, needed, maps, items: [{ id, name, note, points, maps, ascendedOnly }] }] }
+//   kind ("bundles"), groupWord (what a card is called when it isn't a bundle: Fields of Mistria's "sets"), pointsWord
+//   (what items' points add up to: Stardew's "walnuts"; Portia's reputation when left out), source (the list's own wiki
+//   page, when it isn't the file's), groups: [{ name, section, needed, maps, items: [{ id, name, note, image (its
+//   picture on the wiki, from scripts/collection-images.py), points, maps, ascendedOnly }] }] }
 const matchesGame = (appIds, title) => (game) => appIds.includes(Number(game.steamAppId)) || title.test(game.title);
 
 const catalogs = [

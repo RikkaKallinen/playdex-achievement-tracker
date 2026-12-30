@@ -11,8 +11,10 @@
 #   src/collections/slime-rancher.json      from slimerancher.fandom.com (the Slimepedia's slimes, food and resources)
 #   src/collections/subnautica.json         from subnautica.fandom.com (the PDA databank)
 #   src/collections/dave-the-diver.json     from dave-the-diver.fandom.com (fish by zone)
+#   src/collections/stardew-valley.json     its Golden Walnuts and Secret Notes from stardewvalleywiki.com (the rest
+#                                           comes from the game's files, through stardew-collections.py)
 # Run: python3 scripts/wiki-collections.py [portia|ark|hollow-knight|coral-island|hades|palworld|dreamlight-valley|
-#   animal-crossing|fields-of-mistria|slime-rancher|subnautica|dave-the-diver]
+#   animal-crossing|fields-of-mistria|slime-rancher|subnautica|dave-the-diver|stardew]
 # (all of them when left out), then scripts/collection-images.py for the items' pictures. It asks the wikis' public API, a handful of requests per game. Wiki text is CC BY-SA;
 # only names and short facts (size, points, diet) are kept, and each game's lists say where they came from.
 
@@ -865,9 +867,55 @@ def dave_the_diver():
     })
 
 
+# Stardew Valley: the lists its game files don't hold, added to the stardew-valley.json that stardew-collections.py builds.
+# Golden Walnuts: one tick per find, each worth 1 to 5 walnuts (130 in all), grouped by area of Ginger Island. Secret
+# Notes and the island's Journal Scraps: one tick each. Only the walnut finds' instructions are kept, not the notes' text
+# The wiki's instructions sometimes point at its own photos, which Playdex doesn't show
+def wiki_picture_words(text):
+    text = re.sub(r"\s*Image shows[^.]*\.", "", text)
+    return text.replace(" as depicted in the image", "")
+
+
+def stardew():
+    wiki = "stardewvalleywiki.com/mediawiki"
+    walnuts = []
+    for table in tables(page_text(wiki, "Golden Walnut")):
+        # An area's table starts with its name (Island East), then the Quantity / Type / How to Find header
+        if len(table) < 3 or plain(table[1][0]) != "Quantity":
+            continue
+        name = plain(table[0][0].replace("&nbsp;", "")).replace(" (All)", "")
+        finds = []
+        for row in table[2:]:
+            if len(row) < 3 or not plain(row[0]).isdigit():
+                continue
+            count, kind = int(plain(row[0])), plain(row[1])
+            finds.append({"id": slug(name + " " + str(len(finds) + 1)), "name": kind + (f" · {count} walnuts" if count > 1 else ""),
+                          "note": wiki_picture_words(plain(row[2])), "points": count})
+        walnuts.append({"name": "Anywhere on the island" if name == "General" else name, "items": finds})
+    total = sum(find["points"] for group in walnuts for find in group["items"])
+    if total != 130:
+        print("Golden Walnut: the tables add up to", total, "walnuts, not 130")
+
+    def numbered(title, word):
+        return [item(f"{word} #{number}") for number in sorted(int(found) for found in re.findall(r"^===" + word + r" #(\d+)===", page_text(wiki, title), flags=re.M))]
+
+    path = folder / "stardew-valley.json"
+    catalog = json.loads(path.read_text())
+    catalog["lists"] = [collection for collection in catalog["lists"] if collection["id"] not in ("walnuts", "secret-notes")]
+    catalog["lists"] += [
+        {"id": "walnuts", "name": "Golden Walnuts", "about": "Find every Golden Walnut on Ginger Island", "pointsWord": "walnuts",
+         "pictures": False, "source": "https://stardewvalleywiki.com/Golden_Walnut", "groups": walnuts},
+        {"id": "secret-notes", "name": "Secret Notes", "about": "Read every Secret Note and Journal Scrap", "pictures": False,
+         "source": "https://stardewvalleywiki.com/Secret_Notes",
+         "groups": [{"name": "Secret Notes", "items": numbered("Secret Notes", "Secret Note")},
+                    {"name": "Journal Scraps (Ginger Island)", "items": numbered("Journal Scraps", "Journal Scrap")}]},
+    ]
+    save("stardew-valley.json", catalog)
+
+
 builders = {"portia": portia, "ark": ark, "hollow-knight": hollow_knight, "coral-island": coral_island, "hades": hades,
             "palworld": palworld, "dreamlight-valley": dreamlight_valley, "animal-crossing": animal_crossing,
             "fields-of-mistria": fields_of_mistria, "slime-rancher": slime_rancher, "subnautica": subnautica,
-            "dave-the-diver": dave_the_diver}
+            "dave-the-diver": dave_the_diver, "stardew": stardew}
 for name in sys.argv[1:] or builders:
     builders[name]()

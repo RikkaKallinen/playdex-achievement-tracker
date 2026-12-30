@@ -261,6 +261,11 @@ catalog = {
     ],
 }
 
+# Golden Walnuts and Secret Notes come from the wiki (wiki-collections.py stardew), so they're kept as they are
+if output.exists():
+    built = {collection["id"] for collection in catalog["lists"]}
+    catalog["lists"] += [collection for collection in json.loads(output.read_text())["lists"] if collection["id"] not in built]
+
 output.parent.mkdir(parents=True, exist_ok=True)
 output.write_text(json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")
 for collection in catalog["lists"]:

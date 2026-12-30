@@ -3,6 +3,13 @@
 // Notes are written for players: one short sentence per change.
 export const changelog = [
     {
+        version: "1.4",
+        date: "2026-12-29",
+        notes: [
+            "Stardew Valley has two new collections: Golden Walnuts, with where to find each one and how many of the 130 you have, and Secret Notes, with Ginger Island's Journal Scraps."
+        ]
+    },
+    {
         version: "1.3",
         date: "2026-12-29",
         notes: [

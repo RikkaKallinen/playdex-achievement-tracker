@@ -230,7 +230,7 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
                             <p className="stat-detail">
                                 {chosen.about} · {progress.count} of {progress.total} {isBundles ? (chosen.groupWord || "bundles") + " done" : chosen.found ? "donated" : "collected"}
                                 {progress.found > 0 && " · " + progress.found + " " + foundLabel.toLowerCase() + ", not donated yet"}
-                                {progress.totalPoints > 0 && " · " + progress.points.toLocaleString() + " of " + progress.totalPoints.toLocaleString() + " reputation"}
+                                {progress.totalPoints > 0 && " · " + progress.points.toLocaleString() + " of " + progress.totalPoints.toLocaleString() + " " + (chosen.pointsWord || "reputation")}
                             </p>
                         </div>
                         <input
@@ -311,9 +311,11 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
                         })}
                     </div>
 
-                    {file.source && (
+                    {/* Stardew's lists come from its game files, except Golden Walnuts and Secret Notes, which say their wiki page */}
+                    {(chosen.source || file.source) && (
                         <p className="stat-detail collection-source">
-                            Lists from <a href={file.source} target="_blank" rel="noreferrer">{new URL(file.source).hostname}</a>
+                            {chosen.source ? "List from " : "Lists from "}
+                            <a href={chosen.source || file.source} target="_blank" rel="noreferrer">{new URL(chosen.source || file.source).hostname}</a>
                         </p>
                     )}
                 </div>
