@@ -84,6 +84,44 @@ const catalogs = [
         wiki: "https://dave-the-diver.fandom.com",
         load: () => import("./dave-the-diver.json").then((file) => file.default)
     },
+    {
+        // Each game's animal packs are picked like ARK's maps
+        matches: matchesGame([703080], /^planet zoo$/i),
+        wiki: "https://planetzoo.fandom.com",
+        load: () => import("./planet-zoo.json").then((file) => file.default)
+    },
+    {
+        matches: matchesGame([3219030], /^planet zoo 2/i),
+        wiki: "https://planetzoo.fandom.com",
+        load: () => import("./planet-zoo-2.json").then((file) => file.default)
+    },
+    {
+        // Its Pedia's fish, bugs and critters, donated to the museum
+        matches: matchesGame([1062520], /^dinkum$/i),
+        wiki: "https://dinkum.fandom.com",
+        load: () => import("./dinkum.json").then((file) => file.default)
+    },
+    {
+        // The Pale Reach and The Iron Rig are picked like ARK's maps, and their fish get lists of their own
+        matches: matchesGame([1562430], /^dredge/i),
+        wiki: "https://dredge.wiki.gg",
+        load: () => import("./dredge.json").then((file) => file.default)
+    },
+    {
+        matches: matchesGame([105600], /^terraria$/i),
+        wiki: "https://terraria.wiki.gg",
+        load: () => import("./terraria.json").then((file) => file.default)
+    },
+    {
+        matches: matchesGame([848450], /^subnautica:? below zero/i),
+        wiki: "https://subnautica.fandom.com",
+        load: () => import("./subnautica-below-zero.json").then((file) => file.default)
+    },
+    {
+        matches: matchesGame([1657630], /^slime rancher 2/i),
+        wiki: "https://slimerancher.fandom.com",
+        load: () => import("./slime-rancher-2.json").then((file) => file.default)
+    },
     // The demo's made-up games
     ...Object.entries(demoCollections).map(([gameId, catalog]) => ({
         matches: (game) => game.id === gameId,
@@ -143,13 +181,16 @@ export function shownLists(file, game) {
     const picked = new Set(pickedMaps(file, game));
     const ascended = isAscended(game);
     const isIn = (entry) => (!entry.maps || entry.maps.some((map) => picked.has(map))) && (ascended || !entry.ascendedOnly);
-    return file.lists.map((list) => ({
-        ...list,
-        groups: list.groups
-            .filter(isIn)
-            .map((group) => ({ ...group, items: group.items.filter(isIn) }))
-            .filter((group) => group.items.length > 0)
-    }));
+    // A list that's all DLC the player hasn't picked (DREDGE's Pale Reach fish) isn't shown at all
+    return file.lists
+        .map((list) => ({
+            ...list,
+            groups: list.groups
+                .filter(isIn)
+                .map((group) => ({ ...group, items: group.items.filter(isIn) }))
+                .filter((group) => group.items.length > 0)
+        }))
+        .filter((list) => list.groups.length > 0);
 }
 
 // The list's achievement, once the player has earned it (Stardew's Full Shipment for items shipped, ...). After a new

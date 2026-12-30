@@ -1,0 +1,3448 @@
+{
+ "game": "Terraria",
+ "source": "https://terraria.wiki.gg/wiki/Bestiary",
+ "lists": [
+  {
+   "id": "bestiary",
+   "name": "Bestiary",
+   "about": "Catalogue every creature",
+   "achievement": "Book Worm",
+   "groups": [
+    {
+     "name": "Surface",
+     "items": [
+      {
+       "id": "guide",
+       "name": "Guide",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Guide.png?eebef6"
+      },
+      {
+       "id": "merchant",
+       "name": "Merchant",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Merchant.png?b4d9c3"
+      },
+      {
+       "id": "zoologist",
+       "name": "Zoologist",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Zoologist.png?4f185b"
+      },
+      {
+       "id": "golfer",
+       "name": "Golfer",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Golfer.png?3be58a"
+      },
+      {
+       "id": "town-cat",
+       "name": "Town Cat",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Town_Cat.gif?1fde52"
+      },
+      {
+       "id": "town-dog",
+       "name": "Town Dog",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Town_Dog.gif?9507cc"
+      },
+      {
+       "id": "town-bunny",
+       "name": "Town Bunny",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Town_Bunny.gif?c07ae0"
+      },
+      {
+       "id": "nerdy-slime",
+       "name": "Nerdy Slime",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Nerdy_Slime.png?846f41"
+      },
+      {
+       "id": "cool-slime",
+       "name": "Cool Slime",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Cool_Slime.png?799de9"
+      },
+      {
+       "id": "elder-slime",
+       "name": "Elder Slime",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Elder_Slime.png?5eb68e"
+      },
+      {
+       "id": "clumsy-slime",
+       "name": "Clumsy Slime",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Clumsy_Slime.png?7b5c59"
+      },
+      {
+       "id": "diva-slime",
+       "name": "Diva Slime",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Diva_Slime.gif?fec9c4"
+      },
+      {
+       "id": "surly-slime",
+       "name": "Surly Slime",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Surly_Slime.png?9dbe7d"
+      },
+      {
+       "id": "mystic-slime",
+       "name": "Mystic Slime",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Mystic_Slime.png?ba659a"
+      },
+      {
+       "id": "squire-slime",
+       "name": "Squire Slime",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Squire_Slime.png?e3cabf"
+      },
+      {
+       "id": "traveling-merchant",
+       "name": "Traveling Merchant",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Traveling_Merchant.png?f09d0a"
+      },
+      {
+       "id": "bunny",
+       "name": "Bunny",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Bunny.png?8d5133"
+      },
+      {
+       "id": "bunny-with-a-hat",
+       "name": "Bunny (With a Hat)",
+       "note": "★★ · Party"
+      },
+      {
+       "id": "bunny-slime",
+       "name": "Bunny (Slime)",
+       "note": "★★★★ · Halloween"
+      },
+      {
+       "id": "bunny-xmas",
+       "name": "Bunny (Xmas)",
+       "note": "★★★★ · Christmas"
+      },
+      {
+       "id": "gold-bunny",
+       "name": "Gold Bunny",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Gold_Bunny.png?c9f09e"
+      },
+      {
+       "id": "bird",
+       "name": "Bird",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Bird.png?5c64c7"
+      },
+      {
+       "id": "blue-jay",
+       "name": "Blue Jay",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Blue_Jay.png?a36c81"
+      },
+      {
+       "id": "cardinal",
+       "name": "Cardinal",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Cardinal.png?85a9f8"
+      },
+      {
+       "id": "gold-bird",
+       "name": "Gold Bird",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Gold_Bird.png?594c70"
+      },
+      {
+       "id": "goldfish",
+       "name": "Goldfish",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Goldfish.png?5de6e9"
+      },
+      {
+       "id": "gold-goldfish",
+       "name": "Gold Goldfish",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Gold_Goldfish.png?a83e80"
+      },
+      {
+       "id": "squirrel",
+       "name": "Squirrel",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Squirrel.png?2f8d3a"
+      },
+      {
+       "id": "red-squirrel",
+       "name": "Red Squirrel",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Red_Squirrel.png?d16eb3"
+      },
+      {
+       "id": "gold-squirrel",
+       "name": "Gold Squirrel",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Gold_Squirrel.png?fd9e76"
+      },
+      {
+       "id": "grasshopper",
+       "name": "Grasshopper",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Grasshopper.png?6cd843"
+      },
+      {
+       "id": "gold-grasshopper",
+       "name": "Gold Grasshopper",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Gold_Grasshopper.png?56d3e3"
+      },
+      {
+       "id": "butterfly",
+       "name": "Butterfly",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Butterfly.png?792a98"
+      },
+      {
+       "id": "gold-butterfly",
+       "name": "Gold Butterfly",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Gold_Butterfly.png?2801de"
+      },
+      {
+       "id": "worm",
+       "name": "Worm",
+       "note": "★ · Rain",
+       "image": "https://terraria.wiki.gg/images/Worm.png?d6bad2"
+      },
+      {
+       "id": "gold-worm",
+       "name": "Gold Worm",
+       "note": "★★★★★ · Rain",
+       "image": "https://terraria.wiki.gg/images/Gold_Worm.png?4e8060"
+      },
+      {
+       "id": "dragonfly",
+       "name": "Dragonfly",
+       "note": "★★★"
+      },
+      {
+       "id": "gold-dragonfly",
+       "name": "Gold Dragonfly",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Gold_Dragonfly.png?1d9ea0"
+      },
+      {
+       "id": "water-strider",
+       "name": "Water Strider",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Water_Strider.png?b099d6"
+      },
+      {
+       "id": "gold-water-strider",
+       "name": "Gold Water Strider",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Gold_Water_Strider.png?5d1bad"
+      },
+      {
+       "id": "stinkbug",
+       "name": "Stinkbug",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Stinkbug.png?2eb46f"
+      },
+      {
+       "id": "mallard-duck",
+       "name": "Mallard Duck",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Mallard_Duck.png?349891"
+      },
+      {
+       "id": "duck",
+       "name": "Duck",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Duck.png?15905c"
+      },
+      {
+       "id": "turtle",
+       "name": "Turtle",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Turtle.png?b0a12c"
+      },
+      {
+       "id": "firefly",
+       "name": "Firefly",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Firefly.png?d8497c"
+      },
+      {
+       "id": "lightning-bug",
+       "name": "Lightning Bug",
+       "note": "★★★ · The Hallow",
+       "image": "https://terraria.wiki.gg/images/Lightning_Bug.png?1cc297"
+      },
+      {
+       "id": "gnome",
+       "name": "Gnome",
+       "note": "★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Gnome.png?2d62b7"
+      },
+      {
+       "id": "goblin-scout",
+       "name": "Goblin Scout",
+       "note": "★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Goblin_Scout.png?5ee15e"
+      },
+      {
+       "id": "green-slime",
+       "name": "Green Slime",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Green_Slime.png?737ede"
+      },
+      {
+       "id": "blue-slime",
+       "name": "Blue Slime",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Blue_Slime.png?26f279"
+      },
+      {
+       "id": "purple-slime",
+       "name": "Purple Slime",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Purple_Slime.png?6a3c15"
+      },
+      {
+       "id": "pinky",
+       "name": "Pinky",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Pinky.png?6dd58f"
+      },
+      {
+       "id": "slime-red-present-slime",
+       "name": "Slime (Red Present Slime)",
+       "note": "★★★ · Christmas"
+      },
+      {
+       "id": "slime-yellow-present-slime",
+       "name": "Slime (Yellow Present Slime)",
+       "note": "★★★ · Christmas"
+      },
+      {
+       "id": "slime-white-present-slime",
+       "name": "Slime (White Present Slime)",
+       "note": "★★★ · Christmas"
+      },
+      {
+       "id": "slime-green-present-slime",
+       "name": "Slime (Green Present Slime)",
+       "note": "★★★ · Christmas"
+      },
+      {
+       "id": "king-slime",
+       "name": "King Slime",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/King_Slime.png/64px-King_Slime.png?ecd950"
+      }
+     ]
+    },
+    {
+     "name": "The Hallow",
+     "items": [
+      {
+       "id": "nurse",
+       "name": "Nurse",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Nurse.png?e2b17c"
+      },
+      {
+       "id": "tavernkeep",
+       "name": "Tavernkeep",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Tavernkeep.png?685c06"
+      },
+      {
+       "id": "wizard",
+       "name": "Wizard",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Wizard.png?584906"
+      },
+      {
+       "id": "party-girl",
+       "name": "Party Girl",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/Party_Girl.png?30a9af"
+      },
+      {
+       "id": "princess",
+       "name": "Princess",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Princess.png?552d12"
+      },
+      {
+       "id": "prismatic-lacewing",
+       "name": "Prismatic Lacewing",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Prismatic_Lacewing.png?cc80d1"
+      },
+      {
+       "id": "pixie",
+       "name": "Pixie",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Pixie.png?c44dbc"
+      },
+      {
+       "id": "gastropod",
+       "name": "Gastropod",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Gastropod.png?a69858"
+      },
+      {
+       "id": "unicorn",
+       "name": "Unicorn",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Unicorn.png/64px-Unicorn.png?ddbf8d"
+      },
+      {
+       "id": "queen-slime",
+       "name": "Queen Slime",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Queen_Slime.png/64px-Queen_Slime.png?95c9f0"
+      },
+      {
+       "id": "crystal-slime",
+       "name": "Crystal Slime",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Crystal_Slime.png?2face3"
+      },
+      {
+       "id": "bouncy-slime",
+       "name": "Bouncy Slime",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Bouncy_Slime.png?6f6441"
+      },
+      {
+       "id": "heavenly-slime",
+       "name": "Heavenly Slime",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Heavenly_Slime.png/64px-Heavenly_Slime.png?b760f8"
+      },
+      {
+       "id": "empress-of-light",
+       "name": "Empress of Light",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Empress_of_Light.png/64px-Empress_of_Light.png?bbf774"
+      }
+     ]
+    },
+    {
+     "name": "Underground",
+     "items": [
+      {
+       "id": "demolitionist",
+       "name": "Demolitionist",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Demolitionist.png?6942f4"
+      },
+      {
+       "id": "goblin-tinkerer",
+       "name": "Goblin Tinkerer",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Goblin_Tinkerer.png?f2d93b"
+      },
+      {
+       "id": "clothier",
+       "name": "Clothier",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Clothier.png?5150e3"
+      },
+      {
+       "id": "skeleton-merchant",
+       "name": "Skeleton Merchant",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/Skeleton_Merchant.png?e9dbf5"
+      },
+      {
+       "id": "explosive-bunny",
+       "name": "Explosive Bunny",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/Explosive_Bunny.png?6f6a2a"
+      },
+      {
+       "id": "mouse",
+       "name": "Mouse",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Mouse.png?671fe9"
+      },
+      {
+       "id": "gold-mouse",
+       "name": "Gold Mouse",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Gold_Mouse.png?1e9f44"
+      },
+      {
+       "id": "red-slime",
+       "name": "Red Slime",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Red_Slime.png?70dd8b"
+      },
+      {
+       "id": "yellow-slime",
+       "name": "Yellow Slime",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Yellow_Slime.png?222707"
+      },
+      {
+       "id": "toxic-sludge",
+       "name": "Toxic Sludge",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Toxic_Sludge.png?83a3ba"
+      },
+      {
+       "id": "giant-worm",
+       "name": "Giant Worm",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/thumb/Giant_Worm.png/64px-Giant_Worm.png?a9579b"
+      },
+      {
+       "id": "digger",
+       "name": "Digger",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Digger.png/64px-Digger.png?82a14a"
+      },
+      {
+       "id": "piranha",
+       "name": "Piranha",
+       "note": "★ · Jungle, Underground Jungle",
+       "image": "https://terraria.wiki.gg/images/Piranha.png?2b733d"
+      },
+      {
+       "id": "the-torch-god",
+       "name": "The Torch God",
+       "note": "★★★★★ · Caverns",
+       "image": "https://terraria.wiki.gg/images/The_Torch_God.png?d84ccb"
+      }
+     ]
+    },
+    {
+     "name": "Ocean",
+     "items": [
+      {
+       "id": "angler",
+       "name": "Angler",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Angler.png?ce8e8c"
+      },
+      {
+       "id": "stylist",
+       "name": "Stylist",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Stylist.png?fd2703"
+      },
+      {
+       "id": "pirate",
+       "name": "Pirate",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Pirate.png?20e5d3"
+      },
+      {
+       "id": "seahorse",
+       "name": "Seahorse",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Seahorse.png?ec5251"
+      },
+      {
+       "id": "gold-seahorse",
+       "name": "Gold Seahorse",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Gold_Seahorse.png?ee0948"
+      },
+      {
+       "id": "seagull",
+       "name": "Seagull",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Seagull.png?70777c"
+      },
+      {
+       "id": "sea-turtle",
+       "name": "Sea Turtle",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Sea_Turtle.png?6a4bab"
+      },
+      {
+       "id": "pufferfish",
+       "name": "Pufferfish",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Pufferfish.png?ad2d01"
+      },
+      {
+       "id": "dolphin",
+       "name": "Dolphin",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Dolphin.png/64px-Dolphin.png?ffc476"
+      },
+      {
+       "id": "crab",
+       "name": "Crab",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Crab.png?15b3c0"
+      },
+      {
+       "id": "sea-snail",
+       "name": "Sea Snail",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Sea_Snail.png?64ef2e"
+      },
+      {
+       "id": "shark",
+       "name": "Shark",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Shark.png/64px-Shark.png?f4b4df"
+      },
+      {
+       "id": "orca",
+       "name": "Orca",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Orca.png/64px-Orca.png?71d912"
+      },
+      {
+       "id": "squid",
+       "name": "Squid",
+       "note": "★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Squid.png?1d9602"
+      },
+      {
+       "id": "pink-jellyfish",
+       "name": "Pink Jellyfish",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Pink_Jellyfish.png?f1bea6"
+      },
+      {
+       "id": "duke-fishron",
+       "name": "Duke Fishron",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Duke_Fishron.png/64px-Duke_Fishron.png?4adf23"
+      },
+      {
+       "id": "sharkron",
+       "name": "Sharkron",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Sharkron.png/64px-Sharkron.png?fd4d24"
+      }
+     ]
+    },
+    {
+     "name": "Jungle",
+     "items": [
+      {
+       "id": "dryad",
+       "name": "Dryad",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Dryad.png?de9350"
+      },
+      {
+       "id": "painter",
+       "name": "Painter",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Painter.png?da5141"
+      },
+      {
+       "id": "witch-doctor",
+       "name": "Witch Doctor",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Witch_Doctor.png?d79fd5"
+      },
+      {
+       "id": "mystic-frog",
+       "name": "Mystic Frog",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/Mystic_Frog.png?dfddf9"
+      },
+      {
+       "id": "scarlet-macaw",
+       "name": "Scarlet Macaw",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Scarlet_Macaw.png?19280b"
+      },
+      {
+       "id": "blue-macaw",
+       "name": "Blue Macaw",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Blue_Macaw.png?b70177"
+      },
+      {
+       "id": "toucan",
+       "name": "Toucan",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Toucan.png?876f66"
+      },
+      {
+       "id": "yellow-cockatiel",
+       "name": "Yellow Cockatiel",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Yellow_Cockatiel.png?8ac097"
+      },
+      {
+       "id": "gray-cockatiel",
+       "name": "Gray Cockatiel",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Gray_Cockatiel.png?e78164"
+      },
+      {
+       "id": "frog",
+       "name": "Frog",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Frog.png?8ee866"
+      },
+      {
+       "id": "gold-frog",
+       "name": "Gold Frog",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Gold_Frog.png?fd70fd"
+      },
+      {
+       "id": "jungle-turtle",
+       "name": "Jungle Turtle",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Jungle_Turtle.png?176d85"
+      },
+      {
+       "id": "grubby",
+       "name": "Grubby",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Grubby.png?4d50f0"
+      },
+      {
+       "id": "sluggy",
+       "name": "Sluggy",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Sluggy.png?b2bbac"
+      },
+      {
+       "id": "buggy",
+       "name": "Buggy",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Buggy.png?ecfaa2"
+      },
+      {
+       "id": "jungle-slime",
+       "name": "Jungle Slime",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Jungle_Slime.png?ea56e9"
+      },
+      {
+       "id": "snatcher",
+       "name": "Snatcher",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/thumb/Snatcher.png/64px-Snatcher.png?c682c2"
+      },
+      {
+       "id": "giant-flying-fox",
+       "name": "Giant Flying Fox",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Giant_Flying_Fox.png/64px-Giant_Flying_Fox.png?62d60f"
+      },
+      {
+       "id": "derpling",
+       "name": "Derpling",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Derpling.png/64px-Derpling.png?b1e80e"
+      },
+      {
+       "id": "doctor-bones",
+       "name": "Doctor Bones",
+       "note": "★★★★★ · Rare · Underground Jungle",
+       "image": "https://terraria.wiki.gg/images/Doctor_Bones.png?4ef407"
+      },
+      {
+       "id": "angry-trapper",
+       "name": "Angry Trapper",
+       "note": "★★ · Underground Jungle",
+       "image": "https://terraria.wiki.gg/images/thumb/Angry_Trapper.png/64px-Angry_Trapper.png?a59b3e"
+      },
+      {
+       "id": "jungle-bat",
+       "name": "Jungle Bat",
+       "note": "★ · Underground Jungle",
+       "image": "https://terraria.wiki.gg/images/Jungle_Bat.png?d6a51d"
+      },
+      {
+       "id": "arapaima",
+       "name": "Arapaima",
+       "note": "★★ · Underground Jungle",
+       "image": "https://terraria.wiki.gg/images/thumb/Arapaima.png/64px-Arapaima.png?987560"
+      },
+      {
+       "id": "giant-tortoise",
+       "name": "Giant Tortoise",
+       "note": "★★ · Underground Jungle",
+       "image": "https://terraria.wiki.gg/images/thumb/Giant_Tortoise.png/64px-Giant_Tortoise.png?367169"
+      }
+     ]
+    },
+    {
+     "name": "Desert",
+     "items": [
+      {
+       "id": "arms-dealer",
+       "name": "Arms Dealer",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Arms_Dealer.png?c280c9"
+      },
+      {
+       "id": "dye-trader",
+       "name": "Dye Trader",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Dye_Trader.png?68dd4b"
+      },
+      {
+       "id": "steampunker",
+       "name": "Steampunker",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Steampunker.png?62f1dc"
+      },
+      {
+       "id": "scorpion",
+       "name": "Scorpion",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Scorpion.png?2e5582"
+      },
+      {
+       "id": "black-scorpion",
+       "name": "Black Scorpion",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Black_Scorpion.png?5a833a"
+      },
+      {
+       "id": "grebe",
+       "name": "Grebe",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Grebe.png?698c9a"
+      },
+      {
+       "id": "pupfish",
+       "name": "Pupfish",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Pupfish.png?56234e"
+      },
+      {
+       "id": "vulture",
+       "name": "Vulture",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Vulture.png?97297d"
+      },
+      {
+       "id": "mummy",
+       "name": "Mummy",
+       "note": "★★ · Underground Desert",
+       "image": "https://terraria.wiki.gg/images/Mummy.png?212714"
+      },
+      {
+       "id": "antlion",
+       "name": "Antlion",
+       "note": "★ · Underground Desert",
+       "image": "https://terraria.wiki.gg/images/Antlion.png?ea0763"
+      },
+      {
+       "id": "antlion-charger",
+       "name": "Antlion Charger",
+       "note": "★★ · Underground Desert, Sandstorm",
+       "image": "https://terraria.wiki.gg/images/Antlion_Charger.png?f2858d"
+      },
+      {
+       "id": "dune-splicer",
+       "name": "Dune Splicer",
+       "note": "★★ · Underground Desert, Sandstorm",
+       "image": "https://terraria.wiki.gg/images/thumb/Dune_Splicer.png/64px-Dune_Splicer.png?e2bb22"
+      },
+      {
+       "id": "angry-tumbler",
+       "name": "Angry Tumbler",
+       "note": "★★ · Sandstorm",
+       "image": "https://terraria.wiki.gg/images/Angry_Tumbler.png?1a58d7"
+      },
+      {
+       "id": "antlion-swarmer",
+       "name": "Antlion Swarmer",
+       "note": "★★ · Underground Desert, Sandstorm",
+       "image": "https://terraria.wiki.gg/images/thumb/Antlion_Swarmer.png/64px-Antlion_Swarmer.png?e77fc8"
+      },
+      {
+       "id": "sand-elemental",
+       "name": "Sand Elemental",
+       "note": "★★★★ · Rare · Sandstorm",
+       "image": "https://terraria.wiki.gg/images/Sand_Elemental.png?7e6b7a"
+      },
+      {
+       "id": "sand-shark",
+       "name": "Sand Shark",
+       "note": "★★ · Sandstorm",
+       "image": "https://terraria.wiki.gg/images/thumb/Sand_Shark.png/64px-Sand_Shark.png?bba570"
+      }
+     ]
+    },
+    {
+     "name": "Snow",
+     "items": [
+      {
+       "id": "mechanic",
+       "name": "Mechanic",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Mechanic.png?a0843e"
+      },
+      {
+       "id": "tax-collector",
+       "name": "Tax Collector",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Tax_Collector.png?906fec"
+      },
+      {
+       "id": "cyborg",
+       "name": "Cyborg",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Cyborg.png?7a79f4"
+      },
+      {
+       "id": "santa-claus",
+       "name": "Santa Claus",
+       "note": "★★★★★ · Christmas",
+       "image": "https://terraria.wiki.gg/images/Santa_Claus.png?f439c6"
+      },
+      {
+       "id": "penguin",
+       "name": "Penguin",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Penguin.png?93a30a"
+      },
+      {
+       "id": "penguin-black",
+       "name": "Penguin (Black)",
+       "note": "★★"
+      },
+      {
+       "id": "ice-slime",
+       "name": "Ice Slime",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Ice_Slime.png?a51f60"
+      },
+      {
+       "id": "frozen-zombie",
+       "name": "Frozen Zombie",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Frozen_Zombie.png?87a439"
+      },
+      {
+       "id": "wolf",
+       "name": "Wolf",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Wolf.png?d18782"
+      },
+      {
+       "id": "ice-elemental",
+       "name": "Ice Elemental",
+       "note": "★★ · Underground Snow",
+       "image": "https://terraria.wiki.gg/images/Ice_Elemental.png?7dc46b"
+      },
+      {
+       "id": "deerclops",
+       "name": "Deerclops",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Deerclops.png/64px-Deerclops.png?7a1c35"
+      }
+     ]
+    },
+    {
+     "name": "Surface Mushroom",
+     "items": [
+      {
+       "id": "truffle",
+       "name": "Truffle",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Truffle.png?97c95f"
+      },
+      {
+       "id": "glowing-snail",
+       "name": "Glowing Snail",
+       "note": "★★★ · Underground Mushroom",
+       "image": "https://terraria.wiki.gg/images/Glowing_Snail.png?caa023"
+      },
+      {
+       "id": "spore-zombie-mushroom",
+       "name": "Spore Zombie (Mushroom)",
+       "note": "★★"
+      },
+      {
+       "id": "spore-zombie-hat-mushroom",
+       "name": "Spore Zombie (Hat Mushroom)",
+       "note": "★★"
+      },
+      {
+       "id": "anomura-fungus",
+       "name": "Anomura Fungus",
+       "note": "★★ · Underground Mushroom",
+       "image": "https://terraria.wiki.gg/images/Anomura_Fungus.png?d8d668"
+      },
+      {
+       "id": "mushi-ladybug",
+       "name": "Mushi Ladybug",
+       "note": "★★ · Underground Mushroom",
+       "image": "https://terraria.wiki.gg/images/Mushi_Ladybug.png?849be7"
+      },
+      {
+       "id": "fungi-bulb",
+       "name": "Fungi Bulb",
+       "note": "★ · Underground Mushroom",
+       "image": "https://terraria.wiki.gg/images/Fungi_Bulb.png?da7b33"
+      },
+      {
+       "id": "giant-fungi-bulb",
+       "name": "Giant Fungi Bulb",
+       "note": "★★ · Underground Mushroom",
+       "image": "https://terraria.wiki.gg/images/Giant_Fungi_Bulb.png?13d1aa"
+      },
+      {
+       "id": "fungo-fish",
+       "name": "Fungo Fish",
+       "note": "★★ · Underground Mushroom",
+       "image": "https://terraria.wiki.gg/images/Fungo_Fish.png?d77d11"
+      }
+     ]
+    },
+    {
+     "name": "The Dungeon",
+     "items": [
+      {
+       "id": "old-man",
+       "name": "Old Man",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Old_Man.png?6e73fa"
+      },
+      {
+       "id": "dungeon-slime",
+       "name": "Dungeon Slime",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Dungeon_Slime.png?4b85a1"
+      },
+      {
+       "id": "angry-bones",
+       "name": "Angry Bones",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Angry_Bones.png/64px-Angry_Bones.png?12c47b"
+      },
+      {
+       "id": "angry-bones-big",
+       "name": "Angry Bones (Big)",
+       "note": "★★"
+      },
+      {
+       "id": "angry-bones-big-muscle",
+       "name": "Angry Bones (Big Muscle)",
+       "note": "★★"
+      },
+      {
+       "id": "angry-bones-big-helmet",
+       "name": "Angry Bones (Big Helmet)",
+       "note": "★★"
+      },
+      {
+       "id": "blue-armored-bones-mace",
+       "name": "Blue Armored Bones (Mace)",
+       "note": "★★"
+      },
+      {
+       "id": "skeleton-sniper",
+       "name": "Skeleton Sniper",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Skeleton_Sniper.png?b01075"
+      },
+      {
+       "id": "tactical-skeleton",
+       "name": "Tactical Skeleton",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Tactical_Skeleton.png?a972be"
+      },
+      {
+       "id": "skeleton-commando",
+       "name": "Skeleton Commando",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Skeleton_Commando.png?f9fff3"
+      },
+      {
+       "id": "hell-armored-bones",
+       "name": "Hell Armored Bones",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Hell_Armored_Bones.png/64px-Hell_Armored_Bones.png?27c581"
+      },
+      {
+       "id": "rusty-armored-bones-sword-no-armor",
+       "name": "Rusty Armored Bones (Sword No Armor)",
+       "note": "★★"
+      },
+      {
+       "id": "rusty-armored-bones-flail",
+       "name": "Rusty Armored Bones (Flail)",
+       "note": "★★"
+      },
+      {
+       "id": "hell-armored-bones-mace",
+       "name": "Hell Armored Bones (Mace)",
+       "note": "★★"
+      },
+      {
+       "id": "blue-armored-bones",
+       "name": "Blue Armored Bones",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Blue_Armored_Bones.png/64px-Blue_Armored_Bones.png?1535e7"
+      },
+      {
+       "id": "rusty-armored-bones-sword",
+       "name": "Rusty Armored Bones (Sword)",
+       "note": "★★"
+      },
+      {
+       "id": "hell-armored-bones-spike-shield",
+       "name": "Hell Armored Bones (Spike Shield)",
+       "note": "★★"
+      },
+      {
+       "id": "blue-armored-bones-no-pants",
+       "name": "Blue Armored Bones (No Pants)",
+       "note": "★★"
+      },
+      {
+       "id": "hell-armored-bones-sword",
+       "name": "Hell Armored Bones (Sword)",
+       "note": "★★"
+      },
+      {
+       "id": "rusty-armored-bones-axe",
+       "name": "Rusty Armored Bones (Axe)",
+       "note": "★★"
+      },
+      {
+       "id": "blue-armored-bones-sword",
+       "name": "Blue Armored Bones (Sword)",
+       "note": "★★"
+      },
+      {
+       "id": "bone-lee",
+       "name": "Bone Lee",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Bone_Lee.png?6e82dd"
+      },
+      {
+       "id": "paladin",
+       "name": "Paladin",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Paladin.png?efe7f3"
+      },
+      {
+       "id": "dark-caster",
+       "name": "Dark Caster",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Dark_Caster.png?2e2e97"
+      },
+      {
+       "id": "librarian-skeleton",
+       "name": "Librarian Skeleton",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Librarian_Skeleton.png?46797a"
+      },
+      {
+       "id": "diabolist-red",
+       "name": "Diabolist (Red)",
+       "note": "★★"
+      },
+      {
+       "id": "diabolist-white",
+       "name": "Diabolist (White)",
+       "note": "★★"
+      },
+      {
+       "id": "necromancer",
+       "name": "Necromancer",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Necromancer.png/64px-Necromancer.png?5b3d96"
+      },
+      {
+       "id": "ragged-caster",
+       "name": "Ragged Caster",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Ragged_Caster.png/64px-Ragged_Caster.png?961bea"
+      },
+      {
+       "id": "necromancer-armored",
+       "name": "Necromancer (Armored)",
+       "note": "★★"
+      },
+      {
+       "id": "ragged-caster-open-coat",
+       "name": "Ragged Caster (Open Coat)",
+       "note": "★★"
+      },
+      {
+       "id": "water-bolt-mimic",
+       "name": "Water Bolt Mimic",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Water_Bolt_Mimic.png?fd7157"
+      },
+      {
+       "id": "cursed-skull",
+       "name": "Cursed Skull",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Cursed_Skull.png?665f61"
+      },
+      {
+       "id": "giant-cursed-skull",
+       "name": "Giant Cursed Skull",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Giant_Cursed_Skull.png?d66a33"
+      },
+      {
+       "id": "dungeon-guardian",
+       "name": "Dungeon Guardian",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Dungeon_Guardian.png/64px-Dungeon_Guardian.png?55ae59"
+      },
+      {
+       "id": "dungeon-spirit",
+       "name": "Dungeon Spirit",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Dungeon_Spirit.png?7ab3af"
+      },
+      {
+       "id": "skeletron",
+       "name": "Skeletron",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Skeletron.png/64px-Skeletron.png?f8e531"
+      },
+      {
+       "id": "lunatic-cultist",
+       "name": "Lunatic Cultist",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/Lunatic_Cultist.png?a44906"
+      },
+      {
+       "id": "lunatic-devotee",
+       "name": "Lunatic Devotee",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Lunatic_Devotee.png?2f6d6a"
+      },
+      {
+       "id": "blue-cultist-archer",
+       "name": "Blue Cultist Archer",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Cultist_Archer.png?94e205"
+      },
+      {
+       "id": "ancient-vision",
+       "name": "Ancient Vision",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Ancient_Vision.png/64px-Ancient_Vision.png?ce5951"
+      },
+      {
+       "id": "phantasm-dragon",
+       "name": "Phantasm Dragon",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Phantasm_Dragon.png/64px-Phantasm_Dragon.png?f6f31c"
+      }
+     ]
+    },
+    {
+     "name": "Windy Day",
+     "items": [
+      {
+       "id": "ladybug",
+       "name": "Ladybug",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Ladybug.png?8e817d"
+      },
+      {
+       "id": "gold-ladybug",
+       "name": "Gold Ladybug",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Gold_Ladybug.png?12f0db"
+      },
+      {
+       "id": "windy-balloon",
+       "name": "Windy Balloon",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Windy_Balloon.png?6f0246"
+      },
+      {
+       "id": "angry-dandelion",
+       "name": "Angry Dandelion",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Angry_Dandelion.png?5c5555"
+      }
+     ]
+    },
+    {
+     "name": "Caverns",
+     "items": [
+      {
+       "id": "faeling",
+       "name": "Faeling",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Faeling.png?60d2b4"
+      },
+      {
+       "id": "amethyst-squirrel",
+       "name": "Amethyst Squirrel",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Amethyst_Squirrel.png?e70b02"
+      },
+      {
+       "id": "topaz-squirrel",
+       "name": "Topaz Squirrel",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Topaz_Squirrel.png?6062a7"
+      },
+      {
+       "id": "sapphire-squirrel",
+       "name": "Sapphire Squirrel",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Sapphire_Squirrel.png?b21530"
+      },
+      {
+       "id": "emerald-squirrel",
+       "name": "Emerald Squirrel",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Emerald_Squirrel.png?46ed09"
+      },
+      {
+       "id": "ruby-squirrel",
+       "name": "Ruby Squirrel",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Ruby_Squirrel.png?c45417"
+      },
+      {
+       "id": "diamond-squirrel",
+       "name": "Diamond Squirrel",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Diamond_Squirrel.png?340647"
+      },
+      {
+       "id": "amber-squirrel",
+       "name": "Amber Squirrel",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Amber_Squirrel.png?a8c29f"
+      },
+      {
+       "id": "amethyst-bunny",
+       "name": "Amethyst Bunny",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Amethyst_Bunny.png?f0771d"
+      },
+      {
+       "id": "topaz-bunny",
+       "name": "Topaz Bunny",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Topaz_Bunny.png?f20f3a"
+      },
+      {
+       "id": "sapphire-bunny",
+       "name": "Sapphire Bunny",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Sapphire_Bunny.png?d87c97"
+      },
+      {
+       "id": "emerald-bunny",
+       "name": "Emerald Bunny",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Emerald_Bunny.png?5a8c54"
+      },
+      {
+       "id": "ruby-bunny",
+       "name": "Ruby Bunny",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Ruby_Bunny.png?6b3916"
+      },
+      {
+       "id": "diamond-bunny",
+       "name": "Diamond Bunny",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Diamond_Bunny.png?a4606a"
+      },
+      {
+       "id": "amber-bunny",
+       "name": "Amber Bunny",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Amber_Bunny.png?25ec2d"
+      },
+      {
+       "id": "snail",
+       "name": "Snail",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Snail.png?90fcd4"
+      },
+      {
+       "id": "baby-slime",
+       "name": "Baby Slime",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Baby_Slime.png?2ff60a"
+      },
+      {
+       "id": "black-slime",
+       "name": "Black Slime",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Black_Slime.png?cf7350"
+      },
+      {
+       "id": "shimmer-slime",
+       "name": "Shimmer Slime",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Shimmer_Slime.gif?7cb6d8"
+      },
+      {
+       "id": "mother-slime",
+       "name": "Mother Slime",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Mother_Slime.png?134875"
+      },
+      {
+       "id": "cochineal-beetle",
+       "name": "Cochineal Beetle",
+       "note": "★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Cochineal_Beetle.png?3a0b87"
+      },
+      {
+       "id": "skeleton-misassembled",
+       "name": "Skeleton (Misassembled)",
+       "note": "★"
+      },
+      {
+       "id": "skeleton",
+       "name": "Skeleton",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Skeleton.png?aea2b2"
+      },
+      {
+       "id": "salamander",
+       "name": "Salamander",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Salamander.png?85b9cd"
+      },
+      {
+       "id": "skeleton-headache",
+       "name": "Skeleton (Headache)",
+       "note": "★"
+      },
+      {
+       "id": "skeleton-pantless",
+       "name": "Skeleton (Pantless)",
+       "note": "★"
+      },
+      {
+       "id": "crawdad",
+       "name": "Crawdad",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Crawdad.png?baea07"
+      },
+      {
+       "id": "undead-miner",
+       "name": "Undead Miner",
+       "note": "★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Undead_Miner.png?6329c1"
+      },
+      {
+       "id": "skeleton-archer",
+       "name": "Skeleton Archer",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Skeleton_Archer.png?362566"
+      },
+      {
+       "id": "nymph",
+       "name": "Nymph",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Nymph.png?82b457"
+      },
+      {
+       "id": "armored-skeleton",
+       "name": "Armored Skeleton",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Armored_Skeleton.png?5c4e92"
+      },
+      {
+       "id": "rock-golem",
+       "name": "Rock Golem",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Rock_Golem.png?d234fa"
+      },
+      {
+       "id": "tim",
+       "name": "Tim",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Tim.png?e16579"
+      },
+      {
+       "id": "rune-wizard",
+       "name": "Rune Wizard",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Rune_Wizard.png?10c9b7"
+      },
+      {
+       "id": "cave-bat",
+       "name": "Cave Bat",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Cave_Bat.png?771180"
+      },
+      {
+       "id": "giant-bat",
+       "name": "Giant Bat",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Giant_Bat.png?52f837"
+      },
+      {
+       "id": "blue-jellyfish",
+       "name": "Blue Jellyfish",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Blue_Jellyfish.png?635c98"
+      },
+      {
+       "id": "green-jellyfish",
+       "name": "Green Jellyfish",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Green_Jellyfish.png?d8e500"
+      },
+      {
+       "id": "mimic",
+       "name": "Mimic",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/thumb/Mimic.png/64px-Mimic.png?a3a6f0"
+      },
+      {
+       "id": "giant-shelly",
+       "name": "Giant Shelly",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Giant_Shelly.png?1e43a0"
+      },
+      {
+       "id": "lost-girl",
+       "name": "Lost Girl",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Lost_Girl.png?552adb"
+      },
+      {
+       "id": "angler-fish",
+       "name": "Angler Fish",
+       "note": "★★ · Jungle, Underground Jungle",
+       "image": "https://terraria.wiki.gg/images/Angler_Fish.png?97fa03"
+      }
+     ]
+    },
+    {
+     "name": "Town and other",
+     "items": [
+      {
+       "id": "owl",
+       "name": "Owl",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Owl.png?cc30e3"
+      },
+      {
+       "id": "enchanted-nightcrawler",
+       "name": "Enchanted Nightcrawler",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Enchanted_Nightcrawler.png?e4dfea"
+      },
+      {
+       "id": "pink-fairy",
+       "name": "Pink Fairy",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/Pink_Fairy.png?448074"
+      },
+      {
+       "id": "green-fairy",
+       "name": "Green Fairy",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/Green_Fairy.png?afc925"
+      },
+      {
+       "id": "blue-fairy",
+       "name": "Blue Fairy",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/Blue_Fairy.png?4cd601"
+      },
+      {
+       "id": "demon-eye-dilated",
+       "name": "Demon Eye (Dilated)",
+       "note": "★"
+      },
+      {
+       "id": "demon-eye-sleepy",
+       "name": "Demon Eye (Sleepy)",
+       "note": "★"
+      },
+      {
+       "id": "demon-eye-purple",
+       "name": "Demon Eye (Purple)",
+       "note": "★"
+      },
+      {
+       "id": "demon-eye",
+       "name": "Demon Eye",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Demon_Eye.png?2ea0ce"
+      },
+      {
+       "id": "demon-eye-green",
+       "name": "Demon Eye (Green)",
+       "note": "★"
+      },
+      {
+       "id": "demon-eye-cataract",
+       "name": "Demon Eye (Cataract)",
+       "note": "★"
+      },
+      {
+       "id": "wandering-eye",
+       "name": "Wandering Eye",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Wandering_Eye.png/64px-Wandering_Eye.png?630988"
+      },
+      {
+       "id": "zombie-female",
+       "name": "Zombie (Female)",
+       "note": "★"
+      },
+      {
+       "id": "zombie-slimed",
+       "name": "Zombie (Slimed)",
+       "note": "★"
+      },
+      {
+       "id": "zombie-bald",
+       "name": "Zombie (Bald)",
+       "note": "★"
+      },
+      {
+       "id": "zombie",
+       "name": "Zombie",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Zombie.png?be7d14"
+      },
+      {
+       "id": "zombie-twiggy",
+       "name": "Zombie (Twiggy)",
+       "note": "★"
+      },
+      {
+       "id": "zombie-torch",
+       "name": "Zombie (Torch)",
+       "note": "★"
+      },
+      {
+       "id": "zombie-swamp",
+       "name": "Zombie (Swamp)",
+       "note": "★"
+      },
+      {
+       "id": "zombie-pincushion",
+       "name": "Zombie (Pincushion)",
+       "note": "★"
+      },
+      {
+       "id": "possessed-armor",
+       "name": "Possessed Armor",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Possessed_Armor.png?87f4ab"
+      },
+      {
+       "id": "werewolf",
+       "name": "Werewolf",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Werewolf.png?6de69e"
+      },
+      {
+       "id": "wraith",
+       "name": "Wraith",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Wraith.png?db1adf"
+      },
+      {
+       "id": "eye-of-cthulhu",
+       "name": "Eye of Cthulhu",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Eye_of_Cthulhu.png/64px-Eye_of_Cthulhu.png?ccceac"
+      },
+      {
+       "id": "servant-of-cthulhu",
+       "name": "Servant of Cthulhu",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Servant_of_Cthulhu.png?1205b1"
+      },
+      {
+       "id": "retinazer",
+       "name": "Retinazer",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Retinazer.png/64px-Retinazer.png?51913f"
+      },
+      {
+       "id": "spazmatism",
+       "name": "Spazmatism",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Spazmatism.png/64px-Spazmatism.png?57edaf"
+      },
+      {
+       "id": "the-destroyer",
+       "name": "The Destroyer",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/The_Destroyer.png/64px-The_Destroyer.png?587d63"
+      },
+      {
+       "id": "probe",
+       "name": "Probe",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Probe.png?3e52fd"
+      },
+      {
+       "id": "skeletron-prime",
+       "name": "Skeletron Prime",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Skeletron_Prime.png/64px-Skeletron_Prime.png?b252d0"
+      },
+      {
+       "id": "moon-lord",
+       "name": "Moon Lord",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Moon_Lord.png/64px-Moon_Lord.png?eb311d"
+      }
+     ]
+    },
+    {
+     "name": "Graveyard",
+     "items": [
+      {
+       "id": "rat",
+       "name": "Rat",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Rat.png?fd7374"
+      },
+      {
+       "id": "maggot",
+       "name": "Maggot",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Maggot.png?9293c1"
+      },
+      {
+       "id": "hoppin-jack",
+       "name": "Hoppin' Jack",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Hoppin%27_Jack.png?83f7ef"
+      },
+      {
+       "id": "maggot-zombie",
+       "name": "Maggot Zombie",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Maggot_Zombie.png?47f266"
+      },
+      {
+       "id": "moss-zombie",
+       "name": "Moss Zombie",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/Moss_Zombie.png?9f6ad0"
+      },
+      {
+       "id": "raven",
+       "name": "Raven",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Raven.png?6de5f0"
+      },
+      {
+       "id": "ghost-enemy",
+       "name": "Ghost (enemy)",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Ghost_%28enemy%29.png?528be4"
+      },
+      {
+       "id": "statue-enemy",
+       "name": "Statue (enemy)",
+       "note": "★★★★★",
+       "image": "https://terraria.wiki.gg/images/Armor_Statue_%28placed%29.png?a7830b"
+      }
+     ]
+    },
+    {
+     "name": "Underground Mushroom",
+     "items": [
+      {
+       "id": "truffle-worm",
+       "name": "Truffle Worm",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Truffle_Worm.png?d64925"
+      },
+      {
+       "id": "spore-skeleton",
+       "name": "Spore Skeleton",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Spore_Skeleton.png?e1b151"
+      },
+      {
+       "id": "spore-bat",
+       "name": "Spore Bat",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Spore_Bat.png?1fabff"
+      }
+     ]
+    },
+    {
+     "name": "The Underworld",
+     "items": [
+      {
+       "id": "lavafly",
+       "name": "Lavafly",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Lavafly.png?8dd396"
+      },
+      {
+       "id": "hell-butterfly",
+       "name": "Hell Butterfly",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Hell_Butterfly.png?2cfaf9"
+      },
+      {
+       "id": "magma-snail",
+       "name": "Magma Snail",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Magma_Snail.png?e849c1"
+      },
+      {
+       "id": "lava-slime",
+       "name": "Lava Slime",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Lava_Slime.png?c94dff"
+      },
+      {
+       "id": "tortured-soul",
+       "name": "Tortured Soul",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Tortured_Soul.png?cef68d"
+      },
+      {
+       "id": "bone-serpent",
+       "name": "Bone Serpent",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Bone_Serpent.png/64px-Bone_Serpent.png?3d464b"
+      },
+      {
+       "id": "fire-imp",
+       "name": "Fire Imp",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Fire_Imp.png?54f80f"
+      },
+      {
+       "id": "hellbat",
+       "name": "Hellbat",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Hellbat.png?6db156"
+      },
+      {
+       "id": "demon",
+       "name": "Demon",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Demon.png/64px-Demon.png?8521ae"
+      },
+      {
+       "id": "voodoo-demon",
+       "name": "Voodoo Demon",
+       "note": "★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/thumb/Voodoo_Demon.png/64px-Voodoo_Demon.png?d8d554"
+      },
+      {
+       "id": "lava-bat",
+       "name": "Lava Bat",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Lava_Bat.png?5e64a1"
+      },
+      {
+       "id": "red-devil",
+       "name": "Red Devil",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Red_Devil.png/64px-Red_Devil.png?af9971"
+      },
+      {
+       "id": "wall-of-flesh",
+       "name": "Wall of Flesh",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Wall_of_Flesh.png/64px-Wall_of_Flesh.png?e37f51"
+      },
+      {
+       "id": "leech",
+       "name": "Leech",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/thumb/Leech.png/64px-Leech.png?1b0226"
+      },
+      {
+       "id": "the-hungry-attached",
+       "name": "The Hungry (Attached)",
+       "note": "★★"
+      },
+      {
+       "id": "the-hungry-flying",
+       "name": "The Hungry (Flying)",
+       "note": "★★"
+      }
+     ]
+    },
+    {
+     "name": "Rain",
+     "items": [
+      {
+       "id": "umbrella-slime",
+       "name": "Umbrella Slime",
+       "note": "★★ · Surface",
+       "image": "https://terraria.wiki.gg/images/Umbrella_Slime.png?87710e"
+      },
+      {
+       "id": "flying-fish",
+       "name": "Flying Fish",
+       "note": "★★ · Surface",
+       "image": "https://terraria.wiki.gg/images/Flying_Fish.png?90bef8"
+      },
+      {
+       "id": "angry-nimbus",
+       "name": "Angry Nimbus",
+       "note": "★★★ · Surface",
+       "image": "https://terraria.wiki.gg/images/Angry_Nimbus.png?6ad9ee"
+      },
+      {
+       "id": "raincoat-zombie",
+       "name": "Raincoat Zombie",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Raincoat_Zombie.png?ac86a2"
+      },
+      {
+       "id": "ice-golem",
+       "name": "Ice Golem",
+       "note": "★★★★★ · Rare · Snow",
+       "image": "https://terraria.wiki.gg/images/Ice_Golem.png?cef0ab"
+      },
+      {
+       "id": "rainbow-slime",
+       "name": "Rainbow Slime",
+       "note": "★★★★ · Rare · The Hallow",
+       "image": "https://terraria.wiki.gg/images/thumb/Rainbow_Slime.png/64px-Rainbow_Slime.png?882fe6"
+      }
+     ]
+    },
+    {
+     "name": "Blood Moon",
+     "items": [
+      {
+       "id": "corrupt-bunny",
+       "name": "Corrupt Bunny",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Corrupt_Bunny.png?3764a7"
+      },
+      {
+       "id": "corrupt-penguin",
+       "name": "Corrupt Penguin",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Corrupt_Penguin.png?d433a3"
+      },
+      {
+       "id": "vicious-bunny",
+       "name": "Vicious Bunny",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Vicious_Bunny.png?62101f"
+      },
+      {
+       "id": "vicious-penguin",
+       "name": "Vicious Penguin",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Vicious_Penguin.png?eb1a6a"
+      },
+      {
+       "id": "blood-zombie",
+       "name": "Blood Zombie",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Blood_Zombie.png?b10da7"
+      },
+      {
+       "id": "the-groom",
+       "name": "The Groom",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/The_Groom.png?4d55c7"
+      },
+      {
+       "id": "the-bride",
+       "name": "The Bride",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/The_Bride.png?ee44eb"
+      },
+      {
+       "id": "zombie-merman",
+       "name": "Zombie Merman",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Zombie_Merman.png?d4f510"
+      },
+      {
+       "id": "clown",
+       "name": "Clown",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Clown.png?546121"
+      },
+      {
+       "id": "blood-squid",
+       "name": "Blood Squid",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Blood_Squid.png?cd7f22"
+      },
+      {
+       "id": "blood-eel",
+       "name": "Blood Eel",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/thumb/Blood_Eel.png/64px-Blood_Eel.png?6ee2dd"
+      },
+      {
+       "id": "corrupt-goldfish",
+       "name": "Corrupt Goldfish",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Corrupt_Goldfish.png?e4ec46"
+      },
+      {
+       "id": "vicious-goldfish",
+       "name": "Vicious Goldfish",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Vicious_Goldfish.png?6cdbc7"
+      },
+      {
+       "id": "drippler",
+       "name": "Drippler",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Drippler.png?950dfd"
+      },
+      {
+       "id": "chattering-teeth-bomb",
+       "name": "Chattering Teeth Bomb",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Chattering_Teeth_Bomb.png?326cd4"
+      },
+      {
+       "id": "wandering-eye-fish",
+       "name": "Wandering Eye Fish",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Wandering_Eye_Fish.png?cc0b6e"
+      },
+      {
+       "id": "hemogoblin-shark",
+       "name": "Hemogoblin Shark",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/thumb/Hemogoblin_Shark.png/64px-Hemogoblin_Shark.png?26c083"
+      },
+      {
+       "id": "dreadnautilus",
+       "name": "Dreadnautilus",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/thumb/Dreadnautilus.png/64px-Dreadnautilus.png?c3a43b"
+      }
+     ]
+    },
+    {
+     "name": "Granite",
+     "items": [
+      {
+       "id": "granite-golem",
+       "name": "Granite Golem",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Granite_Golem.png?dcbe02"
+      },
+      {
+       "id": "granite-elemental",
+       "name": "Granite Elemental",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Granite_Elemental.png?59f9fb"
+      }
+     ]
+    },
+    {
+     "name": "Marble",
+     "items": [
+      {
+       "id": "hoplite",
+       "name": "Hoplite",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Hoplite.png?b09260"
+      },
+      {
+       "id": "medusa",
+       "name": "Medusa",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Medusa.png?c81937"
+      }
+     ]
+    },
+    {
+     "name": "Spider Nest",
+     "items": [
+      {
+       "id": "wall-creeper",
+       "name": "Wall Creeper",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Wall_Creeper.png?66f82a"
+      },
+      {
+       "id": "black-recluse",
+       "name": "Black Recluse",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Black_Recluse.png?2140c1"
+      }
+     ]
+    },
+    {
+     "name": "Underground Snow",
+     "items": [
+      {
+       "id": "spiked-ice-slime",
+       "name": "Spiked Ice Slime",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Spiked_Ice_Slime.png?744d30"
+      },
+      {
+       "id": "cyan-beetle",
+       "name": "Cyan Beetle",
+       "note": "★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Cyan_Beetle.png?ad469b"
+      },
+      {
+       "id": "undead-viking",
+       "name": "Undead Viking",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Undead_Viking.png?18d477"
+      },
+      {
+       "id": "snow-flinx",
+       "name": "Snow Flinx",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Snow_Flinx.png?2c95bb"
+      },
+      {
+       "id": "armored-viking",
+       "name": "Armored Viking",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Armored_Viking.png?bf54bb"
+      },
+      {
+       "id": "icy-merman",
+       "name": "Icy Merman",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Icy_Merman.png?909968"
+      },
+      {
+       "id": "ice-bat",
+       "name": "Ice Bat",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Ice_Bat.png?35fae7"
+      },
+      {
+       "id": "ice-mimic",
+       "name": "Ice Mimic",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Ice_Mimic.png?4845d6"
+      },
+      {
+       "id": "ice-tortoise",
+       "name": "Ice Tortoise",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Ice_Tortoise.png/64px-Ice_Tortoise.png?122443"
+      }
+     ]
+    },
+    {
+     "name": "Underground Desert",
+     "items": [
+      {
+       "id": "sand-slime",
+       "name": "Sand Slime",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Sand_Slime.png?c14b80"
+      },
+      {
+       "id": "antlion-larva",
+       "name": "Antlion Larva",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Antlion_Larva.png?342086"
+      },
+      {
+       "id": "giant-antlion-charger",
+       "name": "Giant Antlion Charger",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Giant_Antlion_Charger.png/64px-Giant_Antlion_Charger.png?44e716"
+      },
+      {
+       "id": "ghoul",
+       "name": "Ghoul",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Ghoul.png?45caff"
+      },
+      {
+       "id": "basilisk",
+       "name": "Basilisk",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Basilisk.png/64px-Basilisk.png?c67213"
+      },
+      {
+       "id": "tomb-crawler",
+       "name": "Tomb Crawler",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/thumb/Tomb_Crawler.png/64px-Tomb_Crawler.png?2d673c"
+      },
+      {
+       "id": "sand-poacher",
+       "name": "Sand Poacher",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Sand_Poacher.png?405084"
+      },
+      {
+       "id": "giant-antlion-swarmer",
+       "name": "Giant Antlion Swarmer",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Giant_Antlion_Swarmer.png/64px-Giant_Antlion_Swarmer.png?8e1429"
+      },
+      {
+       "id": "lamia",
+       "name": "Lamia",
+       "note": "★★ · Hallow Underground Desert",
+       "image": "https://terraria.wiki.gg/images/Lamia.png?b9d5bd"
+      }
+     ]
+    },
+    {
+     "name": "Underground Jungle",
+     "items": [
+      {
+       "id": "spiked-jungle-slime",
+       "name": "Spiked Jungle Slime",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Spiked_Jungle_Slime.png?f10a7b"
+      },
+      {
+       "id": "lac-beetle",
+       "name": "Lac Beetle",
+       "note": "★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Lac_Beetle.png?350271"
+      },
+      {
+       "id": "bee",
+       "name": "Bee",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Bee.png?3af4f0"
+      },
+      {
+       "id": "hornet",
+       "name": "Hornet",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Hornet.png?2789a3"
+      },
+      {
+       "id": "moss-hornet",
+       "name": "Moss Hornet",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Moss_Hornet.png?dd4eec"
+      },
+      {
+       "id": "moth",
+       "name": "Moth",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/thumb/Moth.png/64px-Moth.png?6e0e9b"
+      },
+      {
+       "id": "man-eater",
+       "name": "Man Eater",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Man_Eater.png/64px-Man_Eater.png?e46fe9"
+      },
+      {
+       "id": "jungle-creeper",
+       "name": "Jungle Creeper",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Jungle_Creeper.png?73cee6"
+      },
+      {
+       "id": "queen-bee",
+       "name": "Queen Bee",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Queen_Bee.png/64px-Queen_Bee.png?4653e4"
+      },
+      {
+       "id": "plantera",
+       "name": "Plantera",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Plantera.png/64px-Plantera.png?ea1d39"
+      }
+     ]
+    },
+    {
+     "name": "Meteor",
+     "items": [
+      {
+       "id": "meteor-head",
+       "name": "Meteor Head",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Meteor_Head.png?f444bb"
+      }
+     ]
+    },
+    {
+     "name": "Sky",
+     "items": [
+      {
+       "id": "wyvern",
+       "name": "Wyvern",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Wyvern.png/64px-Wyvern.png?8fa8f8"
+      },
+      {
+       "id": "harpy",
+       "name": "Harpy",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Harpy.png/64px-Harpy.png?191d98"
+      },
+      {
+       "id": "martian-probe",
+       "name": "Martian Probe",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Martian_Probe.png?4e053b"
+      }
+     ]
+    },
+    {
+     "name": "The Corruption",
+     "items": [
+      {
+       "id": "slimeling",
+       "name": "Slimeling",
+       "note": "★★ · Underground Corruption",
+       "image": "https://terraria.wiki.gg/images/Slimeling.png?745340"
+      },
+      {
+       "id": "corrupt-slime",
+       "name": "Corrupt Slime",
+       "note": "★★ · Underground Corruption",
+       "image": "https://terraria.wiki.gg/images/Corrupt_Slime.png?a30637"
+      },
+      {
+       "id": "eater-of-souls",
+       "name": "Eater of Souls",
+       "note": "★ · Underground Corruption",
+       "image": "https://terraria.wiki.gg/images/Eater_of_Souls.png?bcfc35"
+      },
+      {
+       "id": "corruptor",
+       "name": "Corruptor",
+       "note": "★★ · Underground Corruption",
+       "image": "https://terraria.wiki.gg/images/Corruptor.png?6e674a"
+      },
+      {
+       "id": "devourer",
+       "name": "Devourer",
+       "note": "★★ · Underground Corruption",
+       "image": "https://terraria.wiki.gg/images/thumb/Devourer.png/64px-Devourer.png?3d8bf9"
+      },
+      {
+       "id": "world-feeder",
+       "name": "World Feeder",
+       "note": "★★ · Underground Corruption",
+       "image": "https://terraria.wiki.gg/images/thumb/World_Feeder.png/64px-World_Feeder.png?137b4c"
+      },
+      {
+       "id": "slimer",
+       "name": "Slimer",
+       "note": "★★ · Underground Corruption",
+       "image": "https://terraria.wiki.gg/images/thumb/Slimer.png/64px-Slimer.png?8bb46b"
+      },
+      {
+       "id": "eater-of-worlds",
+       "name": "Eater of Worlds",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Eater_of_Worlds.png/64px-Eater_of_Worlds.png?d5f895"
+      }
+     ]
+    },
+    {
+     "name": "Underground Corruption",
+     "items": [
+      {
+       "id": "clinger",
+       "name": "Clinger",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Clinger.png/64px-Clinger.png?3c85c9"
+      },
+      {
+       "id": "cursed-hammer",
+       "name": "Cursed Hammer",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Cursed_Hammer.png/64px-Cursed_Hammer.png?8cd073"
+      },
+      {
+       "id": "corrupt-mimic",
+       "name": "Corrupt Mimic",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Corrupt_Mimic.png?75dec7"
+      }
+     ]
+    },
+    {
+     "name": "Corrupt Ice",
+     "items": [
+      {
+       "id": "pigron-corrupt",
+       "name": "Pigron (Corrupt)",
+       "note": "★★★"
+      }
+     ]
+    },
+    {
+     "name": "Corrupt Desert",
+     "items": [
+      {
+       "id": "bone-biter",
+       "name": "Bone Biter",
+       "note": "★★ · Sandstorm",
+       "image": "https://terraria.wiki.gg/images/thumb/Bone_Biter.png/64px-Bone_Biter.png?f0db18"
+      },
+      {
+       "id": "dark-mummy",
+       "name": "Dark Mummy",
+       "note": "★★ · Corrupt Underground Desert",
+       "image": "https://terraria.wiki.gg/images/Dark_Mummy.png?7ec326"
+      }
+     ]
+    },
+    {
+     "name": "Corrupt Underground Desert",
+     "items": [
+      {
+       "id": "vile-ghoul",
+       "name": "Vile Ghoul",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Vile_Ghoul.png?1ab1af"
+      },
+      {
+       "id": "desert-spirit",
+       "name": "Desert Spirit",
+       "note": "★★ · Crimson Underground Desert",
+       "image": "https://terraria.wiki.gg/images/Desert_Spirit.png?35f847"
+      }
+     ]
+    },
+    {
+     "name": "Crimson",
+     "items": [
+      {
+       "id": "crimslime",
+       "name": "Crimslime",
+       "note": "★★ · Underground Crimson",
+       "image": "https://terraria.wiki.gg/images/Crimslime.png?a6f8ad"
+      },
+      {
+       "id": "face-monster",
+       "name": "Face Monster",
+       "note": "★★ · Underground Crimson",
+       "image": "https://terraria.wiki.gg/images/Face_Monster.png?32958a"
+      },
+      {
+       "id": "crimera",
+       "name": "Crimera",
+       "note": "★ · Underground Crimson",
+       "image": "https://terraria.wiki.gg/images/Crimera.png?1f050e"
+      },
+      {
+       "id": "blood-feeder",
+       "name": "Blood Feeder",
+       "note": "★★ · Underground Crimson",
+       "image": "https://terraria.wiki.gg/images/Blood_Feeder.png?575f2d"
+      },
+      {
+       "id": "blood-jelly",
+       "name": "Blood Jelly",
+       "note": "★★ · Underground Crimson",
+       "image": "https://terraria.wiki.gg/images/Blood_Jelly.png?38f9b9"
+      },
+      {
+       "id": "blood-crawler",
+       "name": "Blood Crawler",
+       "note": "★★ · Underground Crimson",
+       "image": "https://terraria.wiki.gg/images/Blood_Crawler.png?5c6b7b"
+      },
+      {
+       "id": "herpling",
+       "name": "Herpling",
+       "note": "★★ · Underground Crimson",
+       "image": "https://terraria.wiki.gg/images/Herpling.png?c479ad"
+      },
+      {
+       "id": "brain-of-cthulhu",
+       "name": "Brain of Cthulhu",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Brain_of_Cthulhu.png/64px-Brain_of_Cthulhu.png?f1a66e"
+      },
+      {
+       "id": "creeper",
+       "name": "Creeper",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Creeper.png?9e082a"
+      }
+     ]
+    },
+    {
+     "name": "Underground Crimson",
+     "items": [
+      {
+       "id": "floaty-gross",
+       "name": "Floaty Gross",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Floaty_Gross.png?d2aa67"
+      },
+      {
+       "id": "ichor-sticker",
+       "name": "Ichor Sticker",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Ichor_Sticker.png?6a9daa"
+      },
+      {
+       "id": "crimson-axe",
+       "name": "Crimson Axe",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Crimson_Axe.png?5a4bf1"
+      },
+      {
+       "id": "crimson-mimic",
+       "name": "Crimson Mimic",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Crimson_Mimic.png?9a5346"
+      }
+     ]
+    },
+    {
+     "name": "Crimson Ice",
+     "items": [
+      {
+       "id": "pigron-crimson",
+       "name": "Pigron (Crimson)",
+       "note": "★★★"
+      }
+     ]
+    },
+    {
+     "name": "Crimson Desert",
+     "items": [
+      {
+       "id": "flesh-reaver",
+       "name": "Flesh Reaver",
+       "note": "★★ · Sandstorm",
+       "image": "https://terraria.wiki.gg/images/thumb/Flesh_Reaver.png/64px-Flesh_Reaver.png?ba0047"
+      },
+      {
+       "id": "blood-mummy",
+       "name": "Blood Mummy",
+       "note": "★★ · Crimson Underground Desert",
+       "image": "https://terraria.wiki.gg/images/Blood_Mummy.png?d699c7"
+      }
+     ]
+    },
+    {
+     "name": "Crimson Underground Desert",
+     "items": [
+      {
+       "id": "tainted-ghoul",
+       "name": "Tainted Ghoul",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Tainted_Ghoul.png?1282fd"
+      }
+     ]
+    },
+    {
+     "name": "Underground Hallow",
+     "items": [
+      {
+       "id": "illuminant-slime",
+       "name": "Illuminant Slime",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Illuminant_Slime.png?7f9593"
+      },
+      {
+       "id": "chaos-elemental",
+       "name": "Chaos Elemental",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Chaos_Elemental.png?d24dc5"
+      },
+      {
+       "id": "illuminant-bat",
+       "name": "Illuminant Bat",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Illuminant_Bat.png?a67b1e"
+      },
+      {
+       "id": "enchanted-sword-npc",
+       "name": "Enchanted Sword (NPC)",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Enchanted_Sword_%28NPC%29.png?452563"
+      },
+      {
+       "id": "hallowed-mimic",
+       "name": "Hallowed Mimic",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Hallowed_Mimic.png?1f5d40"
+      }
+     ]
+    },
+    {
+     "name": "Hallow Ice",
+     "items": [
+      {
+       "id": "pigron",
+       "name": "Pigron",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Corruption_Pigron.png/64px-Corruption_Pigron.png?50aa05"
+      }
+     ]
+    },
+    {
+     "name": "Hallow Desert",
+     "items": [
+      {
+       "id": "crystal-thresher",
+       "name": "Crystal Thresher",
+       "note": "★★ · Sandstorm",
+       "image": "https://terraria.wiki.gg/images/thumb/Crystal_Thresher.png/64px-Crystal_Thresher.png?2a38bf"
+      },
+      {
+       "id": "light-mummy",
+       "name": "Light Mummy",
+       "note": "★★ · Hallow Underground Desert",
+       "image": "https://terraria.wiki.gg/images/Light_Mummy.png?a0d2f1"
+      }
+     ]
+    },
+    {
+     "name": "Hallow Underground Desert",
+     "items": [
+      {
+       "id": "dreamer-ghoul",
+       "name": "Dreamer Ghoul",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Dreamer_Ghoul.png?d52a1e"
+      }
+     ]
+    },
+    {
+     "name": "The Temple",
+     "items": [
+      {
+       "id": "lihzahrd",
+       "name": "Lihzahrd",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Lihzahrd.png?2189ab"
+      },
+      {
+       "id": "flying-snake",
+       "name": "Flying Snake",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Flying_Snake.png?19b59f"
+      },
+      {
+       "id": "golem",
+       "name": "Golem",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Golem.png/64px-Golem.png?bdcdae"
+      }
+     ]
+    },
+    {
+     "name": "Goblins",
+     "items": [
+      {
+       "id": "goblin-peon",
+       "name": "Goblin Peon",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Goblin_Peon.png?6dd4e8"
+      },
+      {
+       "id": "goblin-thief",
+       "name": "Goblin Thief",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Goblin_Thief.png?73857e"
+      },
+      {
+       "id": "goblin-archer",
+       "name": "Goblin Archer",
+       "note": "★",
+       "image": "https://terraria.wiki.gg/images/Goblin_Archer.png?10efb1"
+      },
+      {
+       "id": "goblin-warrior",
+       "name": "Goblin Warrior",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Goblin_Warrior.png?f2b0f2"
+      },
+      {
+       "id": "goblin-warlock",
+       "name": "Goblin Warlock",
+       "note": "★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Goblin_Warlock.png?652eb9"
+      },
+      {
+       "id": "goblin-sorcerer",
+       "name": "Goblin Sorcerer",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Goblin_Sorcerer.png?f61f19"
+      },
+      {
+       "id": "shadowflame-apparition",
+       "name": "Shadowflame Apparition",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Shadowflame_Apparition.png?4cb569"
+      }
+     ]
+    },
+    {
+     "name": "Old Ones Army",
+     "items": [
+      {
+       "id": "old-one-s-skeleton",
+       "name": "Old One's Skeleton",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Old_One%27s_Skeleton.png?4adfc4"
+      },
+      {
+       "id": "etherian-goblin",
+       "name": "Etherian Goblin",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Etherian_Goblin.png?f7655f"
+      },
+      {
+       "id": "etherian-goblin-bomber",
+       "name": "Etherian Goblin Bomber",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Etherian_Goblin_Bomber.png?659bae"
+      },
+      {
+       "id": "kobold",
+       "name": "Kobold",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Kobold.png?486847"
+      },
+      {
+       "id": "etherian-javelin-thrower",
+       "name": "Etherian Javelin Thrower",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Etherian_Javelin_Thrower.png?3a72c4"
+      },
+      {
+       "id": "wither-beast",
+       "name": "Wither Beast",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Wither_Beast.png?cd998c"
+      },
+      {
+       "id": "drakin",
+       "name": "Drakin",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Drakin.png/64px-Drakin.png?64b05e"
+      },
+      {
+       "id": "ogre",
+       "name": "Ogre",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Ogre.png/64px-Ogre.png?fc1b22"
+      },
+      {
+       "id": "kobold-glider",
+       "name": "Kobold Glider",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Kobold_Glider.png/64px-Kobold_Glider.png?642150"
+      },
+      {
+       "id": "etherian-wyvern",
+       "name": "Etherian Wyvern",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Etherian_Wyvern.png?d3a2b0"
+      },
+      {
+       "id": "dark-mage",
+       "name": "Dark Mage",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Dark_Mage.png/64px-Dark_Mage.png?7889e4"
+      },
+      {
+       "id": "betsy",
+       "name": "Betsy",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Betsy.png/64px-Betsy.png?f89f2c"
+      },
+      {
+       "id": "etherian-lightning-bug",
+       "name": "Etherian Lightning Bug",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Etherian_Lightning_Bug.png?e01d9a"
+      }
+     ]
+    },
+    {
+     "name": "Pirates",
+     "items": [
+      {
+       "id": "pirate-deadeye",
+       "name": "Pirate Deadeye",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Pirate_Deadeye.png?f7f8c8"
+      },
+      {
+       "id": "pirate-deckhand",
+       "name": "Pirate Deckhand",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Pirate_Deckhand.png?6c6185"
+      },
+      {
+       "id": "pirate-crossbower",
+       "name": "Pirate Crossbower",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Pirate_Crossbower.png?8b6aec"
+      },
+      {
+       "id": "pirate-corsair",
+       "name": "Pirate Corsair",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Pirate_Corsair.png?ac3235"
+      },
+      {
+       "id": "pirate-captain",
+       "name": "Pirate Captain",
+       "note": "★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Pirate_Captain.png?c459e1"
+      },
+      {
+       "id": "parrot",
+       "name": "Parrot",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Parrot.png?53fb5e"
+      },
+      {
+       "id": "flying-dutchman",
+       "name": "Flying Dutchman",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Flying_Dutchman.png/64px-Flying_Dutchman.png?2c1e9a"
+      }
+     ]
+    },
+    {
+     "name": "Martian",
+     "items": [
+      {
+       "id": "brain-scrambler",
+       "name": "Brain Scrambler",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Brain_Scrambler.png?195661"
+      },
+      {
+       "id": "ray-gunner",
+       "name": "Ray Gunner",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Ray_Gunner.png?f26661"
+      },
+      {
+       "id": "martian-engineer",
+       "name": "Martian Engineer",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Martian_Engineer.png?899248"
+      },
+      {
+       "id": "martian-officer",
+       "name": "Martian Officer",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Martian_Officer.png?5b2749"
+      },
+      {
+       "id": "gigazapper",
+       "name": "Gigazapper",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Gigazapper.png?704ae9"
+      },
+      {
+       "id": "scutlix",
+       "name": "Scutlix",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Scutlix.png/64px-Scutlix.png?1e6481"
+      },
+      {
+       "id": "gray-grunt",
+       "name": "Gray Grunt",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Gray_Grunt.png?472a68"
+      },
+      {
+       "id": "martian-walker",
+       "name": "Martian Walker",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Martian_Walker.png/64px-Martian_Walker.png?69c7f8"
+      },
+      {
+       "id": "tesla-turret",
+       "name": "Tesla Turret",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Tesla_Turret.png?baf72b"
+      },
+      {
+       "id": "martian-drone",
+       "name": "Martian Drone",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Martian_Drone.png?fe3886"
+      },
+      {
+       "id": "scutlix-gunner",
+       "name": "Scutlix Gunner",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Scutlix_Gunner.png?31fde4"
+      },
+      {
+       "id": "martian-saucer",
+       "name": "Martian Saucer",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Martian_Saucer.png/64px-Martian_Saucer.png?540402"
+      }
+     ]
+    },
+    {
+     "name": "Eclipse",
+     "items": [
+      {
+       "id": "fritz",
+       "name": "Fritz",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Fritz.png?610ffa"
+      },
+      {
+       "id": "frankenstein",
+       "name": "Frankenstein",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Frankenstein.png?cddfb6"
+      },
+      {
+       "id": "creature-from-the-deep",
+       "name": "Creature from the Deep",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Creature_from_the_Deep.png?56bef0"
+      },
+      {
+       "id": "swamp-thing",
+       "name": "Swamp Thing",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Swamp_Thing.png?e2d675"
+      },
+      {
+       "id": "dr-man-fly",
+       "name": "Dr. Man Fly",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Dr._Man_Fly.png?9c4801"
+      },
+      {
+       "id": "the-possessed",
+       "name": "The Possessed",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/The_Possessed.png?e3a568"
+      },
+      {
+       "id": "psycho",
+       "name": "Psycho",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Psycho.png?1361f8"
+      },
+      {
+       "id": "butcher",
+       "name": "Butcher",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Butcher.png?d07111"
+      },
+      {
+       "id": "vampire",
+       "name": "Vampire",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Vampire.png?bc675a"
+      },
+      {
+       "id": "eyezor",
+       "name": "Eyezor",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/Eyezor.png?5b2538"
+      },
+      {
+       "id": "nailhead",
+       "name": "Nailhead",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Nailhead.png?54acb2"
+      },
+      {
+       "id": "reaper",
+       "name": "Reaper",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Reaper.png?757c9c"
+      },
+      {
+       "id": "deadly-sphere",
+       "name": "Deadly Sphere",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Deadly_Sphere.png?4f0e0f"
+      },
+      {
+       "id": "mothron",
+       "name": "Mothron",
+       "note": "★★★★★ · Rare",
+       "image": "https://terraria.wiki.gg/images/thumb/Mothron.png/64px-Mothron.png?750ed0"
+      },
+      {
+       "id": "baby-mothron",
+       "name": "Baby Mothron",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Baby_Mothron.png?2d426f"
+      }
+     ]
+    },
+    {
+     "name": "Pumpkin Moon",
+     "items": [
+      {
+       "id": "scarecrow-cloth-face-stick",
+       "name": "Scarecrow (Cloth Face Stick)",
+       "note": "★★"
+      },
+      {
+       "id": "scarecrow-cloth-face",
+       "name": "Scarecrow (Cloth Face)",
+       "note": "★★"
+      },
+      {
+       "id": "scarecrow-guy-fawkes-stick",
+       "name": "Scarecrow (Guy Fawkes Stick)",
+       "note": "★★"
+      },
+      {
+       "id": "scarecrow-guy-fawkes",
+       "name": "Scarecrow (Guy Fawkes)",
+       "note": "★★"
+      },
+      {
+       "id": "scarecrow-cloth-hat-stick",
+       "name": "Scarecrow (Cloth Hat Stick)",
+       "note": "★★"
+      },
+      {
+       "id": "scarecrow-cloth-hat",
+       "name": "Scarecrow (Cloth Hat)",
+       "note": "★★"
+      },
+      {
+       "id": "scarecrow-pumpkin-hat-stick",
+       "name": "Scarecrow (Pumpkin Hat Stick)",
+       "note": "★★"
+      },
+      {
+       "id": "scarecrow-pumpkin-hat",
+       "name": "Scarecrow (Pumpkin Hat)",
+       "note": "★★"
+      },
+      {
+       "id": "scarecrow-pumpkin-head-stick",
+       "name": "Scarecrow (Pumpkin Head Stick)",
+       "note": "★★"
+      },
+      {
+       "id": "scarecrow-pumpkin-head",
+       "name": "Scarecrow (Pumpkin Head)",
+       "note": "★★"
+      },
+      {
+       "id": "splinterling",
+       "name": "Splinterling",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Splinterling.png?4e6aa1"
+      },
+      {
+       "id": "poltergeist",
+       "name": "Poltergeist",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Poltergeist.png?1c2c8c"
+      },
+      {
+       "id": "hellhound",
+       "name": "Hellhound",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Hellhound.png?492149"
+      },
+      {
+       "id": "headless-horseman",
+       "name": "Headless Horseman",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Headless_Horseman.png/64px-Headless_Horseman.png?d987b6"
+      },
+      {
+       "id": "mourning-wood",
+       "name": "Mourning Wood",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Mourning_Wood.png/64px-Mourning_Wood.png?fa98ed"
+      },
+      {
+       "id": "pumpking",
+       "name": "Pumpking",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Pumpking.png/64px-Pumpking.png?f79e13"
+      }
+     ]
+    },
+    {
+     "name": "Frost Moon",
+     "items": [
+      {
+       "id": "zombie-elf-girl",
+       "name": "Zombie Elf (Girl)",
+       "note": "★★"
+      },
+      {
+       "id": "zombie-elf",
+       "name": "Zombie Elf",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Zombie_Elf.png?70aba7"
+      },
+      {
+       "id": "zombie-elf-beard",
+       "name": "Zombie Elf (Beard)",
+       "note": "★★"
+      },
+      {
+       "id": "gingerbread-man",
+       "name": "Gingerbread Man",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Gingerbread_Man.png?4b84db"
+      },
+      {
+       "id": "elf-archer",
+       "name": "Elf Archer",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Elf_Archer.png?dce26b"
+      },
+      {
+       "id": "nutcracker",
+       "name": "Nutcracker",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Nutcracker.png?858812"
+      },
+      {
+       "id": "krampus",
+       "name": "Krampus",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Krampus.png/64px-Krampus.png?7d448c"
+      },
+      {
+       "id": "yeti",
+       "name": "Yeti",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/Yeti.png?ad325a"
+      },
+      {
+       "id": "present-mimic",
+       "name": "Present Mimic",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Present_Mimic.png?d42269"
+      },
+      {
+       "id": "everscream",
+       "name": "Everscream",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Everscream.png/64px-Everscream.png?78fd47"
+      },
+      {
+       "id": "ice-queen",
+       "name": "Ice Queen",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Ice_Queen.png/64px-Ice_Queen.png?4398de"
+      },
+      {
+       "id": "santa-nk1",
+       "name": "Santa-NK1",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Santa-NK1.png/64px-Santa-NK1.png?991390"
+      },
+      {
+       "id": "elf-copter",
+       "name": "Elf Copter",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Elf_Copter.png/64px-Elf_Copter.png?9b5815"
+      },
+      {
+       "id": "flocko",
+       "name": "Flocko",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Flocko.png?24f29b"
+      }
+     ]
+    },
+    {
+     "name": "Halloween",
+     "items": [
+      {
+       "id": "slime-bunny-mask",
+       "name": "Slime (Bunny Mask)",
+       "note": "★★★ · Surface"
+      },
+      {
+       "id": "demon-eye-spaceship",
+       "name": "Demon Eye (Spaceship)",
+       "note": "★★★"
+      },
+      {
+       "id": "demon-eye-owl-mask",
+       "name": "Demon Eye (Owl Mask)",
+       "note": "★★★"
+      },
+      {
+       "id": "zombie-doctor",
+       "name": "Zombie (Doctor)",
+       "note": "★★★"
+      },
+      {
+       "id": "zombie-superman",
+       "name": "Zombie (Superman)",
+       "note": "★★★"
+      },
+      {
+       "id": "zombie-pixie",
+       "name": "Zombie (Pixie)",
+       "note": "★★★"
+      },
+      {
+       "id": "skeleton-astronaut",
+       "name": "Skeleton (Astronaut)",
+       "note": "★★★ · Caverns"
+      },
+      {
+       "id": "skeleton-alien",
+       "name": "Skeleton (Alien)",
+       "note": "★★★ · Caverns"
+      },
+      {
+       "id": "skeleton-top-hat",
+       "name": "Skeleton (Top Hat)",
+       "note": "★★★ · Caverns"
+      }
+     ]
+    },
+    {
+     "name": "Christmas",
+     "items": [
+      {
+       "id": "zombie-xmas",
+       "name": "Zombie (Xmas)",
+       "note": "★★★"
+      },
+      {
+       "id": "zombie-sweater",
+       "name": "Zombie (Sweater)",
+       "note": "★★★"
+      }
+     ]
+    },
+    {
+     "name": "Frost Legion",
+     "items": [
+      {
+       "id": "snowman-gangsta",
+       "name": "Snowman Gangsta",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Snowman_Gangsta.png?b981d8"
+      },
+      {
+       "id": "snow-balla",
+       "name": "Snow Balla",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Snow_Balla.png?e3521a"
+      },
+      {
+       "id": "mister-stabby",
+       "name": "Mister Stabby",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Mister_Stabby.png?999f59"
+      }
+     ]
+    },
+    {
+     "name": "Nebula Pillar",
+     "items": [
+      {
+       "id": "predictor",
+       "name": "Predictor",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Predictor.png?54cf75"
+      },
+      {
+       "id": "evolution-beast",
+       "name": "Evolution Beast",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Evolution_Beast.png?159705"
+      },
+      {
+       "id": "brain-suckler",
+       "name": "Brain Suckler",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Brain_Suckler.png?b2bdb5"
+      },
+      {
+       "id": "nebula-floater",
+       "name": "Nebula Floater",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Nebula_Floater.png?26b8ed"
+      },
+      {
+       "id": "nebula-pillar",
+       "name": "Nebula Pillar",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Nebula_Pillar.png/64px-Nebula_Pillar.png?e8cebc"
+      }
+     ]
+    },
+    {
+     "name": "Solar Pillar",
+     "items": [
+      {
+       "id": "drakomire",
+       "name": "Drakomire",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Drakomire.png/64px-Drakomire.png?655998"
+      },
+      {
+       "id": "selenian",
+       "name": "Selenian",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Selenian.png?bf45b1"
+      },
+      {
+       "id": "drakanian",
+       "name": "Drakanian",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Drakanian.png/64px-Drakanian.png?e94f62"
+      },
+      {
+       "id": "crawltipede",
+       "name": "Crawltipede",
+       "note": "★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Crawltipede.png/64px-Crawltipede.png?899b3a"
+      },
+      {
+       "id": "sroller",
+       "name": "Sroller",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Sroller.png?bc6e3d"
+      },
+      {
+       "id": "corite",
+       "name": "Corite",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Corite.png?83a50c"
+      },
+      {
+       "id": "drakomire-rider",
+       "name": "Drakomire Rider",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Drakomire_Rider.png/64px-Drakomire_Rider.png?e74207"
+      },
+      {
+       "id": "solar-pillar",
+       "name": "Solar Pillar",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Solar_Pillar.png/64px-Solar_Pillar.png?92484c"
+      }
+     ]
+    },
+    {
+     "name": "Vortex Pillar",
+     "items": [
+      {
+       "id": "alien-larva",
+       "name": "Alien Larva",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Alien_Larva.png?acbcf1"
+      },
+      {
+       "id": "alien-hornet",
+       "name": "Alien Hornet",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Alien_Hornet.png?a78f79"
+      },
+      {
+       "id": "vortexian",
+       "name": "Vortexian",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Vortexian.png?c3e16f"
+      },
+      {
+       "id": "storm-diver",
+       "name": "Storm Diver",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Storm_Diver.png?f55407"
+      },
+      {
+       "id": "alien-queen",
+       "name": "Alien Queen",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Alien_Queen.png?b1c66b"
+      },
+      {
+       "id": "vortex-pillar",
+       "name": "Vortex Pillar",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Vortex_Pillar.png/64px-Vortex_Pillar.png?f063b4"
+      }
+     ]
+    },
+    {
+     "name": "Stardust Pillar",
+     "items": [
+      {
+       "id": "stargazer",
+       "name": "Stargazer",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Stargazer.png?d5be18"
+      },
+      {
+       "id": "twinkle-popper",
+       "name": "Twinkle Popper",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Twinkle_Popper.png?4140e2"
+      },
+      {
+       "id": "milkyway-weaver",
+       "name": "Milkyway Weaver",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Milkyway_Weaver.png/64px-Milkyway_Weaver.png?e1012e"
+      },
+      {
+       "id": "star-cell",
+       "name": "Star Cell",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Star_Cell.png?79920d"
+      },
+      {
+       "id": "mini-star-cell",
+       "name": "Mini Star Cell",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/Mini_Star_Cell.png?fbd394"
+      },
+      {
+       "id": "flow-invader",
+       "name": "Flow Invader",
+       "note": "★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Flow_Invader.png/64px-Flow_Invader.png?c3091b"
+      },
+      {
+       "id": "stardust-pillar",
+       "name": "Stardust Pillar",
+       "note": "★★★★",
+       "image": "https://terraria.wiki.gg/images/thumb/Stardust_Pillar.png/64px-Stardust_Pillar.png?674bd2"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

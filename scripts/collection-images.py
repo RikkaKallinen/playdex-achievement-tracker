@@ -36,6 +36,13 @@ wikis = {
     "palworld": ("palworld.wiki.gg", ["{name} icon.png", "{name}.png"]),
     "slime-rancher": ("slimerancher.fandom.com", ["{name}.png", "{name} SP.png"]),
     "subnautica": ("subnautica.fandom.com", ["{name}.png"]),
+    "dinkum": ("dinkum.fandom.com", ["Inv {name}.png", "{name}.png"]),
+    "dredge": ("dredge.wiki.gg", ["{name}.png"]),
+    "terraria": ("terraria.wiki.gg", ["{name}.png", "{name}.gif"]),
+    "subnautica-below-zero": ("subnautica.fandom.com", ["{name} (Below Zero).png", "{name}.png"]),
+    "slime-rancher-2": ("slimerancher.fandom.com", ["{name} SR2.png", "{name}SR2.png", "Icon{joined}SR2.png", "{name}.png"]),
+    "planet-zoo": ("planetzoo.fandom.com", ["{name}.png"]),
+    "planet-zoo-2": ("planetzoo.fandom.com", ["PZ2{joined} Zoopedia.webp", "{name}.png"]),
 }
 
 

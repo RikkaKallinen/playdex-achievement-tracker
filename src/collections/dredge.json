@@ -1,0 +1,1547 @@
+{
+ "game": "DREDGE",
+ "source": "https://dredge.wiki.gg/wiki/Fish",
+ "maps": {
+  "base": "DREDGE",
+  "choices": [
+   {
+    "name": "DREDGE"
+   },
+   {
+    "name": "The Pale Reach"
+   },
+   {
+    "name": "The Iron Rig"
+   }
+  ],
+  "showing": "Showing fish from",
+  "button": "Choose DLC",
+  "hint": "Own The Pale Reach or The Iron Rig? Add it and its fish and aberrations get their own lists."
+ },
+ "lists": [
+  {
+   "id": "fish",
+   "name": "Fish",
+   "about": "Catch every fish",
+   "achievement": "Master Angler",
+   "groups": [
+    {
+     "name": "The Marrows",
+     "items": [
+      {
+       "id": "blue-mackerel",
+       "name": "Blue Mackerel",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Blue_Mackerel.png/64px-Blue_Mackerel.png?a5b733"
+      },
+      {
+       "id": "cod",
+       "name": "Cod",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Cod.png/64px-Cod.png?76ddf0"
+      },
+      {
+       "id": "arrow-squid",
+       "name": "Arrow Squid",
+       "note": "Coastal · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Arrow_Squid.png/64px-Arrow_Squid.png?3974ec"
+      },
+      {
+       "id": "grey-eel",
+       "name": "Grey Eel",
+       "note": "Shallow · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Grey_Eel.png/64px-Grey_Eel.png?fc6187"
+      },
+      {
+       "id": "gulf-flounder",
+       "name": "Gulf Flounder",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Gulf_Flounder.png/64px-Gulf_Flounder.png?6ff6ac"
+      },
+      {
+       "id": "black-grouper",
+       "name": "Black Grouper",
+       "note": "Shallow · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Black_Grouper.png/64px-Black_Grouper.png?c19d7a"
+      },
+      {
+       "id": "stingray",
+       "name": "Stingray",
+       "note": "Shallow · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Stingray.png/64px-Stingray.png?730c2b"
+      },
+      {
+       "id": "sailfish",
+       "name": "Sailfish",
+       "note": "Oceanic · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Sailfish.png/64px-Sailfish.png?bc08cf"
+      },
+      {
+       "id": "bronze-whaler",
+       "name": "Bronze Whaler",
+       "note": "Oceanic · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Bronze_Whaler.png/64px-Bronze_Whaler.png?a0478b"
+      },
+      {
+       "id": "blacktip-reef-shark",
+       "name": "Blacktip Reef Shark",
+       "note": "Oceanic · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Blacktip_Reef_Shark.png/64px-Blacktip_Reef_Shark.png?40c031"
+      },
+      {
+       "id": "common-crab",
+       "name": "Common Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Common_crab.png/64px-Common_crab.png?dd2cef"
+      },
+      {
+       "id": "fiddler-crab",
+       "name": "Fiddler Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Fiddler_Crab.png/64px-Fiddler_Crab.png?719865"
+      },
+      {
+       "id": "sea-cucumber",
+       "name": "Sea Cucumber",
+       "note": "Crab · Any"
+      }
+     ]
+    },
+    {
+     "name": "Gale Cliffs",
+     "items": [
+      {
+       "id": "oceanic-perch",
+       "name": "Oceanic Perch",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Oceanic_Perch.png/64px-Oceanic_Perch.png?7a369e"
+      },
+      {
+       "id": "tiger-mackerel",
+       "name": "Tiger Mackerel",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Tiger_Mackerel.png/64px-Tiger_Mackerel.png?6886c9"
+      },
+      {
+       "id": "black-sea-bass",
+       "name": "Black Sea Bass",
+       "note": "Coastal · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Black_Sea_Bass.png/64px-Black_Sea_Bass.png?85b18e"
+      },
+      {
+       "id": "stonefish",
+       "name": "Stonefish",
+       "note": "Shallow · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Stonefish.png/64px-Stonefish.png?d9a483"
+      },
+      {
+       "id": "blackmouth-salmon",
+       "name": "Blackmouth Salmon",
+       "note": "Coastal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Blackmouth_Salmon.png/64px-Blackmouth_Salmon.png?e32f6f"
+      },
+      {
+       "id": "conger-eel",
+       "name": "Conger Eel",
+       "note": "Shallow · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Conger_Eel.png/64px-Conger_Eel.png?b95cca"
+      },
+      {
+       "id": "devil-ray",
+       "name": "Devil Ray",
+       "note": "Oceanic · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Devil_Ray.png/64px-Devil_Ray.png?55f01b"
+      },
+      {
+       "id": "sturgeon",
+       "name": "Sturgeon",
+       "note": "Oceanic · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Sturgeon.png/64px-Sturgeon.png?dc08a1"
+      },
+      {
+       "id": "wreckfish",
+       "name": "Wreckfish",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Wreckfish.png/64px-Wreckfish.png?d4f331"
+      },
+      {
+       "id": "rock-crab",
+       "name": "Rock Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Rock_Crab.png/64px-Rock_Crab.png?8747b4"
+      },
+      {
+       "id": "decorator-crab",
+       "name": "Decorator Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Decorator_Crab.png/64px-Decorator_Crab.png?f05373"
+      },
+      {
+       "id": "trilobite",
+       "name": "Trilobite",
+       "note": "Crab · Any"
+      },
+      {
+       "id": "oarfish",
+       "name": "Oarfish",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Oarfish_Inventory.png/64px-Oarfish_Inventory.png?8f637b"
+      }
+     ]
+    },
+    {
+     "name": "Stellar Basin",
+     "items": [
+      {
+       "id": "aurora-jellyfish",
+       "name": "Aurora Jellyfish",
+       "note": "Coastal · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Aurora_Jellyfish.png/64px-Aurora_Jellyfish.png?95e347"
+      },
+      {
+       "id": "barreleye",
+       "name": "Barreleye",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Barreleye.png/64px-Barreleye.png?e8ab54"
+      },
+      {
+       "id": "firefly-squid",
+       "name": "Firefly Squid",
+       "note": "Coastal · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Firefly_Squid.png/64px-Firefly_Squid.png?ce78fd"
+      },
+      {
+       "id": "red-snapper",
+       "name": "Red Snapper",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Red_Snapper.png/64px-Red_Snapper.png?2a26a9"
+      },
+      {
+       "id": "giant-amphipod",
+       "name": "Giant Amphipod",
+       "note": "Hadal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Giant_Amphipod.png/64px-Giant_Amphipod.png?19982c"
+      },
+      {
+       "id": "loosejaw",
+       "name": "Loosejaw",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Loosejaw.png/64px-Loosejaw.png?3293d3"
+      },
+      {
+       "id": "snailfish",
+       "name": "Snailfish",
+       "note": "Hadal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Snailfish.png/64px-Snailfish.png?bbaccf"
+      },
+      {
+       "id": "coral-grouper",
+       "name": "Coral Grouper",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Coral_Grouper.png/64px-Coral_Grouper.png?496047"
+      },
+      {
+       "id": "glowing-octopus",
+       "name": "Glowing Octopus",
+       "note": "Shallow · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Glowing_Octopus.png/64px-Glowing_Octopus.png?730fd0"
+      },
+      {
+       "id": "anglerfish",
+       "name": "Anglerfish",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Anglerfish.png/64px-Anglerfish.png?9bc095"
+      },
+      {
+       "id": "barracuda",
+       "name": "Barracuda",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Barracuda.png/64px-Barracuda.png?f02b8b"
+      },
+      {
+       "id": "hammerhead-shark",
+       "name": "Hammerhead Shark",
+       "note": "Oceanic · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Hammerhead_Shark.png/64px-Hammerhead_Shark.png?1e0b24"
+      },
+      {
+       "id": "crown-of-thorns",
+       "name": "Crown of Thorns",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Crown_of_Thorns.png/64px-Crown_of_Thorns.png?6a4873"
+      },
+      {
+       "id": "blue-crab",
+       "name": "Blue Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Blue_Crab.png/64px-Blue_Crab.png?84ea53"
+      },
+      {
+       "id": "spiny-lobster",
+       "name": "Spiny Lobster",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Spiny_Lobster.png/64px-Spiny_Lobster.png?6709c8"
+      },
+      {
+       "id": "sea-slug",
+       "name": "Sea Slug",
+       "note": "Crab · Any"
+      },
+      {
+       "id": "gulper-eel",
+       "name": "Gulper Eel",
+       "note": "Hadal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Gulper_Eel.png/64px-Gulper_Eel.png?caf17e"
+      }
+     ]
+    },
+    {
+     "name": "Twisted Strand",
+     "items": [
+      {
+       "id": "grey-mullet",
+       "name": "Grey Mullet",
+       "note": "Coastal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Grey_Mullet.png/64px-Grey_Mullet.png?6d45c6"
+      },
+      {
+       "id": "tarpon",
+       "name": "Tarpon",
+       "note": "Shallow · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Tarpon.png/64px-Tarpon.png?8b5bd6"
+      },
+      {
+       "id": "sergeant-fish",
+       "name": "Sergeant Fish",
+       "note": "Mangrove · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Sergeant_Fish.png/64px-Sergeant_Fish.png?a3653d"
+      },
+      {
+       "id": "gar",
+       "name": "Gar",
+       "note": "Mangrove · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Gar.png/64px-Gar.png?bbcc48"
+      },
+      {
+       "id": "longfin-eel",
+       "name": "Longfin Eel",
+       "note": "Mangrove · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Longfin_Eel.png/64px-Longfin_Eel.png?cd4301"
+      },
+      {
+       "id": "catfish",
+       "name": "Catfish",
+       "note": "Mangrove · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Catfish.png/64px-Catfish.png?18ffa4"
+      },
+      {
+       "id": "horseshoe-crab",
+       "name": "Horseshoe Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Horseshoe_Crab.png/64px-Horseshoe_Crab.png?1412b9"
+      },
+      {
+       "id": "giant-mud-crab",
+       "name": "Giant Mud Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Giant_Mud_Crab.png/64px-Giant_Mud_Crab.png?e176b6"
+      },
+      {
+       "id": "nipponites",
+       "name": "Nipponites",
+       "note": "Crab · Any"
+      },
+      {
+       "id": "goliath-tigerfish",
+       "name": "Goliath Tigerfish",
+       "note": "Mangrove · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Goliath_Tigerfish_Inventory.png/64px-Goliath_Tigerfish_Inventory.png?6b5361"
+      }
+     ]
+    },
+    {
+     "name": "Devil's Spine",
+     "items": [
+      {
+       "id": "armored-searobin",
+       "name": "Armored Searobin",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Armored_Searobin.png/64px-Armored_Searobin.png?561bd8"
+      },
+      {
+       "id": "cusk-eel",
+       "name": "Cusk Eel",
+       "note": "Volcanic · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Cusk_Eel.png/64px-Cusk_Eel.png?ced6f3"
+      },
+      {
+       "id": "snake-mackerel",
+       "name": "Snake Mackerel",
+       "note": "Coastal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Snake_Mackerel.png/64px-Snake_Mackerel.png?32600b"
+      },
+      {
+       "id": "pale-skate",
+       "name": "Pale Skate",
+       "note": "Volcanic · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Pale_Skate.png/64px-Pale_Skate.png?c45296"
+      },
+      {
+       "id": "ghost-shark",
+       "name": "Ghost Shark",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Ghost_Shark.png/64px-Ghost_Shark.png?a60448"
+      },
+      {
+       "id": "frilled-shark",
+       "name": "Frilled Shark",
+       "note": "Volcanic · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Frilled_Shark.png/64px-Frilled_Shark.png?8cadff"
+      },
+      {
+       "id": "volcano-snail",
+       "name": "Volcano Snail",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Volcano_Snail.png/64px-Volcano_Snail.png?20efc5"
+      },
+      {
+       "id": "squat-lobster",
+       "name": "Squat Lobster",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Squat_Lobster.png/64px-Squat_Lobster.png?f230ba"
+      },
+      {
+       "id": "spider-crab",
+       "name": "Spider Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Spider_Crab.png/64px-Spider_Crab.png?6502c3"
+      },
+      {
+       "id": "sea-scorpion",
+       "name": "Sea Scorpion",
+       "note": "Crab · Any"
+      },
+      {
+       "id": "coelacanth",
+       "name": "Coelacanth",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Coelacanth.png/64px-Coelacanth.png?9efcc3"
+      }
+     ]
+    },
+    {
+     "name": "Open Ocean",
+     "items": [
+      {
+       "id": "anchovy",
+       "name": "Anchovy",
+       "note": "Oceanic · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Anchovy.png/64px-Anchovy.png?3fbeba"
+      },
+      {
+       "id": "scarlet-prawn",
+       "name": "Scarlet Prawn",
+       "note": "Oceanic · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Scarlet_Prawn.png/64px-Scarlet_Prawn.png?e4c16c"
+      },
+      {
+       "id": "blackfin-tuna",
+       "name": "Blackfin Tuna",
+       "note": "Oceanic · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Blackfin_Tuna.png/64px-Blackfin_Tuna.png?38c69c"
+      },
+      {
+       "id": "viperfish",
+       "name": "Viperfish",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Viperfish.png/64px-Viperfish.png?583d61"
+      },
+      {
+       "id": "moonfish",
+       "name": "Moonfish",
+       "note": "Oceanic · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Moonfish.png/64px-Moonfish.png?660dd7"
+      },
+      {
+       "id": "rattail",
+       "name": "Rattail",
+       "note": "Hadal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Rattail.png/64px-Rattail.png?f870ef"
+      },
+      {
+       "id": "ocean-sunfish",
+       "name": "Ocean Sunfish",
+       "note": "Oceanic · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Ocean_Sunfish.png/64px-Ocean_Sunfish.png?39a581"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aberrations",
+   "name": "Aberrations",
+   "about": "Catch every aberration",
+   "achievement": "Aberration Attractor",
+   "groups": [
+    {
+     "name": "Stellar Basin",
+     "items": [
+      {
+       "id": "fangtooth",
+       "name": "Fangtooth",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Fangtooth.png/64px-Fangtooth.png?231265"
+      },
+      {
+       "id": "parhelion-jellyfish",
+       "name": "Parhelion Jellyfish",
+       "note": "Coastal · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Parhelion_Jellyfish.png/64px-Parhelion_Jellyfish.png?ade0dc"
+      },
+      {
+       "id": "cursed-fangtooth",
+       "name": "Cursed Fangtooth",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Cursed_Fangtooth.png/64px-Cursed_Fangtooth.png?66996a"
+      },
+      {
+       "id": "voideye",
+       "name": "Voideye",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Voideye.png/64px-Voideye.png?37c373"
+      },
+      {
+       "id": "radiant-squid",
+       "name": "Radiant Squid",
+       "note": "Coastal · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Radiant_Squid.png/64px-Radiant_Squid.png?d37418"
+      },
+      {
+       "id": "blood-snapper",
+       "name": "Blood Snapper",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Blood_Snapper.png/64px-Blood_Snapper.png?2fe85b"
+      },
+      {
+       "id": "latching-snapper",
+       "name": "Latching Snapper",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Latching_Snapper.png/64px-Latching_Snapper.png?b11fc2"
+      },
+      {
+       "id": "ruptured-vessel",
+       "name": "Ruptured Vessel",
+       "note": "Hadal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Ruptured_Amphipod.png/64px-Ruptured_Amphipod.png?5e046f"
+      },
+      {
+       "id": "perished-loosejaw",
+       "name": "Perished Loosejaw",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Perished_Loosejaw.png/64px-Perished_Loosejaw.png?93764f"
+      },
+      {
+       "id": "calcified-snailfish",
+       "name": "Calcified Snailfish",
+       "note": "Hadal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Calcified_Snailfish.png/64px-Calcified_Snailfish.png?e8ee0e"
+      },
+      {
+       "id": "seizing-snailfish",
+       "name": "Seizing Snailfish",
+       "note": "Hadal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Seizing_Snailfish.png/64px-Seizing_Snailfish.png?90389c"
+      },
+      {
+       "id": "consumed-grouper",
+       "name": "Consumed Grouper",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Consumed_Grouper.png/64px-Consumed_Grouper.png?704f52"
+      },
+      {
+       "id": "medusa-octopus",
+       "name": "Medusa Octopus",
+       "note": "Shallow · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Medusa_Octopus.png/64px-Medusa_Octopus.png?38e0e4"
+      },
+      {
+       "id": "bursting-anglerfish",
+       "name": "Bursting Anglerfish",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Bursting_Anglerfish.png/64px-Bursting_Anglerfish.png?728216"
+      },
+      {
+       "id": "savage-barracuda",
+       "name": "Savage Barracuda",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Savage_Barracuda.png/64px-Savage_Barracuda.png?dc45ad"
+      },
+      {
+       "id": "concertina-barracuda",
+       "name": "Concertina Barracuda",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Concertina_Barracuda.png/64px-Concertina_Barracuda.png?5737e3"
+      },
+      {
+       "id": "gazing-shark",
+       "name": "Gazing Shark",
+       "note": "Oceanic · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Gazing_Shark.png/64px-Gazing_Shark.png?40c345"
+      },
+      {
+       "id": "crown-of-nadir",
+       "name": "Crown of Nadir",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Crown_of_Nadir.png/64px-Crown_of_Nadir.png?9dcedf"
+      },
+      {
+       "id": "entangled-crab",
+       "name": "Entangled Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Entangled_Crab.png/64px-Entangled_Crab.png?f67439"
+      },
+      {
+       "id": "imperious-lobster",
+       "name": "Imperious Lobster",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Imperious_Lobster.png/64px-Imperious_Lobster.png?8fb576"
+      },
+      {
+       "id": "mimic-slug",
+       "name": "Mimic Slug",
+       "note": "Crab · Any"
+      }
+     ]
+    },
+    {
+     "name": "The Marrows",
+     "items": [
+      {
+       "id": "grotesque-mackerel",
+       "name": "Grotesque Mackerel",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Grotesque_Mackerel.png/64px-Grotesque_Mackerel.png?c6ccdf"
+      },
+      {
+       "id": "lumpy-mackerel",
+       "name": "Lumpy Mackerel",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Lumpy_Mackerel.png/64px-Lumpy_Mackerel.png?e2a269"
+      },
+      {
+       "id": "many-eyed-mackerel",
+       "name": "Many-Eyed Mackerel",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Many-Eyed_Mackerel.png/64px-Many-Eyed_Mackerel.png?502b07"
+      },
+      {
+       "id": "all-seeing-cod",
+       "name": "All-Seeing Cod",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/All-Seeing_Cod.png/64px-All-Seeing_Cod.png?287df7"
+      },
+      {
+       "id": "fanged-cod",
+       "name": "Fanged Cod",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Fanged_Cod.png/64px-Fanged_Cod.png?5501f7"
+      },
+      {
+       "id": "three-headed-cod",
+       "name": "Three-Headed Cod",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Three-Headed_Cod.png/64px-Three-Headed_Cod.png?a89460"
+      },
+      {
+       "id": "brood-squid",
+       "name": "Brood Squid",
+       "note": "Coastal · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Brood_Squid.png/64px-Brood_Squid.png?46cae3"
+      },
+      {
+       "id": "snag-squid",
+       "name": "Snag Squid",
+       "note": "Coastal · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Snag_Squid.png/64px-Snag_Squid.png?59bca7"
+      },
+      {
+       "id": "barbed-eel",
+       "name": "Barbed Eel",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Barbed_Eel.png/64px-Barbed_Eel.png?c1bace"
+      },
+      {
+       "id": "host-eel",
+       "name": "Host Eel",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Host_Eel.png/64px-Host_Eel.png?225c54"
+      },
+      {
+       "id": "cyclopean-flounder",
+       "name": "Cyclopean Flounder",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Cyclopean_Flounder.png/64px-Cyclopean_Flounder.png?5a9dec"
+      },
+      {
+       "id": "riddled-flounder",
+       "name": "Riddled Flounder",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Riddled_Flounder.png/64px-Riddled_Flounder.png?298b7d"
+      },
+      {
+       "id": "tusked-grouper",
+       "name": "Tusked Grouper",
+       "note": "Shallow · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Tusked_Grouper.png/64px-Tusked_Grouper.png?19f3b4"
+      },
+      {
+       "id": "voltaic-grouper",
+       "name": "Voltaic Grouper",
+       "note": "Shallow · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Voltaic_Grouper.png/64px-Voltaic_Grouper.png?7b75e8"
+      },
+      {
+       "id": "shard-ray",
+       "name": "Shard Ray",
+       "note": "Shallow · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Shard_Ray.png/64px-Shard_Ray.png?1588c4"
+      },
+      {
+       "id": "sallow-sailfish",
+       "name": "Sallow Sailfish",
+       "note": "Oceanic · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Sallow_Sailfish.png/64px-Sallow_Sailfish.png?3a1b58"
+      },
+      {
+       "id": "hooked-sailfish",
+       "name": "Hooked Sailfish",
+       "note": "Oceanic · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Hooked_Sailfish.png/64px-Hooked_Sailfish.png?17c00b"
+      },
+      {
+       "id": "bloodskin-shark",
+       "name": "Bloodskin Shark",
+       "note": "Oceanic · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Bloodskin_Shark.png/64px-Bloodskin_Shark.png?ec907b"
+      },
+      {
+       "id": "cleft-mouth-shark",
+       "name": "Cleft-Mouth Shark",
+       "note": "Oceanic · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Cleft-Mouth_Shark.png/64px-Cleft-Mouth_Shark.png?4cfc71"
+      },
+      {
+       "id": "cerebral-crab",
+       "name": "Cerebral Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Cerebral_Crab.png/64px-Cerebral_Crab.png?7e79c4"
+      },
+      {
+       "id": "malignant-pincer",
+       "name": "Malignant Pincer",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Malignant_Pincer.png/64px-Malignant_Pincer.png?a93b33"
+      },
+      {
+       "id": "inverted-husk",
+       "name": "Inverted Husk",
+       "note": "Crab · Any"
+      }
+     ]
+    },
+    {
+     "name": "Gale Cliffs",
+     "items": [
+      {
+       "id": "gnashing-perch",
+       "name": "Gnashing Perch",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Gnashing_Perch.png/64px-Gnashing_Perch.png?1a9dc3"
+      },
+      {
+       "id": "flayed-mackerel",
+       "name": "Flayed Mackerel",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Flayed_Mackerel.png/64px-Flayed_Mackerel.png?76a693"
+      },
+      {
+       "id": "bearded-mackerel",
+       "name": "Bearded Mackerel",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Bearded_Mackerel.png/64px-Bearded_Mackerel.png?8ac649"
+      },
+      {
+       "id": "scouring-bass",
+       "name": "Scouring Bass",
+       "note": "Coastal · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Scouring_Bass.png/64px-Scouring_Bass.png?1da56d"
+      },
+      {
+       "id": "gelatinous-stonefish",
+       "name": "Gelatinous Stonefish",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Gelatinous_Stonefish.png/64px-Gelatinous_Stonefish.png?94a606"
+      },
+      {
+       "id": "enthralled-stonefish",
+       "name": "Enthralled Stonefish",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Enthralled_Stonefish.png/64px-Enthralled_Stonefish.png?39c2b1"
+      },
+      {
+       "id": "decaying-blackmouth",
+       "name": "Decaying Blackmouth",
+       "note": "Coastal · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Decaying_Blackmouth.png/64px-Decaying_Blackmouth.png?4ec548"
+      },
+      {
+       "id": "sprouting-eel",
+       "name": "Sprouting Eel",
+       "note": "Shallow · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Sprouting_Eel.png/64px-Sprouting_Eel.png?18fa22"
+      },
+      {
+       "id": "withered-ray",
+       "name": "Withered Ray",
+       "note": "Oceanic · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Withered_Ray.png/64px-Withered_Ray.png?bb1616"
+      },
+      {
+       "id": "translucent-sturgeon",
+       "name": "Translucent Sturgeon",
+       "note": "Oceanic · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Translucent_Sturgeon.png/64px-Translucent_Sturgeon.png?5beac0"
+      },
+      {
+       "id": "shattered-wreckfish",
+       "name": "Shattered Wreckfish",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Shattered_Wreckfish.png/64px-Shattered_Wreckfish.png?c2642a"
+      },
+      {
+       "id": "bony-wreckfish",
+       "name": "Bony Wreckfish",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Bony_Wreckfish.png/64px-Bony_Wreckfish.png?586958"
+      },
+      {
+       "id": "splintered-crab",
+       "name": "Splintered Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Splintered_Crab.png/64px-Splintered_Crab.png?b0cdbc"
+      },
+      {
+       "id": "cortex-decorator",
+       "name": "Cortex Decorator",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Cortex_Decorator.png/64px-Cortex_Decorator.png?38e5ee"
+      },
+      {
+       "id": "cystic-trilobite",
+       "name": "Cystic Trilobite",
+       "note": "Crab · Any"
+      }
+     ]
+    },
+    {
+     "name": "Twisted Strand",
+     "items": [
+      {
+       "id": "entwined-mullet",
+       "name": "Entwined Mullet",
+       "note": "Coastal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Entwined_Mullet.png/64px-Entwined_Mullet.png?820305"
+      },
+      {
+       "id": "gleaming-mullet",
+       "name": "Gleaming Mullet",
+       "note": "Coastal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Gleaming_Mullet.png/64px-Gleaming_Mullet.png?764a69"
+      },
+      {
+       "id": "blistered-tarpon",
+       "name": "Blistered Tarpon",
+       "note": "Shallow · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Blistered_Tarpon.png/64px-Blistered_Tarpon.png?dbe7fd"
+      },
+      {
+       "id": "vortex-interloper",
+       "name": "Vortex Interloper",
+       "note": "Mangrove · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Vortex_Interloper.png/64px-Vortex_Interloper.png?4eaf1a"
+      },
+      {
+       "id": "clawfin-gar",
+       "name": "Clawfin Gar",
+       "note": "Mangrove · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Clawfin_Gar.png/64px-Clawfin_Gar.png?63f37b"
+      },
+      {
+       "id": "grinning-gar",
+       "name": "Grinning Gar",
+       "note": "Mangrove · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Grinning_Gar.png/64px-Grinning_Gar.png?1043c8"
+      },
+      {
+       "id": "twinned-eels",
+       "name": "Twinned Eels",
+       "note": "Mangrove · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Twinned_Eels.png/64px-Twinned_Eels.png?7b4d1e"
+      },
+      {
+       "id": "nightwing-catfish",
+       "name": "Nightwing Catfish",
+       "note": "Mangrove · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Nightwing_Catfish.png/64px-Nightwing_Catfish.png?204d3f"
+      },
+      {
+       "id": "effigy-crab",
+       "name": "Effigy Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Effigy_Crab.png/64px-Effigy_Crab.png?72b1d7"
+      },
+      {
+       "id": "mire-screecher",
+       "name": "Mire Screecher",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Mire_Screecher.png/64px-Mire_Screecher.png?617604"
+      },
+      {
+       "id": "wretched-nipper",
+       "name": "Wretched Nipper",
+       "note": "Crab · Any"
+      }
+     ]
+    },
+    {
+     "name": "Devil's Spine",
+     "items": [
+      {
+       "id": "ossified-searobin",
+       "name": "Ossified Searobin",
+       "note": "Shallow · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Ossified_Searobin.png/64px-Ossified_Searobin.png?4c14da"
+      },
+      {
+       "id": "infernal-eel",
+       "name": "Infernal Eel",
+       "note": "Volcanic · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Infernal_Eel.png/64px-Infernal_Eel.png?8650d5"
+      },
+      {
+       "id": "serpentine-mackerel",
+       "name": "Serpentine Mackerel",
+       "note": "Coastal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Serpentine_Mackerel.png/64px-Serpentine_Mackerel.png?5706d9"
+      },
+      {
+       "id": "tattered-mackerel",
+       "name": "Tattered Mackerel",
+       "note": "Coastal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Tattered_Mackerel.png/64px-Tattered_Mackerel.png?e3b32b"
+      },
+      {
+       "id": "defaced-skate",
+       "name": "Defaced Skate",
+       "note": "Volcanic · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Defaced_Skate.png/64px-Defaced_Skate.png?505276"
+      },
+      {
+       "id": "rapt-shark",
+       "name": "Rapt Shark",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Rapt_Shark.png/64px-Rapt_Shark.png?b6b9cc"
+      },
+      {
+       "id": "twisted-shark",
+       "name": "Twisted Shark",
+       "note": "Volcanic · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Twisted_Shark.png/64px-Twisted_Shark.png?f05e6f"
+      },
+      {
+       "id": "grasping-snail",
+       "name": "Grasping Snail",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Grasping_Snail.png/64px-Grasping_Snail.png?54bda0"
+      },
+      {
+       "id": "sable-reacher",
+       "name": "Sable Reacher",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Sable_Reacher.png/64px-Sable_Reacher.png?f1960b"
+      },
+      {
+       "id": "umbral-puppet",
+       "name": "Umbral Puppet",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Umbral_Puppet.png/64px-Umbral_Puppet.png?4425e5"
+      },
+      {
+       "id": "erupting-scorpion",
+       "name": "Erupting Scorpion",
+       "note": "Crab · Any"
+      }
+     ]
+    },
+    {
+     "name": "Open Ocean",
+     "items": [
+      {
+       "id": "anchovy-king",
+       "name": "Anchovy King",
+       "note": "Oceanic · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Anchovy_King.png/64px-Anchovy_King.png?304773"
+      },
+      {
+       "id": "leeching-prawn",
+       "name": "Leeching Prawn",
+       "note": "Oceanic · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Leeching_Prawn.png/64px-Leeching_Prawn.png?82e0fb"
+      },
+      {
+       "id": "razormouth-tuna",
+       "name": "Razormouth Tuna",
+       "note": "Oceanic · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Razormouth_Tuna.png/64px-Razormouth_Tuna.png?b16c26"
+      },
+      {
+       "id": "decrepit-viperfish",
+       "name": "Decrepit Viperfish",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Decrepit_Viperfish.png/64px-Decrepit_Viperfish.png?af6043"
+      },
+      {
+       "id": "collapsed-viperfish",
+       "name": "Collapsed Viperfish",
+       "note": "Abyssal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Collapsed_Viperfish.png/64px-Collapsed_Viperfish.png?ac10dc"
+      },
+      {
+       "id": "skeletal-moonfish",
+       "name": "Skeletal Moonfish",
+       "note": "Oceanic · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Skeletal_Moonfish.png/64px-Skeletal_Moonfish.png?31211f"
+      },
+      {
+       "id": "beaked-moonfish",
+       "name": "Beaked Moonfish",
+       "note": "Oceanic · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Beaked_Moonfish.png/64px-Beaked_Moonfish.png?82f72a"
+      },
+      {
+       "id": "congealed-rattail",
+       "name": "Congealed Rattail",
+       "note": "Hadal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Congealed_Rattail.png/64px-Congealed_Rattail.png?67de68"
+      },
+      {
+       "id": "charred-sunfish",
+       "name": "Charred Sunfish",
+       "note": "Oceanic · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Charred_Sunfish.png/64px-Charred_Sunfish.png?721ee4"
+      },
+      {
+       "id": "glaring-sunfish",
+       "name": "Glaring Sunfish",
+       "note": "Oceanic · Day",
+       "image": "https://dredge.wiki.gg/images/thumb/Glaring_Sunfish.png/64px-Glaring_Sunfish.png?a8ab54"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pale-reach-fish",
+   "name": "Pale Reach fish",
+   "about": "Catch every fish in The Pale Reach",
+   "achievement": "Polar Angler",
+   "groups": [
+    {
+     "name": "The Pale Reach",
+     "items": [
+      {
+       "id": "icefish",
+       "name": "Icefish",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Icefish.png/64px-Icefish.png?834db3"
+      },
+      {
+       "id": "char",
+       "name": "Char",
+       "note": "Coastal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Char.png/64px-Char.png?14a549"
+      },
+      {
+       "id": "wolffish",
+       "name": "Wolffish",
+       "note": "Ice · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Wolffish.png/64px-Wolffish.png?a6c149"
+      },
+      {
+       "id": "stargazer",
+       "name": "Stargazer",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Stargazer.png/64px-Stargazer.png?5baf79"
+      },
+      {
+       "id": "lizardfish",
+       "name": "Lizardfish",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Lizardfish.png/64px-Lizardfish.png?1f13a8"
+      },
+      {
+       "id": "toothfish",
+       "name": "Toothfish",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Toothfish.png/64px-Toothfish.png?5135eb"
+      },
+      {
+       "id": "goblin-shark",
+       "name": "Goblin Shark",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Goblin_Shark.png/64px-Goblin_Shark.png?819a60"
+      },
+      {
+       "id": "colossal-squid",
+       "name": "Colossal Squid",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Colossal_Squid.png/64px-Colossal_Squid.png?dbd2a0"
+      },
+      {
+       "id": "sea-stars",
+       "name": "Sea Stars",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Sea_Stars.png/64px-Sea_Stars.png?c0e937"
+      },
+      {
+       "id": "king-crab",
+       "name": "King Crab",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/King_Crab.png/64px-King_Crab.png?73c9c2"
+      },
+      {
+       "id": "sleeper-shark",
+       "name": "Sleeper Shark",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Sleeper_Shark_Inventory.png/64px-Sleeper_Shark_Inventory.png?7fb040"
+      }
+     ],
+     "maps": [
+      "The Pale Reach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pale-reach-aberrations",
+   "name": "Pale Reach aberrations",
+   "about": "Catch every aberration in The Pale Reach",
+   "achievement": "Cold Corruptions",
+   "groups": [
+    {
+     "name": "The Pale Reach",
+     "items": [
+      {
+       "id": "fractalline-icefish",
+       "name": "Fractalline Icefish",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Fractalline_Icefish.png/64px-Fractalline_Icefish.png?719add"
+      },
+      {
+       "id": "thawed-icefish",
+       "name": "Thawed Icefish",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Thawed_Icefish.png/64px-Thawed_Icefish.png?771fca"
+      },
+      {
+       "id": "astral-icefish",
+       "name": "Astral Icefish",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Astral_Icefish.png/64px-Astral_Icefish.png?e8cd64"
+      },
+      {
+       "id": "bubbling-char",
+       "name": "Bubbling Char",
+       "note": "Coastal · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Bubbling_Char.png/64px-Bubbling_Char.png?139b15"
+      },
+      {
+       "id": "hinged-wolffish",
+       "name": "Hinged Wolffish",
+       "note": "Ice · Night",
+       "image": "https://dredge.wiki.gg/images/thumb/Hinged_Wolffish.png/64px-Hinged_Wolffish.png?81a2ed"
+      },
+      {
+       "id": "craterous-seer",
+       "name": "Craterous Seer",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Craterous_Seer.png/64px-Craterous_Seer.png?755235"
+      },
+      {
+       "id": "feral-lizardfish",
+       "name": "Feral Lizardfish",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Feral_Lizardfish.png/64px-Feral_Lizardfish.png?b3035d"
+      },
+      {
+       "id": "bulbous-toothfish",
+       "name": "Bulbous Toothfish",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Bulbous_Toothfish.png/64px-Bulbous_Toothfish.png?d868c9"
+      },
+      {
+       "id": "grisly-shark",
+       "name": "Grisly Shark",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Grisly_Shark.png/64px-Grisly_Shark.png?86138a"
+      },
+      {
+       "id": "pale-grasper",
+       "name": "Pale Grasper",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Pale_Grasper.png/64px-Pale_Grasper.png?3fc48b"
+      },
+      {
+       "id": "fallen-stars",
+       "name": "Fallen Stars",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Fallen_Stars.png/64px-Fallen_Stars.png?55f87d"
+      },
+      {
+       "id": "king-s-wreath",
+       "name": "King's Wreath",
+       "note": "Any",
+       "image": "https://dredge.wiki.gg/images/thumb/King%27s_Wreath.png/64px-King%27s_Wreath.png?1ed9f8"
+      },
+      {
+       "id": "sleeper-s-torment",
+       "name": "Sleeper's Torment",
+       "note": "Ice · Any",
+       "image": "https://dredge.wiki.gg/images/thumb/Sleeper%27s_Torment.png/64px-Sleeper%27s_Torment.png?d64bd0"
+      }
+     ],
+     "maps": [
+      "The Pale Reach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iron-rig-fish",
+   "name": "Iron Rig fish",
+   "about": "Catch every fish in The Iron Rig",
+   "achievement": "Ancient Angler",
+   "groups": [
+    {
+     "name": "The Marrows",
+     "items": [
+      {
+       "id": "osteostracan",
+       "name": "Osteostracan",
+       "note": "Shallow · Any"
+      },
+      {
+       "id": "tullimonstrum",
+       "name": "Tullimonstrum",
+       "note": "Coastal · Any"
+      },
+      {
+       "id": "paddlefish",
+       "name": "Paddlefish",
+       "note": "Coastal · Any"
+      },
+      {
+       "id": "swordfish",
+       "name": "Swordfish",
+       "note": "Oceanic · Any"
+      }
+     ],
+     "maps": [
+      "The Iron Rig"
+     ]
+    },
+    {
+     "name": "Gale Cliffs",
+     "items": [
+      {
+       "id": "nautilus",
+       "name": "Nautilus",
+       "note": "Oceanic · Any"
+      },
+      {
+       "id": "sollasina",
+       "name": "Sollasina",
+       "note": "Shallow · Any"
+      },
+      {
+       "id": "abyssal-gar",
+       "name": "Abyssal Gar",
+       "note": "Abyssal · Any"
+      },
+      {
+       "id": "lancetfish",
+       "name": "Lancetfish",
+       "note": "Coastal · Any"
+      }
+     ],
+     "maps": [
+      "The Iron Rig"
+     ]
+    },
+    {
+     "name": "Stellar Basin",
+     "items": [
+      {
+       "id": "mahi-mahi",
+       "name": "Mahi Mahi",
+       "note": "Oceanic · Any"
+      },
+      {
+       "id": "tripod-spiderfish",
+       "name": "Tripod Spiderfish",
+       "note": "Abyssal · Any"
+      },
+      {
+       "id": "kerygmachela",
+       "name": "Kerygmachela",
+       "note": "Hadal · Any"
+      },
+      {
+       "id": "eagle-shark",
+       "name": "Eagle Shark",
+       "note": "Oceanic · Any"
+      }
+     ],
+     "maps": [
+      "The Iron Rig"
+     ]
+    },
+    {
+     "name": "Twisted Strand",
+     "items": [
+      {
+       "id": "opabinia",
+       "name": "Opabinia",
+       "note": "Shallow · Any"
+      },
+      {
+       "id": "boreaspis",
+       "name": "Boreaspis",
+       "note": "Mangrove · Any"
+      },
+      {
+       "id": "arapaima",
+       "name": "Arapaima",
+       "note": "Mangrove · Any"
+      },
+      {
+       "id": "xiphactinus",
+       "name": "Xiphactinus",
+       "note": "Mangrove · Any"
+      }
+     ],
+     "maps": [
+      "The Iron Rig"
+     ]
+    },
+    {
+     "name": "Devil's Spine",
+     "items": [
+      {
+       "id": "vetulicolia",
+       "name": "Vetulicolia",
+       "note": "Volcanic · Any"
+      },
+      {
+       "id": "sawfish",
+       "name": "Sawfish",
+       "note": "Shallow · Any"
+      },
+      {
+       "id": "giant-dragonfish",
+       "name": "Giant Dragonfish",
+       "note": "Hadal · Any"
+      },
+      {
+       "id": "dunkleosteus",
+       "name": "Dunkleosteus",
+       "note": "Volcanic · Any"
+      }
+     ],
+     "maps": [
+      "The Iron Rig"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iron-rig-aberrations",
+   "name": "Iron Rig aberrations",
+   "about": "Catch every aberration in The Iron Rig",
+   "achievement": "Primordial Deviations",
+   "groups": [
+    {
+     "name": "The Marrows",
+     "items": [
+      {
+       "id": "plated-osteostracan",
+       "name": "Plated Osteostracan",
+       "note": "Shallow · Any"
+      },
+      {
+       "id": "axial-matron",
+       "name": "Axial Matron",
+       "note": "Coastal · Any"
+      },
+      {
+       "id": "anvilfish",
+       "name": "Anvilfish",
+       "note": "Coastal · Any"
+      },
+      {
+       "id": "ivory-impaler",
+       "name": "Ivory Impaler",
+       "note": "Oceanic · Any"
+      }
+     ],
+     "maps": [
+      "The Iron Rig"
+     ]
+    },
+    {
+     "name": "Gale Cliffs",
+     "items": [
+      {
+       "id": "clutching-nautilus",
+       "name": "Clutching Nautilus",
+       "note": "Oceanic · Any"
+      },
+      {
+       "id": "vagrant-sollasina",
+       "name": "Vagrant Sollasina",
+       "note": "Shallow · Any"
+      },
+      {
+       "id": "bifurcated-gar",
+       "name": "Bifurcated Gar",
+       "note": "Abyssal · Any"
+      },
+      {
+       "id": "silvering-lancetfish",
+       "name": "Silvering Lancetfish",
+       "note": "Coastal · Any"
+      },
+      {
+       "id": "archon-s-burden",
+       "name": "Archon's Burden",
+       "note": "Abyssal · Any"
+      }
+     ],
+     "maps": [
+      "The Iron Rig"
+     ]
+    },
+    {
+     "name": "Stellar Basin",
+     "items": [
+      {
+       "id": "xeno-xeno",
+       "name": "Xeno Xeno",
+       "note": "Oceanic · Any"
+      },
+      {
+       "id": "stalking-spiderfish",
+       "name": "Stalking Spiderfish",
+       "note": "Abyssal · Any"
+      },
+      {
+       "id": "drifting-chrysalis",
+       "name": "Drifting Chrysalis",
+       "note": "Hadal · Any"
+      },
+      {
+       "id": "sanguine-shark",
+       "name": "Sanguine Shark",
+       "note": "Oceanic · Any"
+      },
+      {
+       "id": "famine-s-end",
+       "name": "Famine's End",
+       "note": "Hadal · Any"
+      }
+     ],
+     "maps": [
+      "The Iron Rig"
+     ]
+    },
+    {
+     "name": "Twisted Strand",
+     "items": [
+      {
+       "id": "crawling-instar",
+       "name": "Crawling Instar",
+       "note": "Shallow · Any"
+      },
+      {
+       "id": "boreal-shell",
+       "name": "Boreal Shell",
+       "note": "Mangrove · Any"
+      },
+      {
+       "id": "broken-arapaima",
+       "name": "Broken Arapaima",
+       "note": "Mangrove · Any"
+      },
+      {
+       "id": "primordial-shadow",
+       "name": "Primordial Shadow",
+       "note": "Mangrove · Any"
+      },
+      {
+       "id": "brute-s-crux",
+       "name": "Brute's Crux",
+       "note": "Mangrove · Any"
+      }
+     ],
+     "maps": [
+      "The Iron Rig"
+     ]
+    },
+    {
+     "name": "Devil's Spine",
+     "items": [
+      {
+       "id": "unveiled-vetulicolia",
+       "name": "Unveiled Vetulicolia",
+       "note": "Volcanic · Any"
+      },
+      {
+       "id": "plated-barbjaw",
+       "name": "Plated Barbjaw",
+       "note": "Shallow · Any"
+      },
+      {
+       "id": "untouchable-wyrmfish",
+       "name": "Untouchable Wyrmfish",
+       "note": "Hadal · Any"
+      },
+      {
+       "id": "excoriated-fiend",
+       "name": "Excoriated Fiend",
+       "note": "Volcanic · Any"
+      },
+      {
+       "id": "shaper-s-prime",
+       "name": "Shaper's Prime",
+       "note": "Abyssal · Any"
+      }
+     ],
+     "maps": [
+      "The Iron Rig"
+     ]
+    }
+   ]
+  }
+ ]
+}

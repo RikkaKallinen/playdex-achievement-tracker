@@ -1,0 +1,1889 @@
+{
+ "game": "Subnautica: Below Zero",
+ "source": "https://subnautica.fandom.com/wiki/Databank_(Below_Zero)",
+ "lists": [
+  {
+   "id": "lifeforms",
+   "name": "Lifeforms",
+   "about": "Scan every creature and plant",
+   "groups": [
+    {
+     "name": "Coral",
+     "items": [
+      {
+       "id": "table-coral",
+       "name": "Table Coral",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fauna",
+     "items": [
+      {
+       "id": "alien-eggs",
+       "name": "Alien Eggs",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Carnivores",
+     "items": [
+      {
+       "id": "brinewing",
+       "name": "Brinewing",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/97/Brinewing_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/64?cb=20210806165602"
+      },
+      {
+       "id": "brute-shark",
+       "name": "Brute Shark",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/5b/Brute_Shark.png/revision/latest/scale-to-width-down/64?cb=20180712180538"
+      },
+      {
+       "id": "crashfish",
+       "name": "Crashfish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ef/Crashfish.png/revision/latest/scale-to-width-down/64?cb=20260501094859"
+      },
+      {
+       "id": "cryptosuchus",
+       "name": "Cryptosuchus",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/ad/Cryptosuchus.png/revision/latest/scale-to-width-down/64?cb=20210806181845"
+      },
+      {
+       "id": "noot-fish",
+       "name": "Noot Fish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/5f/Noot_Fish.png/revision/latest/scale-to-width-down/64?cb=20210807002628"
+      },
+      {
+       "id": "pengling",
+       "name": "Pengling",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/63/Pengling.png/revision/latest/scale-to-width-down/64?cb=20190127223654"
+      },
+      {
+       "id": "pengwing",
+       "name": "Pengwing",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/67/Pengwing.png/revision/latest/scale-to-width-down/64?cb=20190127223654"
+      },
+      {
+       "id": "pinnacarid",
+       "name": "Pinnacarid",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/4d/Pinnacarid_Fauna.png/revision/latest/scale-to-width-down/64?cb=20190127223654"
+      },
+      {
+       "id": "rock-puncher",
+       "name": "Rock Puncher",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ed/Rock_Puncher_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/64?cb=20210807022001"
+      },
+      {
+       "id": "snow-stalker",
+       "name": "Snow Stalker",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ec/Snowstalker_Fauna.png/revision/latest/scale-to-width-down/64?cb=20190314040249"
+      },
+      {
+       "id": "spikey-trap",
+       "name": "Spikey Trap",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/f0/Spike_Trap_Yellow.png/revision/latest/scale-to-width-down/55?cb=20210807062608"
+      },
+      {
+       "id": "squidshark",
+       "name": "Squidshark",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/58/Squidshark.png/revision/latest/scale-to-width-down/64?cb=20190127223655"
+      },
+      {
+       "id": "symbiote",
+       "name": "Symbiote",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/2/2b/Symbiote.png/revision/latest/scale-to-width-down/64?cb=20210807070909"
+      }
+     ]
+    },
+    {
+     "name": "Herbivores - Large",
+     "items": [
+      {
+       "id": "arctic-ray",
+       "name": "Arctic Ray",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/3f/Arctic_Ray_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/64?cb=20210806153354"
+      },
+      {
+       "id": "eye-jelly",
+       "name": "Eye Jelly",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/0/08/Eye_Jelly_Fauna.png/revision/latest/scale-to-width-down/64?cb=20210806195514"
+      },
+      {
+       "id": "hivemind",
+       "name": "Hivemind",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/7c/Hivemind.png/revision/latest/scale-to-width-down/64?cb=20210806220605"
+      },
+      {
+       "id": "lily-paddler",
+       "name": "Lily Paddler",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/4f/Lily_Paddler_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/64?cb=20210806231355"
+      },
+      {
+       "id": "sea-monkey",
+       "name": "Sea Monkey",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/64/Sea_Monkey_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/64?cb=20210807030726"
+      },
+      {
+       "id": "sea-monkey-baby",
+       "name": "Sea Monkey Baby",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/b7/Sea_Monkey_Fauna_Baby.png/revision/latest/scale-to-width-down/64?cb=20190218224800"
+      },
+      {
+       "id": "sea-monkey-nest",
+       "name": "Sea Monkey Nest",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/ff/Sea_Monkey_Nest_Header.png/revision/latest/scale-to-width-down/64?cb=20210807030800"
+      },
+      {
+       "id": "skyray",
+       "name": "Skyray",
+       "note": ""
+      },
+      {
+       "id": "titan-holefish",
+       "name": "Titan Holefish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/cf/Titan_Holefish_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/57?cb=20210807074005"
+      },
+      {
+       "id": "blue-trivalve",
+       "name": "Blue Trivalve",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/48/Trivalve_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/64?cb=20210807075553"
+      },
+      {
+       "id": "gold-trivalve",
+       "name": "Gold Trivalve",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Herbivores - Small",
+     "items": [
+      {
+       "id": "arctic-peeper",
+       "name": "Arctic Peeper",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/9c/Arctic_Peeper.png/revision/latest/scale-to-width-down/64?cb=20210806153247"
+      },
+      {
+       "id": "arrow-ray",
+       "name": "Arrow Ray",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/3e/Arrow_Ray.png/revision/latest/scale-to-width-down/64?cb=20210806155432"
+      },
+      {
+       "id": "bladderfish",
+       "name": "Bladderfish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/a5/Bladderfish.png/revision/latest/scale-to-width-down/64?cb=20260501093329"
+      },
+      {
+       "id": "boomerang",
+       "name": "Boomerang",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/7c/Boomerang.png/revision/latest/scale-to-width-down/64?cb=20260501093602"
+      },
+      {
+       "id": "discus-fish",
+       "name": "Discus Fish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/e4/Discus_Fish_Fauna.png/revision/latest/scale-to-width-down/64?cb=20210806191017"
+      },
+      {
+       "id": "feather-fish",
+       "name": "Feather Fish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/81/Feather_Fish.png/revision/latest/scale-to-width-down/64?cb=20210806201018"
+      },
+      {
+       "id": "hoopfish",
+       "name": "Hoopfish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/8c/Hoopfish.png/revision/latest/scale-to-width-down/64?cb=20260501110125"
+      },
+      {
+       "id": "feather-fish-red",
+       "name": "Feather Fish (Red)",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/c3/Red_Feather_Fish_Fauna.png/revision/latest/scale-to-width-down/64?cb=20210807020439"
+      },
+      {
+       "id": "spinefish",
+       "name": "Spinefish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/36/Spinefish.png/revision/latest/scale-to-width-down/64?cb=20260501110941"
+      },
+      {
+       "id": "spinner-fish",
+       "name": "Spinner Fish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/83/Spinner_Fish.png/revision/latest/scale-to-width-down/64?cb=20210807063117"
+      },
+      {
+       "id": "triops",
+       "name": "Triops",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/16/Triops.png/revision/latest/scale-to-width-down/64?cb=20210807075352"
+      }
+     ]
+    },
+    {
+     "name": "Leviathans",
+     "items": [
+      {
+       "id": "chelicerate",
+       "name": "Chelicerate",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/48/Chelicerate.png/revision/latest/scale-to-width-down/64?cb=20210806172806"
+      },
+      {
+       "id": "glow-whale",
+       "name": "Glow Whale",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/79/Glow_Whale_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/64?cb=20210806214521"
+      },
+      {
+       "id": "ice-worm",
+       "name": "Ice Worm",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/91/Ice_Worm_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/36?cb=20240618224952"
+      },
+      {
+       "id": "ice-worm-bones",
+       "name": "Ice Worm Bones",
+       "note": ""
+      },
+      {
+       "id": "juvenile-ventgarden",
+       "name": "Juvenile Ventgarden",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/88/Juvenile_Ventgarden_Fauna.png/revision/latest/scale-to-width-down/47?cb=20210806225231"
+      },
+      {
+       "id": "shadow-leviathan",
+       "name": "Shadow Leviathan",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/3e/Shadow_Leviathan_Fauna.png/revision/latest/scale-to-width-down/64?cb=20210807054719"
+      },
+      {
+       "id": "ventgarden",
+       "name": "Ventgarden",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/d/d8/Ventgarden.png/revision/latest/scale-to-width-down/64?cb=20210807081552"
+      },
+      {
+       "id": "frozen-leviathan",
+       "name": "Frozen Leviathan",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/13/Frozen_Leviathan.png/revision/latest/scale-to-width-down/64?cb=20210806203243"
+      },
+      {
+       "id": "frozen-leviathan-claws",
+       "name": "Frozen Leviathan Claws",
+       "note": ""
+      },
+      {
+       "id": "frozen-leviathan-skull",
+       "name": "Frozen Leviathan Skull",
+       "note": ""
+      },
+      {
+       "id": "frozen-leviathan-teeth",
+       "name": "Frozen Leviathan Teeth",
+       "note": ""
+      },
+      {
+       "id": "kharaa-infection-pustule",
+       "name": "Kharaa Infection Pustule",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Other",
+     "items": [
+      {
+       "id": "hope",
+       "name": "Hope",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Scavengers & Parasites",
+     "items": [
+      {
+       "id": "rockgrub",
+       "name": "Rockgrub",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Flora: Exploitable",
+     "items": [
+      {
+       "id": "chinese-potato-plant",
+       "name": "Chinese Potato Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/cf/Chinese_Potato_Plant.png/revision/latest/scale-to-width-down/64?cb=20190424200310"
+      },
+      {
+       "id": "creepvine",
+       "name": "Creepvine",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/cd/Creepvine.png/revision/latest/scale-to-width-down/64?cb=20260501094948"
+      },
+      {
+       "id": "creepvine-seed-cluster",
+       "name": "Creepvine Seed Cluster",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/0/0c/Creepvine_Seed_Cluster.png/revision/latest/scale-to-width-down/64?cb=20190424180355"
+      },
+      {
+       "id": "fevered-pepper-tree",
+       "name": "Fevered Pepper Tree",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/d/d1/Fevered_Pepper_Tree_Flora.png/revision/latest/scale-to-width-down/42?cb=20210806201247"
+      },
+      {
+       "id": "flowering-spore",
+       "name": "Flowering Spore",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/65/Flowering_Spore_Icon.png/revision/latest/scale-to-width-down/64?cb=20210806202156"
+      },
+      {
+       "id": "frost-vase-plant",
+       "name": "Frost Vase Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/fa/Frost_Vase_Plant_Flora.png/revision/latest/scale-to-width-down/42?cb=20210806202758"
+      },
+      {
+       "id": "gel-sack",
+       "name": "Gel Sack",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/3f/Gel_Sack.png/revision/latest/scale-to-width-down/64?cb=20190425033504"
+      },
+      {
+       "id": "honeycomb-fungus",
+       "name": "Honeycomb Fungus",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/ba/Honeycomb_Fungus_Flora.png/revision/latest/scale-to-width-down/40?cb=20210806220816"
+      },
+      {
+       "id": "lantern-tree",
+       "name": "Lantern Tree",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/81/Lantern_Tree.png/revision/latest/scale-to-width-down/64?cb=20190424201149"
+      },
+      {
+       "id": "marblemelon-plant",
+       "name": "Marblemelon Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/99/Marblemelon_Plant.png/revision/latest/scale-to-width-down/64?cb=20160220174944"
+      },
+      {
+       "id": "preston-s-plant",
+       "name": "Preston's Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/cf/Preston%27s_Plant_Flora.png/revision/latest/scale-to-width-down/54?cb=20210807013617"
+      },
+      {
+       "id": "reaper-s-wineglass",
+       "name": "Reaper's Wineglass",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/68/Reaper%27s_Wineglass_Flora.png/revision/latest/scale-to-width-down/42?cb=20210807020152"
+      },
+      {
+       "id": "sulfur-plant",
+       "name": "Sulfur Plant",
+       "note": ""
+      },
+      {
+       "id": "trinity-barnacle",
+       "name": "Trinity Barnacle",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/0/01/Trinity_Barnacle_Flora.png/revision/latest/scale-to-width-down/64?cb=20210807075142"
+      },
+      {
+       "id": "young-cotton-anemone",
+       "name": "Young Cotton Anemone",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/e6/Young_Cotton_Anemone_Flora.png/revision/latest/scale-to-width-down/64?cb=20210807084502"
+      }
+     ]
+    },
+    {
+     "name": "Flora: Land",
+     "items": [
+      {
+       "id": "ancient-ornamental-plant",
+       "name": "Ancient Ornamental Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/35/Ancient_Ornamental_Plant_Flora.png/revision/latest/scale-to-width-down/57?cb=20210806151817"
+      },
+      {
+       "id": "blue-scrub-bush",
+       "name": "Blue Scrub Bush",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/c0/Blue_Scrub_Bush_Flora.png/revision/latest/scale-to-width-down/53?cb=20210806164814"
+      },
+      {
+       "id": "frost-acacia",
+       "name": "Frost Acacia",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/7f/Frost_Acacia_Flora.png/revision/latest/scale-to-width-down/51?cb=20210806202714"
+      },
+      {
+       "id": "frosted-sinew-tree",
+       "name": "Frosted Sinew Tree",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/52/Frosted_Sinew_Tree_Flora.png/revision/latest/scale-to-width-down/64?cb=20210806202932"
+      },
+      {
+       "id": "glow-fungus",
+       "name": "Glow Fungus",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/36/Glow_Fungus_Flora.png/revision/latest/scale-to-width-down/64?cb=20210806214402"
+      },
+      {
+       "id": "horseshoe-shrub",
+       "name": "Horseshoe Shrub",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/bb/Horseshoe_Shrub_Flora.png/revision/latest/scale-to-width-down/64?cb=20210806221007"
+      },
+      {
+       "id": "marbled-anemone",
+       "name": "Marbled Anemone",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ec/Marbled_Anemone_Flora.png/revision/latest/scale-to-width-down/64?cb=20210806234505"
+      },
+      {
+       "id": "pouch-bulb",
+       "name": "Pouch Bulb",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/90/Pouch_Bulb_Flora.png/revision/latest/scale-to-width-down/64?cb=20210807012305"
+      },
+      {
+       "id": "thermal-lily",
+       "name": "Thermal Lily",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/2/20/Thermal_Lily_Flora.png/revision/latest/scale-to-width-down/64?cb=20210807072642"
+      },
+      {
+       "id": "violet-snowcone",
+       "name": "Violet Snowcone",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/51/Violet_Snowcone_Flora.png/revision/latest/scale-to-width-down/40?cb=20210807082125"
+      }
+     ]
+    },
+    {
+     "name": "Flora: Sea",
+     "items": [
+      {
+       "id": "adolescent-lily-pad",
+       "name": "Adolescent Lily Pad",
+       "note": ""
+      },
+      {
+       "id": "antennae-plant",
+       "name": "Antennae Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/2/26/Antennae_Plant_Flora.png/revision/latest/scale-to-width-down/64?cb=20210806151936"
+      },
+      {
+       "id": "blooming-raindrops",
+       "name": "Blooming Raindrops",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/58/Blooming_Raindrops_Flora.png/revision/latest/scale-to-width-down/32?cb=20210806164703"
+      },
+      {
+       "id": "broken-mandrake",
+       "name": "Broken Mandrake",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/76/Broken_Mandrake_Flora.png/revision/latest/scale-to-width-down/53?cb=20210806165810"
+      },
+      {
+       "id": "bullseye-shroom",
+       "name": "Bullseye Shroom",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/95/Bullseye_Shroom_Flora.png/revision/latest/scale-to-width-down/64?cb=20210806170520"
+      },
+      {
+       "id": "coral-bridge",
+       "name": "Coral Bridge",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/7a/Coral_Bridges_Coral.png/revision/latest/scale-to-width-down/64?cb=20210806174845"
+      },
+      {
+       "id": "crescent-moon-coral",
+       "name": "Crescent Moon Coral",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/9f/Crescent_Moon_Coral_Flora.png/revision/latest/scale-to-width-down/38?cb=20210806181703"
+      },
+      {
+       "id": "double-lung-plant",
+       "name": "Double Lung Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/1b/Double_Lung_Plant.png/revision/latest/scale-to-width-down/64?cb=20210806191621"
+      },
+      {
+       "id": "eclipse-plant",
+       "name": "Eclipse Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/c8/Eclipse_Plant_Flora.png/revision/latest/scale-to-width-down/36?cb=20210806193357"
+      },
+      {
+       "id": "fallen-lily-pad",
+       "name": "Fallen Lily Pad",
+       "note": ""
+      },
+      {
+       "id": "frost-anemone",
+       "name": "Frost Anemone",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/82/Frost_Anemone_Flora.png/revision/latest/scale-to-width-down/57?cb=20210806202722"
+      },
+      {
+       "id": "grand-cotton-anemone",
+       "name": "Grand Cotton Anemone",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/e7/Grand_Cotton_Anemone_Flora.png/revision/latest/scale-to-width-down/64?cb=20210806214823"
+      },
+      {
+       "id": "green-ternion",
+       "name": "Green Ternion",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/aa/Green_Ternion_Flora.png/revision/latest/scale-to-width-down/64?cb=20210806215008"
+      },
+      {
+       "id": "hardy-cave-bush",
+       "name": "Hardy Cave Bush",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/46/Hardy_Cave_Bush_Flora.png/revision/latest/scale-to-width-down/64?cb=20210806215826"
+      },
+      {
+       "id": "hydrothermal-vent",
+       "name": "Hydrothermal Vent",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/96/Thermal_Vent.png/revision/latest/scale-to-width-down/42?cb=20210807073115"
+      },
+      {
+       "id": "jade-membrane",
+       "name": "Jade Membrane",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/90/Jade_Membrane_Flora.png/revision/latest/scale-to-width-down/64?cb=20210806224407"
+      },
+      {
+       "id": "kelproot",
+       "name": "Kelproot",
+       "note": ""
+      },
+      {
+       "id": "lily-pad-root",
+       "name": "Lily Pad Root",
+       "note": ""
+      },
+      {
+       "id": "loop-plant",
+       "name": "Loop Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/14/Loop_Plant_Flora.png/revision/latest/scale-to-width-down/48?cb=20210806233826"
+      },
+      {
+       "id": "luna-plant",
+       "name": "Luna Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/1a/Luna_Plant_Flora.png/revision/latest/scale-to-width-down/64?cb=20210806234019"
+      },
+      {
+       "id": "mature-lily-pad",
+       "name": "Mature Lily Pad",
+       "note": ""
+      },
+      {
+       "id": "oxygen-plant",
+       "name": "Oxygen Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/43/Oxygen_Plant_Flora.png/revision/latest/scale-to-width-down/53?cb=20210807004537"
+      },
+      {
+       "id": "pink-narrowleaf",
+       "name": "Pink Narrowleaf",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/13/Pink_Narrowleaf_Flora.png/revision/latest/scale-to-width-down/40?cb=20210807011225"
+      },
+      {
+       "id": "polycage",
+       "name": "Polycage",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/f8/Polycage_Flora.png/revision/latest/scale-to-width-down/64?cb=20210807012042"
+      },
+      {
+       "id": "purple-cattail",
+       "name": "Purple Cattail",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/30/Purple_Cattail_Flora.png/revision/latest/scale-to-width-down/32?cb=20210807013751"
+      },
+      {
+       "id": "radiant-sieve-coral",
+       "name": "Radiant Sieve Coral",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/d/da/Radiant_Sieve_Coral_Flora.png/revision/latest/scale-to-width-down/64?cb=20210807015747"
+      },
+      {
+       "id": "ragged-pitcher-plant",
+       "name": "Ragged Pitcher Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/d/d1/Ragged_Pitcher_Plant_Flora.png/revision/latest/scale-to-width-down/64?cb=20210807015942"
+      },
+      {
+       "id": "redwort",
+       "name": "Redwort",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ef/Redwort.png/revision/latest/scale-to-width-down/64?cb=20260501103932"
+      },
+      {
+       "id": "ribbon-plant",
+       "name": "Ribbon Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/0/06/Ribbon_Plant.png/revision/latest/scale-to-width-down/64?cb=20210807021658"
+      },
+      {
+       "id": "rising-lily-pad",
+       "name": "Rising Lily Pad",
+       "note": ""
+      },
+      {
+       "id": "scaly-maw-anemone",
+       "name": "Scaly Maw Anemone",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/11/Scaly_Maw_Anemone_Flora.png/revision/latest/scale-to-width-down/64?cb=20210807024935"
+      },
+      {
+       "id": "seedling-lily-pad",
+       "name": "Seedling Lily Pad",
+       "note": ""
+      },
+      {
+       "id": "shelf-coral",
+       "name": "Shelf Coral",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/bc/Shelf_Coral_Coral.png/revision/latest/scale-to-width-down/64?cb=20210812025419"
+      },
+      {
+       "id": "spiral-plant",
+       "name": "Spiral Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/ce/Spiral_Plant_Flora.png/revision/latest/scale-to-width-down/38?cb=20210807063344"
+      },
+      {
+       "id": "spotted-dockleaf",
+       "name": "Spotted Dockleaf",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/8e/Spotted_Dockleaf.png/revision/latest/scale-to-width-down/64?cb=20190424184418"
+      },
+      {
+       "id": "tornado-plates",
+       "name": "Tornado Plates",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/fa/Tornado_Plates_Flora.png/revision/latest/scale-to-width-down/64?cb=20210807074427"
+      },
+      {
+       "id": "twisted-mandrake",
+       "name": "Twisted Mandrake",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/35/Twisted_Mandrake_Flora.png/revision/latest/scale-to-width-down/64?cb=20210807075824"
+      },
+      {
+       "id": "violet-beau",
+       "name": "Violet Beau",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/b8/Violet_Beau.png/revision/latest/scale-to-width-down/64?cb=20190424184228"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "about": "Unlock every blueprint",
+   "groups": [
+    {
+     "name": "Equipment",
+     "items": [
+      {
+       "id": "air-pump",
+       "name": "Air Pump",
+       "note": ""
+      },
+      {
+       "id": "all-environment-protection-suit",
+       "name": "All-Environment Protection Suit",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/86/Dive_Suit_Front.jpg/revision/latest/scale-to-width-down/64?cb=20150514065325"
+      },
+      {
+       "id": "cold-suit",
+       "name": "Cold Suit",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ef/Cold_Suit.png/revision/latest/scale-to-width-down/64?cb=20210806173528"
+      },
+      {
+       "id": "scanner",
+       "name": "Scanner",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/78/Scanner.png/revision/latest/scale-to-width-down/64?cb=20260501110744"
+      },
+      {
+       "id": "jukebox",
+       "name": "Jukebox",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/65/Jukebox.png/revision/latest/scale-to-width-down/64?cb=20210806225016"
+      },
+      {
+       "id": "laser-cutter",
+       "name": "Laser Cutter",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/33/Laser_Cutter.png/revision/latest/scale-to-width-down/64?cb=20190425040317"
+      },
+      {
+       "id": "light-stick",
+       "name": "Light Stick",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/ad/LED_Light.png/revision/latest/scale-to-width-down/64?cb=20190425040323"
+      },
+      {
+       "id": "mineral-detector",
+       "name": "Mineral Detector",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/d/d9/Mineral_Detector.png/revision/latest/scale-to-width-down/64?cb=20210807001020"
+      },
+      {
+       "id": "pathfinder-tool",
+       "name": "Pathfinder Tool",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/13/Pathfinder_Tool.png/revision/latest/scale-to-width-down/64?cb=20260501103609"
+      },
+      {
+       "id": "propulsion-cannon",
+       "name": "Propulsion Cannon",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/63/Propulsion_Cannon.png/revision/latest/scale-to-width-down/64?cb=20190425040434"
+      },
+      {
+       "id": "reinforced-dive-suit",
+       "name": "Reinforced Dive Suit",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/2/29/Reinforced_Dive_Suit.png/revision/latest/scale-to-width-down/64?cb=20190425024420"
+      },
+      {
+       "id": "repair-tool",
+       "name": "Repair Tool",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ea/Repair_Tool.png/revision/latest/scale-to-width-down/64?cb=20190425040419"
+      },
+      {
+       "id": "repulsion-cannon",
+       "name": "Repulsion Cannon",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/7a/Repulsion_Cannon.png/revision/latest/scale-to-width-down/64?cb=20190425040504"
+      },
+      {
+       "id": "spy-pengling",
+       "name": "Spy Pengling",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/ad/Spy_Pengling.png/revision/latest/scale-to-width-down/64?cb=20210807063919"
+      },
+      {
+       "id": "water-filtration-suit",
+       "name": "Water Filtration Suit",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/42/Water_Filtration_Suit.png/revision/latest/scale-to-width-down/64?cb=20190425030351"
+      },
+      {
+       "id": "thumper",
+       "name": "Thumper",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/81/Thumper.png/revision/latest/scale-to-width-down/64?cb=20210807073824"
+      }
+     ]
+    },
+    {
+     "name": "Habitat Installations",
+     "items": [
+      {
+       "id": "alien-containment",
+       "name": "Alien Containment",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/63/Alien_Containment.png/revision/latest/scale-to-width-down/64?cb=20190425043809"
+      },
+      {
+       "id": "aquarium",
+       "name": "Aquarium",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/e1/Aquarium.png/revision/latest/scale-to-width-down/64?cb=20260501105354"
+      },
+      {
+       "id": "bulkhead",
+       "name": "Bulkhead",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/0/0e/Bulkhead.png/revision/latest/scale-to-width-down/64?cb=20260501093655"
+      },
+      {
+       "id": "control-room",
+       "name": "Control Room",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/cc/Control_Room.png/revision/latest/scale-to-width-down/64?cb=20210806174152"
+      },
+      {
+       "id": "exterior-growbed",
+       "name": "Exterior Growbed",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ed/Exterior_Growbed.png/revision/latest/scale-to-width-down/64?cb=20190425043519"
+      },
+      {
+       "id": "fabricator",
+       "name": "Fabricator",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/66/Fabricator.png/revision/latest/scale-to-width-down/64?cb=20260501102309"
+      },
+      {
+       "id": "floodlight",
+       "name": "Floodlight",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/1b/Floodlight.png/revision/latest/scale-to-width-down/64?cb=20260501102410"
+      },
+      {
+       "id": "habitat-builder",
+       "name": "Habitat Builder",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/5c/Habitat_Builder.png/revision/latest/scale-to-width-down/64?cb=20190425040309"
+      },
+      {
+       "id": "indoor-growbed",
+       "name": "Indoor Growbed",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/5b/Indoor_Growbed.png/revision/latest/scale-to-width-down/64?cb=20190425044234"
+      },
+      {
+       "id": "modification-station",
+       "name": "Modification Station",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/6d/Modification_Station.png/revision/latest/scale-to-width-down/64?cb=20190425044252"
+      },
+      {
+       "id": "moonpool",
+       "name": "Moonpool",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/39/Moon_Pool.png/revision/latest/scale-to-width-down/64?cb=20190425043245"
+      },
+      {
+       "id": "plant-pots",
+       "name": "Plant Pots",
+       "note": ""
+      },
+      {
+       "id": "scanner-room",
+       "name": "Scanner Room",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/bf/Scanner_Room.png/revision/latest/scale-to-width-down/64?cb=20190425043304"
+      },
+      {
+       "id": "seatruck-dock",
+       "name": "Seatruck Dock",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/9c/SeatruckDock.png/revision/latest/scale-to-width-down/64?cb=20220930100225"
+      },
+      {
+       "id": "solar-panel",
+       "name": "Solar Panel",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/5d/Solar_Panel.png/revision/latest/scale-to-width-down/64?cb=20190425043550"
+      },
+      {
+       "id": "spotlight",
+       "name": "Spotlight",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/32/Spotlight.png/revision/latest/scale-to-width-down/64?cb=20260501104407"
+      },
+      {
+       "id": "water-filtration-machine",
+       "name": "Water Filtration Machine",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/f3/Water_Filtration_Machine.png/revision/latest/scale-to-width-down/64?cb=20190425043850"
+      }
+     ]
+    },
+    {
+     "name": "Power",
+     "items": [
+      {
+       "id": "bioreactor",
+       "name": "Bioreactor",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/1e/Bioreactor.png/revision/latest/scale-to-width-down/64?cb=20260501105432"
+      },
+      {
+       "id": "nuclear-reactor",
+       "name": "Nuclear Reactor",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/99/Nuclear_Reactor.png/revision/latest/scale-to-width-down/64?cb=20190425043844"
+      },
+      {
+       "id": "thermal-plant",
+       "name": "Thermal Plant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/a2/Thermal_Plant.png/revision/latest/scale-to-width-down/64?cb=20190425043605"
+      }
+     ]
+    },
+    {
+     "name": "Vehicles",
+     "items": [
+      {
+       "id": "mobile-vehicle-bay",
+       "name": "Mobile Vehicle Bay",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/30/Mobile_Vehicle_Bay.png/revision/latest/scale-to-width-down/64?cb=20190425010636"
+      },
+      {
+       "id": "prawn-suit",
+       "name": "Prawn Suit",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/42/Prawn_Suit.png/revision/latest/scale-to-width-down/64?cb=20190425045054"
+      },
+      {
+       "id": "seaglide",
+       "name": "Seaglide",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/6a/Seaglide.png/revision/latest/scale-to-width-down/64?cb=20260501104143"
+      },
+      {
+       "id": "seatruck",
+       "name": "Seatruck",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/a4/Seatruck.png/revision/latest/scale-to-width-down/64?cb=20210807033205"
+      },
+      {
+       "id": "seatruck-aquarium-module",
+       "name": "Seatruck Aquarium Module",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/c1/Seatruck_Aquarium_Module.png/revision/latest/scale-to-width-down/64?cb=20210807032224"
+      },
+      {
+       "id": "seatruck-docking-module",
+       "name": "Seatruck Docking Module",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/17/Seatruck_Docking_Module.png/revision/latest/scale-to-width-down/64?cb=20210807032449"
+      },
+      {
+       "id": "seatruck-fabricator-module",
+       "name": "Seatruck Fabricator Module",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/ba/Seatruck_Fabricator_Module.png/revision/latest/scale-to-width-down/64?cb=20210807032629"
+      },
+      {
+       "id": "seatruck-sleeper-module",
+       "name": "Seatruck Sleeper Module",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/0/02/Seatruck_Sleeper_Module.png/revision/latest/scale-to-width-down/64?cb=20210807032853"
+      },
+      {
+       "id": "seatruck-storage-module",
+       "name": "Seatruck Storage Module",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/36/Seatruck_Storage_Module.png/revision/latest/scale-to-width-down/64?cb=20210807032923"
+      },
+      {
+       "id": "seatruck-teleportation-module",
+       "name": "Seatruck Teleportation Module",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/12/Seatruck_Teleportation_Module.png/revision/latest/scale-to-width-down/64?cb=20210807032957"
+      },
+      {
+       "id": "snowfox",
+       "name": "Snowfox",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/ad/Snowfox.png/revision/latest/scale-to-width-down/64?cb=20210807061335"
+      },
+      {
+       "id": "snowfox-hoverpad",
+       "name": "Snowfox Hoverpad",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/e3/WIPHoverpadConsole2.png/revision/latest/scale-to-width-down/64?cb=20210807082759"
+      },
+      {
+       "id": "vehicle-upgrade-console",
+       "name": "Vehicle Upgrade Console",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/39/Vehicle_Upgrade_Console.png/revision/latest/scale-to-width-down/64?cb=20170626154816"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "logs",
+   "name": "Logs and data",
+   "about": "Find every log, message and research entry",
+   "groups": [
+    {
+     "name": "Alterra",
+     "items": [
+      {
+       "id": "a-few-updates",
+       "name": "A Few Updates",
+       "note": ""
+      },
+      {
+       "id": "alien-intruder-more-like-alien-cheater",
+       "name": "Alien Intruder-- more like alien cheater",
+       "note": ""
+      },
+      {
+       "id": "alien-intruder-a-game-of-deception-aliens-and-paranoia",
+       "name": "Alien Intruder: A game of deception, aliens, and paranoia.",
+       "note": ""
+      },
+      {
+       "id": "apart-together",
+       "name": "Apart Together",
+       "note": ""
+      },
+      {
+       "id": "architect-research-notes",
+       "name": "Architect Research Notes",
+       "note": ""
+      },
+      {
+       "id": "cargo-rocket-seatruck-dock-zero-sector",
+       "name": "Cargo Rocket Seatruck Dock - Zero Sector",
+       "note": ""
+      },
+      {
+       "id": "control-room-rapid-depressurization",
+       "name": "Control Room Rapid Depressurization",
+       "note": ""
+      },
+      {
+       "id": "counting-down-the-days",
+       "name": "Counting down the days!",
+       "note": ""
+      },
+      {
+       "id": "dani-call-re-research",
+       "name": "Dani call re: research",
+       "note": ""
+      },
+      {
+       "id": "delivery-status-report",
+       "name": "Delivery Status Report",
+       "note": ""
+      },
+      {
+       "id": "disciplinary-meeting-personal-favors",
+       "name": "Disciplinary Meeting -- personal favors",
+       "note": ""
+      },
+      {
+       "id": "don-t-take-your-kids-to-work-day",
+       "name": "Don't Take Your Kids to Work Day",
+       "note": ""
+      },
+      {
+       "id": "emmanuel-s-special-request",
+       "name": "Emmanuel's Special Request",
+       "note": ""
+      },
+      {
+       "id": "flirting",
+       "name": "Flirting?",
+       "note": ""
+      },
+      {
+       "id": "glacial-research-log-2a",
+       "name": "Glacial Research Log #2a",
+       "note": ""
+      },
+      {
+       "id": "gone-fishing",
+       "name": "Gone Fishing",
+       "note": ""
+      },
+      {
+       "id": "gotta-thank-sam",
+       "name": "Gotta Thank Sam",
+       "note": ""
+      },
+      {
+       "id": "greetings-family",
+       "name": "Greetings, family.",
+       "note": ""
+      },
+      {
+       "id": "having-a-great-time",
+       "name": "Having a great time!",
+       "note": ""
+      },
+      {
+       "id": "investigation-report-omega-laboratory",
+       "name": "Investigation Report - Omega Laboratory",
+       "note": ""
+      },
+      {
+       "id": "investigation-report-phi-excavation-site",
+       "name": "Investigation Report - Phi Excavation Site",
+       "note": ""
+      },
+      {
+       "id": "meeting-w-zeta",
+       "name": "Meeting w Zeta",
+       "note": ""
+      },
+      {
+       "id": "mining-site-delivery",
+       "name": "Mining Site Delivery",
+       "note": ""
+      },
+      {
+       "id": "not-cheating",
+       "name": "Not cheating",
+       "note": ""
+      },
+      {
+       "id": "recorded-conversation-samantha-ayou-and-fred-lachance",
+       "name": "Recorded Conversation - Samantha Ayou and Fred Lachance",
+       "note": ""
+      },
+      {
+       "id": "report-enzyme-mutation-study",
+       "name": "Report - Enzyme Mutation Study",
+       "note": ""
+      },
+      {
+       "id": "sapient-life",
+       "name": "Sapient Life",
+       "note": ""
+      },
+      {
+       "id": "seatruck-log-1",
+       "name": "Seatruck Log #1",
+       "note": ""
+      },
+      {
+       "id": "seatruck-log-2",
+       "name": "Seatruck Log #2",
+       "note": ""
+      },
+      {
+       "id": "seatruck-log-3",
+       "name": "Seatruck Log #3",
+       "note": ""
+      },
+      {
+       "id": "security-report-creature-still-dead-cave-still-boring",
+       "name": "Security Report - Creature Still Dead, Cave Still Boring",
+       "note": ""
+      },
+      {
+       "id": "signals-from-the-deep",
+       "name": "Signals from the deep?",
+       "note": ""
+      },
+      {
+       "id": "spy-pengling-backlog",
+       "name": "Spy Pengling Backlog",
+       "note": ""
+      },
+      {
+       "id": "spy-pengling-log-1",
+       "name": "Spy Pengling Log #1",
+       "note": ""
+      },
+      {
+       "id": "spy-pengling-log-2",
+       "name": "Spy Pengling Log #2",
+       "note": ""
+      },
+      {
+       "id": "stock-up-on-flares",
+       "name": "Stock Up on Flares",
+       "note": ""
+      },
+      {
+       "id": "the-avian-curse",
+       "name": "The Avian Curse",
+       "note": ""
+      },
+      {
+       "id": "this-was-just-mean",
+       "name": "This was just mean",
+       "note": ""
+      },
+      {
+       "id": "thumper-batteries",
+       "name": "Thumper Batteries",
+       "note": ""
+      },
+      {
+       "id": "thumper-upgrades",
+       "name": "Thumper Upgrades",
+       "note": ""
+      },
+      {
+       "id": "tunnels",
+       "name": "Tunnels",
+       "note": ""
+      },
+      {
+       "id": "vinh-s-art",
+       "name": "Vinh's art",
+       "note": ""
+      },
+      {
+       "id": "who-s-with-me",
+       "name": "Who's with me?",
+       "note": ""
+      },
+      {
+       "id": "wish-you-were-here",
+       "name": "Wish You Were Here!",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Alterra Personnel",
+     "items": [
+      {
+       "id": "alexis-riedell",
+       "name": "Alexis Riedell",
+       "note": ""
+      },
+      {
+       "id": "danielle-valenti",
+       "name": "Danielle Valenti",
+       "note": ""
+      },
+      {
+       "id": "lillian-bench",
+       "name": "Lillian Bench",
+       "note": ""
+      },
+      {
+       "id": "sam-ayou",
+       "name": "Sam Ayou",
+       "note": ""
+      },
+      {
+       "id": "zeta-landon",
+       "name": "Zeta Landon",
+       "note": ""
+      },
+      {
+       "id": "emmanuel-desjardins",
+       "name": "Emmanuel Desjardins",
+       "note": ""
+      },
+      {
+       "id": "fred-lachance",
+       "name": "Fred Lachance",
+       "note": ""
+      },
+      {
+       "id": "jeremiah-murgle",
+       "name": "Jeremiah Murgle",
+       "note": ""
+      },
+      {
+       "id": "parvan-ivanov",
+       "name": "Parvan Ivanov",
+       "note": ""
+      },
+      {
+       "id": "vinh-pham",
+       "name": "Vinh Pham",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Maps",
+     "items": [
+      {
+       "id": "alterra-facilities-map",
+       "name": "Alterra Facilities Map",
+       "note": ""
+      },
+      {
+       "id": "glacial-basin-map",
+       "name": "Glacial Basin Map",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Marguerit",
+     "items": [
+      {
+       "id": "i-d-rather-be-hunting",
+       "name": "I'd Rather be Hunting",
+       "note": ""
+      },
+      {
+       "id": "just-a-couple-of-friends-talking",
+       "name": "Just A Couple of Friends, Talking",
+       "note": ""
+      },
+      {
+       "id": "marguerit-maida",
+       "name": "Marguerit Maida",
+       "note": ""
+      },
+      {
+       "id": "marguerit-maida-s-log-1",
+       "name": "Marguerit Maida's Log #1",
+       "note": ""
+      },
+      {
+       "id": "marguerit-maida-s-log-2",
+       "name": "Marguerit Maida's Log #2",
+       "note": ""
+      },
+      {
+       "id": "marguerit-maida-s-log-3",
+       "name": "Marguerit Maida's Log #3",
+       "note": ""
+      },
+      {
+       "id": "marguerit-s-prawn-suit",
+       "name": "Marguerit's Prawn Suit",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Memos & Miscellany",
+     "items": [
+      {
+       "id": "focus-the-task-revolution",
+       "name": "FOCUS: THE TASK REVOLUTION",
+       "note": ""
+      },
+      {
+       "id": "guide-research-station-zero",
+       "name": "Guide: Research Station Zero",
+       "note": ""
+      },
+      {
+       "id": "operating-manual",
+       "name": "Operating Manual",
+       "note": ""
+      },
+      {
+       "id": "surveillance-status-report",
+       "name": "Surveillance Status Report",
+       "note": ""
+      },
+      {
+       "id": "task-list",
+       "name": "Task List",
+       "note": ""
+      },
+      {
+       "id": "the-future-of-xenoworx",
+       "name": "The Future of XenoWorx",
+       "note": ""
+      },
+      {
+       "id": "the-tea-in-team",
+       "name": "The Tea in Team",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Mercury II Logs",
+     "items": [
+      {
+       "id": "accounting-of-the-mercury-ii-crash-yasmine",
+       "name": "Accounting of the Mercury II Crash - Yasmine",
+       "note": ""
+      },
+      {
+       "id": "aliens-elliot",
+       "name": "Aliens!? - Elliot",
+       "note": ""
+      },
+      {
+       "id": "captain-badass-diana",
+       "name": "Captain Badass - Diana",
+       "note": ""
+      },
+      {
+       "id": "emergency-takeoff-diana",
+       "name": "Emergency Takeoff - Diana",
+       "note": ""
+      },
+      {
+       "id": "glowing-picnic-yasmine",
+       "name": "Glowing Picnic - Yasmine",
+       "note": ""
+      },
+      {
+       "id": "i-miss-my-family-elliot",
+       "name": "I miss my family - Elliot",
+       "note": ""
+      },
+      {
+       "id": "thruster-damage-stefanos",
+       "name": "Thruster Damage - Stefanos",
+       "note": ""
+      },
+      {
+       "id": "thruster-repair-stefanos",
+       "name": "Thruster Repair - Stefanos",
+       "note": ""
+      },
+      {
+       "id": "trusting-my-instincts-diana",
+       "name": "Trusting My Instincts - Diana",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "News",
+     "items": [
+      {
+       "id": "alterra-misplaces-1km-capital-ship-aurora",
+       "name": "Alterra Misplaces 1km Capital Ship Aurora",
+       "note": ""
+      },
+      {
+       "id": "aurora-wreckage-located-survivors-confirmed",
+       "name": "Aurora Wreckage Located, Survivors Confirmed",
+       "note": ""
+      },
+      {
+       "id": "was-unexplained-ion-signature-linked-to-the-aurora-s-disappearence",
+       "name": "Was Unexplained Ion Signature Linked to the Aurora's Disappearence?",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Sam",
+     "items": [
+      {
+       "id": "i-m-sorry-about-your-sister",
+       "name": "I'm sorry about your sister",
+       "note": ""
+      },
+      {
+       "id": "no-turning-back",
+       "name": "No Turning Back",
+       "note": ""
+      },
+      {
+       "id": "notice-of-death",
+       "name": "Notice of Death",
+       "note": ""
+      },
+      {
+       "id": "sam-message-01",
+       "name": "Sam message 01",
+       "note": ""
+      },
+      {
+       "id": "sam-message-02",
+       "name": "Sam message 02",
+       "note": ""
+      },
+      {
+       "id": "sam-message-03",
+       "name": "Sam message 03",
+       "note": ""
+      },
+      {
+       "id": "sam-message-04",
+       "name": "Sam message 04",
+       "note": ""
+      },
+      {
+       "id": "sam-message-05",
+       "name": "Sam message 05",
+       "note": ""
+      },
+      {
+       "id": "sam-s-necklace",
+       "name": "Sam's necklace",
+       "note": ""
+      },
+      {
+       "id": "sam-s-spy-pengling-drawing",
+       "name": "Sam's Spy Pengling Drawing",
+       "note": ""
+      },
+      {
+       "id": "security-recording",
+       "name": "Security recording",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Personal Log",
+     "items": [
+      {
+       "id": "distress-call",
+       "name": "Distress call",
+       "note": ""
+      },
+      {
+       "id": "drop-pod",
+       "name": "Drop Pod",
+       "note": ""
+      },
+      {
+       "id": "finally-some-speed",
+       "name": "Finally, some speed",
+       "note": ""
+      },
+      {
+       "id": "interesting-photos",
+       "name": "Interesting photos",
+       "note": ""
+      },
+      {
+       "id": "landed",
+       "name": "Landed",
+       "note": ""
+      },
+      {
+       "id": "minerals-galore",
+       "name": "Minerals galore",
+       "note": ""
+      },
+      {
+       "id": "mischievous-monkeys",
+       "name": "Mischievous Monkeys",
+       "note": ""
+      },
+      {
+       "id": "more-alike-than-not",
+       "name": "More alike than not",
+       "note": ""
+      },
+      {
+       "id": "sabotaged-lab",
+       "name": "Sabotaged Lab",
+       "note": ""
+      },
+      {
+       "id": "sam-s-exile",
+       "name": "Sam's Exile",
+       "note": ""
+      },
+      {
+       "id": "sam-s-last-mission",
+       "name": "Sam's last mission",
+       "note": ""
+      },
+      {
+       "id": "saying-goodbye",
+       "name": "Saying Goodbye",
+       "note": ""
+      },
+      {
+       "id": "scanning-at-last",
+       "name": "Scanning, at last",
+       "note": ""
+      },
+      {
+       "id": "spy-pengling-debris",
+       "name": "Spy Pengling Debris",
+       "note": ""
+      },
+      {
+       "id": "the-gift-of-the-sea-monkey",
+       "name": "The Gift of the Sea Monkey",
+       "note": ""
+      },
+      {
+       "id": "the-gift-of-the-sea-monkey-2",
+       "name": "The Gift of the Sea Monkey (2)",
+       "note": ""
+      },
+      {
+       "id": "woman-in-an-exosuit",
+       "name": "Woman in an Exosuit",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Alien Data",
+     "items": [
+      {
+       "id": "alien-robot",
+       "name": "Alien Robot",
+       "note": ""
+      },
+      {
+       "id": "alien-statue",
+       "name": "Alien Statue",
+       "note": ""
+      },
+      {
+       "id": "architect-body",
+       "name": "Architect Body",
+       "note": ""
+      },
+      {
+       "id": "architect-cabling",
+       "name": "Architect Cabling",
+       "note": ""
+      },
+      {
+       "id": "architect-constituent-parts",
+       "name": "Architect Constituent Parts",
+       "note": ""
+      },
+      {
+       "id": "architect-containment-cube",
+       "name": "Architect Containment Cube",
+       "note": ""
+      },
+      {
+       "id": "architect-skeletal-structure",
+       "name": "Architect Skeletal Structure",
+       "note": ""
+      },
+      {
+       "id": "architect-storage-media",
+       "name": "Architect Storage Media",
+       "note": ""
+      },
+      {
+       "id": "architect-teleporter",
+       "name": "Architect Teleporter",
+       "note": ""
+      },
+      {
+       "id": "architect-tissue",
+       "name": "Architect Tissue",
+       "note": ""
+      },
+      {
+       "id": "array-module",
+       "name": "Array Module",
+       "note": ""
+      },
+      {
+       "id": "energy-generator",
+       "name": "Energy Generator",
+       "note": ""
+      },
+      {
+       "id": "fossil-excavator",
+       "name": "Fossil Excavator",
+       "note": ""
+      },
+      {
+       "id": "greenhouse",
+       "name": "Greenhouse",
+       "note": ""
+      },
+      {
+       "id": "ground-sampler",
+       "name": "Ground Sampler",
+       "note": ""
+      },
+      {
+       "id": "ion-cube",
+       "name": "Ion Cube",
+       "note": ""
+      },
+      {
+       "id": "marine-life-analyzer",
+       "name": "Marine Life Analyzer",
+       "note": ""
+      },
+      {
+       "id": "material-analysis-station",
+       "name": "Material Analysis Station",
+       "note": ""
+      },
+      {
+       "id": "mineral-distillery",
+       "name": "Mineral Distillery",
+       "note": ""
+      },
+      {
+       "id": "obelisk",
+       "name": "Obelisk",
+       "note": ""
+      },
+      {
+       "id": "satellite",
+       "name": "Satellite",
+       "note": ""
+      },
+      {
+       "id": "water-analysis-station",
+       "name": "Water Analysis Station",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Geological Data",
+     "items": [
+      {
+       "id": "argentite-outcrop",
+       "name": "Argentite Outcrop",
+       "note": ""
+      },
+      {
+       "id": "calaverite-outcrop",
+       "name": "Calaverite Outcrop",
+       "note": ""
+      },
+      {
+       "id": "crystalline-sulfur",
+       "name": "Crystalline Sulfur",
+       "note": ""
+      },
+      {
+       "id": "fumarole",
+       "name": "Fumarole",
+       "note": ""
+      },
+      {
+       "id": "galena-outcrop",
+       "name": "Galena Outcrop",
+       "note": ""
+      },
+      {
+       "id": "hydrothermal-spire",
+       "name": "Hydrothermal Spire",
+       "note": ""
+      },
+      {
+       "id": "ice-stalagmite",
+       "name": "Ice Stalagmite",
+       "note": ""
+      },
+      {
+       "id": "kyanite",
+       "name": "Kyanite",
+       "note": ""
+      },
+      {
+       "id": "large-emerald",
+       "name": "Large Emerald",
+       "note": ""
+      },
+      {
+       "id": "large-morganite-formation",
+       "name": "Large Morganite Formation",
+       "note": ""
+      },
+      {
+       "id": "large-red-beryl-formation",
+       "name": "Large Red Beryl Formation",
+       "note": ""
+      },
+      {
+       "id": "limestone-outcrop",
+       "name": "Limestone Outcrop",
+       "note": ""
+      },
+      {
+       "id": "magnetite",
+       "name": "Magnetite",
+       "note": ""
+      },
+      {
+       "id": "nickel-ore",
+       "name": "Nickel Ore",
+       "note": ""
+      },
+      {
+       "id": "ore-vein",
+       "name": "Ore Vein",
+       "note": ""
+      },
+      {
+       "id": "ruby",
+       "name": "Ruby",
+       "note": ""
+      },
+      {
+       "id": "scattered-wreckage",
+       "name": "Scattered Wreckage",
+       "note": ""
+      },
+      {
+       "id": "steam-vent",
+       "name": "Steam Vent",
+       "note": ""
+      },
+      {
+       "id": "tree-spire",
+       "name": "Tree Spire",
+       "note": ""
+      },
+      {
+       "id": "uraninite",
+       "name": "Uraninite",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Survival",
+     "items": [
+      {
+       "id": "arctic-survival-almanac-on-arrival",
+       "name": "Arctic Survival Almanac - On Arrival",
+       "note": ""
+      },
+      {
+       "id": "arctic-survival-almanac-the-surface",
+       "name": "Arctic Survival Almanac - The Surface",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

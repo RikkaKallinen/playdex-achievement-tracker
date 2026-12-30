@@ -1,0 +1,490 @@
+{
+ "game": "Slime Rancher 2",
+ "source": "https://slimerancher.fandom.com/wiki/Slimes_(Slime_Rancher_2)",
+ "lists": [
+  {
+   "id": "slimes",
+   "name": "Slimes",
+   "about": "Discover every Slimepedia slime",
+   "achievement": "Rainbow Researcher",
+   "groups": [
+    {
+     "name": "Slimes",
+     "items": [
+      {
+       "id": "pink-slime",
+       "name": "Pink Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/2/26/Pink_Slime.png/revision/latest/scale-to-width-down/64?cb=20160412090519"
+      },
+      {
+       "id": "tabby-slime",
+       "name": "Tabby Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/6/61/Tabby_Slime.png/revision/latest/scale-to-width-down/64?cb=20160106233137"
+      },
+      {
+       "id": "phosphor-slime",
+       "name": "Phosphor Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/5/53/Phosphor_Slime.png/revision/latest/scale-to-width-down/64?cb=20160106232928"
+      },
+      {
+       "id": "honey-slime",
+       "name": "Honey Slime",
+       "note": ""
+      },
+      {
+       "id": "puddle-slime",
+       "name": "Puddle Slime",
+       "note": ""
+      },
+      {
+       "id": "cotton-slime",
+       "name": "Cotton Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/3/3c/SlimeCottonSR2.png/revision/latest/scale-to-width-down/64?cb=20220922201549"
+      },
+      {
+       "id": "flutter-slime",
+       "name": "Flutter Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/e/e2/SlimeFlutterSR2.png/revision/latest/scale-to-width-down/64?cb=20220922201612"
+      },
+      {
+       "id": "batty-slime",
+       "name": "Batty Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/b/b5/SlimeBattySR2.png/revision/latest/scale-to-width-down/64?cb=20220922201535"
+      },
+      {
+       "id": "angler-slime",
+       "name": "Angler Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/8/8f/SlimeAnglerSR2.png/revision/latest/scale-to-width-down/64?cb=20220922201529"
+      },
+      {
+       "id": "ringtail-slime",
+       "name": "Ringtail Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/8/87/Ringtail_Slime.png/revision/latest/scale-to-width-down/64?cb=20210805002217"
+      },
+      {
+       "id": "saber-slime",
+       "name": "Saber Slime",
+       "note": ""
+      },
+      {
+       "id": "yolky-slime",
+       "name": "Yolky Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/a/ac/SlimeYolkySR2.png/revision/latest/scale-to-width-down/64?cb=20230216213335"
+      },
+      {
+       "id": "hunter-slime",
+       "name": "Hunter Slime",
+       "note": ""
+      },
+      {
+       "id": "tangle-slime",
+       "name": "Tangle Slime",
+       "note": ""
+      },
+      {
+       "id": "dervish-slime",
+       "name": "Dervish Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/0/0f/Dervish_Slime.png/revision/latest/scale-to-width-down/64?cb=20170612214329"
+      },
+      {
+       "id": "twin-slime",
+       "name": "Twin Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/5/59/SlimeTwinSR2.png/revision/latest/scale-to-width-down/64?cb=20241212184432"
+      },
+      {
+       "id": "sloomber-slime",
+       "name": "Sloomber Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/1/13/SlimeSloomberSR2.png/revision/latest/scale-to-width-down/64?cb=20241212183024"
+      },
+      {
+       "id": "hyper-slime",
+       "name": "Hyper Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/b/b2/SlimeHyperSR2.png/revision/latest/scale-to-width-down/64?cb=20250923170523"
+      },
+      {
+       "id": "rock-slime",
+       "name": "Rock Slime",
+       "note": ""
+      },
+      {
+       "id": "boom-slime",
+       "name": "Boom Slime",
+       "note": ""
+      },
+      {
+       "id": "crystal-slime",
+       "name": "Crystal Slime",
+       "note": ""
+      },
+      {
+       "id": "fire-slime",
+       "name": "Fire Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/d/d9/Fire_Slime.png/revision/latest/scale-to-width-down/64?cb=20170620120858"
+      },
+      {
+       "id": "gold-slime",
+       "name": "Gold Slime",
+       "note": ""
+      },
+      {
+       "id": "lucky-slime",
+       "name": "Lucky Slime",
+       "note": ""
+      },
+      {
+       "id": "shadow-slime",
+       "name": "Shadow Slime",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/a/a7/SlimeShadowSR2.png/revision/latest/scale-to-width-down/64?cb=20241212184407"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "name": "Food",
+   "about": "Vac one of each food",
+   "achievement": "Rainbow Researcher",
+   "groups": [
+    {
+     "name": "Veggie",
+     "items": [
+      {
+       "id": "carrot",
+       "name": "Carrot",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/c/c3/Carrot.png/revision/latest/scale-to-width-down/64?cb=20170406165640"
+      },
+      {
+       "id": "heart-beet",
+       "name": "Heart Beet",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/1/15/Heart_Beet.png/revision/latest/scale-to-width-down/64?cb=20170406165726"
+      },
+      {
+       "id": "odd-onion",
+       "name": "Odd Onion",
+       "note": ""
+      },
+      {
+       "id": "water-lettuce",
+       "name": "Water Lettuce",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/3/39/Water_Lettuce.png/revision/latest/scale-to-width-down/64?cb=20220923152607"
+      },
+      {
+       "id": "turbo-tater",
+       "name": "Turbo Tater",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/0/0c/Turbo_Tater.png/revision/latest?cb=20251213045106"
+      }
+     ]
+    },
+    {
+     "name": "Fruit",
+     "items": [
+      {
+       "id": "pogofruit",
+       "name": "Pogofruit",
+       "note": ""
+      },
+      {
+       "id": "cuberry",
+       "name": "Cuberry",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/b/b9/Cuberry.png/revision/latest/scale-to-width-down/64?cb=20170406164647"
+      },
+      {
+       "id": "mint-mango",
+       "name": "Mint Mango",
+       "note": ""
+      },
+      {
+       "id": "pomegranite",
+       "name": "Pomegranite",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/3/3a/Pomegranite_SP.png/revision/latest/scale-to-width-down/57?cb=20230828210145"
+      },
+      {
+       "id": "prickle-pear",
+       "name": "Prickle Pear",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/8/8e/Prickle_Pear_SR2.png/revision/latest/scale-to-width-down/64?cb=20250705213358"
+      },
+      {
+       "id": "polaricherry",
+       "name": "Polaricherry",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/4/42/Polaricherry_SP.png/revision/latest/scale-to-width-down/64?cb=20241212212032"
+      }
+     ]
+    },
+    {
+     "name": "Meat",
+     "items": [
+      {
+       "id": "hen-hen",
+       "name": "Hen Hen",
+       "note": ""
+      },
+      {
+       "id": "stony-hen",
+       "name": "Stony Hen",
+       "note": ""
+      },
+      {
+       "id": "briar-hen",
+       "name": "Briar Hen",
+       "note": ""
+      },
+      {
+       "id": "painted-hen",
+       "name": "Painted Hen",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/a/aa/IconPaintedHenSR2.png/revision/latest/scale-to-width-down/64?cb=20250705204530"
+      },
+      {
+       "id": "sea-hen",
+       "name": "Sea Hen",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/9/9e/Sea_Hen.png/revision/latest/scale-to-width-down/64?cb=20220923123850"
+      },
+      {
+       "id": "thundercluck-hen",
+       "name": "Thundercluck Hen",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/e/e4/Thundercluck_Hen.png/revision/latest/scale-to-width-down/64?cb=20230313080352"
+      },
+      {
+       "id": "candied-hen",
+       "name": "Candied Hen",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/9/9b/Candied_Hen_SP.png/revision/latest/scale-to-width-down/64?cb=20241212213130"
+      },
+      {
+       "id": "roostro",
+       "name": "Roostro",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/0/0d/RoostroSR2.png/revision/latest/scale-to-width-down/64?cb=20250202143700"
+      },
+      {
+       "id": "elder-hen",
+       "name": "Elder Hen",
+       "note": ""
+      },
+      {
+       "id": "elder-roostro",
+       "name": "Elder Roostro",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Chickadoos",
+     "items": [
+      {
+       "id": "chickadoo",
+       "name": "Chickadoo",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/1/15/ChickadooSR2.png/revision/latest/scale-to-width-down/64?cb=20250203130049"
+      },
+      {
+       "id": "stony-chickadoo",
+       "name": "Stony Chickadoo",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/b/b8/Stony_Chickadoo.png/revision/latest/scale-to-width-down/64?cb=20241114193549"
+      },
+      {
+       "id": "briar-chickadoo",
+       "name": "Briar Chickadoo",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/f/fc/Briar_Chickadoo.png/revision/latest/scale-to-width-down/64?cb=20241114193706"
+      },
+      {
+       "id": "painted-chickadoo",
+       "name": "Painted Chickadoo",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/2/2f/Painted_Chickadoo.png/revision/latest/scale-to-width-down/64?cb=20241114193821"
+      },
+      {
+       "id": "sea-chickadoo",
+       "name": "Sea Chickadoo",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/2/21/Sea_Chickadoo_SR2_SP.png/revision/latest/scale-to-width-down/64?cb=20220925041900"
+      },
+      {
+       "id": "thunder-chickadoo",
+       "name": "Thunder Chickadoo",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/9/9a/IconBirdChickThunder.png/revision/latest/scale-to-width-down/64?cb=20230219040600"
+      },
+      {
+       "id": "candied-chickadoo",
+       "name": "Candied Chickadoo",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/4/4b/Candied_Chickadoo_SP.png/revision/latest/scale-to-width-down/64?cb=20241212213138"
+      }
+     ]
+    },
+    {
+     "name": "Nectar",
+     "items": [
+      {
+       "id": "moondew-nectar",
+       "name": "Moondew Nectar",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/4/4d/Moondew_Nectar_SP.png/revision/latest/scale-to-width-down/64?cb=20220925041927"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resources",
+   "name": "Resources",
+   "about": "Collect every Slime Science resource",
+   "achievement": "Rainbow Researcher",
+   "groups": [
+    {
+     "name": "Resources",
+     "items": [
+      {
+       "id": "jellystone",
+       "name": "Jellystone",
+       "note": "The Rainbow Fields & The Conservatory",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/6/65/JellystoneSR2.png/revision/latest/scale-to-width-down/64?cb=20220922200802"
+      },
+      {
+       "id": "deep-brine",
+       "name": "Deep Brine",
+       "note": "The Rainbow Fields & The Conservatory",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/0/06/Deep_Brine.png/revision/latest?cb=20250805183930"
+      },
+      {
+       "id": "lava-dust",
+       "name": "Lava Dust",
+       "note": "Ember Valley"
+      },
+      {
+       "id": "primordy-oil",
+       "name": "Primordy Oil",
+       "note": "Ember Valley"
+      },
+      {
+       "id": "silky-sand",
+       "name": "Silky Sand",
+       "note": "Ember Valley & Starlight Strand",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/0/0b/Silky_Sand.png/revision/latest/scale-to-width-down/64?cb=20170615213247"
+      },
+      {
+       "id": "radiant-ore",
+       "name": "Radiant Ore",
+       "note": "Ember Valley & Starlight Strand",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/6/65/RadiantOreSR2.png/revision/latest/scale-to-width-down/64?cb=20220922200852"
+      },
+      {
+       "id": "buzz-wax",
+       "name": "Buzz Wax",
+       "note": "Ember Valley & Starlight Strand"
+      },
+      {
+       "id": "wild-honey",
+       "name": "Wild Honey",
+       "note": "Starlight Strand"
+      },
+      {
+       "id": "royal-jelly",
+       "name": "Royal Jelly",
+       "note": "Grey Labyrinth"
+      },
+      {
+       "id": "slime-fossil",
+       "name": "Slime Fossil",
+       "note": "Powderfall Bluffs"
+      },
+      {
+       "id": "perfect-snowflake",
+       "name": "Perfect Snowflake",
+       "note": "Powderfall Bluffs",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/b/b6/IconCraftPerfectSnowflake.png/revision/latest/scale-to-width-down/64?cb=20230219040608"
+      },
+      {
+       "id": "sun-sap",
+       "name": "Sun Sap",
+       "note": "Powderfall Bluffs",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/e/e5/Sun_Sap.png/revision/latest/scale-to-width-down/64?cb=20230507064246"
+      },
+      {
+       "id": "aqua-glass",
+       "name": "Aqua Glass",
+       "note": "Grey Labyrinth",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/f/fa/IconCraftAquaGlass.png/revision/latest/scale-to-width-down/64?cb=20241213070428"
+      },
+      {
+       "id": "magma-comb",
+       "name": "Magma Comb",
+       "note": "Grey Labyrinth",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/6/68/IconCraftMagmaComb.png/revision/latest/scale-to-width-down/64?cb=20241213070436"
+      },
+      {
+       "id": "black-indigonium",
+       "name": "Black Indigonium",
+       "note": "Grey Labyrinth",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/9/99/Black_Indigonium.png/revision/latest?cb=20251016214526"
+      },
+      {
+       "id": "dream-bubble",
+       "name": "Dream Bubble",
+       "note": "Grey Labyrinth",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/3/33/Dream_Bubble.png/revision/latest/scale-to-width-down/64?cb=20251016223056"
+      },
+      {
+       "id": "tin-petal",
+       "name": "Tin Petal",
+       "note": "Grey Labyrinth",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/8/89/IconCraftTinPetal.png/revision/latest/scale-to-width-down/64?cb=20241213070502"
+      },
+      {
+       "id": "strange-diamond",
+       "name": "Strange Diamond",
+       "note": "All areas within caves."
+      },
+      {
+       "id": "lightning-mote",
+       "name": "Lightning Mote",
+       "note": "Lightning Strikes",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/b/b1/IconCraftLightingMote.png/revision/latest/scale-to-width-down/64?cb=20240209174053"
+      },
+      {
+       "id": "storm-glass",
+       "name": "Storm Glass",
+       "note": "Lightning Strikes",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/8/83/IconCraftStormGlass.png/revision/latest/scale-to-width-down/64?cb=20240209174146"
+      },
+      {
+       "id": "drift-crystal",
+       "name": "Drift Crystal",
+       "note": "Cyclones",
+       "image": "https://static.wikia.nocookie.net/slimerancher/images/3/34/IconDraftDriftCrystal.png/revision/latest/scale-to-width-down/64?cb=20240210014142"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -11,10 +11,17 @@
 #   src/collections/slime-rancher.json      from slimerancher.fandom.com (the Slimepedia's slimes, food and resources)
 #   src/collections/subnautica.json         from subnautica.fandom.com (the PDA databank)
 #   src/collections/dave-the-diver.json     from dave-the-diver.fandom.com (fish by zone)
+#   src/collections/planet-zoo.json and planet-zoo-2.json  from planetzoo.fandom.com (every animal, by DLC pack)
+#   src/collections/dinkum.json             from dinkum.fandom.com (the Pedia's fish, bugs and critters)
+#   src/collections/dredge.json             from dredge.wiki.gg (every fish and aberration, by DLC)
+#   src/collections/terraria.json           from terraria.wiki.gg (the Bestiary)
+#   src/collections/subnautica-below-zero.json  from subnautica.fandom.com (the Below Zero databank)
+#   src/collections/slime-rancher-2.json    from slimerancher.fandom.com (the Slimepedia's slimes, food, resources)
 #   src/collections/stardew-valley.json     its Golden Walnuts and Secret Notes from stardewvalleywiki.com (the rest
 #                                           comes from the game's files, through stardew-collections.py)
 # Run: python3 scripts/wiki-collections.py [portia|ark|hollow-knight|coral-island|hades|palworld|dreamlight-valley|
-#   animal-crossing|fields-of-mistria|slime-rancher|subnautica|dave-the-diver|stardew]
+#   animal-crossing|fields-of-mistria|slime-rancher|subnautica|dave-the-diver|stardew|planet-zoo|
+#   dinkum|dredge|terraria|below-zero|slime-rancher-2]
 # (all of them when left out), then scripts/collection-images.py for the items' pictures. It asks the wikis' public API, a handful of requests per game. Wiki text is CC BY-SA;
 # only names and short facts (size, points, diet) are kept, and each game's lists say where they came from.
 
@@ -913,9 +920,252 @@ def stardew():
     save("stardew-valley.json", catalog)
 
 
+# Planet Zoo and Planet Zoo 2: every animal, from its page's infobox (one page can hold both games' infoboxes). Animals
+# from a DLC pack say so ("maps"), and the player picks the packs they own, like ARK's maps. Grouped by how they're kept
+# (habitat, exhibit, aquarium), with where they're from in the note
+def planet_zoo():
+    wiki = "planetzoo.fandom.com"
+
+    def continent(text):
+        first = re.split(r",|/| and |\(", text.replace("now distributed worldwide", ""))[0].strip()
+        return {"North": "North America", "Central": "Central America", "South": "South America"}.get(first, first)
+
+    def build(file_name, game, category_name, infobox, edition_field, base, packs_named):
+        names = [name for name in category(wiki, category_name) if not name.endswith("Animals")]
+        texts = page_texts(wiki, names)
+        groups, packs = {}, []
+        for name in sorted(names):
+            found = re.search(infobox, texts[name])
+            if not found:
+                print(game, "-", name, "has no infobox")
+                continue
+            box = texts[name][found.start():]
+            edition = infobox_field(box, edition_field).split("/")[0].strip()
+            pack = packs_named.get(edition, edition) if edition and edition != "Standard" else None
+            if game == "Planet Zoo":
+                kind = "Exhibit animals" if infobox_field(box, "exhibit") else "Habitat animals"
+            else:
+                # "Habitat - Terrestrial", "Habitat - Flying", "Aquarium / Exhibit", "Exhibit"
+                kind = infobox_field(box, "interactivity").split("/")[0].strip()
+                kind = "Flying animals" if "Flying" in kind else "Habitat animals" if kind.startswith("Habitat") or not kind else kind + " animals"
+            note = " · ".join(part for part in [continent(infobox_field(box, "continent")), pack] if part)
+            entry = item(re.sub(r"\s*\(Planet Zoo 2\)$", "", name), note)
+            if pack:
+                entry["maps"] = [pack]
+                packs.append(pack) if pack not in packs else None
+            groups.setdefault(kind, []).append(entry)
+        order = ["Habitat animals", "Flying animals", "Aquarium animals", "Exhibit animals"]
+        save(file_name, {
+            "game": game,
+            "source": f"https://{wiki}/wiki/" + ("List_of_Animals" if game == "Planet Zoo" else "List_of_Animals_in_Planet_Zoo_2"),
+            "maps": {"base": base, "choices": [{"name": base}] + [{"name": pack} for pack in sorted(packs)],
+                     "showing": "Showing animals from", "button": "Choose DLC",
+                     "hint": "Own an animal pack? Add it and its animals join the list."},
+            "lists": [{"id": "animals", "name": "Animals", "about": "Adopt one of every species",
+                       "groups": [{"name": kind, "items": groups[kind]} for kind in sorted(groups, key=lambda kind: (order.index(kind) if kind in order else 9, kind))]}],
+        })
+
+    build("planet-zoo.json", "Planet Zoo", "Animals", r"\{\{Infobox[ _]Animal(?![ _]2)", "edition", "Planet Zoo",
+          {"Deluxe Upgrade": "Deluxe Edition"})
+    build("planet-zoo-2.json", "Planet Zoo 2", "Planet Zoo 2 Animals", r"\{\{Infobox[ _]Animal[ _]2", "edition2", "Planet Zoo 2",
+          {"Deluxe": "Deluxe Upgrade Pack"})
+
+
+# Dinkum: the Pedia's fish, bugs and critters, each with where, when and how rare, donated to the museum
+def dinkum():
+    wiki = "dinkum.fandom.com"
+
+    def critters(title):
+        rows = next(table for table in tables(page_text(wiki, title)) if len(table) > 10)
+        groups = {}
+        for row in rows[1:]:
+            name = re.search(r"\{\{Link\|([^|}]+)", row[0])
+            if not name or len(row) < 5:
+                continue
+            cells = [plain(re.sub(r"<!--.*?-->", "", cell).replace("<br>", ", ")) for cell in row[1:5]]
+            biome, time, season, rarity = cells
+            note = " · ".join(part for part in [biome, "" if time == "All" else time, "" if season == "All" else season] if part)
+            groups.setdefault(rarity or "Other", []).append(item(name.group(1).strip(), note))
+        order = ["Common", "Uncommon", "Rare", "Very Rare", "Super Rare"]
+        return [{"name": rarity, "items": groups[rarity]} for rarity in sorted(groups, key=lambda rarity: order.index(rarity) if rarity in order else 9)]
+
+    lists = []
+    for list_id, title, about, label in [("fish", "Fish", "Catch and donate every fish", "Caught"),
+                                         ("bugs", "Bugs", "Catch and donate every bug", "Caught"),
+                                         ("critters", "Critters", "Catch and donate every critter", "Caught")]:
+        lists.append({"id": list_id, "name": title, "about": about, "achievement": "Pedia Completer", "found": True,
+                      "foundLabel": label, "groups": critters(title)})
+    save("dinkum.json", {"game": "Dinkum", "source": "https://dinkum.fandom.com/wiki/Museum", "lists": lists})
+
+
+# DREDGE: every fish and aberration in the encyclopedia's order, by zone. The Pale Reach's fish (found there) and The
+# Iron Rig's (the advanced "Coastal^" types) are DLC the player picks. Each game's six "catch them all" achievements
+# finish one list each
+def dredge():
+    wiki = "dredge.wiki.gg"
+    names = [name for name in category(wiki, "Fish") if name not in ("Aberrations", "Crabs", "Deep Form", "Exotic Fish", "Fish")]
+    texts = page_texts(wiki, names)
+    exotic = set(category(wiki, "Exotic Fish"))
+    found = []
+    for name in names:
+        text = texts[name]
+        if "{{Infobox Fish" not in text:
+            continue
+        box = text[text.index("{{Infobox Fish"):]
+        kind, zone = infobox_field(box, "type"), infobox_field(box, "location")
+        # The Iron Rig also brought aberrations of the four exotic fish (Archon's Burden for the Oarfish, ...)
+        aberration_of = infobox_field(box, "aberration of")
+        dlc = ("The Pale Reach" if zone == "The Pale Reach"
+               else "The Iron Rig" if kind.endswith("^") or aberration_of in exotic else None)
+        number = infobox_field(box, "number")
+        found.append((int(number) if number.isdigit() else 999, name, kind.rstrip("^"), zone, infobox_field(box, "time"),
+                      dlc, bool(aberration_of)))
+    found.sort()
+    lists = []
+    for dlc, prefix in [(None, ""), ("The Pale Reach", "Pale Reach "), ("The Iron Rig", "Iron Rig ")]:
+        for aberration, word in [(False, "fish"), (True, "aberrations")]:
+            zones = {}
+            for _, name, kind, zone, time, fish_dlc, is_aberration in found:
+                if fish_dlc == dlc and is_aberration == aberration:
+                    note = " · ".join(part for part in [kind if kind != "None" else "", time] if part)
+                    zones.setdefault(zone, []).append(item(name, note))
+            achievement = {(None, False): "Master Angler", (None, True): "Aberration Attractor",
+                           ("The Pale Reach", False): "Polar Angler", ("The Pale Reach", True): "Cold Corruptions",
+                           ("The Iron Rig", False): "Ancient Angler", ("The Iron Rig", True): "Primordial Deviations"}[(dlc, aberration)]
+            groups = [{"name": zone, "items": items, **({"maps": [dlc]} if dlc else {})} for zone, items in zones.items()]
+            lists.append({"id": slug(prefix + word), "name": (prefix + word).capitalize() if not prefix else prefix + word,
+                          "about": "Catch every " + ("aberration" if aberration else "fish") + (" in " + dlc if dlc else ""),
+                          "achievement": achievement, "groups": groups})
+    counts = {dlc: sum(1 for entry in found if entry[5] == dlc) for dlc in (None, "The Pale Reach", "The Iron Rig")}
+    print("DREDGE fish by DLC:", counts, "(the wiki says 151, 23 and 50)")
+    save("dredge.json", {
+        "game": "DREDGE",
+        "source": "https://dredge.wiki.gg/wiki/Fish",
+        "maps": {"base": "DREDGE", "choices": [{"name": "DREDGE"}, {"name": "The Pale Reach"}, {"name": "The Iron Rig"}],
+                 "showing": "Showing fish from", "button": "Choose DLC",
+                 "hint": "Own The Pale Reach or The Iron Rig? Add it and its fish and aberrations get their own lists."},
+        "lists": lists,
+    })
+
+
+# Terraria: the Bestiary's entries in its own order, grouped by where they're found (the first biome or event it
+# lists), with their stars and whether they're rare. Book Worm is for cataloguing every one
+def terraria():
+    wiki = "terraria.wiki.gg"
+    text = page_text(wiki, "Bestiary/List")
+
+    def words(key):
+        word = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", key.split(".")[-1]).replace("Day Time", "Day").replace("Night Time", "Night")
+        return word.replace("The ", "", 1) if word.startswith("The ") and key.startswith("Bestiary_Times") else word
+
+    # Variants share a name ("Zombie") and say which they are in a note, {{note|{{l10n|bl|female}}|paren=y}}, whose
+    # word comes from the page's own English list (female = Female)
+    english = text.split("{{l10n/register|bl|en", 1)[1].split("}}", 1)[0]
+    variant_words = dict(re.findall(r"(\w+)\s*=\s*([^|\n<]+?)\s*(?=\||\n|<)", english))
+    groups = {}
+    for row in re.split(r"\n\|-", text):
+        name = re.search(r"\[\[\{\{tr\|([^|}]+)", row)
+        cells = [line[1:].strip() for line in row.strip("\n").split("\n") if line.startswith("|")]
+        if not name or len(cells) < 4:
+            continue
+        variant = re.search(r"\{\{note\|\{\{l10n\|bl\|(\w+)\}\}", cells[1])
+        full_name = name.group(1).strip() + (f" ({variant_words.get(variant.group(1), variant.group(1))})" if variant else "")
+        tags = re.findall(r"\{\{gameText\|(Bestiary_(?:Biomes|Events|Invasions|Times)\.[^}]+|BestiaryInfo\.IsRare)\}\}", cells[3])
+        places = [words(tag) for tag in tags if tag.startswith(("Bestiary_Biomes", "Bestiary_Events", "Bestiary_Invasions"))]
+        stars = cells[2] if cells[2].isdigit() else ""
+        note = " · ".join(part for part in [("★" * int(stars)) if stars else "", "Rare" if "BestiaryInfo.IsRare" in tags else "",
+                                            ", ".join(places[1:3])] if part)
+        groups.setdefault(places[0] if places else "Town and other", []).append(item(full_name, note))
+    save("terraria.json", {
+        "game": "Terraria",
+        "source": "https://terraria.wiki.gg/wiki/Bestiary",
+        "lists": [{"id": "bestiary", "name": "Bestiary", "about": "Catalogue every creature", "achievement": "Book Worm",
+                   "groups": [{"name": name, "items": items} for name, items in groups.items()]}],
+    })
+
+
+# Subnautica: Below Zero: the PDA databank's lifeforms, tech and logs, grouped by the databank's own headings.
+# Entries the wiki lists as cut or unobtainable are left out
+def below_zero():
+    wiki = "subnautica.fandom.com"
+    text = page_text(wiki, "Databank (Below Zero)")
+    text = text.split("== Cut or Currently Unobtainable")[0]
+    headings, found = {}, {}
+    for line in text.split("\n"):
+        heading = re.match(r"(={2,6})\s*(.*?)\s*\1\s*$", line)
+        if heading:
+            level = len(heading.group(1))
+            headings = {depth: name for depth, name in headings.items() if depth < level}
+            headings[level] = heading.group(2)
+            continue
+        entry = re.match(r"\{\{Databank2 \(BZ\)\|([^}]+)\}\}", line.strip())
+        if not entry:
+            continue
+        path = [headings[depth] for depth in sorted(headings)]
+        if "Indigenous Lifeforms" in path:
+            list_id = "lifeforms"
+            rest = path[path.index("Indigenous Lifeforms") + 1:]
+            # Fauna's Carnivores, Flora's Land: the deepest heading names the group, Frozen Creature stays a Leviathan
+            group = ("Flora: " + rest[1]) if rest[:1] == ["Flora"] and len(rest) > 1 else (rest[1] if len(rest) > 1 else rest[0] if rest else "Other")
+        elif path[:1] == ["Tech"]:
+            list_id, group = "tech", path[1] if len(path) > 1 else "Tech"
+        else:
+            list_id, group = "logs", path[-1]
+        found.setdefault(list_id, {}).setdefault(group, []).append(item(plain(entry.group(1))))
+    names = {"lifeforms": ("Lifeforms", "Scan every creature and plant"), "tech": ("Tech", "Unlock every blueprint"),
+             "logs": ("Logs and data", "Find every log, message and research entry")}
+    save("subnautica-below-zero.json", {
+        "game": "Subnautica: Below Zero",
+        "source": "https://subnautica.fandom.com/wiki/Databank_(Below_Zero)",
+        "lists": [{"id": list_id, "name": names[list_id][0], "about": names[list_id][1],
+                   "groups": [{"name": name, "items": items} for name, items in found[list_id].items()]}
+                  for list_id in ("lifeforms", "tech", "logs")],
+    })
+
+
+# Slime Rancher 2: the Slimepedia's slimes (from the Slimes page's table), food and resources. Rainbow Researcher is
+# for completing the Slimepedia
+def slime_rancher_2():
+    wiki = "slimerancher.fandom.com"
+    sr2 = " (Slime Rancher 2)"
+    slimes_text = page_text(wiki, "Slimes" + sr2)
+    # Each row of the table starts with the slime's link; the newer slimes' pages have no "(Slime Rancher 2)"
+    table = slimes_text.split("== Special Slimes")[0]
+    slimes = [item(found.group(2) or found.group(1))
+              for found in re.finditer(r"^\|\s*\[\[([^\]|]+)(?:\|([^\]]+))?\]\]\s*$", table, flags=re.M)
+              if not found.group(1).startswith("File:")]
+    food_text = page_text(wiki, "Food")
+    second = re.search(r"\n==\s*Slime Rancher 2\s*==(.*?)(?:\n==[^=]|\Z)", food_text, flags=re.S)
+    food = []
+    for heading, body in re.findall(r"\n===\s*'*([^=\n']+?)'*\s*===\s*\n(.*?)(?=\n===|\Z)", second.group(1) if second else "", flags=re.S):
+        names = [found.group(2) or found.group(1) for found in re.finditer(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", body)
+                 if not found.group(1).startswith(("File:", "Category:"))]
+        names = [re.sub(r"\s*\(Slime Rancher 2\)$", "", name) for name in names]
+        # "Other" is water and odds and ends the Slimepedia doesn't count as food. Future Meat is the Chickadoos
+        if names and heading != "Other":
+            food.append({"name": "Chickadoos" if heading == "Future Meat" else heading, "items": [item(name) for name in dict.fromkeys(names)]})
+    resources_text = page_text(wiki, "Slime Science" + sr2 + "/Resources")
+    # The resource list's rows: the name in bold, then where it's found
+    resources = [item(found.group(2) or found.group(1), plain(found.group(3)))
+                 for found in re.finditer(r"^\|'''\[\[([^\]|]+)(?:\|([^\]]+))?\]\]'*\s*\n\|([^\n]*)", resources_text, flags=re.M)]
+    save("slime-rancher-2.json", {
+        "game": "Slime Rancher 2",
+        "source": "https://slimerancher.fandom.com/wiki/Slimes_(Slime_Rancher_2)",
+        "lists": [
+            {"id": "slimes", "name": "Slimes", "about": "Discover every Slimepedia slime", "achievement": "Rainbow Researcher",
+             "groups": [{"name": "Slimes", "items": slimes}]},
+            {"id": "food", "name": "Food", "about": "Vac one of each food", "achievement": "Rainbow Researcher", "groups": food},
+            {"id": "resources", "name": "Resources", "about": "Collect every Slime Science resource", "achievement": "Rainbow Researcher",
+             "groups": [{"name": "Resources", "items": resources}]},
+        ],
+    })
+
+
 builders = {"portia": portia, "ark": ark, "hollow-knight": hollow_knight, "coral-island": coral_island, "hades": hades,
             "palworld": palworld, "dreamlight-valley": dreamlight_valley, "animal-crossing": animal_crossing,
             "fields-of-mistria": fields_of_mistria, "slime-rancher": slime_rancher, "subnautica": subnautica,
-            "dave-the-diver": dave_the_diver, "stardew": stardew}
+            "dave-the-diver": dave_the_diver, "stardew": stardew,
+            "planet-zoo": planet_zoo, "dinkum": dinkum, "dredge": dredge, "terraria": terraria,
+            "below-zero": below_zero, "slime-rancher-2": slime_rancher_2}
 for name in sys.argv[1:] or builders:
     builders[name]()

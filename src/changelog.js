@@ -3,6 +3,15 @@
 // Notes are written for players: one short sentence per change.
 export const changelog = [
     {
+        version: "1.8",
+        date: "2026-12-29",
+        notes: [
+            "Planet Zoo and Planet Zoo 2 have animal lists, with the DLC packs you own.",
+            "DREDGE has its fish and aberrations, including The Pale Reach and The Iron Rig.",
+            "Dinkum, Terraria, Slime Rancher 2 and Subnautica: Below Zero have their collections too."
+        ]
+    },
+    {
         version: "1.7",
         date: "2026-12-29",
         notes: [

@@ -1,0 +1,818 @@
+{
+ "game": "Dinkum",
+ "source": "https://dinkum.fandom.com/wiki/Museum",
+ "lists": [
+  {
+   "id": "fish",
+   "name": "Fish",
+   "about": "Catch and donate every fish",
+   "achievement": "Pedia Completer",
+   "found": true,
+   "foundLabel": "Caught",
+   "groups": [
+    {
+     "name": "Common",
+     "items": [
+      {
+       "id": "barcoo-grunter",
+       "name": "Barcoo Grunter",
+       "note": "Rivers, Billabongs, Mangroves",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/b/bd/Inv_Barcoo_Grunter.png/revision/latest/scale-to-width-down/64?cb=20240412234439"
+      },
+      {
+       "id": "black-white-snapper",
+       "name": "Black & White Snapper",
+       "note": "Ocean · Day · Autumn, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/c/ca/Inv_Black_%26_White_Snapper.png/revision/latest/scale-to-width-down/64?cb=20240412234521"
+      },
+      {
+       "id": "blue-spot-flathead",
+       "name": "Blue Spot Flathead",
+       "note": "Ocean · Morning, Day · Summer, Autumn, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/d/db/Inv_Blue_Spot_Flathead.png/revision/latest/scale-to-width-down/64?cb=20240412234805"
+      },
+      {
+       "id": "boofhead-catfish",
+       "name": "Boofhead Catfish",
+       "note": "Mangroves · Night · Summer, Autumn, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/3/34/Inv_Boofhead_Catfish.png/revision/latest/scale-to-width-down/64?cb=20240412234830"
+      },
+      {
+       "id": "eel-tailed-catfish",
+       "name": "Eel Tailed Catfish",
+       "note": "Mangroves",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/a/a8/Inv_Eel_Tailed_Catfish.png/revision/latest/scale-to-width-down/64?cb=20240412234901"
+      },
+      {
+       "id": "empire-gudgeon",
+       "name": "Empire Gudgeon",
+       "note": "Billabongs",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/e1/Inv_Empire_Gudgeon.png/revision/latest/scale-to-width-down/64?cb=20241001230836"
+      },
+      {
+       "id": "jungle-perch",
+       "name": "Jungle Perch",
+       "note": "Rivers, Billabongs",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/d/dc/Inv_Jungle_Perch.png/revision/latest/scale-to-width-down/64?cb=20240412235514"
+      },
+      {
+       "id": "river-bass",
+       "name": "River Bass",
+       "note": "Rivers, Mangroves · Summer, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/8/88/Inv_River_Bass.png/revision/latest/scale-to-width-down/64?cb=20240412235842"
+      },
+      {
+       "id": "silver-perch",
+       "name": "Silver Perch",
+       "note": "Rivers, Billabongs · Winter, Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/9/95/Inv_Silver_Perch.png/revision/latest/scale-to-width-down/64?cb=20240413000104"
+      },
+      {
+       "id": "yellow-tang",
+       "name": "Yellow Tang",
+       "note": "Island Reef",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/3/37/Inv_Yellow_Tang.png/revision/latest/scale-to-width-down/64?cb=20231118022133"
+      }
+     ]
+    },
+    {
+     "name": "Uncommon",
+     "items": [
+      {
+       "id": "banded-morwong",
+       "name": "Banded Morwong",
+       "note": "Ocean · Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/f/ff/Inv_Banded_Morwong.png/revision/latest/scale-to-width-down/64?cb=20240412234429"
+      },
+      {
+       "id": "blackfish",
+       "name": "Blackfish",
+       "note": "Billabongs, Rivers · Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/15/Inv_Blackfish.png/revision/latest/scale-to-width-down/64?cb=20240412234529"
+      },
+      {
+       "id": "bluefish",
+       "name": "Bluefish",
+       "note": "Ocean",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/e6/Inv_Bluefish.png/revision/latest/scale-to-width-down/64?cb=20240412234813"
+      },
+      {
+       "id": "bonytongue",
+       "name": "Bonytongue",
+       "note": "Billabongs",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/e7/Inv_Bonytongue.png/revision/latest/scale-to-width-down/64?cb=20240412234822"
+      },
+      {
+       "id": "carp",
+       "name": "Carp",
+       "note": "Rivers, Mangroves",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/15/Inv_Carp.png/revision/latest/scale-to-width-down/64?cb=20240412234838"
+      },
+      {
+       "id": "deep-fish",
+       "name": "Deep Fish",
+       "note": "Underground",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/b/b1/Inv_Deep_Fish.png/revision/latest/scale-to-width-down/64?cb=20240412234850"
+      },
+      {
+       "id": "garfish",
+       "name": "Garfish",
+       "note": "Ocean · Winter, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/7/75/Inv_Garfish.png/revision/latest/scale-to-width-down/64?cb=20240412235242"
+      },
+      {
+       "id": "grayling",
+       "name": "Grayling",
+       "note": "Billabongs, Rivers · Day · Autumn, Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/a/a5/Inv_Grayling.png/revision/latest/scale-to-width-down/64?cb=20240412235505"
+      },
+      {
+       "id": "mangrove-jack",
+       "name": "Mangrove Jack",
+       "note": "Mangroves",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/4/43/Inv_Mangrove_Jack.png/revision/latest/scale-to-width-down/64?cb=20240412235531"
+      },
+      {
+       "id": "rainbow-fish",
+       "name": "Rainbow Fish",
+       "note": "Rivers, Billabongs · Summer, Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/2/2b/Inv_Rainbow_Fish.png/revision/latest/scale-to-width-down/64?cb=20240412221742"
+      },
+      {
+       "id": "tarpon",
+       "name": "Tarpon",
+       "note": "Billabongs",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/19/Inv_Tarpon.png/revision/latest/scale-to-width-down/64?cb=20240413000125"
+      },
+      {
+       "id": "travalla",
+       "name": "Travalla",
+       "note": "Northern Oceans · Autumn, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/1e/Inv_Travalla.png/revision/latest/scale-to-width-down/64?cb=20240413000134"
+      }
+     ]
+    },
+    {
+     "name": "Rare",
+     "items": [
+      {
+       "id": "barracuda",
+       "name": "Barracuda",
+       "note": "Northern Ocean, & in all Oceans during Fish Catching Comp · Night · Summer, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/6/63/Inv_Barracuda.png/revision/latest/scale-to-width-down/64?cb=20240412234502"
+      },
+      {
+       "id": "blue-tang",
+       "name": "Blue Tang",
+       "note": "Island Reef",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/c/cf/Inv_Blue_Tang.png/revision/latest/scale-to-width-down/64?cb=20231118022129"
+      },
+      {
+       "id": "clown-fish",
+       "name": "Clown Fish",
+       "note": "Island Reef",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/7/7b/Inv_Clown_Fish.png/revision/latest/scale-to-width-down/64?cb=20231118022129"
+      },
+      {
+       "id": "eyestripe-surgeonfish",
+       "name": "Eyestripe Surgeonfish",
+       "note": "Northern Oceans · Day · Summer, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/0/07/Inv_Eyestripe_Surgeonfish.png/revision/latest/scale-to-width-down/64?cb=20240412235224"
+      },
+      {
+       "id": "galaxias",
+       "name": "Galaxias",
+       "note": "Rivers · Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/9/91/Inv_Galaxias.png/revision/latest/scale-to-width-down/64?cb=20240412235233"
+      },
+      {
+       "id": "goat-fish",
+       "name": "Goat Fish",
+       "note": "Southern Oceans · Summer, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/ed/Inv_Goat_Fish.png/revision/latest/scale-to-width-down/64?cb=20240412235251"
+      },
+      {
+       "id": "humphead-wrasse",
+       "name": "Humphead Wrasse",
+       "note": "Island Reef",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/f/f2/Inv_Humphead_Wrasse.png/revision/latest/scale-to-width-down/64?cb=20231118022130"
+      },
+      {
+       "id": "lionfish",
+       "name": "Lionfish",
+       "note": "Northern Oceans, Mangroves · Day, Night · Summer, Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/4/4e/Inv_Lionfish.png/revision/latest/scale-to-width-down/64?cb=20240412221738"
+      },
+      {
+       "id": "luderick",
+       "name": "Luderick",
+       "note": "Northern Oceans · Day · Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/0/01/Inv_Luderick.png/revision/latest/scale-to-width-down/64?cb=20240412235522"
+      },
+      {
+       "id": "mouth-almighty",
+       "name": "Mouth Almighty",
+       "note": "Mangroves · Day, Night · Autumn, Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/1b/Inv_Mouth_Almighty.png/revision/latest/scale-to-width-down/64?cb=20240412235825"
+      },
+      {
+       "id": "short-finned-eel",
+       "name": "Short Finned Eel",
+       "note": "Billabongs · Night",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/1e/Inv_Short_Finned_Eel.png/revision/latest/scale-to-width-down/64?cb=20240412235903"
+      },
+      {
+       "id": "stingray",
+       "name": "Stingray",
+       "note": "Northern Oceans · Night · Summer, Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/9/9f/Inv_Stingray.png/revision/latest/scale-to-width-down/64?cb=20240413000113"
+      }
+     ]
+    },
+    {
+     "name": "Very Rare",
+     "items": [
+      {
+       "id": "barramundi",
+       "name": "Barramundi",
+       "note": "Rivers · Autumn, Winter, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/15/Inv_Barramundi.png/revision/latest/scale-to-width-down/64?cb=20240412234512"
+      },
+      {
+       "id": "golden-perch",
+       "name": "Golden Perch",
+       "note": "Rivers · Morning · Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/15/Inv_Golden_Perch.png/revision/latest/scale-to-width-down/64?cb=20240412235301"
+      },
+      {
+       "id": "murray-cod",
+       "name": "Murray Cod",
+       "note": "Rivers · Morning · Winter, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/4/4d/Inv_Murray_Cod.png/revision/latest/scale-to-width-down/64?cb=20240412235833"
+      },
+      {
+       "id": "saratoga",
+       "name": "Saratoga",
+       "note": "Billabongs · Night · Summer, Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/d/dc/Inv_Saratoga.png/revision/latest/scale-to-width-down/64?cb=20240412235851"
+      }
+     ]
+    },
+    {
+     "name": "Super Rare",
+     "items": [
+      {
+       "id": "blob-fish",
+       "name": "Blob Fish",
+       "note": "Southern Oceans · Night · Winter, Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/6/6d/Inv_Blob_Fish.png/revision/latest/scale-to-width-down/64?cb=20240412234537"
+      },
+      {
+       "id": "marlin",
+       "name": "Marlin",
+       "note": "Southern Oceans · Day · Winter, Summer",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/5/51/Inv_Marlin.png/revision/latest/scale-to-width-down/64?cb=20240412235540"
+      },
+      {
+       "id": "yellowfin-tuna",
+       "name": "Yellowfin Tuna",
+       "note": "Ocean · Morning, Night · Spring, Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/2/29/Inv_Yellowfin_Tuna.png/revision/latest/scale-to-width-down/64?cb=20240413000145"
+      }
+     ]
+    },
+    {
+     "name": "Other",
+     "items": [
+      {
+       "id": "lungfish",
+       "name": "Lungfish",
+       "note": "Rivers & Billabongs · Night",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/0/0b/Inv_Lungfish.png/revision/latest/scale-to-width-down/64?cb=20250423084959"
+      },
+      {
+       "id": "macquarie-perch",
+       "name": "Macquarie Perch",
+       "note": "Rivers · Day · Summer, Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/15/Inv_Macquarie_Perch.png/revision/latest/scale-to-width-down/64?cb=20250423085000"
+      },
+      {
+       "id": "spotted-handfish",
+       "name": "Spotted Handfish",
+       "note": "Southern Oceans · Morning, Day",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/8/83/Inv_Spotted_Handfish.png/revision/latest/scale-to-width-down/64?cb=20250423084802"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bugs",
+   "name": "Bugs",
+   "about": "Catch and donate every bug",
+   "achievement": "Pedia Completer",
+   "found": true,
+   "foundLabel": "Caught",
+   "groups": [
+    {
+     "name": "Common",
+     "items": [
+      {
+       "id": "black-cricket",
+       "name": "Black Cricket",
+       "note": "Everywhere · Night",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/7/76/Inv_Black_Cricket.png/revision/latest/scale-to-width-down/64?cb=20240413062250"
+      },
+      {
+       "id": "blue-moon-butterfly",
+       "name": "Blue Moon Butterfly",
+       "note": "Everywhere · Morning, Day",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/eb/Inv_Blue_Moon_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20240413062300"
+      },
+      {
+       "id": "cicada",
+       "name": "Cicada",
+       "note": "Bushlands, Plains · Morning, Day · Summer, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/3/39/Inv_Cicada.png/revision/latest/scale-to-width-down/64?cb=20241001230816"
+      },
+      {
+       "id": "cockroach",
+       "name": "Cockroach",
+       "note": "Everywhere · Night",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/b/b7/Inv_Cockroach.png/revision/latest/scale-to-width-down/64?cb=20240413062417"
+      },
+      {
+       "id": "common-blue-tail",
+       "name": "Common Blue Tail",
+       "note": "Pine Forests, Tropics · Morning, Day · Autumn, Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/e2/Inv_Common_Blue_Tail.png/revision/latest/scale-to-width-down/64?cb=20240413062428"
+      },
+      {
+       "id": "fly",
+       "name": "Fly",
+       "note": "Everywhere · Morning, Day",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/d/d3/Inv_Fly.png/revision/latest/scale-to-width-down/64?cb=20240730054007"
+      },
+      {
+       "id": "grass-yellow-butterfly",
+       "name": "Grass Yellow Butterfly",
+       "note": "Plains, Pine Forests, Tropics · Morning, Day",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/b/b0/Inv_Grass_Yellow_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20240730053721"
+      },
+      {
+       "id": "meadow-katydid",
+       "name": "Meadow Katydid",
+       "note": "Plains · Morning, Day · Autumn, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/2/23/Inv_Meadow_Katydid.png/revision/latest/scale-to-width-down/64?cb=20240413063041"
+      },
+      {
+       "id": "scarlet-jezebel-butterfly",
+       "name": "Scarlet Jezebel Butterfly",
+       "note": "Everywhere · Day",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/e7/Inv_Scarlet_Jezebel_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20240413063353"
+      },
+      {
+       "id": "stinkbug",
+       "name": "Stinkbug",
+       "note": "Everywhere · Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/11/Inv_Stinkbug.png/revision/latest/scale-to-width-down/64?cb=20240413063415"
+      }
+     ]
+    },
+    {
+     "name": "Uncommon",
+     "items": [
+      {
+       "id": "blue-tiger-butterfly",
+       "name": "Blue Tiger Butterfly",
+       "note": "Island Reef",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/8/84/Inv_Blue_Tiger_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20240413062308"
+      },
+      {
+       "id": "bogong-moth",
+       "name": "Bogong Moth",
+       "note": "Everywhere · Night",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/3/34/Inv_Bogong_Moth.png/revision/latest/scale-to-width-down/64?cb=20240413062341"
+      },
+      {
+       "id": "common-crow-butterfly",
+       "name": "Common Crow Butterfly",
+       "note": "Island Reef",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/7/73/Inv_Common_Crow_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20240413062438"
+      },
+      {
+       "id": "cricket",
+       "name": "Cricket",
+       "note": "Plains, Bushlands · Night",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/6/6f/Inv_Cricket.png/revision/latest/scale-to-width-down/64?cb=20240413062529"
+      },
+      {
+       "id": "firefly",
+       "name": "Firefly",
+       "note": "Everywhere · Night",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/8/8d/Inv_Firefly.png/revision/latest/scale-to-width-down/64?cb=20240413062651"
+      },
+      {
+       "id": "funnel-web-spider",
+       "name": "Funnel Web Spider",
+       "note": "Bushlands · Day, Night · Summer, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/8/8c/Inv_Funnel_Web_Spider.png/revision/latest/scale-to-width-down/64?cb=20240413062708"
+      },
+      {
+       "id": "glow-bug",
+       "name": "Glow Bug",
+       "note": "Underground",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/f/f0/Inv_Glow_Bug.png/revision/latest/scale-to-width-down/64?cb=20240413062721"
+      },
+      {
+       "id": "grasshopper",
+       "name": "Grasshopper",
+       "note": "Tropics, Plains · Day · Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/f/ff/Inv_Grasshopper.png/revision/latest/scale-to-width-down/64?cb=20240413062837"
+      },
+      {
+       "id": "gumleaf-grasshopper",
+       "name": "Gumleaf Grasshopper",
+       "note": "Bushlands, Plains · Morning, Day · Summer, Autumn, Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/e1/Inv_Gumleaf_Grasshopper.png/revision/latest/scale-to-width-down/64?cb=20241001231251"
+      },
+      {
+       "id": "largidae",
+       "name": "Largidae",
+       "note": "Everywhere · Day",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/5/55/Inv_Largidae.png/revision/latest/scale-to-width-down/64?cb=20240413063026"
+      },
+      {
+       "id": "painted-lady-butterfly",
+       "name": "Painted Lady Butterfly",
+       "note": "Pine Forests · Morning, Day · Summer, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/4/40/Inv_Painted_Lady_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20240413063138"
+      },
+      {
+       "id": "swallow-tail-butterfly",
+       "name": "Swallow-Tail Butterfly",
+       "note": "Tropics · Day · Summer, Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/0/09/Inv_Swallow-Tail_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20240413063425"
+      },
+      {
+       "id": "ulysses-butterfly",
+       "name": "Ulysses Butterfly",
+       "note": "Bushlands · Morning, Day · Summer, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/8/8f/Inv_Ulysses_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20240413063459"
+      }
+     ]
+    },
+    {
+     "name": "Rare",
+     "items": [
+      {
+       "id": "desert-scorpion",
+       "name": "Desert Scorpion",
+       "note": "Desert · Autumn, Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/4/4a/Inv_Desert_Scorpion.png/revision/latest/scale-to-width-down/64?cb=20240413062540"
+      },
+      {
+       "id": "duskhawker-dragonfly",
+       "name": "Duskhawker Dragonfly",
+       "note": "Pine Forests, Tropics · Morning, Day · Autumn, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/13/Inv_Duskhawker_Dragonfly.png/revision/latest/scale-to-width-down/64?cb=20240413062557"
+      },
+      {
+       "id": "fiddler-beetle",
+       "name": "Fiddler Beetle",
+       "note": "Tropics, Bushlands · Morning · Autumn, Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/e9/Inv_Fiddler_Beetle.png/revision/latest/scale-to-width-down/64?cb=20240413062614"
+      },
+      {
+       "id": "harlequin-butterfly",
+       "name": "Harlequin Butterfly",
+       "note": "Everywhere · Morning, Day",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/7/70/Inv_Harlequin_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20240413062845"
+      },
+      {
+       "id": "lacewing",
+       "name": "Lacewing",
+       "note": "Pine Forests, Plains · Day · Summer, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/7/73/Inv_Lacewing.png/revision/latest/scale-to-width-down/64?cb=20240413063009"
+      },
+      {
+       "id": "ladybird",
+       "name": "Ladybird",
+       "note": "Pine Forests, Plains · Morning · Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/eb/Inv_Ladybird.png/revision/latest/scale-to-width-down/64?cb=20240413063018"
+      },
+      {
+       "id": "monarch-butterfly",
+       "name": "Monarch Butterfly",
+       "note": "Bushlands, Pine Forests · Morning, Day · Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/c/c5/Inv_Monarch_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20240413063051"
+      },
+      {
+       "id": "paper-wasp",
+       "name": "Paper Wasp",
+       "note": "Plains, Desert · Day · Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/3/34/Inv_Paper_Wasp.png/revision/latest/scale-to-width-down/64?cb=20240413063150"
+      },
+      {
+       "id": "purple-azure-butterfly",
+       "name": "Purple Azure Butterfly",
+       "note": "Pine Forests · Morning, Day · Summer, Autumn, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/4/49/Inv_Purple_Azure_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20240413063211"
+      },
+      {
+       "id": "pygmyfly",
+       "name": "Pygmyfly",
+       "note": "Desert, Plains · Day",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/e8/Inv_Pygmyfly.png/revision/latest/scale-to-width-down/64?cb=20240413063526"
+      },
+      {
+       "id": "redback-spider",
+       "name": "Redback Spider",
+       "note": "Desert · Day, Night · Summer, Autumn, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/1a/Inv_Redback_Spider.png/revision/latest/scale-to-width-down/64?cb=20240413063336"
+      },
+      {
+       "id": "tau-emerald-dragonfly",
+       "name": "Tau Emerald Dragonfly",
+       "note": "Plains, Bushlands · Day · Summer, Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/c/c9/Inv_Tau_Emerald_Dragonfly.png/revision/latest/scale-to-width-down/64?cb=20240413063704"
+      },
+      {
+       "id": "tiger-beetle",
+       "name": "Tiger Beetle",
+       "note": "Desert · Night · Autumn, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/c/c2/Inv_Tiger_Beetle.png/revision/latest/scale-to-width-down/64?cb=20240412221743"
+      },
+      {
+       "id": "tiger-moth",
+       "name": "Tiger Moth",
+       "note": "Bushlands, Plains · Night · Autumn, Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/4/40/Inv_Tiger_Moth.png/revision/latest/scale-to-width-down/64?cb=20240413063440"
+      },
+      {
+       "id": "trogid",
+       "name": "Trogid",
+       "note": "Desert · Night · Autumn, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/3/36/Inv_Trogid.png/revision/latest/scale-to-width-down/64?cb=20240413063448"
+      }
+     ]
+    },
+    {
+     "name": "Very Rare",
+     "items": [
+      {
+       "id": "centipede",
+       "name": "Centipede",
+       "note": "Everywhere · Night",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/8/8e/Inv_Centipede.png/revision/latest/scale-to-width-down/64?cb=20240413062350"
+      },
+      {
+       "id": "goliath-stick",
+       "name": "Goliath Stick",
+       "note": "Tropics, Pine Forests · Morning · Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/7/74/Inv_Goliath_Stick.png/revision/latest/scale-to-width-down/64?cb=20240413062802"
+      },
+      {
+       "id": "peacock-spider",
+       "name": "Peacock Spider",
+       "note": "Bushlands, Tropics · Morning",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/9/9a/Inv_Peacock_Spider.png/revision/latest/scale-to-width-down/64?cb=20240413063200"
+      },
+      {
+       "id": "queen-bee",
+       "name": "Queen Bee",
+       "note": "Pine Forests, Plains · Morning · Summer, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/2/2b/Inv_Queen_Bee.png/revision/latest/scale-to-width-down/64?cb=20240730053808"
+      },
+      {
+       "id": "rhinoceros-beetle",
+       "name": "Rhinoceros Beetle",
+       "note": "Bushlands, Pine Forests · Morning · Autumn, Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/9/94/Inv_Rhinoceros_Beetle.png/revision/latest/scale-to-width-down/64?cb=20240413063345"
+      }
+     ]
+    },
+    {
+     "name": "Super Rare",
+     "items": [
+      {
+       "id": "birdwing-butterfly",
+       "name": "Birdwing Butterfly",
+       "note": "Tropics · Morning · Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/2/26/Inv_Birdwing_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20240413062238"
+      },
+      {
+       "id": "emperor-dragonfly",
+       "name": "Emperor Dragonfly",
+       "note": "Tropics, Plains · Day · Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/6/68/Inv_Emperor_Dragonfly.png/revision/latest/scale-to-width-down/64?cb=20240413062607"
+      },
+      {
+       "id": "hercules-moth",
+       "name": "Hercules Moth",
+       "note": "Everywhere · Night · Winter, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/d/d7/Inv_Hercules_Moth.png/revision/latest/scale-to-width-down/64?cb=20240413062855"
+      },
+      {
+       "id": "huntsman",
+       "name": "Huntsman",
+       "note": "Desert, Bushlands · Day, Night · Autumn, Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/8/88/Inv_Huntsman.png/revision/latest/scale-to-width-down/64?cb=20240413062934"
+      },
+      {
+       "id": "purple-winged-mantis",
+       "name": "Purple-Winged Mantis",
+       "note": "Island Reef · Night",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/ea/Inv_Purple-Winged_Mantis.png/revision/latest/scale-to-width-down/64?cb=20240413063221"
+      },
+      {
+       "id": "stag-beetle",
+       "name": "Stag Beetle",
+       "note": "Tropics, Bushlands · Day · Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/5/5a/Inv_Stag_Beetle.png/revision/latest/scale-to-width-down/64?cb=20240413063404"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "critters",
+   "name": "Critters",
+   "about": "Catch and donate every critter",
+   "achievement": "Pedia Completer",
+   "found": true,
+   "foundLabel": "Caught",
+   "groups": [
+    {
+     "name": "Common",
+     "items": [
+      {
+       "id": "biscuit-sea-star",
+       "name": "Biscuit Sea Star",
+       "note": "Ocean",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/7/71/Inv_Biscuit_Sea_Star.png/revision/latest/scale-to-width-down/64?cb=20240415043348"
+      },
+      {
+       "id": "blue-mussel",
+       "name": "Blue Mussel",
+       "note": "Ocean",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/7/74/Inv_Blue_Mussel.png/revision/latest/scale-to-width-down/64?cb=20240415043919"
+      },
+      {
+       "id": "fresh-water-mussel",
+       "name": "Fresh Water Mussel",
+       "note": "Rivers",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/0/08/Inv_Fresh_Water_Mussel.png/revision/latest/scale-to-width-down/64?cb=20240415043954"
+      },
+      {
+       "id": "purple-mottled-crab",
+       "name": "Purple Mottled Crab",
+       "note": "Ocean · Summer",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/d/d9/Inv_Purple_Mottled_Crab.png/revision/latest/scale-to-width-down/64?cb=20240415044531"
+      },
+      {
+       "id": "sea-sponge",
+       "name": "Sea Sponge",
+       "note": "Island Reef",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/2/28/Inv_Sea_Sponge.png/revision/latest/scale-to-width-down/64?cb=20231118022132"
+      },
+      {
+       "id": "tiger-prawn",
+       "name": "Tiger Prawn",
+       "note": "Ocean",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/3/32/Inv_Tiger_Prawn.png/revision/latest/scale-to-width-down/64?cb=20240415044618"
+      },
+      {
+       "id": "white-yabbie",
+       "name": "White Yabbie",
+       "note": "Rivers",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/f/f6/Inv_White_Yabbie.png/revision/latest/scale-to-width-down/64?cb=20240415044629"
+      }
+     ]
+    },
+    {
+     "name": "Uncommon",
+     "items": [
+      {
+       "id": "cushion-sea-star",
+       "name": "Cushion Sea Star",
+       "note": "Ocean · Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/a/a4/Inv_Cushion_Sea_Star.png/revision/latest/scale-to-width-down/64?cb=20240415043935"
+      },
+      {
+       "id": "inland-crab",
+       "name": "Inland Crab",
+       "note": "Rivers",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/0/00/Inv_Inland_Crab.png/revision/latest/scale-to-width-down/64?cb=20240415044011"
+      },
+      {
+       "id": "spiny-sea-urchin",
+       "name": "Spiny Sea Urchin",
+       "note": "Ocean",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/c/c1/Inv_Spiny_Sea_Urchin.png/revision/latest/scale-to-width-down/64?cb=20240415044609"
+      }
+     ]
+    },
+    {
+     "name": "Rare",
+     "items": [
+      {
+       "id": "pink-sea-urchin",
+       "name": "Pink Sea Urchin",
+       "note": "Ocean",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/c/c1/Inv_Pink_Sea_Urchin.png/revision/latest/scale-to-width-down/64?cb=20240415044512"
+      },
+      {
+       "id": "triton-s-trumpet",
+       "name": "Triton's Trumpet",
+       "note": "Island Reef",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/14/Inv_Triton%27s_Trumpet.png/revision/latest/scale-to-width-down/64?cb=20231118022133"
+      },
+      {
+       "id": "yabbie",
+       "name": "Yabbie",
+       "note": "Everywhere",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/0/00/Inv_Yabbie.png/revision/latest/scale-to-width-down/64?cb=20240415044639"
+      }
+     ]
+    },
+    {
+     "name": "Very Rare",
+     "items": [
+      {
+       "id": "blue-ringed-octopus",
+       "name": "Blue-ringed Octopus",
+       "note": "Ocean · Summer, Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/e/e7/Inv_Blue-ringed_Octopus.png/revision/latest/scale-to-width-down/64?cb=20241007083657"
+      },
+      {
+       "id": "eleven-armed-sea-star",
+       "name": "Eleven-armed Sea Star",
+       "note": "Ocean · Morning",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/3/34/Inv_Eleven-armed_Sea_Star.png/revision/latest/scale-to-width-down/64?cb=20240415043943"
+      },
+      {
+       "id": "fresh-water-prawn",
+       "name": "Fresh Water Prawn",
+       "note": "Rivers",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/2/2a/Inv_Fresh_Water_Prawn.png/revision/latest/scale-to-width-down/64?cb=20240415044002"
+      },
+      {
+       "id": "king-prawn",
+       "name": "King Prawn",
+       "note": "Ocean",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/2/25/Inv_King_Prawn.png/revision/latest/scale-to-width-down/64?cb=20240415044019"
+      },
+      {
+       "id": "mud-crab",
+       "name": "Mud Crab",
+       "note": "Rivers · Summer, Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/b/b8/Inv_Mud_Crab.png/revision/latest/scale-to-width-down/64?cb=20240415044449"
+      },
+      {
+       "id": "purple-sea-urchin",
+       "name": "Purple Sea Urchin",
+       "note": "Ocean · Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/0/08/Inv_Purple_Sea_Urchin.png/revision/latest/scale-to-width-down/64?cb=20240415044602"
+      },
+      {
+       "id": "rock-oyster",
+       "name": "Rock Oyster",
+       "note": "Ocean · Summer, Spring",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/3/38/Inv_Rock_Oyster.png/revision/latest/scale-to-width-down/64?cb=20241001231448"
+      },
+      {
+       "id": "seahorse",
+       "name": "Seahorse",
+       "note": "Island Reef",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/3/3e/Inv_Seahorse.png/revision/latest/scale-to-width-down/64?cb=20231118022132"
+      }
+     ]
+    },
+    {
+     "name": "Super Rare",
+     "items": [
+      {
+       "id": "black-sea-cucumber",
+       "name": "Black Sea Cucumber",
+       "note": "Ocean, Rivers · Autumn, Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/c/ce/Inv_Black_Sea_Cucumber.png/revision/latest/scale-to-width-down/64?cb=20240415043400"
+      },
+      {
+       "id": "blue-sea-slug",
+       "name": "Blue Sea Slug",
+       "note": "Ocean, Island Reef · Night · Winter",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/1/12/Inv_Blue_Sea_Slug.png/revision/latest/scale-to-width-down/64?cb=20240415043926"
+      },
+      {
+       "id": "nudibranch",
+       "name": "Nudibranch",
+       "note": "Ocean · Night · Winter, Autumn",
+       "image": "https://static.wikia.nocookie.net/dinkum/images/2/20/Inv_Nudibranch.png/revision/latest/scale-to-width-down/64?cb=20241001231322"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

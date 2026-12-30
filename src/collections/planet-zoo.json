@@ -1,0 +1,1753 @@
+{
+ "game": "Planet Zoo",
+ "source": "https://planetzoo.fandom.com/wiki/List_of_Animals",
+ "maps": {
+  "base": "Planet Zoo",
+  "choices": [
+   {
+    "name": "Planet Zoo"
+   },
+   {
+    "name": "Africa Pack"
+   },
+   {
+    "name": "Americas Animal Pack"
+   },
+   {
+    "name": "Aquatic Pack"
+   },
+   {
+    "name": "Arctic Pack"
+   },
+   {
+    "name": "Arid Animal Pack"
+   },
+   {
+    "name": "Asia Animal Pack"
+   },
+   {
+    "name": "Australia Pack"
+   },
+   {
+    "name": "Barnyard Animal Pack"
+   },
+   {
+    "name": "Conservation Pack"
+   },
+   {
+    "name": "Deluxe Edition"
+   },
+   {
+    "name": "Eurasia Animal Pack"
+   },
+   {
+    "name": "Europe Pack"
+   },
+   {
+    "name": "Grasslands Animal Pack"
+   },
+   {
+    "name": "North America Animal Pack"
+   },
+   {
+    "name": "Oceania Pack"
+   },
+   {
+    "name": "South America Pack"
+   },
+   {
+    "name": "Southeast Asia Animal Pack"
+   },
+   {
+    "name": "Tropical Pack"
+   },
+   {
+    "name": "Twilight Pack"
+   },
+   {
+    "name": "Wetlands Animal Pack"
+   },
+   {
+    "name": "Zookeepers Animal Pack"
+   }
+  ],
+  "showing": "Showing animals from",
+  "button": "Choose DLC",
+  "hint": "Own an animal pack? Add it and its animals join the list."
+ },
+ "lists": [
+  {
+   "id": "animals",
+   "name": "Animals",
+   "about": "Adopt one of every species",
+   "groups": [
+    {
+     "name": "Habitat animals",
+     "items": [
+      {
+       "id": "aardvark",
+       "name": "Aardvark",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/2/2b/Zoopedia_Aardvark.jpg/revision/latest/scale-to-width-down/64?cb=20191112073833"
+      },
+      {
+       "id": "addax",
+       "name": "Addax",
+       "note": "Africa · Arid Animal Pack",
+       "maps": [
+        "Arid Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ec/Addax_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230620101736"
+      },
+      {
+       "id": "african-crested-porcupine",
+       "name": "African Crested Porcupine",
+       "note": "Africa · Arid Animal Pack",
+       "maps": [
+        "Arid Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f6/ACporcupine_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230620101942"
+      },
+      {
+       "id": "african-leopard",
+       "name": "African Leopard",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/fa/Africanleopardzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20241015130921"
+      },
+      {
+       "id": "african-penguin",
+       "name": "African Penguin",
+       "note": "Africa · Africa Pack",
+       "maps": [
+        "Africa Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/70/AfricanPenguinZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20210622102254"
+      },
+      {
+       "id": "african-savannah-elephant",
+       "name": "African Savannah Elephant",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ed/Zoopedia_African_Elephant.jpg/revision/latest/scale-to-width-down/64?cb=20191112080029"
+      },
+      {
+       "id": "african-spurred-tortoise",
+       "name": "African Spurred Tortoise",
+       "note": "Africa · Zookeepers Animal Pack",
+       "maps": [
+        "Zookeepers Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/76/Spurredtortzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20241015131208"
+      },
+      {
+       "id": "african-wild-dog",
+       "name": "African Wild Dog",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/d/d6/Zoopedia_African_Wild_Dog.jpg/revision/latest/scale-to-width-down/64?cb=20191112080357"
+      },
+      {
+       "id": "aldabra-giant-tortoise",
+       "name": "Aldabra Giant Tortoise",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/50/Aldabra_Giant_Tortoise.png/revision/latest/scale-to-width-down/64?cb=20190820151452"
+      },
+      {
+       "id": "alpaca",
+       "name": "Alpaca",
+       "note": "South America · Barnyard Animal Pack",
+       "maps": [
+        "Barnyard Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/4/47/Alpaca_zoopedia.png/revision/latest/scale-to-width-down/64?cb=20240430104035"
+      },
+      {
+       "id": "alpine-goat",
+       "name": "Alpine Goat",
+       "note": "Europe · Barnyard Animal Pack",
+       "maps": [
+        "Barnyard Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/36/AlpineGoatZoopedia.png/revision/latest/scale-to-width-down/64?cb=20240430104155"
+      },
+      {
+       "id": "alpine-ibex",
+       "name": "Alpine Ibex",
+       "note": "Europe · Europe Pack",
+       "maps": [
+        "Europe Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/75/AlpineIbexZoopedia.jpg.jpg/revision/latest/scale-to-width-down/64?cb=20211214164440"
+      },
+      {
+       "id": "american-alligator",
+       "name": "American Alligator",
+       "note": "North America · North America Animal Pack",
+       "maps": [
+        "North America Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/79/AmericanAlligatorZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20211004102544"
+      },
+      {
+       "id": "american-bison",
+       "name": "American Bison",
+       "note": "North America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/d/d6/AmericanBison-0.jpg/revision/latest/scale-to-width-down/64?cb=20191105163730"
+      },
+      {
+       "id": "american-flamingo",
+       "name": "American Flamingo",
+       "note": "North America · Americas Animal Pack",
+       "maps": [
+        "Americas Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/9/9f/AmericanFlamingoZoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250415102830"
+      },
+      {
+       "id": "american-standard-donkey",
+       "name": "American Standard Donkey",
+       "note": "North America · Barnyard Animal Pack",
+       "maps": [
+        "Barnyard Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/6f/AmericanStandardDonkeyZoopedia.png/revision/latest/scale-to-width-down/64?cb=20240430104308"
+      },
+      {
+       "id": "amur-leopard",
+       "name": "Amur Leopard",
+       "note": "Asia · Conservation Pack",
+       "maps": [
+        "Conservation Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/fa/AmurleopardZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220621125351"
+      },
+      {
+       "id": "arctic-fox",
+       "name": "Arctic Fox",
+       "note": "North America · North America Animal Pack",
+       "maps": [
+        "North America Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/84/ArcticFoxZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20211004102059"
+      },
+      {
+       "id": "arctic-wolf",
+       "name": "Arctic Wolf",
+       "note": "North America · Arctic Pack",
+       "maps": [
+        "Arctic Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/2/2a/Arctic_wolf.jpg/revision/latest/scale-to-width-down/64?cb=20191218071028"
+      },
+      {
+       "id": "asian-small-clawed-otter",
+       "name": "Asian Small-Clawed Otter",
+       "note": "Asia · Wetlands Animal Pack",
+       "maps": [
+        "Wetlands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/e0/ASCOZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220412112203"
+      },
+      {
+       "id": "asian-water-monitor",
+       "name": "Asian Water Monitor",
+       "note": "Asia · Tropical Pack",
+       "maps": [
+        "Tropical Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/66/AsianWaterMonitor_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230404101245"
+      },
+      {
+       "id": "bactrian-camel",
+       "name": "Bactrian Camel",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/a0/Zoopedia_Bactrian_Camel.jpg/revision/latest/scale-to-width-down/64?cb=20191112081438"
+      },
+      {
+       "id": "baird-s-tapir",
+       "name": "Baird's Tapir",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/1/1b/Zoopedia_Baird%27s_Tapir.jpg/revision/latest/scale-to-width-down/64?cb=20191112081707"
+      },
+      {
+       "id": "bengal-tiger",
+       "name": "Bengal Tiger",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ed/Zoopedia_Bengal_Tiger.jpg/revision/latest/scale-to-width-down/64?cb=20191112082146"
+      },
+      {
+       "id": "bighorn-sheep",
+       "name": "Bighorn Sheep",
+       "note": "North America · Americas Animal Pack",
+       "maps": [
+        "Americas Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/a5/BighornSheepZoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250415103443"
+      },
+      {
+       "id": "binturong",
+       "name": "Binturong",
+       "note": "Asia · Southeast Asia Animal Pack",
+       "maps": [
+        "Southeast Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/3e/BinturongZoopediaImage.jpg/revision/latest/scale-to-width-down/64?cb=20210330102617"
+      },
+      {
+       "id": "black-rhinoceros",
+       "name": "Black Rhinoceros",
+       "note": "Africa · Arid Animal Pack",
+       "maps": [
+        "Arid Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/e8/Blackrhinozoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230620102245"
+      },
+      {
+       "id": "black-wildebeest",
+       "name": "Black Wildebeest",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/86/Black_Wildebeest.png/revision/latest/scale-to-width-down/64?cb=20190821010107"
+      },
+      {
+       "id": "black-tailed-prairie-dog",
+       "name": "Black-Tailed Prairie Dog",
+       "note": "North America · North America Animal Pack",
+       "maps": [
+        "North America Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/0/09/Black-TailedPrairieDogZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20211004102532"
+      },
+      {
+       "id": "black-and-white-ruffed-lemur",
+       "name": "Black-and-White Ruffed Lemur",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/e3/BaWRLemur_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20211104152336"
+      },
+      {
+       "id": "blackbuck",
+       "name": "Blackbuck",
+       "note": "Asia · Asia Animal Pack",
+       "maps": [
+        "Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/bc/Blackbuckzoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250625161757"
+      },
+      {
+       "id": "blue-wildebeest",
+       "name": "Blue Wildebeest",
+       "note": "Africa · Grasslands Animal Pack",
+       "maps": [
+        "Grasslands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f8/Bluewildebeestzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221213110821"
+      },
+      {
+       "id": "bongo",
+       "name": "Bongo",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/d/d8/Bongo.jpg/revision/latest/scale-to-width-down/64?cb=20191112083532"
+      },
+      {
+       "id": "bonobo",
+       "name": "Bonobo",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/a8/Bonobo.png/revision/latest/scale-to-width-down/64?cb=20191104232410"
+      },
+      {
+       "id": "bornean-elephant",
+       "name": "Bornean Elephant",
+       "note": "Asia · Asia Animal Pack",
+       "maps": [
+        "Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/51/BorneanElephantzoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250625162117"
+      },
+      {
+       "id": "bornean-orangutan",
+       "name": "Bornean Orangutan",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/2/20/BorneanOrangutan.jpg/revision/latest/scale-to-width-down/64?cb=20191113070815"
+      },
+      {
+       "id": "bush-dog",
+       "name": "Bush Dog",
+       "note": "South America · Americas Animal Pack",
+       "maps": [
+        "Americas Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/d/db/BushDogZoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250415102654"
+      },
+      {
+       "id": "california-sea-lion",
+       "name": "California Sea Lion",
+       "note": "North America · North America Animal Pack",
+       "maps": [
+        "North America Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/2/27/CaliforniaSeaLionZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20211004102452"
+      },
+      {
+       "id": "cape-buffalo",
+       "name": "Cape Buffalo",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/c/c4/Zoopedia_African_Buffalo.jpg/revision/latest/scale-to-width-down/64?cb=20191112074648"
+      },
+      {
+       "id": "capybara",
+       "name": "Capybara",
+       "note": "South America · Wetlands Animal Pack",
+       "maps": [
+        "Wetlands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/9/98/CapybaraZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220412112817"
+      },
+      {
+       "id": "caracal",
+       "name": "Caracal",
+       "note": "Africa · Grasslands Animal Pack",
+       "maps": [
+        "Grasslands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/5f/Caracalzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221213110834"
+      },
+      {
+       "id": "cheetah",
+       "name": "Cheetah",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/36/Cheetah-0.jpg/revision/latest/scale-to-width-down/64?cb=20191113065806"
+      },
+      {
+       "id": "chinese-pangolin",
+       "name": "Chinese Pangolin",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/76/ChinesePangolin.jpg/revision/latest/scale-to-width-down/64?cb=20191112100447"
+      },
+      {
+       "id": "clouded-leopard",
+       "name": "Clouded Leopard",
+       "note": "Asia · Southeast Asia Animal Pack",
+       "maps": [
+        "Southeast Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/e3/CloudedLeopardZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20210330102756"
+      },
+      {
+       "id": "collared-peccary",
+       "name": "Collared Peccary",
+       "note": "North America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/63/Collaredpeccaryzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20231102110959"
+      },
+      {
+       "id": "colombian-white-faced-capuchin-monkey",
+       "name": "Colombian White-Faced Capuchin Monkey",
+       "note": "South America · South America Pack",
+       "maps": [
+        "South America Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/75/Capuchinzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20200408055053"
+      },
+      {
+       "id": "common-hippopotamus",
+       "name": "Common Hippopotamus",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/78/Hippopotamus-0.jpg/revision/latest/scale-to-width-down/64?cb=20191112133034"
+      },
+      {
+       "id": "common-ostrich",
+       "name": "Common Ostrich",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/83/CommonOstrich.jpg/revision/latest/scale-to-width-down/64?cb=20191113065441"
+      },
+      {
+       "id": "common-warthog",
+       "name": "Common Warthog",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/69/Common_Warthog.png/revision/latest/scale-to-width-down/64?cb=20190821005242"
+      },
+      {
+       "id": "common-wombat",
+       "name": "Common Wombat",
+       "note": "Oceania · Twilight Pack",
+       "maps": [
+        "Twilight Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/58/Wombatzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221018100708"
+      },
+      {
+       "id": "coquerel-s-sifaka",
+       "name": "Coquerel's Sifaka",
+       "note": "Africa · Zookeepers Animal Pack",
+       "maps": [
+        "Zookeepers Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/74/Sifakazoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20241015131316"
+      },
+      {
+       "id": "cougar",
+       "name": "Cougar",
+       "note": "North America · North America Animal Pack",
+       "maps": [
+        "North America Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/af/CougarZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20211004102505"
+      },
+      {
+       "id": "coyote",
+       "name": "Coyote",
+       "note": "North America · Americas Animal Pack",
+       "maps": [
+        "Americas Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/b2/CoyteZoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250415102500"
+      },
+      {
+       "id": "cuvier-s-dwarf-caiman",
+       "name": "Cuvier's Dwarf Caiman",
+       "note": "South America · Aquatic Pack",
+       "maps": [
+        "Aquatic Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/0/0f/CuviersDwarfCaimanZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20201208122055"
+      },
+      {
+       "id": "dall-sheep",
+       "name": "Dall Sheep",
+       "note": "North America · Arctic Pack",
+       "maps": [
+        "Arctic Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/89/Dall_sheep.jpg/revision/latest/scale-to-width-down/64?cb=20191218070250"
+      },
+      {
+       "id": "dama-gazelle",
+       "name": "Dama Gazelle",
+       "note": "Africa · Arid Animal Pack",
+       "maps": [
+        "Arid Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/bd/Damazoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230620102147"
+      },
+      {
+       "id": "dhole",
+       "name": "Dhole",
+       "note": "Asia · Southeast Asia Animal Pack",
+       "maps": [
+        "Southeast Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ee/DholeZoopediaImage.jpg/revision/latest/scale-to-width-down/64?cb=20210330102936"
+      },
+      {
+       "id": "dingo",
+       "name": "Dingo",
+       "note": "Oceania · Australia Pack",
+       "maps": [
+        "Australia Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/71/Dingo_Inbox.jpeg/revision/latest/scale-to-width-down/64?cb=20200826214945"
+      },
+      {
+       "id": "dromedary-camel",
+       "name": "Dromedary Camel",
+       "note": "Africa · Arid Animal Pack",
+       "maps": [
+        "Arid Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/56/Dromedaryzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230620102050"
+      },
+      {
+       "id": "emu",
+       "name": "Emu",
+       "note": "Oceania · Grasslands Animal Pack",
+       "maps": [
+        "Grasslands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/b2/Emuzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221213110849"
+      },
+      {
+       "id": "eurasian-lynx",
+       "name": "Eurasian Lynx",
+       "note": "Europe · Europe Pack",
+       "maps": [
+        "Europe Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/59/EurasianLynxZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20211214123516"
+      },
+      {
+       "id": "european-badger",
+       "name": "European Badger",
+       "note": "Europe · Europe Pack",
+       "maps": [
+        "Europe Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f8/EuropeanBadgerZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20211214140201"
+      },
+      {
+       "id": "european-bison",
+       "name": "European Bison",
+       "note": "Europe · Eurasia Animal Pack",
+       "maps": [
+        "Eurasia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/fe/Wisentzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20231213111139"
+      },
+      {
+       "id": "european-fallow-deer",
+       "name": "European Fallow Deer",
+       "note": "Europe · Europe Pack",
+       "maps": [
+        "Europe Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ea/EuropeanFallowDeerZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20211214135247"
+      },
+      {
+       "id": "fennec-fox",
+       "name": "Fennec Fox",
+       "note": "Africa · Africa Pack",
+       "maps": [
+        "Africa Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/1/1e/FennecFoxZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20210622102737"
+      },
+      {
+       "id": "formosan-black-bear",
+       "name": "Formosan Black Bear",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/1/1e/FormosanBlackBear.jpg/revision/latest/scale-to-width-down/64?cb=20191113064718"
+      },
+      {
+       "id": "fossa",
+       "name": "Fossa",
+       "note": "Africa · Tropical Pack",
+       "maps": [
+        "Tropical Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/61/Fossa_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230404101342"
+      },
+      {
+       "id": "gal-pagos-giant-tortoise",
+       "name": "Galápagos Giant Tortoise",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/7e/GiantGalapagosTortoise.jpg/revision/latest/scale-to-width-down/64?cb=20191113063843"
+      },
+      {
+       "id": "gemsbok",
+       "name": "Gemsbok",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/e3/GemsbokZoopediaNEW.jpg/revision/latest/scale-to-width-down/64?cb=20241121121658"
+      },
+      {
+       "id": "gharial",
+       "name": "Gharial",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/b3/Gharial-01.jpg/revision/latest/scale-to-width-down/64?cb=20191113064422"
+      },
+      {
+       "id": "giant-anteater",
+       "name": "Giant Anteater",
+       "note": "South America · South America Pack",
+       "maps": [
+        "South America Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/c/ca/Anteaterzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20200408055259"
+      },
+      {
+       "id": "giant-otter",
+       "name": "Giant Otter",
+       "note": "South America · Aquatic Pack",
+       "maps": [
+        "Aquatic Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/2/29/GiantOtterZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20201208124107"
+      },
+      {
+       "id": "giant-panda",
+       "name": "Giant Panda",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f1/GiantPanda-0.jpg/revision/latest/scale-to-width-down/64?cb=20191112100621"
+      },
+      {
+       "id": "greater-flamingo",
+       "name": "Greater Flamingo",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/3e/GreaterFlamingo.jpg/revision/latest/scale-to-width-down/64?cb=20191112100315"
+      },
+      {
+       "id": "greater-rhea",
+       "name": "Greater Rhea",
+       "note": "South America · Americas Animal Pack",
+       "maps": [
+        "Americas Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/a1/GreaterRheaZoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250415102943"
+      },
+      {
+       "id": "grey-seal",
+       "name": "Grey Seal",
+       "note": "North America · Aquatic Pack",
+       "maps": [
+        "Aquatic Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/2/20/GreySealZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20201208122547"
+      },
+      {
+       "id": "grey-wolf",
+       "name": "Grey Wolf",
+       "note": "Europe",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/8f/TimberWolf.jpg/revision/latest/scale-to-width-down/64?cb=20191112093329"
+      },
+      {
+       "id": "grizzly-bear",
+       "name": "Grizzly Bear",
+       "note": "North America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/8f/GrizzlyBear-0.jpg/revision/latest/scale-to-width-down/64?cb=20191112140525"
+      },
+      {
+       "id": "hamadryas-baboon",
+       "name": "Hamadryas Baboon",
+       "note": "Africa · Zookeepers Animal Pack",
+       "maps": [
+        "Zookeepers Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/68/Hbaboonzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20241015131708"
+      },
+      {
+       "id": "highland-cattle",
+       "name": "Highland Cattle",
+       "note": "Europe · Barnyard Animal Pack",
+       "maps": [
+        "Barnyard Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/72/HighlandCattleZoopedia.png/revision/latest/scale-to-width-down/64?cb=20240430104429"
+      },
+      {
+       "id": "hill-radnor-sheep",
+       "name": "Hill Radnor Sheep",
+       "note": "Europe · Barnyard Animal Pack",
+       "maps": [
+        "Barnyard Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/9/92/HillRadnorSheepZoopedia.png/revision/latest/scale-to-width-down/64?cb=20240430104543"
+      },
+      {
+       "id": "himalayan-brown-bear",
+       "name": "Himalayan Brown Bear",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/3e/HimalayanBrownBear.jpg/revision/latest/scale-to-width-down/64?cb=20191112135743"
+      },
+      {
+       "id": "honey-badger",
+       "name": "Honey Badger",
+       "note": "Africa · Asia Animal Pack",
+       "maps": [
+        "Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/e3/HoneyBadgerzoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250625162621"
+      },
+      {
+       "id": "indian-elephant",
+       "name": "Indian Elephant",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/ac/IndianElephant.jpg/revision/latest/scale-to-width-down/64?cb=20191112132515"
+      },
+      {
+       "id": "indian-peafowl",
+       "name": "Indian Peafowl",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/82/IndianPeafowl-0.jpg/revision/latest/scale-to-width-down/64?cb=20191112132152"
+      },
+      {
+       "id": "indian-rhinoceros",
+       "name": "Indian Rhinoceros",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/a7/IndianRhinoceros.jpg/revision/latest/scale-to-width-down/64?cb=20191112131834"
+      },
+      {
+       "id": "jaguar",
+       "name": "Jaguar",
+       "note": "South America · South America Pack",
+       "maps": [
+        "South America Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ef/Jaguarzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20200408054727"
+      },
+      {
+       "id": "japanese-macaque",
+       "name": "Japanese Macaque",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f9/JapaneseMacaque.jpg/revision/latest/scale-to-width-down/64?cb=20191112131346"
+      },
+      {
+       "id": "japanese-raccoon-dog",
+       "name": "Japanese Raccoon Dog",
+       "note": "Asia · Asia Animal Pack",
+       "maps": [
+        "Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/a9/Raccoondogzoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250625162548"
+      },
+      {
+       "id": "king-penguin",
+       "name": "King Penguin",
+       "note": "Antarctica · Aquatic Pack",
+       "maps": [
+        "Aquatic Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/d/d3/KingPenguinZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20201208123718"
+      },
+      {
+       "id": "kirk-s-dik-dik",
+       "name": "Kirk's Dik-Dik",
+       "note": "Africa · Zookeepers Animal Pack",
+       "maps": [
+        "Zookeepers Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f8/Dikdikzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20241015132021"
+      },
+      {
+       "id": "koala",
+       "name": "Koala",
+       "note": "Oceania · Australia Pack",
+       "maps": [
+        "Australia Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/1/1c/Koala_Inbox.jpeg/revision/latest/scale-to-width-down/64?cb=20200826215822"
+      },
+      {
+       "id": "komodo-dragon",
+       "name": "Komodo Dragon",
+       "note": "Asia · Deluxe Edition",
+       "maps": [
+        "Deluxe Edition"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/6a/KomodoDragonZoopediaNEW.jpg/revision/latest/scale-to-width-down/64?cb=20220520143740"
+      },
+      {
+       "id": "lar-gibbon",
+       "name": "Lar Gibbon",
+       "note": "Asia · Tropical Pack",
+       "maps": [
+        "Tropical Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/ba/LarGibbon_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230404101415"
+      },
+      {
+       "id": "lion",
+       "name": "Lion",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/7f/WestAfricanLion.jpg/revision/latest/scale-to-width-down/64?cb=20191112091956"
+      },
+      {
+       "id": "lion-tailed-macaque",
+       "name": "Lion-Tailed Macaque",
+       "note": "Asia · Asia Animal Pack",
+       "maps": [
+        "Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/52/Liontailedmacaquezoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250625162540"
+      },
+      {
+       "id": "little-penguin",
+       "name": "Little Penguin",
+       "note": "Oceania · Oceania Pack",
+       "maps": [
+        "Oceania Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/80/LittlePenguin_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230919100430"
+      },
+      {
+       "id": "llama",
+       "name": "Llama",
+       "note": "South America · South America Pack",
+       "maps": [
+        "South America Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/c/c6/LlamaZoopediaNEW.jpg/revision/latest/scale-to-width-down/64?cb=20211009104216"
+      },
+      {
+       "id": "malayan-tapir",
+       "name": "Malayan Tapir",
+       "note": "Asia · Southeast Asia Animal Pack",
+       "maps": [
+        "Southeast Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/0/08/MalayanTapirZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20231226061700"
+      },
+      {
+       "id": "mandrill",
+       "name": "Mandrill",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f1/Mandrill.png/revision/latest/scale-to-width-down/64?cb=20190903114842"
+      },
+      {
+       "id": "maned-wolf",
+       "name": "Maned Wolf",
+       "note": "South America · Grasslands Animal Pack",
+       "maps": [
+        "Grasslands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/4/40/Manedzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221213110905"
+      },
+      {
+       "id": "markhor",
+       "name": "Markhor",
+       "note": "Asia · Zookeepers Animal Pack",
+       "maps": [
+        "Zookeepers Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/b0/Markhorzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20241015132015"
+      },
+      {
+       "id": "meerkat",
+       "name": "Meerkat",
+       "note": "Africa · Africa Pack",
+       "maps": [
+        "Africa Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/b7/MeerkatZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20210622102950"
+      },
+      {
+       "id": "moose",
+       "name": "Moose",
+       "note": "North America · North America Animal Pack",
+       "maps": [
+        "North America Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/2/20/MooseZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20211004102513"
+      },
+      {
+       "id": "mute-swan",
+       "name": "Mute Swan",
+       "note": "Europe · Eurasia Animal Pack",
+       "maps": [
+        "Eurasia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/4/4c/Muteswanzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20231213111106"
+      },
+      {
+       "id": "nile-lechwe",
+       "name": "Nile Lechwe",
+       "note": "Africa · Wetlands Animal Pack",
+       "maps": [
+        "Wetlands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/0/0b/NileLechweZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220412113336"
+      },
+      {
+       "id": "nile-monitor",
+       "name": "Nile Monitor",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/32/NileMonitor.jpg/revision/latest/scale-to-width-down/64?cb=20191112125905"
+      },
+      {
+       "id": "nilgai",
+       "name": "Nilgai",
+       "note": "Asia · Asia Animal Pack",
+       "maps": [
+        "Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/e3/Nilgaizoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250625162602"
+      },
+      {
+       "id": "nine-banded-armadillo",
+       "name": "Nine-Banded Armadillo",
+       "note": "North America · Grasslands Animal Pack",
+       "maps": [
+        "Grasslands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/d/da/Armadillozoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221213110927"
+      },
+      {
+       "id": "north-american-beaver",
+       "name": "North American Beaver",
+       "note": "North America · North America Animal Pack",
+       "maps": [
+        "North America Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/ae/NorthAmericanBeaver.jpg/revision/latest/scale-to-width-down/64?cb=20211004102523"
+      },
+      {
+       "id": "north-island-brown-kiwi",
+       "name": "North Island Brown Kiwi",
+       "note": "Oceania · Oceania Pack",
+       "maps": [
+        "Oceania Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/1/1e/Kiwi_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230919100952"
+      },
+      {
+       "id": "north-sulawesi-babirusa",
+       "name": "North Sulawesi Babirusa",
+       "note": "Asia · Southeast Asia Animal Pack",
+       "maps": [
+        "Southeast Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/e5/BabirusaZoopediaImage.jpg/revision/latest/scale-to-width-down/64?cb=20210330102427"
+      },
+      {
+       "id": "nyala",
+       "name": "Nyala",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/d/d4/Nyala.jpg/revision/latest/scale-to-width-down/64?cb=20191112063445"
+      },
+      {
+       "id": "ocelot",
+       "name": "Ocelot",
+       "note": "North America · Americas Animal Pack",
+       "maps": [
+        "Americas Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/d/d6/OcelotZoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250415103324"
+      },
+      {
+       "id": "okapi",
+       "name": "Okapi",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/72/Okapi0.jpg/revision/latest/scale-to-width-down/64?cb=20191112125252"
+      },
+      {
+       "id": "pallas-s-cat",
+       "name": "Pallas's Cat",
+       "note": "Asia · Zookeepers Animal Pack",
+       "maps": [
+        "Zookeepers Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/3a/Pallaszoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20241015132004"
+      },
+      {
+       "id": "plains-zebra",
+       "name": "Plains Zebra",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/34/PlainsZebra.jpg/revision/latest/scale-to-width-down/64?cb=20191112080710"
+      },
+      {
+       "id": "platypus",
+       "name": "Platypus",
+       "note": "Oceania · Wetlands Animal Pack",
+       "maps": [
+        "Wetlands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/fc/PlatypusZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220412113538"
+      },
+      {
+       "id": "polar-bear",
+       "name": "Polar Bear",
+       "note": "North America · Arctic Pack",
+       "maps": [
+        "Arctic Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/35/Polar_bear.jpg/revision/latest/scale-to-width-down/64?cb=20191218071232"
+      },
+      {
+       "id": "proboscis-monkey",
+       "name": "Proboscis Monkey",
+       "note": "Asia · Southeast Asia Animal Pack",
+       "maps": [
+        "Southeast Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/c/c0/ProboscisMonkeyZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20210330103445"
+      },
+      {
+       "id": "pronghorn-antelope",
+       "name": "Pronghorn Antelope",
+       "note": "North America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f3/PronghornAntelope.jpg/revision/latest/scale-to-width-down/64?cb=20191112125117"
+      },
+      {
+       "id": "przewalski-s-horse",
+       "name": "Przewalski's Horse",
+       "note": "Asia · Conservation Pack",
+       "maps": [
+        "Conservation Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f9/Przewalskishorsezoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220621125410"
+      },
+      {
+       "id": "pygmy-hippopotamus",
+       "name": "Pygmy Hippopotamus",
+       "note": "Africa · Deluxe Edition",
+       "maps": [
+        "Deluxe Edition"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/a5/Pygmy_Hippopotamus.png/revision/latest/scale-to-width-down/64?cb=20190821131926"
+      },
+      {
+       "id": "p-re-david-s-deer",
+       "name": "Père David's Deer",
+       "note": "Asia · Asia Animal Pack",
+       "maps": [
+        "Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ef/P%C3%A8reDavid%27sDeerzoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250625162432"
+      },
+      {
+       "id": "quokka",
+       "name": "Quokka",
+       "note": "Oceania · Oceania Pack",
+       "maps": [
+        "Oceania Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/c/cc/Quokka_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230919100609"
+      },
+      {
+       "id": "raccoon",
+       "name": "Raccoon",
+       "note": "North America · Twilight Pack",
+       "maps": [
+        "Twilight Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/35/Raccoonzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221018100757"
+      },
+      {
+       "id": "red-deer",
+       "name": "Red Deer",
+       "note": "Europe",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/5a/Red_Deer_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221103130918"
+      },
+      {
+       "id": "red-fox",
+       "name": "Red Fox",
+       "note": "North America · Twilight Pack",
+       "maps": [
+        "Twilight Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/76/Redfoxzooepdia.jpg/revision/latest/scale-to-width-down/64?cb=20221018100822"
+      },
+      {
+       "id": "red-kangaroo",
+       "name": "Red Kangaroo",
+       "note": "Oceania · Australia Pack",
+       "maps": [
+        "Australia Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/1/1d/Red_Kangaroo_Inbox.jpeg/revision/latest/scale-to-width-down/64?cb=20200826214740"
+      },
+      {
+       "id": "red-panda",
+       "name": "Red Panda",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/0/02/RedPanda.jpg/revision/latest/scale-to-width-down/64?cb=20191112122139"
+      },
+      {
+       "id": "red-river-hog",
+       "name": "Red River Hog",
+       "note": "Africa · Tropical Pack",
+       "maps": [
+        "Tropical Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/5a/RedRiverHog_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230404101449"
+      },
+      {
+       "id": "red-ruffed-lemur",
+       "name": "Red Ruffed Lemur",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/51/RedRuffedLemur.jpg/revision/latest/scale-to-width-down/64?cb=20191112121908"
+      },
+      {
+       "id": "red-crowned-crane",
+       "name": "Red-Crowned Crane",
+       "note": "Asia · Wetlands Animal Pack",
+       "maps": [
+        "Wetlands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f7/RedCrownedCraneZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220412113640"
+      },
+      {
+       "id": "red-necked-wallaby",
+       "name": "Red-Necked Wallaby",
+       "note": "Oceania · Grasslands Animal Pack",
+       "maps": [
+        "Grasslands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ed/Wallanyzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221213110941"
+      },
+      {
+       "id": "reindeer",
+       "name": "Reindeer",
+       "note": "Europe · Arctic Pack",
+       "maps": [
+        "Arctic Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ec/Reindeer.jpg/revision/latest/scale-to-width-down/64?cb=20191218070130"
+      },
+      {
+       "id": "reticulated-giraffe",
+       "name": "Reticulated Giraffe",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/81/ReticulatedGiraffe.jpg/revision/latest/scale-to-width-down/64?cb=20191112121738"
+      },
+      {
+       "id": "ring-tailed-lemur",
+       "name": "Ring-Tailed Lemur",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/84/RingTailedLemur.jpg/revision/latest/scale-to-width-down/64?cb=20191112121051"
+      },
+      {
+       "id": "sable-antelope",
+       "name": "Sable Antelope",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/d/db/SableAntelope0.jpg/revision/latest/scale-to-width-down/64?cb=20191112120847"
+      },
+      {
+       "id": "saiga",
+       "name": "Saiga",
+       "note": "Asia · Eurasia Animal Pack",
+       "maps": [
+        "Eurasia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/6b/Saigazoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20231213111114"
+      },
+      {
+       "id": "saltwater-crocodile",
+       "name": "Saltwater Crocodile",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/bf/SaltwaterCrocodilleZoopediaNEW.jpg/revision/latest/scale-to-width-down/64?cb=20201208123443"
+      },
+      {
+       "id": "sand-cat",
+       "name": "Sand Cat",
+       "note": "Africa · Arid Animal Pack",
+       "maps": [
+        "Arid Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/7a/Sandcatzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230620102006"
+      },
+      {
+       "id": "scimitar-horned-oryx",
+       "name": "Scimitar-Horned Oryx",
+       "note": "Africa · Conservation Pack",
+       "maps": [
+        "Conservation Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/9/91/Oryxzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220621125423"
+      },
+      {
+       "id": "siamang",
+       "name": "Siamang",
+       "note": "Asia · Conservation Pack",
+       "maps": [
+        "Conservation Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/63/Siamangzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220621125438"
+      },
+      {
+       "id": "siberian-tiger",
+       "name": "Siberian Tiger",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/50/SiberianTiger.jpg/revision/latest/scale-to-width-down/64?cb=20191112115805"
+      },
+      {
+       "id": "sloth-bear",
+       "name": "Sloth Bear",
+       "note": "Asia · Eurasia Animal Pack",
+       "maps": [
+        "Eurasia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ed/Slothbearzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20231213111120"
+      },
+      {
+       "id": "snow-leopard",
+       "name": "Snow Leopard",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/ad/SnowLeopard.jpg/revision/latest/scale-to-width-down/64?cb=20191112102454"
+      },
+      {
+       "id": "somali-wild-ass",
+       "name": "Somali Wild Ass",
+       "note": "Africa · Arid Animal Pack",
+       "maps": [
+        "Arid Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/1/12/Wildasszoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230620101841"
+      },
+      {
+       "id": "southern-cassowary",
+       "name": "Southern Cassowary",
+       "note": "Oceania · Australia Pack",
+       "maps": [
+        "Australia Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/6b/Southern_Cassowary_Inbox.jpeg/revision/latest/scale-to-width-down/64?cb=20200826215252"
+      },
+      {
+       "id": "southern-white-rhinoceros",
+       "name": "Southern White Rhinoceros",
+       "note": "Africa · Africa Pack",
+       "maps": [
+        "Africa Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/ab/WhiteRhinoZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20210622102448"
+      },
+      {
+       "id": "spectacled-bear",
+       "name": "Spectacled Bear",
+       "note": "South America · Zookeepers Animal Pack",
+       "maps": [
+        "Zookeepers Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/4/4a/Spectacledbearzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20241015131719"
+      },
+      {
+       "id": "spectacled-caiman",
+       "name": "Spectacled Caiman",
+       "note": "South America · Wetlands Animal Pack",
+       "maps": [
+        "Wetlands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/0/07/SpectacledCaimanZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220412113803"
+      },
+      {
+       "id": "spotted-hyena",
+       "name": "Spotted Hyena",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/fa/SpottedHyena.jpg/revision/latest/scale-to-width-down/64?cb=20191112102329"
+      },
+      {
+       "id": "springbok",
+       "name": "Springbok",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ef/Springbok.png/revision/latest/scale-to-width-down/64?cb=20190911150606"
+      },
+      {
+       "id": "striped-hyena",
+       "name": "Striped Hyena",
+       "note": "Africa · Grasslands Animal Pack",
+       "maps": [
+        "Grasslands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/c/c0/Striped_Hyena.png/revision/latest/scale-to-width-down/64?cb=20240219161221"
+      },
+      {
+       "id": "striped-skunk",
+       "name": "Striped Skunk",
+       "note": "North America · Twilight Pack",
+       "maps": [
+        "Twilight Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ec/Skunkzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221018100732"
+      },
+      {
+       "id": "sun-bear",
+       "name": "Sun Bear",
+       "note": "Asia · Southeast Asia Animal Pack",
+       "maps": [
+        "Southeast Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/76/SunBearZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20210330103534"
+      },
+      {
+       "id": "sussex-chicken",
+       "name": "Sussex Chicken",
+       "note": "Europe · Barnyard Animal Pack",
+       "maps": [
+        "Barnyard Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/b2/SussexChickenZoopedia.png/revision/latest/scale-to-width-down/64?cb=20240430104724"
+      },
+      {
+       "id": "takin",
+       "name": "Takin",
+       "note": "Asia · Eurasia Animal Pack",
+       "maps": [
+        "Eurasia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/81/Takinzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20231213111127"
+      },
+      {
+       "id": "tamworth-pig",
+       "name": "Tamworth Pig",
+       "note": "Europe · Barnyard Animal Pack",
+       "maps": [
+        "Barnyard Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/68/TamworthPigZoopedia.png/revision/latest/scale-to-width-down/64?cb=20240430104848"
+      },
+      {
+       "id": "tasmanian-devil",
+       "name": "Tasmanian Devil",
+       "note": "Oceania · Oceania Pack",
+       "maps": [
+        "Oceania Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/30/TasmanianDevil_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230919100823"
+      },
+      {
+       "id": "thomson-s-gazelle",
+       "name": "Thomson's Gazelle",
+       "note": "Africa · Deluxe Edition",
+       "maps": [
+        "Deluxe Edition"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/1/11/ThomsonsGazelle.jpg/revision/latest/scale-to-width-down/64?cb=20191112093637"
+      },
+      {
+       "id": "western-chimpanzee",
+       "name": "Western Chimpanzee",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ef/WesternChimpanzee.jpg/revision/latest/scale-to-width-down/64?cb=20191112090902"
+      },
+      {
+       "id": "western-lowland-gorilla",
+       "name": "Western Lowland Gorilla",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/e2/WesternLowlandGorilla.jpg/revision/latest/scale-to-width-down/64?cb=20191112090456"
+      },
+      {
+       "id": "white-faced-saki",
+       "name": "White-Faced Saki",
+       "note": "South America · Americas Animal Pack",
+       "maps": [
+        "Americas Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/32/White-FacedSakiZoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250415103200"
+      },
+      {
+       "id": "wild-boar",
+       "name": "Wild Boar",
+       "note": "Europe · Eurasia Animal Pack",
+       "maps": [
+        "Eurasia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/d/d1/Wildboarzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20231213111133"
+      },
+      {
+       "id": "wild-water-buffalo",
+       "name": "Wild Water Buffalo",
+       "note": "Asia · Wetlands Animal Pack",
+       "maps": [
+        "Wetlands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ec/WildWaterBuffaloZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220412113916"
+      },
+      {
+       "id": "wolverine",
+       "name": "Wolverine",
+       "note": "Europe · Eurasia Animal Pack",
+       "maps": [
+        "Eurasia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/63/Wolverinezoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20231213111145"
+      }
+     ]
+    },
+    {
+     "name": "Exhibit animals",
+     "items": [
+      {
+       "id": "amazonian-giant-centipede",
+       "name": "Amazonian Giant Centipede",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/bb/Amazonian-Giant-Centipede.jpg/revision/latest/scale-to-width-down/64?cb=20191105181138"
+      },
+      {
+       "id": "american-bullfrog",
+       "name": "American Bullfrog",
+       "note": "North America · North America Animal Pack",
+       "maps": [
+        "North America Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f3/AmericanBullfrog.jpg/revision/latest/scale-to-width-down/64?cb=20211004102430"
+      },
+      {
+       "id": "axolotl",
+       "name": "Axolotl",
+       "note": "North America · Conservation Pack",
+       "maps": [
+        "Conservation Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/54/Axolotlzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220621125403"
+      },
+      {
+       "id": "boa-constrictor",
+       "name": "Boa Constrictor",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/c/c8/BoaConstrictor.jpg/revision/latest/scale-to-width-down/64?cb=20191112083404"
+      },
+      {
+       "id": "brazilian-salmon-pink-tarantula",
+       "name": "Brazilian Salmon Pink Tarantula",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/ab/BrazilianSalmonPinkTarantula.jpg/revision/latest/scale-to-width-down/64?cb=20191113070235"
+      },
+      {
+       "id": "brazilian-wandering-spider",
+       "name": "Brazilian Wandering Spider",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/b5/BrazilianWanderingSpider.jpg/revision/latest/scale-to-width-down/64?cb=20191113070049"
+      },
+      {
+       "id": "brown-throated-sloth",
+       "name": "Brown-Throated Sloth",
+       "note": "South America · Tropical Pack",
+       "maps": [
+        "Tropical Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/7/7c/BrownThroatedSloth_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230404101318"
+      },
+      {
+       "id": "cloudless-sulphur",
+       "name": "Cloudless Sulphur",
+       "note": "North America · Grasslands Animal Pack",
+       "maps": [
+        "Grasslands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/c/c9/Sulfurzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221213110842"
+      },
+      {
+       "id": "common-bluetongue",
+       "name": "Common Bluetongue",
+       "note": "Oceania · Australia Pack",
+       "maps": [
+        "Australia Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/c/c3/Eastern_Blue_Tongued_Lizard_Inbox.jpeg/revision/latest/scale-to-width-down/64?cb=20200826215640"
+      },
+      {
+       "id": "common-death-adder",
+       "name": "Common Death Adder",
+       "note": "Oceania",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/30/CommonDeathAdder.jpg/revision/latest/scale-to-width-down/64?cb=20191112124840"
+      },
+      {
+       "id": "danube-crested-newt",
+       "name": "Danube Crested Newt",
+       "note": "Europe · Wetlands Animal Pack",
+       "maps": [
+        "Wetlands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/4/4d/DanubeCrestedNewtZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20220412113145"
+      },
+      {
+       "id": "desert-horned-viper",
+       "name": "Desert Horned Viper",
+       "note": "Africa · Arid Animal Pack",
+       "maps": [
+        "Arid Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/85/Hornedviperzoopeida.jpg/revision/latest/scale-to-width-down/64?cb=20230620101927"
+      },
+      {
+       "id": "diamondback-terrapin",
+       "name": "Diamondback Terrapin",
+       "note": "North America · Aquatic Pack",
+       "maps": [
+        "Aquatic Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/57/DiamondbackTerrapinZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20201208123118"
+      },
+      {
+       "id": "eastern-brown-snake",
+       "name": "Eastern Brown Snake",
+       "note": "Oceania",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/e1/EasternBrownSnake.jpg/revision/latest/scale-to-width-down/64?cb=20191113065034"
+      },
+      {
+       "id": "egyptian-fruit-bat",
+       "name": "Egyptian Fruit Bat",
+       "note": "Africa · Twilight Pack",
+       "maps": [
+        "Twilight Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/6/63/Fruitbatzoopeida.jpg/revision/latest/scale-to-width-down/64?cb=20221018100850"
+      },
+      {
+       "id": "european-peacock",
+       "name": "European Peacock",
+       "note": "Europe · Grasslands Animal Pack",
+       "maps": [
+        "Grasslands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/0/09/Eupeacockzooepdia.jpg/revision/latest/scale-to-width-down/64?cb=20221213110857"
+      },
+      {
+       "id": "fire-salamander",
+       "name": "Fire Salamander",
+       "note": "Europe · Europe Pack",
+       "maps": [
+        "Europe Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/b3/FireSalamanderZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20211214141343"
+      },
+      {
+       "id": "giant-burrowing-cockroach",
+       "name": "Giant Burrowing Cockroach",
+       "note": "Oceania",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/9/9a/GiantBurrowingCockroach.jpg/revision/latest/scale-to-width-down/64?cb=20191113064211"
+      },
+      {
+       "id": "giant-desert-hairy-scorpion",
+       "name": "Giant Desert Hairy Scorpion",
+       "note": "North America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/55/GiantDesertHairyScorpion.jpg/revision/latest/scale-to-width-down/64?cb=20191113063945"
+      },
+      {
+       "id": "giant-forest-scorpion",
+       "name": "Giant Forest Scorpion",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/9/92/GiantForestScorpion.jpg/revision/latest/scale-to-width-down/64?cb=20191112082855"
+      },
+      {
+       "id": "giant-malaysian-leaf-insect",
+       "name": "Giant Malaysian Leaf Insect",
+       "note": "Asia · Southeast Asia Animal Pack",
+       "maps": [
+        "Southeast Asia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/a/a3/LeafInsectZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20210330103125"
+      },
+      {
+       "id": "giant-slippery-frog",
+       "name": "Giant Slippery Frog",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/4/40/GoliathFrog.jpg/revision/latest/scale-to-width-down/64?cb=20191112062014"
+      },
+      {
+       "id": "giant-tiger-land-snail",
+       "name": "Giant Tiger Land Snail",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f1/GiantTigerLandSnail.jpg/revision/latest/scale-to-width-down/64?cb=20191112141637"
+      },
+      {
+       "id": "gila-monster",
+       "name": "Gila Monster",
+       "note": "North America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/b5/GilaMonster.jpg/revision/latest/scale-to-width-down/64?cb=20191112141359"
+      },
+      {
+       "id": "golden-poison-frog",
+       "name": "Golden Poison Frog",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/4/4a/GoldenPoisonFrog.jpg/revision/latest/scale-to-width-down/64?cb=20191112060646"
+      },
+      {
+       "id": "goliath-beetle",
+       "name": "Goliath Beetle",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/b6/GoliathBeetle.jpg/revision/latest/scale-to-width-down/64?cb=20191112141228"
+      },
+      {
+       "id": "goliath-birdeater",
+       "name": "Goliath Birdeater",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/56/GoliathBirdeater-0.jpg/revision/latest/scale-to-width-down/64?cb=20191112141133"
+      },
+      {
+       "id": "green-iguana",
+       "name": "Green Iguana",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/c/cc/GreenIguana.jpg/revision/latest/scale-to-width-down/64?cb=20191112140659"
+      },
+      {
+       "id": "hermann-s-tortoise",
+       "name": "Hermann's Tortoise",
+       "note": "Europe · Eurasia Animal Pack",
+       "maps": [
+        "Eurasia Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/b/b5/Hermannzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20231213111155"
+      },
+      {
+       "id": "lehmann-s-poison-frog",
+       "name": "Lehmann's Poison Frog",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/3b/LehmannsPoisonFrog.jpg/revision/latest/scale-to-width-down/64?cb=20191112061326"
+      },
+      {
+       "id": "lesser-antillean-iguana",
+       "name": "Lesser Antillean Iguana",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/8c/Zoopedia_Antillean_Iguana.jpg/revision/latest/scale-to-width-down/64?cb=20191112081131"
+      },
+      {
+       "id": "malabar-rose",
+       "name": "Malabar Rose",
+       "note": "Asia",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/f/f7/Malabarrosezoopedia.webp/revision/latest/scale-to-width-down/64?cb=20250625162607"
+      },
+      {
+       "id": "menelaus-blue-morpho",
+       "name": "Menelaus Blue Morpho",
+       "note": "South America · Grasslands Animal Pack",
+       "maps": [
+        "Grasslands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/9/9a/Morphozoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221213110911"
+      },
+      {
+       "id": "mexican-redknee",
+       "name": "Mexican Redknee",
+       "note": "Central America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/ef/MexicanRedKneeTarantula.jpg/revision/latest/scale-to-width-down/64?cb=20191112130021"
+      },
+      {
+       "id": "monarch",
+       "name": "Monarch",
+       "note": "North America · Grasslands Animal Pack",
+       "maps": [
+        "Grasslands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/9/96/Monarch.png/revision/latest/scale-to-width-down/64?cb=20221209140757"
+      },
+      {
+       "id": "old-world-swallowtail",
+       "name": "Old World Swallowtail",
+       "note": "Europe · Grasslands Animal Pack",
+       "maps": [
+        "Grasslands Animal Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/3/34/Swallowzoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20221213110934"
+      },
+      {
+       "id": "puff-adder",
+       "name": "Puff Adder",
+       "note": "Africa",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/4/47/PuffAdder.jpg/revision/latest/scale-to-width-down/64?cb=20191112124800"
+      },
+      {
+       "id": "red-eyed-tree-frog",
+       "name": "Red-Eyed Tree Frog",
+       "note": "South America · South America Pack",
+       "maps": [
+        "South America Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/2/2e/Redeyedtreezoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20200408054915"
+      },
+      {
+       "id": "sacred-scarab-beetle",
+       "name": "Sacred Scarab Beetle",
+       "note": "Africa · Africa Pack",
+       "maps": [
+        "Africa Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/4/45/ScarabZoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20210622103145"
+      },
+      {
+       "id": "spectacled-flying-fox",
+       "name": "Spectacled Flying Fox",
+       "note": "Asia · Oceania Pack",
+       "maps": [
+        "Oceania Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/e/e5/SpectacledFlyingFox_zoopedia.jpg/revision/latest/scale-to-width-down/64?cb=20230919100722"
+      },
+      {
+       "id": "titan-beetle",
+       "name": "Titan Beetle",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/5/5c/Titan_Beetle.png/revision/latest/scale-to-width-down/64?cb=20190823000039"
+      },
+      {
+       "id": "western-diamondback-rattlesnake",
+       "name": "Western Diamondback Rattlesnake",
+       "note": "North America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/9/98/WesternDiamondbackRattlesnake.jpg/revision/latest/scale-to-width-down/64?cb=20191112121535"
+      },
+      {
+       "id": "yellow-anaconda",
+       "name": "Yellow Anaconda",
+       "note": "South America",
+       "image": "https://static.wikia.nocookie.net/planetzoo/images/8/87/YellowAnaconda.jpg/revision/latest/scale-to-width-down/64?cb=20191112080859"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
