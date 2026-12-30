@@ -3,6 +3,15 @@
 // Notes are written for players: one short sentence per change.
 export const changelog = [
     {
+        version: "1.6",
+        date: "2026-12-29",
+        notes: [
+            "A game's Wiki link goes to its real wiki on wiki.gg or Fandom when it has one, like Planet Zoo's, instead of a search's first result.",
+            "The IGN guide link opens IGN's search for the game, so it can't land on another game's guide.",
+            "ARK: Survival of the Fittest no longer shows ARK's creature lists."
+        ]
+    },
+    {
         version: "1.5",
         date: "2026-12-29",
         notes: [

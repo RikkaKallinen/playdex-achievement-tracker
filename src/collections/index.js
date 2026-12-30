@@ -15,60 +15,73 @@ const matchesGame = (appIds, title) => (game) => appIds.includes(Number(game.ste
 const catalogs = [
     {
         matches: matchesGame([413150], /stardew valley/i),
+        wiki: "https://stardewvalleywiki.com",
         load: () => import("./stardew-valley.json").then((file) => file.default)
     },
     {
         matches: matchesGame([666140], /my time at portia/i),
+        wiki: "https://mytimeatportia.fandom.com",
         load: () => import("./my-time-at-portia.json").then((file) => file.default)
     },
     {
-        // Survival Evolved and Survival Ascended share the maps
-        matches: matchesGame([346110, 2399830], /^ark\b.*(survival|ascended)/i),
+        // Survival Evolved and Survival Ascended share the maps. Not Survival of the Fittest, ARK's battle royale
+        matches: matchesGame([346110, 2399830], /^ark\b(?!.*fittest).*(survival|ascended)/i),
+        wiki: "https://ark.wiki.gg",
         load: () => import("./ark.json").then((file) => file.default)
     },
     {
         matches: matchesGame([1401590], /disney dreamlight valley/i),
+        wiki: "https://disneydreamlightvalley.fandom.com",
         load: () => import("./disney-dreamlight-valley.json").then((file) => file.default)
     },
     {
         // Only the first game: Silksong has its own collectibles
         matches: matchesGame([367520], /^hollow knight$/i),
+        wiki: "https://hollowknight.fandom.com",
         load: () => import("./hollow-knight.json").then((file) => file.default)
     },
     {
         matches: matchesGame([1623730], /^palworld/i),
+        wiki: "https://palworld.wiki.gg",
         load: () => import("./palworld.json").then((file) => file.default)
     },
     {
         matches: matchesGame([1158160], /^coral island/i),
+        wiki: "https://coralisland.fandom.com",
         load: () => import("./coral-island.json").then((file) => file.default)
     },
     {
         // Not Hades II, which has its own keepsakes and weapons
         matches: matchesGame([1145360], /^hades$/i),
+        wiki: "https://hades.fandom.com",
         load: () => import("./hades.json").then((file) => file.default)
     },
     {
         // Not on Steam: it matches a Nintendo game by its title
         matches: matchesGame([], /animal crossing:? new horizons/i),
+        wiki: "https://nookipedia.com",
         load: () => import("./animal-crossing-new-horizons.json").then((file) => file.default)
     },
     {
         matches: matchesGame([2142790], /^fields of mistria/i),
+        wiki: "https://fieldsofmistria.wiki.gg",
         load: () => import("./fields-of-mistria.json").then((file) => file.default)
     },
     {
         // Not Slime Rancher 2, which has its own Slimepedia
         matches: matchesGame([433340], /^slime rancher$/i),
+        wiki: "https://slimerancher.fandom.com",
         load: () => import("./slime-rancher.json").then((file) => file.default)
     },
     {
         // Not Below Zero, which has its own databank
         matches: matchesGame([264710], /^subnautica$/i),
+        wiki: "https://subnautica.fandom.com",
         load: () => import("./subnautica.json").then((file) => file.default)
     },
     {
         matches: matchesGame([1868140], /^dave the diver/i),
+        wiki: "https://dave-the-diver.fandom.com",
         load: () => import("./dave-the-diver.json").then((file) => file.default)
     },
     // The demo's made-up games
@@ -77,6 +90,11 @@ const catalogs = [
         load: () => Promise.resolve(catalog)
     }))
 ];
+
+// The wiki a game's lists come from, for its Wiki link (null when Playdex has no lists for it)
+export function collectionWiki(game) {
+    return catalogs.find((catalog) => catalog.matches(game))?.wiki || null;
+}
 
 export function hasCollections(game) {
     return catalogs.some((catalog) => catalog.matches(game));

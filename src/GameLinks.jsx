@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { ExternalLink, X } from "lucide-react";
-import { cleanUrl, ignGuideUrl, linkSite, useWikipediaLink, wikiUrl } from "./linkLookup";
+import { cleanUrl, ignGuideUrl, linkSite, useWikiLink, useWikipediaLink, wikiSearchUrl } from "./linkLookup";
+import { collectionWiki } from "./collections";
 
 function LinkPill({ href, children }) {
     return (
@@ -15,11 +16,14 @@ function LinkPill({ href, children }) {
 // then the player's own links
 export function GameLinks({ game }) {
     const wikipedia = useWikipediaLink(game.title);
+    // The wiki a game's collections came from, else one found on wiki.gg or Fandom, else a search for it
+    const foundWiki = useWikiLink(game.title);
+    const wiki = collectionWiki(game) || foundWiki || wikiSearchUrl(game.title);
 
     return (
         <nav className="game-links" aria-label={game.title + " links"}>
             {wikipedia && <LinkPill href={wikipedia}>Wikipedia</LinkPill>}
-            <LinkPill href={wikiUrl(game.title)}>Wiki</LinkPill>
+            <LinkPill href={wiki}>Wiki</LinkPill>
             <LinkPill href={ignGuideUrl(game.title)}>IGN guide</LinkPill>
             {(game.links || []).map((link) => (
                 <LinkPill key={link.id} href={link.url}>{link.name}</LinkPill>
