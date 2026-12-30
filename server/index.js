@@ -290,8 +290,20 @@ app.get("/api/steam/genres", async (request, response) => {
 // Online, this one server also hands out the built website (npm run build makes the dist folder).
 // Any address that isn't a file or an /api route gets index.html, so React's router can show the right page
 const distFolder = new URL("../dist", import.meta.url).pathname;
-app.use(express.static(distFolder));
+// index.html and version.json are checked with the server every time, so a new build is never stuck behind an old copy.
+// The files in /assets have the build's fingerprint in their names, so they can be kept for good
+const alwaysCheck = "no-cache";
+app.use(express.static(distFolder, {
+    setHeaders(response, filePath) {
+        if (filePath.endsWith(".html") || filePath.endsWith("version.json") || filePath.endsWith("sw.js")) {
+            response.setHeader("Cache-Control", alwaysCheck);
+        } else if (filePath.includes("/assets/")) {
+            response.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+        }
+    },
+}));
 app.get("/{*page}", (request, response) => {
+    response.setHeader("Cache-Control", alwaysCheck);
     response.sendFile("index.html", { root: distFolder });
 });
 

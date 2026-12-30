@@ -136,6 +136,17 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
 
     return (
         <div className={compact ? "collections compact" : "collections"}>
+            {/* Starting over is for the whole game, so it sits above all of its lists */}
+            <div className="collection-toolbar">
+                {game.playthroughStarted && (
+                    <p className="stat-detail">New playthrough since {formatDate(game.playthroughStarted)}</p>
+                )}
+                <button type="button" className="button-quiet" onClick={startNewPlaythrough}>
+                    <RotateCcw size={14} aria-hidden="true" />
+                    New playthrough
+                </button>
+            </div>
+
             {file.maps && (
                 <div className="collection-maps">
                     <div className="collection-maps-summary">
@@ -283,20 +294,11 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
                         })}
                     </div>
 
-                    <div className="collection-footer">
-                        {file.source && (
-                            <p className="stat-detail">
-                                Lists from <a href={file.source} target="_blank" rel="noreferrer">{new URL(file.source).hostname}</a>
-                            </p>
-                        )}
-                        {game.playthroughStarted && (
-                            <p className="stat-detail">New playthrough since {formatDate(game.playthroughStarted)}</p>
-                        )}
-                        <button type="button" className="button-quiet" onClick={startNewPlaythrough}>
-                            <RotateCcw size={14} aria-hidden="true" />
-                            New playthrough
-                        </button>
-                    </div>
+                    {file.source && (
+                        <p className="stat-detail collection-source">
+                            Lists from <a href={file.source} target="_blank" rel="noreferrer">{new URL(file.source).hostname}</a>
+                        </p>
+                    )}
                 </div>
             </div>
         </div>

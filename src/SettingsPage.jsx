@@ -6,6 +6,7 @@ import AvatarCropper from "./AvatarCropper";
 import { downloadBackup, readBackupFile } from "./backup";
 import { formatDate, formatTimeAgo } from "./formatDate";
 import { collectScreenshots, restoreScreenshots } from "./screenshots";
+import { APP_VERSION, changelog } from "./changelog";
 
 function SettingsPage({ isDemo, account, onSignOut, games, hiddenPlatforms, onTogglePlatform, accentColor, onChangeAccent, profile, onUpdateProfile, onSyncSteam, isSyncing, syncStatus, lastSteamSync, onBuildBackup, onRestoreBackup }) {
     const [draft, setDraft] = useState(profile);
@@ -367,6 +368,7 @@ function SettingsPage({ isDemo, account, onSignOut, games, hiddenPlatforms, onTo
                     {restoreStatus && <p className="stat-detail">{restoreStatus}</p>}
                 </>
             )}
+            <p className="stat-detail settings-version">Playdex version {APP_VERSION} · updated {formatDate(changelog[0].date)}</p>
         </section>
     );
 }

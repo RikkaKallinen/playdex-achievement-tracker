@@ -53,7 +53,7 @@ The screenshots are from the demo, so the games and covers are made up.
 
 **Saving.** Your data is split into five parts: games, goals, sessions, journal and settings. When one changes, only that part gets saved, after a short pause so quick edits don't each send a request.
 
-**Using more than one device.** Every save says which version it started from. If your phone tries to save over something your laptop changed in the meantime, the server says no, and the app combines the two before saving again. That way a goal ticked on one device and a journal note written on the other both stay. When you come back to the app it checks for newer data, and if Playdex itself has been updated it offers a refresh.
+**Using more than one device.** Every save says which version it started from. If your phone tries to save over something your laptop changed in the meantime, the server says no, and the app combines the two before saving again. That way a goal ticked on one device and a journal note written on the other both stay. When you come back to the app it checks for newer data, and if Playdex itself has been updated it offers a refresh. After the refresh, a What's new pop-up lists what changed in plain words, once, and Settings shows which version you're on.
 
 **Privacy.** The server only ever reads or saves the data for whoever is signed in.
 

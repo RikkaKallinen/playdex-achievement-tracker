@@ -1,0 +1,24 @@
+// What changed in each Playdex update, newest first. The "What's new" pop-up shows these after an update.
+// Every update that ships gets a new entry at the top; an entry that's already shipped is never edited.
+// Notes are written for players: one short sentence per change.
+export const changelog = [
+    {
+        version: "1.0",
+        date: "2026-12-29",
+        notes: [
+            "Games now have their own in-game collections to tick off: Stardew Valley, ARK, My Time at Portia, Disney Dreamlight Valley, Hollow Knight, Palworld, Coral Island and Hades.",
+            "Stardew's Community Center bundles show as cards by room, and the museum tracks what you've found as well as what you've donated.",
+            "A collection counts as done once you earn its achievement, like Full Shipment or Master Angler.",
+            "New playthrough, at the top of a game's collections, starts its lists over for a fresh save.",
+            "ARK lets you choose the maps and DLC you play, so its lists only show what's on them.",
+            "Game pages link to the game's Wikipedia page, its wiki and an IGN guide, and you can add your own links.",
+            "Game search finds games from the first letters of any word, and your recent games come first.",
+            "The Session page shows a game's achievements with their descriptions, ready to add as goals.",
+            "Nintendo is its own platform, with a checklist and hours from your sessions.",
+            "Recaps come monthly and yearly, with more cards to look back on.",
+            "This pop-up now tells you what's new after each update."
+        ]
+    }
+];
+
+export const APP_VERSION = changelog[0].version;
