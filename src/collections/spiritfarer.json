@@ -1,0 +1,989 @@
+{
+ "game": "Spiritfarer",
+ "source": "https://spiritfarer.fandom.com",
+ "lists": [
+  {
+   "id": "spirits",
+   "name": "Spirits",
+   "about": "Take every spirit to the Everdoor",
+   "groups": [
+    {
+     "name": "Spirits",
+     "items": [
+      {
+       "id": "alice",
+       "name": "Alice",
+       "note": "Hedgehog · loves Veggie-Pot Pie",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/82/Alice.png/revision/latest/scale-to-width-down/64?cb=20200830184359"
+      },
+      {
+       "id": "astrid",
+       "name": "Astrid",
+       "note": "Lynx · loves Noodle Soup",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/0/0a/Astrid.png/revision/latest/scale-to-width-down/64?cb=20200830184442"
+      },
+      {
+       "id": "atul",
+       "name": "Atul",
+       "note": "Frog · loves Pork Chops",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/0/0b/Atul.png/revision/latest/scale-to-width-down/64?cb=20200830184534"
+      },
+      {
+       "id": "beverly",
+       "name": "Beverly",
+       "note": "Tiny owl · loves Laksa",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/99/Beverly.png/revision/latest/scale-to-width-down/64?cb=20210213071453"
+      },
+      {
+       "id": "bruce-mickey",
+       "name": "Bruce & Mickey",
+       "note": "Hummingbird and Bull · loves Garlic Bread",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/f/f2/Bruce_%26_Mickey.png/revision/latest/scale-to-width-down/64?cb=20200830184557"
+      },
+      {
+       "id": "buck",
+       "name": "Buck",
+       "note": "Basilisk · loves Tomato Pizza",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/5/55/Buck.png/revision/latest/scale-to-width-down/64?cb=20211118213644"
+      },
+      {
+       "id": "daria",
+       "name": "Daria",
+       "note": "Bat · loves Apple",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/c/cc/Daria.png/revision/latest/scale-to-width-down/64?cb=20210213072852"
+      },
+      {
+       "id": "elena",
+       "name": "Elena",
+       "note": "Dog · loves Green Salad",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/7/79/Elena.png/revision/latest/scale-to-width-down/64?cb=20200830185149"
+      },
+      {
+       "id": "giovanni",
+       "name": "Giovanni",
+       "note": "Lion · loves Beef Fondue",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/f/f2/Giovanni.png/revision/latest/scale-to-width-down/64?cb=20200830185258"
+      },
+      {
+       "id": "gustav",
+       "name": "Gustav",
+       "note": "Owl · loves Surstromming",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/e/e7/Gustav.png/revision/latest/scale-to-width-down/64?cb=20200830185402"
+      },
+      {
+       "id": "gwen",
+       "name": "Gwen",
+       "note": "Deer · loves Black Coffee",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/5/5e/Gwen_Full.png/revision/latest/scale-to-width-down/44?cb=20200901214723"
+      },
+      {
+       "id": "jackie",
+       "name": "Jackie",
+       "note": "Hyena · loves Chilaquiles",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/9d/Jackie.png/revision/latest/scale-to-width-down/64?cb=20210213072228"
+      },
+      {
+       "id": "lily",
+       "name": "Lily",
+       "note": "Butterflies",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/0/0a/Lily.png/revision/latest/scale-to-width-down/64?cb=20210905184042"
+      },
+      {
+       "id": "stanley",
+       "name": "Stanley",
+       "note": "Mushroom · loves French Fries",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/d/d8/Stanley.png/revision/latest/scale-to-width-down/64?cb=20200830185622"
+      },
+      {
+       "id": "summer",
+       "name": "Summer",
+       "note": "Snake · loves Grain Salad",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/85/Summer.png/revision/latest/scale-to-width-down/64?cb=20200830185736"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fish",
+   "name": "Fish",
+   "about": "Catch every fish",
+   "source": "https://spiritfarer.fandom.com/wiki/Fishing",
+   "groups": [
+    {
+     "name": "Small fish",
+     "items": [
+      {
+       "id": "anchovy",
+       "name": "Anchovy",
+       "note": "Crow's End",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/7/79/Anchovy.png/revision/latest/scale-to-width-down/64?cb=20200831154301"
+      },
+      {
+       "id": "bay-shrimp",
+       "name": "Bay Shrimp",
+       "note": "Furogawa · Midnight, Dawn, Morning",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/3/37/Bay_Shrimp.png/revision/latest/scale-to-width-down/64?cb=20200831154355"
+      },
+      {
+       "id": "clam",
+       "name": "Clam",
+       "note": "Oxbury",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/e/ed/Clam.png/revision/latest/scale-to-width-down/64?cb=20200830222450"
+      },
+      {
+       "id": "common-mussel",
+       "name": "Common Mussel",
+       "note": "Any",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/5/5a/Common_Mussel.png/revision/latest/scale-to-width-down/64?cb=20200831155140"
+      },
+      {
+       "id": "cuttlefish",
+       "name": "Cuttlefish",
+       "note": "Oxbury · Evening",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/6/65/Cuttlefish.png/revision/latest/scale-to-width-down/64?cb=20200831155333"
+      },
+      {
+       "id": "hard-shell-clam",
+       "name": "Hard-Shell Clam",
+       "note": "Oxbury, Crow's End",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/9f/Hard-Shell_Clam.png/revision/latest/scale-to-width-down/64?cb=20200830230404"
+      },
+      {
+       "id": "herring",
+       "name": "Herring",
+       "note": "Any",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/f/f1/Herring.png/revision/latest/scale-to-width-down/64?cb=20200831155641"
+      },
+      {
+       "id": "oyster",
+       "name": "Oyster",
+       "note": "Oxbury",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/5/54/Oyster.png/revision/latest/scale-to-width-down/64?cb=20200831160229"
+      },
+      {
+       "id": "squid",
+       "name": "Squid",
+       "note": "Hummingberg, Furogawa",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/81/Squid.png/revision/latest/scale-to-width-down/64?cb=20200830225629"
+      },
+      {
+       "id": "urchin",
+       "name": "Urchin",
+       "note": "Crow's End (Southwest)",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/e/e3/Urchin.png/revision/latest/scale-to-width-down/64?cb=20200831160737"
+      }
+     ]
+    },
+    {
+     "name": "Medium fish",
+     "items": [
+      {
+       "id": "black-tiger-shrimp",
+       "name": "Black Tiger Shrimp",
+       "note": "Hummingberg (Spring), Industrial District, Oxbury · Noon, Midnight",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/1/1f/Black_Tiger_Shrimp.png/revision/latest/scale-to-width-down/64?cb=20200831154525"
+      },
+      {
+       "id": "blue-salmon",
+       "name": "Blue Salmon",
+       "note": "Nordweiler",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/2/25/Blue_Salmon.png/revision/latest/scale-to-width-down/64?cb=20200830232046"
+      },
+      {
+       "id": "eel",
+       "name": "Eel",
+       "note": "Hummingberg (Spring), Oxbury",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/91/Eel.png/revision/latest/scale-to-width-down/64?cb=20200831155405"
+      },
+      {
+       "id": "flounder",
+       "name": "Flounder",
+       "note": "Oxbury · Noon, Midnight",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/85/Flounder.png/revision/latest/scale-to-width-down/64?cb=20200831155454"
+      },
+      {
+       "id": "lobster",
+       "name": "Lobster",
+       "note": "Nordweiler, Oxbury, Kalstein Mines · Noon, Midnight",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/9f/Lobster.png/revision/latest/scale-to-width-down/64?cb=20200830221119"
+      },
+      {
+       "id": "mackerel",
+       "name": "Mackerel",
+       "note": "Furogawa, Oxbury",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/7/7e/Mackerel.png/revision/latest/scale-to-width-down/64?cb=20200831155849"
+      },
+      {
+       "id": "octopus",
+       "name": "Octopus",
+       "note": "Oxbury",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/5/5a/Octopus.png/revision/latest/scale-to-width-down/64?cb=20200830231033"
+      },
+      {
+       "id": "scallop",
+       "name": "Scallop",
+       "note": "Hummingberg (Winter), Oxbury",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/c/cf/Scallop.png/revision/latest/scale-to-width-down/64?cb=20200831160358"
+      },
+      {
+       "id": "sockeye-salmon",
+       "name": "Sockeye Salmon",
+       "note": "Crow's End",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/f/f8/Sockeye_Salmon.png/revision/latest/scale-to-width-down/64?cb=20200830232041"
+      },
+      {
+       "id": "sole",
+       "name": "Sole",
+       "note": "Hummingberg, Furogawa, Crow's End (Southwest) · Midnight, Dawn",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/4/47/Sole.png/revision/latest/scale-to-width-down/64?cb=20200831160532"
+      }
+     ]
+    },
+    {
+     "name": "Large fish",
+     "items": [
+      {
+       "id": "char",
+       "name": "Char",
+       "note": "Nordweiler",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/d/d2/Char.png/revision/latest/scale-to-width-down/64?cb=20200831154944"
+      },
+      {
+       "id": "cobia",
+       "name": "Cobia",
+       "note": "Crow's End",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/3/37/Cobia.png/revision/latest/scale-to-width-down/64?cb=20200831155029"
+      },
+      {
+       "id": "cod",
+       "name": "Cod",
+       "note": "Hummingberg, Furogawa, Crow's End (Southwest) · Midnight, Dawn",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/4/41/Cod.png/revision/latest/scale-to-width-down/64?cb=20200831155033"
+      },
+      {
+       "id": "giant-scallop",
+       "name": "Giant Scallop",
+       "note": "Oxbury, Crow's End (Northeast)",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/a/ab/Giant_Scallop.png/revision/latest/scale-to-width-down/64?cb=20200831155510"
+      },
+      {
+       "id": "haddock",
+       "name": "Haddock",
+       "note": "Misty Woods · Morning, Noon, Night",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/a/aa/Haddock.png/revision/latest/scale-to-width-down/64?cb=20200831155611"
+      },
+      {
+       "id": "halibut",
+       "name": "Halibut",
+       "note": "Crow's End, Misty Woods",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/0/02/Halibut.png/revision/latest/scale-to-width-down/64?cb=20200831155615"
+      },
+      {
+       "id": "king-salmon",
+       "name": "King Salmon",
+       "note": "Oxbury",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/f/f8/King_Salmon.png/revision/latest/scale-to-width-down/64?cb=20200830232035"
+      },
+      {
+       "id": "mahi-mahi",
+       "name": "Mahi-Mahi",
+       "note": "Oxbury",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/c/c6/Mahi-Mahi.png/revision/latest/scale-to-width-down/64?cb=20200831155853"
+      },
+      {
+       "id": "snow-crab",
+       "name": "Snow Crab",
+       "note": "Kaltstein · Day, Night",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/6/61/Snow_Crab.png/revision/latest/scale-to-width-down/64?cb=20200830221240"
+      }
+     ]
+    },
+    {
+     "name": "Huge fish",
+     "items": [
+      {
+       "id": "albacore-tuna",
+       "name": "Albacore Tuna",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/6/60/Albacore_Tuna.png/revision/latest/scale-to-width-down/64?cb=20200831154236"
+      },
+      {
+       "id": "bluefin-tuna",
+       "name": "Bluefin Tuna",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/8e/Bluefin_Tuna.png/revision/latest/scale-to-width-down/64?cb=20200831154532"
+      },
+      {
+       "id": "yellowfin-tuna",
+       "name": "Yellowfin Tuna",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/2/2f/Yellowfin_Tuna.png/revision/latest/scale-to-width-down/64?cb=20200831160817"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dishes",
+   "name": "Dishes",
+   "about": "Cook every recipe in the book",
+   "source": "https://spiritfarer.fandom.com/wiki/Cooking",
+   "groups": [
+    {
+     "name": "Snack dishes",
+     "items": [
+      {
+       "id": "popcorn",
+       "name": "Popcorn",
+       "note": "Comfort",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/85/Popcorn.png/revision/latest/scale-to-width-down/64?cb=20200830220519"
+      },
+      {
+       "id": "flamin-firebirdz",
+       "name": "Flamin' Firebirdz",
+       "note": "Stimulant",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/f/f3/Flamin%27_Firebirdz.png/revision/latest/scale-to-width-down/64?cb=20211212034450"
+      },
+      {
+       "id": "black-coffee",
+       "name": "Black Coffee",
+       "note": "Stimulant",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/f/f0/Black_Coffee.png/revision/latest/scale-to-width-down/64?cb=20200830222607"
+      },
+      {
+       "id": "hot-milk",
+       "name": "Hot Milk",
+       "note": "Breakfast",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/87/Hot_Milk.png/revision/latest/scale-to-width-down/64?cb=20200830225854"
+      },
+      {
+       "id": "milquetoast",
+       "name": "Milquetoast",
+       "note": "Breakfast",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/d/db/Milquetoast.png/revision/latest/scale-to-width-down/64?cb=20211212034520"
+      },
+      {
+       "id": "mock-gruel",
+       "name": "Mock Gruel",
+       "note": "Acquired Taste",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/82/Mock_Gruel.png/revision/latest/scale-to-width-down/64?cb=20200830230227"
+      },
+      {
+       "id": "chai-latte",
+       "name": "Chai Latte",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/0/00/Chai_Latte.png/revision/latest/scale-to-width-down/64?cb=20211212034745"
+      },
+      {
+       "id": "fruit-candy",
+       "name": "Fruit Candy",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/5/5d/Fruit_Candy.png/revision/latest/scale-to-width-down/64?cb=20200830232155"
+      },
+      {
+       "id": "latte",
+       "name": "Latte",
+       "note": "Stimulant",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/2/2c/Latte.png/revision/latest/scale-to-width-down/64?cb=20200830233009"
+      },
+      {
+       "id": "sweet-coffee",
+       "name": "Sweet Coffee",
+       "note": "Stimulant",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/8d/Sweet_Coffee.png/revision/latest/scale-to-width-down/64?cb=20200830233414"
+      },
+      {
+       "id": "cup-of-tea",
+       "name": "Cup of Tea",
+       "note": "Stimulant",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/87/Cup_of_Tea.png/revision/latest/scale-to-width-down/64?cb=20200830235027"
+      },
+      {
+       "id": "sweet-yoghurt",
+       "name": "Sweet Yoghurt",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/a/a6/Sweet_Yoghurt.png/revision/latest/scale-to-width-down/64?cb=20200831001104"
+      },
+      {
+       "id": "candy",
+       "name": "Candy",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/1/1c/Candy.png/revision/latest/scale-to-width-down/64?cb=20200831001306"
+      },
+      {
+       "id": "english-tea",
+       "name": "English Tea",
+       "note": "Stimulant",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/a/a9/English_Tea.png/revision/latest/scale-to-width-down/64?cb=20200831002224"
+      },
+      {
+       "id": "sweet-tea",
+       "name": "Sweet Tea",
+       "note": "Stimulant",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/84/Sweet_Tea.png/revision/latest/scale-to-width-down/64?cb=20200831002357"
+      },
+      {
+       "id": "toffee",
+       "name": "Toffee",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/2/29/Toffee.png/revision/latest/scale-to-width-down/64?cb=20200831002707"
+      },
+      {
+       "id": "cough-drops",
+       "name": "Cough Drops",
+       "note": "Healthy",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/4/4e/Cough_Drops.png/revision/latest/scale-to-width-down/64?cb=20211213202544"
+      },
+      {
+       "id": "lollipop",
+       "name": "Lollipop",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/5/58/Lollipop.png/revision/latest/scale-to-width-down/64?cb=20211213202641"
+      },
+      {
+       "id": "questionable-meal",
+       "name": "Questionable Meal",
+       "note": "Disgusting",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/90/Questionable_Meal.png/revision/latest/scale-to-width-down/64?cb=20200831003153"
+      }
+     ]
+    },
+    {
+     "name": "Small dishes",
+     "items": [
+      {
+       "id": "grilled-fish",
+       "name": "Grilled Fish",
+       "note": "Plain",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/d/dd/Grilled_Fish.png/revision/latest/scale-to-width-down/64?cb=20200830215841"
+      },
+      {
+       "id": "steamed-shellfish",
+       "name": "Steamed Shellfish",
+       "note": "Acquired Taste",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/c/cf/Steamed_Shellfish.png/revision/latest/scale-to-width-down/64?cb=20200830220049"
+      },
+      {
+       "id": "poached-fruit",
+       "name": "Poached Fruit",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/6/6a/Poached_Fruit.png/revision/latest/scale-to-width-down/64?cb=20200830220807"
+      },
+      {
+       "id": "plain-rice",
+       "name": "Plain Rice",
+       "note": "Plain",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/0/0c/Plain_Rice.png/revision/latest/scale-to-width-down/64?cb=20200830221520"
+      },
+      {
+       "id": "bread",
+       "name": "Bread",
+       "note": "Plain",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/e/e1/Bread.png/revision/latest/scale-to-width-down/64?cb=20200830222110"
+      },
+      {
+       "id": "noodle-soup",
+       "name": "Noodle Soup",
+       "note": "Soup",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/86/Noodle_Soup.png/revision/latest/scale-to-width-down/64?cb=20200830222225"
+      },
+      {
+       "id": "grilled-mushrooms",
+       "name": "Grilled Mushrooms",
+       "note": "Healthy",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/5/5d/Grilled_Mushrooms.png/revision/latest/scale-to-width-down/64?cb=20200830223453"
+      },
+      {
+       "id": "berry-pie",
+       "name": "Berry Pie",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/b/b9/Berry_Pie.png/revision/latest/scale-to-width-down/64?cb=20200830223841"
+      },
+      {
+       "id": "pear-tartlet",
+       "name": "Pear Tartlet",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/0/0b/Pear_Tartlet.png/revision/latest/scale-to-width-down/64?cb=20200830224003"
+      },
+      {
+       "id": "shrimp-tempura",
+       "name": "Shrimp Tempura",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/4/4f/Shrimp_Tempura.png/revision/latest/scale-to-width-down/64?cb=20200830225037"
+      },
+      {
+       "id": "grilled-octopus",
+       "name": "Grilled Octopus",
+       "note": "Fine Dining",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/6/62/Grilled_Octopus.png/revision/latest/scale-to-width-down/64?cb=20200830231000"
+      },
+      {
+       "id": "eggs-sunny-side-up",
+       "name": "Eggs Sunny Side Up",
+       "note": "Breakfast",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/87/Eggs_Sunny_Side_Up.png/revision/latest/scale-to-width-down/64?cb=20200830231803"
+      },
+      {
+       "id": "green-salad",
+       "name": "Green Salad",
+       "note": "Salad",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/7/7a/Green_Salad.png/revision/latest/scale-to-width-down/64?cb=20200830232637"
+      },
+      {
+       "id": "scrambled-eggs",
+       "name": "Scrambled Eggs",
+       "note": "Breakfast",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/1/19/Scrambled_Eggs.png/revision/latest/scale-to-width-down/64?cb=20200831001404"
+      },
+      {
+       "id": "garlic-bread",
+       "name": "Garlic Bread",
+       "note": "Pub",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/7/7f/Garlic_Bread.png/revision/latest/scale-to-width-down/64?cb=20200831002543"
+      },
+      {
+       "id": "lokma",
+       "name": "Lokma",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/92/Lokma.png/revision/latest/scale-to-width-down/64?cb=20211213202526"
+      }
+     ]
+    },
+    {
+     "name": "Regular dishes",
+     "items": [
+      {
+       "id": "paella",
+       "name": "Paella",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/e/e3/Paella.png/revision/latest/scale-to-width-down/64?cb=20200830220943"
+      },
+      {
+       "id": "lobster-germinal",
+       "name": "Lobster Germinal",
+       "note": "Fine Dining",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/9b/Lobster_Germinal.png/revision/latest/scale-to-width-down/64?cb=20200830221124"
+      },
+      {
+       "id": "heat-treated-crab",
+       "name": "Heat-Treated Crab",
+       "note": "Fine Dining",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/f/f5/Heat-Treated_Crab.png/revision/latest/scale-to-width-down/64?cb=20200830221235"
+      },
+      {
+       "id": "shellfish-stew",
+       "name": "Shellfish Stew",
+       "note": "Old-Fashioned",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/f/f5/Shellfish_Stew.png/revision/latest/scale-to-width-down/64?cb=20200830221716"
+      },
+      {
+       "id": "grain-salad",
+       "name": "Grain Salad",
+       "note": "Salad",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/80/Grain_Salad.png/revision/latest/scale-to-width-down/64?cb=20200830221905"
+      },
+      {
+       "id": "southern-boil",
+       "name": "Southern Boil",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/4/45/Southern_Boil.png/revision/latest/scale-to-width-down/64?cb=20200830222009"
+      },
+      {
+       "id": "fish-curry",
+       "name": "Fish Curry",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/f/f2/Fish_Curry.png/revision/latest/scale-to-width-down/64?cb=20200830222342"
+      },
+      {
+       "id": "clam-cake",
+       "name": "Clam Cake",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/82/Clam_Cake.png/revision/latest/scale-to-width-down/64?cb=20200830222458"
+      },
+      {
+       "id": "apple-pie",
+       "name": "Apple Pie",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/f/fb/Apple_Pie.png/revision/latest/scale-to-width-down/64?cb=20200830222909"
+      },
+      {
+       "id": "bisque",
+       "name": "Bisque",
+       "note": "Fine Dining",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/97/Bisque.png/revision/latest/scale-to-width-down/64?cb=20200830223310"
+      },
+      {
+       "id": "bouillabaisse",
+       "name": "Bouillabaisse",
+       "note": "Fine Dining",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/9d/Bouillabaisse.png/revision/latest/scale-to-width-down/64?cb=20200830223632"
+      },
+      {
+       "id": "fisherman-s-pie",
+       "name": "Fisherman's Pie",
+       "note": "Old-Fashioned",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/a/a2/Fisherman%27s_Pie.png/revision/latest/scale-to-width-down/64?cb=20200830224257"
+      },
+      {
+       "id": "cherry-pie",
+       "name": "Cherry Pie",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/7/70/Cherry_Pie.png/revision/latest/scale-to-width-down/64?cb=20200830224546"
+      },
+      {
+       "id": "peach-cobbler",
+       "name": "Peach Cobbler",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/d/d7/Peach_Cobbler.png/revision/latest/scale-to-width-down/64?cb=20200830224713"
+      },
+      {
+       "id": "lobster-roll",
+       "name": "Lobster Roll",
+       "note": "Fine Dining",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/6/63/Lobster_Roll.png/revision/latest/scale-to-width-down/64?cb=20200830224827"
+      },
+      {
+       "id": "crab-cake",
+       "name": "Crab Cake",
+       "note": "Comfort",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/91/Crab_Cake.png/revision/latest/scale-to-width-down/64?cb=20200830224926"
+      },
+      {
+       "id": "grilled-chicken",
+       "name": "Grilled Chicken",
+       "note": "Healthy",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/2/23/Grilled_Chicken.png/revision/latest/scale-to-width-down/64?cb=20200830225126"
+      },
+      {
+       "id": "calamari-rings",
+       "name": "Calamari Rings",
+       "note": "Pub",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/e/e2/Calamari_Rings.png/revision/latest/scale-to-width-down/64?cb=20200830225537"
+      },
+      {
+       "id": "veggie-pot-pie",
+       "name": "Veggie-Pot Pie",
+       "note": "Old-Fashioned",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/d/d1/Veggie-Pot_Pie.png/revision/latest/scale-to-width-down/64?cb=20200830225350"
+      },
+      {
+       "id": "tuna-tataki",
+       "name": "Tuna Tataki",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/4/40/Tuna_Tataki.png/revision/latest/scale-to-width-down/64?cb=20200830225729"
+      },
+      {
+       "id": "mushroom-salad",
+       "name": "Mushroom Salad",
+       "note": "Salad",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/8f/Mushroom_Salad.png/revision/latest/scale-to-width-down/64?cb=20200830230010"
+      },
+      {
+       "id": "clam-chowder",
+       "name": "Clam Chowder",
+       "note": "Soup",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/7/73/Clam_Chowder.png/revision/latest/scale-to-width-down/64?cb=20200830230410"
+      },
+      {
+       "id": "aloo-gobi",
+       "name": "Aloo Gobi",
+       "note": "Salad",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/a/a0/Aloo_Gobi.png/revision/latest/scale-to-width-down/64?cb=20211212034809"
+      },
+      {
+       "id": "shrimp-cocktail",
+       "name": "Shrimp Cocktail",
+       "note": "Fine Dining",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/8e/Shrimp_Cocktail.png/revision/latest/scale-to-width-down/64?cb=20200830230529"
+      },
+      {
+       "id": "fried-surf",
+       "name": "Fried Surf",
+       "note": "Pub",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/3/3e/Fried_Surf.png/revision/latest/scale-to-width-down/64?cb=20200830230652"
+      },
+      {
+       "id": "squid-skewer",
+       "name": "Squid Skewer",
+       "note": "Fine Dining",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/4/41/Squid_Skewer.png/revision/latest/scale-to-width-down/64?cb=20200830230859"
+      },
+      {
+       "id": "muesli",
+       "name": "Muesli",
+       "note": "Breakfast",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/8a/Muesli.png/revision/latest/scale-to-width-down/64?cb=20200830231214"
+      },
+      {
+       "id": "cereal-bowl",
+       "name": "Cereal Bowl",
+       "note": "Breakfast",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/a/a0/Cereal_Bowl.png/revision/latest/scale-to-width-down/64?cb=20200830231450"
+      },
+      {
+       "id": "rice-pudding",
+       "name": "Rice Pudding",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/e/ec/Rice_Pudding.png/revision/latest/scale-to-width-down/64?cb=20200830231711"
+      },
+      {
+       "id": "maple-salmon",
+       "name": "Maple Salmon",
+       "note": "Old-Fashioned",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/9c/Maple_Salmon.png/revision/latest/scale-to-width-down/64?cb=20200830232055"
+      },
+      {
+       "id": "corn-bread",
+       "name": "Corn Bread",
+       "note": "Comfort",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/1/1d/Corn_Bread.png/revision/latest/scale-to-width-down/64?cb=20200830232258"
+      },
+      {
+       "id": "fish-sticks",
+       "name": "Fish Sticks",
+       "note": "Pub",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/1/11/Fish_Sticks.png/revision/latest/scale-to-width-down/64?cb=20200830232400"
+      },
+      {
+       "id": "laksa",
+       "name": "Laksa",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/2/25/Laksa.png/revision/latest/scale-to-width-down/64?cb=20211212034550"
+      },
+      {
+       "id": "egg-salad",
+       "name": "Egg Salad",
+       "note": "Salad",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/87/Egg_Salad.png/revision/latest/scale-to-width-down/64?cb=20200830233140"
+      },
+      {
+       "id": "pork-chops",
+       "name": "Pork Chops",
+       "note": "Comfort",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/a/a7/Pork_Chops.png/revision/latest/scale-to-width-down/64?cb=20200830233517"
+      },
+      {
+       "id": "casserole",
+       "name": "Casserole",
+       "note": "Comfort",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/b/b6/Casserole.png/revision/latest/scale-to-width-down/64?cb=20200830233618"
+      },
+      {
+       "id": "corndog",
+       "name": "Corndog",
+       "note": "Pub",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/c/c1/Corndog.png/revision/latest/scale-to-width-down/64?cb=20200830233703"
+      },
+      {
+       "id": "fried-crawfish",
+       "name": "Fried Crawfish",
+       "note": "Old-Fashioned",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/e/e8/Fried_Crawfish.png/revision/latest/scale-to-width-down/64?cb=20200830233845"
+      },
+      {
+       "id": "french-fries",
+       "name": "French Fries",
+       "note": "Pub",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/8e/French_Fries.png/revision/latest/scale-to-width-down/64?cb=20200830233957"
+      },
+      {
+       "id": "focaccia",
+       "name": "Focaccia",
+       "note": "Comfort",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/e/e9/Focaccia.png/revision/latest/scale-to-width-down/64?cb=20200830234118"
+      },
+      {
+       "id": "cake",
+       "name": "Cake",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/f/f0/Cake.png/revision/latest/scale-to-width-down/64?cb=20200830234230"
+      },
+      {
+       "id": "pancakes",
+       "name": "Pancakes",
+       "note": "Breakfast",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/6/6b/Pancakes.png/revision/latest/scale-to-width-down/64?cb=20200830234516"
+      },
+      {
+       "id": "fried-mushrooms",
+       "name": "Fried Mushrooms",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/2/26/Fried_Mushrooms.png/revision/latest/scale-to-width-down/64?cb=20200830234813"
+      },
+      {
+       "id": "crepes",
+       "name": "Crepes",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/d/db/Crepes.png/revision/latest/scale-to-width-down/64?cb=20200830235326"
+      },
+      {
+       "id": "wonton-soup",
+       "name": "Wonton Soup",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/d/d5/Wonton_Soup.png/revision/latest/scale-to-width-down/64?cb=20200831000933"
+      },
+      {
+       "id": "cr-me-br-l-e",
+       "name": "Crême Brûlée",
+       "note": "Dessert",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/85/Cr%C3%AAme_Br%C3%BBl%C3%A9e.png/revision/latest/scale-to-width-down/64?cb=20200831001547"
+      },
+      {
+       "id": "frittata",
+       "name": "Frittata",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/6/61/Frittata.png/revision/latest/scale-to-width-down/64?cb=20200831001634"
+      },
+      {
+       "id": "tomato-pizza",
+       "name": "Tomato Pizza",
+       "note": "Comfort",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/1/17/Tomato_Pizza.png/revision/latest/scale-to-width-down/64?cb=20200831001818"
+      },
+      {
+       "id": "schnitzel",
+       "name": "Schnitzel",
+       "note": "Old-Fashioned",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/80/Schnitzel.png/revision/latest/scale-to-width-down/64?cb=20200831001916"
+      },
+      {
+       "id": "cheese-fondue",
+       "name": "Cheese Fondue",
+       "note": "Comfort",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/3/3a/Cheese_Fondue.png/revision/latest/scale-to-width-down/64?cb=20200831002004"
+      },
+      {
+       "id": "beef-fondue",
+       "name": "Beef Fondue",
+       "note": "Old-Fashioned",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/1/14/Beef_Fondue.png/revision/latest/scale-to-width-down/64?cb=20200831002853"
+      },
+      {
+       "id": "onion-rings",
+       "name": "Onion Rings",
+       "note": "Pub",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/5/5e/Onion_Rings.png/revision/latest/scale-to-width-down/64?cb=20200831002942"
+      },
+      {
+       "id": "healthy-slop",
+       "name": "\"Healthy\" Slop",
+       "note": "Disgusting"
+      },
+      {
+       "id": "nutritious-slop",
+       "name": "\"Nutritious\" Slop",
+       "note": "Disgusting"
+      },
+      {
+       "id": "tasty-slop",
+       "name": "\"Tasty\" Slop",
+       "note": "Disgusting"
+      },
+      {
+       "id": "glazed-carrots",
+       "name": "Glazed Carrots",
+       "note": "Comfort",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/8/84/Glazed_Carrots.png/revision/latest/scale-to-width-down/64?cb=20211213202559"
+      }
+     ]
+    },
+    {
+     "name": "Large dishes",
+     "items": [
+      {
+       "id": "fried-rice",
+       "name": "Fried Rice",
+       "note": "Plain",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/6/61/Fried_Rice.png/revision/latest/scale-to-width-down/64?cb=20200830232811"
+      },
+      {
+       "id": "meat-stew",
+       "name": "Meat Stew",
+       "note": "Old-Fashioned",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/e/ec/Meat_Stew.png/revision/latest/scale-to-width-down/64?cb=20200830234350"
+      },
+      {
+       "id": "surf-and-turf",
+       "name": "Surf and Turf",
+       "note": "Pub",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/d/de/Surf_and_Turf.png/revision/latest/scale-to-width-down/64?cb=20200830234634"
+      },
+      {
+       "id": "fried-chicken",
+       "name": "Fried Chicken",
+       "note": "Comfort",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/7/7f/Fried_Chicken.png/revision/latest/scale-to-width-down/64?cb=20200830234902"
+      },
+      {
+       "id": "meat-pie",
+       "name": "Meat Pie",
+       "note": "Old-Fashioned",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/6/68/Meat_Pie.png/revision/latest/scale-to-width-down/64?cb=20200830235144"
+      },
+      {
+       "id": "chilaquiles",
+       "name": "Chilaquiles",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/4/46/Chilaquiles.png/revision/latest/scale-to-width-down/64?cb=20211212034717"
+      },
+      {
+       "id": "omelette",
+       "name": "Omelette",
+       "note": "Breakfast",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/2/23/Omelette.png/revision/latest/scale-to-width-down/64?cb=20200831001204"
+      },
+      {
+       "id": "dakgangjeong",
+       "name": "Dakgangjeong",
+       "note": "Exotic",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/d/d6/Dakgangjeong.png/revision/latest/scale-to-width-down/64?cb=20211212034640"
+      },
+      {
+       "id": "bacon-and-eggs",
+       "name": "Bacon and Eggs",
+       "note": "Breakfast",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/a/a6/Bacon_and_Eggs.png/revision/latest/scale-to-width-down/64?cb=20200831002119"
+      },
+      {
+       "id": "cheese-sticks",
+       "name": "Cheese Sticks",
+       "note": "Pub",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/9/98/Cheese_Sticks.png/revision/latest/scale-to-width-down/64?cb=20200831002312"
+      },
+      {
+       "id": "grilled-steak",
+       "name": "Grilled Steak",
+       "note": "Comfort",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/e/ec/Grilled_Steak.png/revision/latest/scale-to-width-down/64?cb=20200831002458"
+      },
+      {
+       "id": "sauerkraut-meal",
+       "name": "Sauerkraut Meal",
+       "note": "Acquired Taste",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/4/49/Sauerkraut_Meal.png/revision/latest/scale-to-width-down/64?cb=20200831002802"
+      },
+      {
+       "id": "honey-ham",
+       "name": "Honey Ham",
+       "note": "Old-Fashioned",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/6/6b/Honey_Ham.png/revision/latest/scale-to-width-down/64?cb=20211213202615"
+      },
+      {
+       "id": "surstromming",
+       "name": "Surstromming",
+       "note": "Acquired Taste",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/7/7f/Surstromming.png/revision/latest/scale-to-width-down/64?cb=20200831160627"
+      },
+      {
+       "id": "sushi",
+       "name": "Sushi",
+       "note": "Incredible",
+       "image": "https://static.wikia.nocookie.net/spiritfarer/images/6/6d/Sushi.png/revision/latest/scale-to-width-down/64?cb=20200903011859"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

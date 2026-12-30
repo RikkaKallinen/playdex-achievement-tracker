@@ -17,11 +17,18 @@
 #   src/collections/terraria.json           from terraria.wiki.gg (the Bestiary)
 #   src/collections/subnautica-below-zero.json  from subnautica.fandom.com (the Below Zero databank)
 #   src/collections/slime-rancher-2.json    from slimerancher.fandom.com (the Slimepedia's slimes, food, resources)
+#   src/collections/grounded.json           from grounded.wiki.gg (creature and gold cards, Milk Molars, data logs)
+#   src/collections/spiritfarer.json        from spiritfarer.fandom.com (spirits, fish, dishes)
+#   src/collections/cult-of-the-lamb.json   from cult-of-the-lamb.fandom.com (follower forms, tarot cards, relics, fleeces, fish)
+#   src/collections/graveyard-keeper.json   from graveyardkeeper.fandom.com (recipes, alchemy, prayers, grave decorations)
+#   src/collections/potion-permit.json      from potion-permit.fandom.com (the Medical Journal's fish, materials, monsters; potions)
+#   src/collections/oxygen-not-included.json  from oxygennotincluded.wiki.gg (critter morphs, geysers, food, by DLC)
 #   src/collections/stardew-valley.json     its Golden Walnuts and Secret Notes from stardewvalleywiki.com (the rest
 #                                           comes from the game's files, through stardew-collections.py)
 # Run: python3 scripts/wiki-collections.py [portia|ark|hollow-knight|coral-island|hades|palworld|dreamlight-valley|
 #   animal-crossing|fields-of-mistria|slime-rancher|subnautica|dave-the-diver|stardew|planet-zoo|
-#   dinkum|dredge|terraria|below-zero|slime-rancher-2]
+#   dinkum|dredge|terraria|below-zero|slime-rancher-2|grounded|spiritfarer|cult-of-the-lamb|graveyard-keeper|
+#   potion-permit|oxygen-not-included]
 # (all of them when left out), then scripts/collection-images.py for the items' pictures. It asks the wikis' public API, a handful of requests per game. Wiki text is CC BY-SA;
 # only names and short facts (size, points, diet) are kept, and each game's lists say where they came from.
 
@@ -1161,11 +1168,292 @@ def slime_rancher_2():
     })
 
 
+# Grounded (the first game; the wiki also covers Grounded 2): the SCA.B's creature cards and gold cards (from PEEP.R),
+# every Milk Molar and Mega Milk Molar by area with where it is, and the data logs (Wendell's, Ominent's, BURG.L's)
+def grounded():
+    wiki = "grounded.wiki.gg"
+    text = page_text(wiki, "Creature Cards (Grounded)")
+    normal, gold = text.split("|-|Gold=")
+
+    def cards(part):
+        groups = []
+        for header, body in re.findall(r"\|\s*([^|\n]+?) Creature Cards\n(.*?)\n\|\}", part, flags=re.S):
+            found = []
+            # Harmless creatures (Aphid, Weevil, ...) have no tier; N/A marks a creature with only a gold card (the queens)
+            for name, tier in re.findall(r"(?<!N/A)<br>\[\[(?!File:)([^\]|]+)(?:\|[^\]]*)?\]\](?:<br>\[\[File:CreatureTier(\w+)\.png)?", body):
+                found.append(item(name, "Boss" if tier == "Boss" else "Tier " + tier if tier else ""))
+            groups.append({"name": {"Nautral": "Neutral"}.get(header.strip(), header.strip()), "items": found})
+        return groups
+
+    def molars(title, heading):
+        part = page_text(wiki, title).split("==" + heading + "==")[1].split("\n==")[0]
+        groups = []
+        for area, body in re.findall(r"(?:<tabber>|\|-\|)\n([^=\n|{}]+)=\n(\{\|.*?\n\|\})", part, flags=re.S):
+            spots = [plain(row[1]) for row in tables(body)[0] if len(row) > 1 and "File:" in row[0]]
+            groups.append({"name": area.strip(), "items": [{"id": slug(area + " " + str(number)), "name": f"{area.strip()} #{number}",
+                                                              "note": spot} for number, spot in enumerate(spots, 1)]})
+        return groups
+
+    logs = []
+    data = page_text(wiki, "Data Items (Grounded)")
+    for section, body in re.findall(r"\n==([^=\n]+)==\n(.*?)(?=\n==[^=]|\Z)", data, flags=re.S):
+        found = []
+        for name, entry in re.findall(r"\n===([^=\n]+)===\n(.*?)(?=\n===|\Z)", body, flags=re.S):
+            where = re.search(r"Location\n\|[^|\n]*\|([^\n]*)", entry)
+            found.append(item(name.strip(), plain(where.group(1)) if where else ""))
+        logs.append({"name": section.strip(), "items": found})
+
+    source = "https://grounded.wiki.gg/wiki/"
+    save("grounded.json", {"game": "Grounded", "source": "https://grounded.wiki.gg", "lists": [
+        {"id": "creature-cards", "name": "Creature cards", "about": "PEEP.R every creature", "source": source + "Creature_Cards_(Grounded)",
+         "groups": cards(normal)},
+        {"id": "gold-cards", "name": "Gold cards", "about": "Find every creature's gold card", "source": source + "Creature_Cards_(Grounded)",
+         "groups": cards(gold)},
+        {"id": "milk-molars", "name": "Milk Molars", "about": "Crack every Milk Molar", "pictures": False,
+         "source": source + "Milk_Molars_(Grounded)", "groups": molars("Milk Molars (Grounded)", "List of Milk Molars")},
+        {"id": "mega-milk-molars", "name": "Mega Milk Molars", "about": "Crack every Mega Milk Molar", "pictures": False,
+         "source": source + "Milk_Molars_(Grounded)", "groups": molars("Milk Molars (Grounded)", "List of Mega Milk Molars")},
+        {"id": "data", "name": "Data", "about": "Find every data log", "pictures": False, "source": source + "Data_Items_(Grounded)",
+         "groups": logs},
+    ]})
+
+
+# Spiritfarer: every spirit to take to the Everdoor (with their species and favourite food), every fish by size (where
+# and when it bites) and the recipe book's dishes by size, in the book's order
+def spiritfarer():
+    wiki = "spiritfarer.fandom.com"
+    names = category(wiki, "Spirit Characters")
+    texts = page_texts(wiki, names)
+    spirits = [item(name, " · ".join(part for part in [infobox_field(texts[name], "species"),
+                                                         "loves " + infobox_field(texts[name], "favourite food")]
+                                      if part and part != "loves ")) for name in names]
+
+    fish_names = [name for name in category(wiki, "Fishing") if name != "Empty Shell"]
+    texts = page_texts(wiki, fish_names)
+    # The size categories, since a few pages leave their size blank (Anchovy, Mackerel); the tunas are Huge
+    sized = {name: size for size in ["Small", "Medium", "Large"] for name in category(wiki, size + " Fish")}
+    sizes = {}
+    for name in fish_names:
+        text = texts[name]
+        size = sized.get(name) or infobox_field(text, "ingredient size") or "Other"
+        region, hours = infobox_field(text, "region"), infobox_field(text, "time")
+        note = " · ".join(part for part in ["" if "X:" in region else region, "" if hours == "Any" else hours] if part)
+        sizes.setdefault(size, []).append(item(name, note))
+    fish = [{"name": size + " fish", "items": sizes[size]} for size in ["Small", "Medium", "Large", "Huge", "Other"] if size in sizes]
+
+    dish_names = [name for name in category(wiki, "Dishes") if name not in ("Burnt Food", "Homemade Paper")]
+    texts = page_texts(wiki, dish_names)
+    by_size = {}
+    for name in dish_names:
+        number = infobox_field(texts[name], "number")
+        by_size.setdefault(infobox_field(texts[name], "dish size") or "Other", []).append(
+            (int(number) if number.isdigit() else 999, item(name, infobox_field(texts[name], "dish type"))))
+    dishes = [{"name": size + " dishes", "items": [entry for _, entry in sorted(by_size[size], key=lambda pair: pair[0])]}
+              for size in ["Snack", "Small", "Regular", "Large", "Other"] if size in by_size]
+
+    source = "https://spiritfarer.fandom.com/wiki/"
+    save("spiritfarer.json", {"game": "Spiritfarer", "source": "https://spiritfarer.fandom.com", "lists": [
+        {"id": "spirits", "name": "Spirits", "about": "Take every spirit to the Everdoor", "groups": [{"name": "Spirits", "items": spirits}]},
+        {"id": "fish", "name": "Fish", "about": "Catch every fish", "source": source + "Fishing", "groups": fish},
+        {"id": "dishes", "name": "Dishes", "about": "Cook every recipe in the book", "source": source + "Cooking", "groups": dishes},
+    ]})
+
+
+# Cult of the Lamb: follower forms (by where they're found; the Cultist, Heretic, Sinful and Pilgrim packs and Woolhaven
+# are DLC the player picks), tarot cards, relics, fleeces and fish. Forms you only get on Apple Arcade, from events or
+# Twitch drops are left out
+def cult_of_the_lamb():
+    wiki = "cult-of-the-lamb.fandom.com"
+    packs = ["Cultist Pack", "Heretic Pack", "Sinful Pack", "Pilgrim Pack"]
+    text = page_text(wiki, "Follower forms")
+    part = text[text.index("==Forms=="):text.index("=== Apple Arcade")]
+    forms = []
+    sections = re.split(r"\n=+\s*([^=\n]+?)\s*=+(?=\n)", part)
+    for heading, body in zip(sections[1::2], sections[2::2]):
+        name = plain(heading).replace(" Forms", "")
+        if name in ("Forms", "Normal", "Woolhaven DLC") or "{|" not in body:
+            continue
+        title = {"Unlocked by default": "From the start", "Found Randomly in Any Location": "Found anywhere"}.get(name, name)
+        maps = ["Woolhaven"] if name in ("Ewefall", "The Rot", "Woolhaven") else None
+        group = None
+        for row in tables(body)[0]:
+            # A cell can run into the next one on a single | (Starfish |Found to the right of Midas' Throne.)
+            first, _, rest = plain(row[0]).partition(" |")
+            # The first table's pack headings (Cultist Pack, ...) start that pack's forms
+            if first in packs or first in ("Base Game", "DLC"):
+                if first in packs:
+                    maps, group = [first], None
+                continue
+            if not first or first in ("Species", "Forms") or len(row) < 2:
+                continue
+            if group is None:
+                group = {"name": title + (f" ({maps[0]})" if maps and maps[0] in packs else ""), "items": []}
+                if maps:
+                    group["maps"] = maps
+                forms.append(group)
+            # The region groups' "Found randomly in Darkwood" only fills the first row, and the group's name says it already
+            how = rest or ("" if "File:" in row[1] else plain(row[1]))
+            group["items"].append(item(first, "" if how.startswith("Found randomly in") else how))
+
+    def numbered(title, stop):
+        text = page_text(wiki, title)
+        text = text[:text.index(stop)] if stop in text else text
+        # {{Item|half red heart|Hearts}} reads as its first words
+        text = re.sub(r"\{\{[Ii]tem\|([^|}]+)[^}]*\}\}", r"\1", text)
+        return [row for row in tables(text)[0] if len(row) > 4 and plain(row[0]).isdigit()]
+
+    tarot, woolhaven_tarot = [], []
+    for row in numbered("Tarot Cards", "== Shiny"):
+        (woolhaven_tarot if "Koka" in plain(row[-1]) else tarot).append(item(plain(row[2]), plain(row[4])))
+    relics = [item(plain(row[2]), plain(row[4])) for row in numbered("Relics", "==Unavailable")]
+
+    fleeces = {}
+    fleece_text = page_text(wiki, "Fleeces")
+    for kind in ["Functional", "Cosmetic"]:
+        fleeces[kind] = []
+        for row in tables(fleece_text[fleece_text.index(f"==={kind} Fleeces==="):])[0]:
+            # Names carry their own tags: "Fleece of the Berserker (Post-game)", "Ratau's Cloak (Woolhaven DLC)"
+            name, pack = plain(row[0]).strip("'"), next((pack for pack in packs if pack in " ".join(row)), None)
+            if "(Woolhaven DLC)" in name:
+                name, pack = name.replace(" (Woolhaven DLC)", ""), "Woolhaven"
+            tag = re.search(r" \((Post-game|Post-DLC)\)", name)
+            name = name.replace(tag.group(0), "") if tag else name
+            pack = "Woolhaven" if tag and tag.group(1) == "Post-DLC" else pack
+            note = {"Post-game": "After the story", "Post-DLC": "After Woolhaven's story"}[tag.group(1)] if tag else ""
+            if name and name != "Name":
+                fleeces[kind].append(item(name, note, maps=[pack]) if pack else item(name, note))
+
+    fish_text = page_text(wiki, "Fishing")
+    fish = [item(plain(row[2])) for row in tables(fish_text[fish_text.index("== Fish =="):])[0] if len(row) > 2 and plain(row[0]).isdigit()]
+
+    source = "https://cult-of-the-lamb.fandom.com/wiki/"
+    save("cult-of-the-lamb.json", {"game": "Cult of the Lamb", "source": "https://cult-of-the-lamb.fandom.com",
+        "maps": {"base": "Cult of the Lamb", "choices": [{"name": "Cult of the Lamb"}, {"name": "Woolhaven"}] + [{"name": pack} for pack in packs],
+                 "showing": "Showing", "button": "Choose DLC",
+                 "hint": "Own Woolhaven or a follower pack? Add it and its forms, cards and fleeces join the lists."},
+        "lists": [
+            {"id": "follower-forms", "name": "Follower forms", "about": "Unlock every follower form", "source": source + "Follower_forms",
+             "groups": forms},
+            {"id": "tarot-cards", "name": "Tarot cards", "about": "Unlock every tarot card", "source": source + "Tarot_Cards",
+             "groups": [{"name": "Tarot cards", "items": tarot}, {"name": "Woolhaven", "maps": ["Woolhaven"], "items": woolhaven_tarot}]},
+            {"id": "relics", "name": "Relics", "about": "Unlock every relic", "source": source + "Relics",
+             "groups": [{"name": "Relics", "items": relics}]},
+            {"id": "fleeces", "name": "Fleeces", "about": "Unlock every fleece", "source": source + "Fleeces",
+             "groups": [{"name": kind + " fleeces", "items": found} for kind, found in fleeces.items()]},
+            {"id": "fish", "name": "Fish", "about": "Catch every fish", "source": source + "Fishing", "groups": [{"name": "Fish", "items": fish}]},
+        ]})
+
+
+# Graveyard Keeper has no collection menu, so these are its craft-them-all lists, from the wiki's categories: every
+# recipe by kind, the alchemy products, the church's prayers and the grave markers and fences
+def graveyard_keeper():
+    wiki = "graveyardkeeper.fandom.com"
+
+    def groups(*names):
+        return [{"name": title, "items": [item(entry) for entry in category(wiki, name)]} for name, title in names]
+
+    save("graveyard-keeper.json", {"game": "Graveyard Keeper", "source": "https://graveyardkeeper.fandom.com", "lists": [
+        {"id": "recipes", "name": "Recipes", "about": "Cook every recipe",
+         "groups": groups(("Meals", "Meals"), ("Snacks", "Snacks"), ("Desserts", "Desserts"), ("Beverages", "Drinks"))},
+        {"id": "alchemy", "name": "Alchemy", "about": "Brew every alchemy product", "groups": groups(("Alchemy products", "Alchemy products"))},
+        {"id": "prayers", "name": "Prayers", "about": "Write every sermon's prayer",
+         "groups": [{"name": "Prayers", "items": [item(entry) for entry in category(wiki, "Sermons") if entry != "Sermon"]}]},
+        {"id": "graves", "name": "Grave decorations", "about": "Build every grave marker and fence",
+         "groups": groups(("Grave markers", "Grave markers"), ("Grave fences", "Grave fences"))},
+    ]})
+
+
+# Potion Permit: the Medical Journal's fish (in its order, with how hard each is), materials and monsters, and every
+# potion, from the wiki's tables and categories
+def potion_permit():
+    wiki = "potion-permit.fandom.com"
+    fish = [item(plain(row[1]), plain(row[4]).replace("(", "· ").replace(")", "") if len(row) > 4 else "")
+            for row in tables(page_text(wiki, "Fish"))[0] if len(row) > 1 and "File:" in row[0]]
+
+    def named(name):
+        return [item(entry) for entry in category(wiki, name) if entry not in (name + "s", "Materials", "Monsters", "Potions")]
+
+    save("potion-permit.json", {"game": "Potion Permit", "source": "https://potion-permit.fandom.com", "lists": [
+        {"id": "fish", "name": "Fish", "about": "Catch every fish in the Medical Journal", "source": "https://potion-permit.fandom.com/wiki/Fish",
+         "groups": [{"name": "Fish", "items": fish}]},
+        {"id": "potions", "name": "Potions", "about": "Brew every potion", "groups": [{"name": "Potions", "items": named("Potion")}]},
+        {"id": "materials", "name": "Materials", "about": "Gather every material", "groups": [{"name": "Materials", "items": named("Material")}]},
+        {"id": "monsters", "name": "Monsters", "about": "Meet every monster", "groups": [{"name": "Monsters", "items": named("Monster")}]},
+    ]})
+
+
+# Oxygen Not Included: every critter morph (from the Critters page's table, by species), every geyser and vent, and
+# every food. Pages marked with a DLC notice ({{DLC|name=Spaced Out}}) belong to that DLC, which the player picks
+def oxygen_not_included():
+    wiki = "oxygennotincluded.wiki.gg"
+    packs = {"Spaced Out": "Spaced Out!", "Frosty Planet": "The Frosty Planet Pack", "Bionic Booster": "The Bionic Booster Pack",
+             "Prehistoric Planet": "The Prehistoric Planet Pack", "AP": "The Aquatic Planet Pack", "APP": "The Aquatic Planet Pack",
+             "Aquatic Planet": "The Aquatic Planet Pack"}
+
+    def dlc(text):
+        found = re.search(r"\{\{DLC\|name=([^}|]+)", text[:400])
+        return [packs.get(found.group(1).strip(), found.group(1).strip())] if found else None
+
+    def entry(name, text, note=""):
+        maps = dlc(text)
+        return item(name, note, maps=maps) if maps else item(name, note)
+
+    # One table for the base game's critters, then one per DLC's. A critter whose page has no DLC notice (Dartle, Gnit)
+    # takes its table's DLC
+    text = page_text(wiki, "Critters")
+    critter_tables = [[row for row in rows if len(row) > 1 and "{{pic" in row[0].lower()]
+                      for rows in tables(text[text.index("== List of Critters =="):text.index("==Type of critters")])]
+    species_texts = page_texts(wiki, [plain(row[1]) for rows in critter_tables for row in rows])
+    critters = []
+    for rows in critter_tables:
+        groups = []
+        for row in rows:
+            species = plain(row[1])
+            morphs = [re.sub(r"\s+", " ", name).strip() for name in re.findall(r"\{\{[Pp]ic\|x\d+\|([^|}]+)", row[0])]
+            groups.append({"name": species, "items": [item(morph) for morph in morphs], "maps": dlc(species_texts[species])})
+        table_dlc = next((group["maps"] for group in groups if group["maps"]), None)
+        for group in groups:
+            group["maps"] = group["maps"] or table_dlc
+            if not group["maps"]:
+                del group["maps"]
+        critters += groups
+
+    geyser_names = [name for name in category(wiki, "Geysers") if name not in ("Geyser", "Oxygen")]
+    geyser_texts = page_texts(wiki, geyser_names)
+    food_names = [name for name in category(wiki, "Food") if name not in ("Food (Resource)", "Consumables", "Food Quality")]
+    food_texts = page_texts(wiki, food_names)
+    cooked, raw = [], []
+    for name in food_names:
+        text = food_texts[name]
+        quality = infobox_field(text, "quality")
+        (cooked if infobox_field(text, "ingredient1") else raw).append(entry(name, text, f"Quality {quality}" if quality else ""))
+
+    # Only the DLC that have something in the lists can be picked
+    used = {pack for found in [critters, cooked, raw, [entry(name, geyser_texts[name]) for name in geyser_names]]
+            for thing in found for pack in thing.get("maps", [])}
+    source = "https://oxygennotincluded.wiki.gg/wiki/"
+    save("oxygen-not-included.json", {"game": "Oxygen Not Included", "source": "https://oxygennotincluded.wiki.gg",
+        "maps": {"base": "Oxygen Not Included",
+                 "choices": [{"name": "Oxygen Not Included"}] + [{"name": pack} for pack in dict.fromkeys(packs.values()) if pack in used],
+                 "showing": "Showing", "button": "Choose DLC",
+                 "hint": "Own Spaced Out! or a planet pack? Add it and its critters, geysers and foods join the lists."},
+        "lists": [
+            {"id": "critters", "name": "Critters", "about": "Meet every critter morph", "source": source + "Critters", "groups": critters},
+            {"id": "geysers", "name": "Geysers", "about": "Find every kind of geyser, vent and volcano", "source": source + "Geyser",
+             "groups": [{"name": "Geysers and vents", "items": [entry(name, geyser_texts[name]) for name in geyser_names]}]},
+            {"id": "food", "name": "Food", "about": "Make or grow every food", "source": source + "Food",
+             "groups": [{"name": "Cooked", "items": cooked}, {"name": "Grown and raw", "items": raw}]},
+        ]})
+
+
 builders = {"portia": portia, "ark": ark, "hollow-knight": hollow_knight, "coral-island": coral_island, "hades": hades,
             "palworld": palworld, "dreamlight-valley": dreamlight_valley, "animal-crossing": animal_crossing,
             "fields-of-mistria": fields_of_mistria, "slime-rancher": slime_rancher, "subnautica": subnautica,
             "dave-the-diver": dave_the_diver, "stardew": stardew,
             "planet-zoo": planet_zoo, "dinkum": dinkum, "dredge": dredge, "terraria": terraria,
-            "below-zero": below_zero, "slime-rancher-2": slime_rancher_2}
+            "below-zero": below_zero, "slime-rancher-2": slime_rancher_2, "grounded": grounded,
+            "spiritfarer": spiritfarer, "cult-of-the-lamb": cult_of_the_lamb,
+            "graveyard-keeper": graveyard_keeper, "potion-permit": potion_permit,
+            "oxygen-not-included": oxygen_not_included}
 for name in sys.argv[1:] or builders:
     builders[name]()

@@ -1,0 +1,1384 @@
+{
+ "game": "Oxygen Not Included",
+ "source": "https://oxygennotincluded.wiki.gg",
+ "maps": {
+  "base": "Oxygen Not Included",
+  "choices": [
+   {
+    "name": "Oxygen Not Included"
+   },
+   {
+    "name": "Spaced Out!"
+   },
+   {
+    "name": "The Frosty Planet Pack"
+   },
+   {
+    "name": "The Prehistoric Planet Pack"
+   },
+   {
+    "name": "The Aquatic Planet Pack"
+   }
+  ],
+  "showing": "Showing",
+  "button": "Choose DLC",
+  "hint": "Own Spaced Out! or a planet pack? Add it and its critters, geysers and foods join the lists."
+ },
+ "lists": [
+  {
+   "id": "critters",
+   "name": "Critters",
+   "about": "Meet every critter morph",
+   "source": "https://oxygennotincluded.wiki.gg/wiki/Critters",
+   "groups": [
+    {
+     "name": "Hatch",
+     "items": [
+      {
+       "id": "hatch",
+       "name": "Hatch",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Hatch.png/64px-Hatch.png?e0fab3"
+      },
+      {
+       "id": "sage-hatch",
+       "name": "Sage Hatch",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Sage_Hatch.png/64px-Sage_Hatch.png?783040"
+      },
+      {
+       "id": "stone-hatch",
+       "name": "Stone Hatch",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Stone_Hatch.png/64px-Stone_Hatch.png?a56bcf"
+      },
+      {
+       "id": "smooth-hatch",
+       "name": "Smooth Hatch",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Smooth_Hatch.png/64px-Smooth_Hatch.png?9336fa"
+      }
+     ]
+    },
+    {
+     "name": "Shine Bug",
+     "items": [
+      {
+       "id": "shine-bug",
+       "name": "Shine Bug",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Shine_Bug.png/64px-Shine_Bug.png?6b0723"
+      },
+      {
+       "id": "sun-bug",
+       "name": "Sun Bug",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Sun_Bug.png/64px-Sun_Bug.png?d21c43"
+      },
+      {
+       "id": "royal-bug",
+       "name": "Royal Bug",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Royal_Bug.png/64px-Royal_Bug.png?380b80"
+      },
+      {
+       "id": "coral-bug",
+       "name": "Coral Bug",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Coral_Bug.png/64px-Coral_Bug.png?e42570"
+      },
+      {
+       "id": "azure-bug",
+       "name": "Azure Bug",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Azure_Bug.png/64px-Azure_Bug.png?1fb2e3"
+      },
+      {
+       "id": "abyss-bug",
+       "name": "Abyss Bug",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Abyss_Bug.png/64px-Abyss_Bug.png?124212"
+      },
+      {
+       "id": "radiant-bug",
+       "name": "Radiant Bug",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Radiant_Bug.png/64px-Radiant_Bug.png?dc6c44"
+      }
+     ]
+    },
+    {
+     "name": "Pip",
+     "items": [
+      {
+       "id": "pip",
+       "name": "Pip",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Pip.png/64px-Pip.png?89e01f"
+      },
+      {
+       "id": "cuddle-pip",
+       "name": "Cuddle Pip",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Cuddle_Pip.png/64px-Cuddle_Pip.png?8adb88"
+      }
+     ]
+    },
+    {
+     "name": "Drecko",
+     "items": [
+      {
+       "id": "drecko",
+       "name": "Drecko",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Drecko.png/64px-Drecko.png?27d44c"
+      },
+      {
+       "id": "glossy-drecko",
+       "name": "Glossy Drecko",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Glossy_Drecko.png/64px-Glossy_Drecko.png?43a5ce"
+      }
+     ]
+    },
+    {
+     "name": "Pokeshell",
+     "items": [
+      {
+       "id": "pokeshell",
+       "name": "Pokeshell",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Pokeshell.png/64px-Pokeshell.png?399981"
+      },
+      {
+       "id": "oakshell",
+       "name": "Oakshell",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Oakshell.png/64px-Oakshell.png?913a75"
+      },
+      {
+       "id": "sanishell",
+       "name": "Sanishell",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Sanishell.png/64px-Sanishell.png?c07623"
+      }
+     ]
+    },
+    {
+     "name": "Puft",
+     "items": [
+      {
+       "id": "puft",
+       "name": "Puft",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Puft.png/64px-Puft.png?933d49"
+      },
+      {
+       "id": "puft-prince",
+       "name": "Puft Prince",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Puft_Prince.png/64px-Puft_Prince.png?f6fa97"
+      },
+      {
+       "id": "dense-puft",
+       "name": "Dense Puft",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Dense_Puft.png/64px-Dense_Puft.png?8b5c84"
+      },
+      {
+       "id": "squeaky-puft",
+       "name": "Squeaky Puft",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Squeaky_Puft.png/64px-Squeaky_Puft.png?ad14bf"
+      }
+     ]
+    },
+    {
+     "name": "Pacu",
+     "items": [
+      {
+       "id": "pacu",
+       "name": "Pacu",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Pacu.png/64px-Pacu.png?ef88d7"
+      },
+      {
+       "id": "tropical-pacu",
+       "name": "Tropical Pacu",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Tropical_Pacu.png/64px-Tropical_Pacu.png?1cf71c"
+      },
+      {
+       "id": "gulp-fish",
+       "name": "Gulp Fish",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Gulp_Fish.png/64px-Gulp_Fish.png?da5183"
+      }
+     ]
+    },
+    {
+     "name": "Slickster",
+     "items": [
+      {
+       "id": "slickster",
+       "name": "Slickster",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Slickster.png/64px-Slickster.png?380851"
+      },
+      {
+       "id": "longhair-slickster",
+       "name": "Longhair Slickster",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Longhair_Slickster.png/64px-Longhair_Slickster.png?930e7e"
+      },
+      {
+       "id": "molten-slickster",
+       "name": "Molten Slickster",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Molten_Slickster.png/64px-Molten_Slickster.png?ddd5a5"
+      }
+     ]
+    },
+    {
+     "name": "Shove Vole",
+     "items": [
+      {
+       "id": "shove-vole",
+       "name": "Shove Vole",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Shove_Vole.png/64px-Shove_Vole.png?dfe9ca"
+      },
+      {
+       "id": "delecta-vole",
+       "name": "Delecta Vole",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Delecta_Vole.png/64px-Delecta_Vole.png?6370d4"
+      }
+     ]
+    },
+    {
+     "name": "Gassy Moo",
+     "items": [
+      {
+       "id": "gassy-moo",
+       "name": "Gassy Moo",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Gassy_Moo.png/64px-Gassy_Moo.png?16743c"
+      },
+      {
+       "id": "husky-moo",
+       "name": "Husky Moo",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Husky_Moo.png/64px-Husky_Moo.png?c366d3"
+      }
+     ]
+    },
+    {
+     "name": "Morb",
+     "items": [
+      {
+       "id": "morb",
+       "name": "Morb",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Morb.png/64px-Morb.png?3e7bd7"
+      }
+     ]
+    },
+    {
+     "name": "Plug Slug",
+     "items": [
+      {
+       "id": "plug-slug",
+       "name": "Plug Slug",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Plug_Slug.png/64px-Plug_Slug.png?c4b260"
+      },
+      {
+       "id": "sponge-slug",
+       "name": "Sponge Slug",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Sponge_Slug.png/64px-Sponge_Slug.png?f4c513"
+      },
+      {
+       "id": "smog-slug",
+       "name": "Smog Slug",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Smog_Slug.png/64px-Smog_Slug.png?803e6b"
+      }
+     ],
+     "maps": [
+      "Spaced Out!"
+     ]
+    },
+    {
+     "name": "Divergent",
+     "items": [
+      {
+       "id": "sweetle",
+       "name": "Sweetle",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Sweetle.png/64px-Sweetle.png?f65e9d"
+      },
+      {
+       "id": "grubgrub",
+       "name": "Grubgrub",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Grubgrub.png/64px-Grubgrub.png?5d9426"
+      }
+     ],
+     "maps": [
+      "Spaced Out!"
+     ]
+    },
+    {
+     "name": "Beeta",
+     "items": [
+      {
+       "id": "beeta",
+       "name": "Beeta",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Beeta.png/64px-Beeta.png?d78015"
+      }
+     ],
+     "maps": [
+      "Spaced Out!"
+     ]
+    },
+    {
+     "name": "Flox",
+     "items": [
+      {
+       "id": "flox",
+       "name": "Flox",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Flox.png/64px-Flox.png?85797d"
+      },
+      {
+       "id": "shatter-flox",
+       "name": "Shatter Flox",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Shatter_Flox.png/64px-Shatter_Flox.png?f17e05"
+      }
+     ],
+     "maps": [
+      "The Frosty Planet Pack"
+     ]
+    },
+    {
+     "name": "Bammoth",
+     "items": [
+      {
+       "id": "bammoth",
+       "name": "Bammoth",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Bammoth.png/64px-Bammoth.png?95b29d"
+      },
+      {
+       "id": "regal-bammoth",
+       "name": "Regal Bammoth",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Regal_Bammoth.png/64px-Regal_Bammoth.png?83c7a3"
+      }
+     ],
+     "maps": [
+      "The Frosty Planet Pack"
+     ]
+    },
+    {
+     "name": "Spigot Seal",
+     "items": [
+      {
+       "id": "spigot-seal",
+       "name": "Spigot Seal",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Spigot_Seal.png/64px-Spigot_Seal.png?d70cbe"
+      }
+     ],
+     "maps": [
+      "The Frosty Planet Pack"
+     ]
+    },
+    {
+     "name": "Lumb",
+     "items": [
+      {
+       "id": "lumb",
+       "name": "Lumb",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Lumb.png/64px-Lumb.png?8599c9"
+      },
+      {
+       "id": "blum-lumb",
+       "name": "Blum Lumb",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Blum_Lumb.png/64px-Blum_Lumb.png?8c71b1"
+      }
+     ],
+     "maps": [
+      "The Prehistoric Planet Pack"
+     ]
+    },
+    {
+     "name": "Mimika",
+     "items": [
+      {
+       "id": "mimika",
+       "name": "Mimika",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Mimika.png/64px-Mimika.png?9f6949"
+      }
+     ],
+     "maps": [
+      "The Prehistoric Planet Pack"
+     ]
+    },
+    {
+     "name": "Rhex",
+     "items": [
+      {
+       "id": "rhex",
+       "name": "Rhex",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Rhex.png/64px-Rhex.png?e8d3ca"
+      }
+     ],
+     "maps": [
+      "The Prehistoric Planet Pack"
+     ]
+    },
+    {
+     "name": "Dartle",
+     "items": [
+      {
+       "id": "dartle",
+       "name": "Dartle",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Dartle.png/64px-Dartle.png?a9bc81"
+      }
+     ],
+     "maps": [
+      "The Prehistoric Planet Pack"
+     ]
+    },
+    {
+     "name": "Jawbo",
+     "items": [
+      {
+       "id": "jawbo",
+       "name": "Jawbo",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Jawbo.png/64px-Jawbo.png?3ffbbb"
+      }
+     ],
+     "maps": [
+      "The Prehistoric Planet Pack"
+     ]
+    },
+    {
+     "name": "Gnit",
+     "items": [
+      {
+       "id": "gnit",
+       "name": "Gnit",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Gnit.png/64px-Gnit.png?932cbe"
+      }
+     ],
+     "maps": [
+      "The Prehistoric Planet Pack"
+     ]
+    },
+    {
+     "name": "Blowter",
+     "items": [
+      {
+       "id": "blowter",
+       "name": "Blowter",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Blowter.png/64px-Blowter.png?b3f5ad"
+      }
+     ],
+     "maps": [
+      "The Aquatic Planet Pack"
+     ]
+    },
+    {
+     "name": "Beakon",
+     "items": [
+      {
+       "id": "beakon",
+       "name": "Beakon",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Beakon.png/64px-Beakon.png?d18d1a"
+      }
+     ],
+     "maps": [
+      "The Aquatic Planet Pack"
+     ]
+    },
+    {
+     "name": "Seaquine",
+     "items": [
+      {
+       "id": "seaquine",
+       "name": "Seaquine",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Seaquine.png/64px-Seaquine.png?9508fb"
+      }
+     ],
+     "maps": [
+      "The Aquatic Planet Pack"
+     ]
+    },
+    {
+     "name": "Orehull",
+     "items": [
+      {
+       "id": "orehull",
+       "name": "Orehull",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Orehull.png/64px-Orehull.png?401042"
+      }
+     ],
+     "maps": [
+      "The Aquatic Planet Pack"
+     ]
+    },
+    {
+     "name": "Slogo",
+     "items": [
+      {
+       "id": "slogo",
+       "name": "Slogo",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Slogo.png/64px-Slogo.png?854ef4"
+      },
+      {
+       "id": "gildgo",
+       "name": "Gildgo",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Gildgo.png/64px-Gildgo.png?8427c3"
+      }
+     ],
+     "maps": [
+      "The Aquatic Planet Pack"
+     ]
+    },
+    {
+     "name": "Kelpole",
+     "items": [
+      {
+       "id": "kelpole",
+       "name": "Kelpole",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Kelpole.png/64px-Kelpole.png?f8b7a6"
+      }
+     ],
+     "maps": [
+      "The Aquatic Planet Pack"
+     ]
+    },
+    {
+     "name": "Glo Squid",
+     "items": [
+      {
+       "id": "glo-squid",
+       "name": "Glo Squid",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Glo_Squid.png/64px-Glo_Squid.png?359f92"
+      }
+     ],
+     "maps": [
+      "The Aquatic Planet Pack"
+     ]
+    },
+    {
+     "name": "Merpip",
+     "items": [
+      {
+       "id": "merpip",
+       "name": "Merpip",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Merpip.png/64px-Merpip.png?46d270"
+      }
+     ],
+     "maps": [
+      "The Aquatic Planet Pack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geysers",
+   "name": "Geysers",
+   "about": "Find every kind of geyser, vent and volcano",
+   "source": "https://oxygennotincluded.wiki.gg/wiki/Geyser",
+   "groups": [
+    {
+     "name": "Geysers and vents",
+     "items": [
+      {
+       "id": "carbon-dioxide-geyser",
+       "name": "Carbon Dioxide Geyser",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Carbon_Dioxide_Geyser.png/64px-Carbon_Dioxide_Geyser.png?32a521"
+      },
+      {
+       "id": "carbon-dioxide-vent",
+       "name": "Carbon Dioxide Vent",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Carbon_Dioxide_Vent.png/64px-Carbon_Dioxide_Vent.png?408c14"
+      },
+      {
+       "id": "chlorine-gas-vent",
+       "name": "Chlorine Gas Vent",
+       "note": ""
+      },
+      {
+       "id": "cool-chlorine-gas-vent",
+       "name": "Cool Chlorine Gas Vent",
+       "note": "",
+       "maps": [
+        "The Prehistoric Planet Pack"
+       ]
+      },
+      {
+       "id": "cool-salt-slush-geyser",
+       "name": "Cool Salt Slush Geyser",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Cool_Salt_Slush_Geyser.png/64px-Cool_Salt_Slush_Geyser.png?134765"
+      },
+      {
+       "id": "cool-slush-geyser",
+       "name": "Cool Slush Geyser",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Cool_Slush_Geyser.png/64px-Cool_Slush_Geyser.png?408297"
+      },
+      {
+       "id": "cool-steam-vent",
+       "name": "Cool Steam Vent",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Cool_Steam_Vent.png/64px-Cool_Steam_Vent.png?b9dbd8"
+      },
+      {
+       "id": "hot-polluted-oxygen-vent",
+       "name": "Hot Polluted Oxygen Vent",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Hot_Polluted_Oxygen_Vent.png/64px-Hot_Polluted_Oxygen_Vent.png?838ba4"
+      },
+      {
+       "id": "hydrogen-vent",
+       "name": "Hydrogen Vent",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Hydrogen_Vent.png/64px-Hydrogen_Vent.png?2cec87"
+      },
+      {
+       "id": "infectious-polluted-oxygen-vent",
+       "name": "Infectious Polluted Oxygen Vent",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Infectious_Polluted_Oxygen_Vent.png/64px-Infectious_Polluted_Oxygen_Vent.png?368154"
+      },
+      {
+       "id": "leaky-oil-fissure",
+       "name": "Leaky Oil Fissure",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Leaky_Oil_Fissure.png/64px-Leaky_Oil_Fissure.png?e23bf6"
+      },
+      {
+       "id": "liquid-sulfur-geyser",
+       "name": "Liquid Sulfur Geyser",
+       "note": "",
+       "maps": [
+        "Spaced Out!"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Liquid_Sulfur_Geyser.png/64px-Liquid_Sulfur_Geyser.png?b99c76"
+      },
+      {
+       "id": "metal-volcano",
+       "name": "Metal Volcano",
+       "note": ""
+      },
+      {
+       "id": "natural-gas-geyser",
+       "name": "Natural Gas Geyser",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Natural_Gas_Geyser.png/64px-Natural_Gas_Geyser.png?12a9ab"
+      },
+      {
+       "id": "polluted-brine-vent",
+       "name": "Polluted Brine Vent",
+       "note": "",
+       "maps": [
+        "The Aquatic Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Polluted_Brine_Vent.png/64px-Polluted_Brine_Vent.png?7c81fb"
+      },
+      {
+       "id": "polluted-water-vent",
+       "name": "Polluted Water Vent",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Polluted_Water_Vent.png/64px-Polluted_Water_Vent.png?bc11e4"
+      },
+      {
+       "id": "salt-water-geyser",
+       "name": "Salt Water Geyser",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Salt_Water_Geyser.png/64px-Salt_Water_Geyser.png?48e9eb"
+      },
+      {
+       "id": "steam-vent",
+       "name": "Steam Vent",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Steam_Vent.png/64px-Steam_Vent.png?a3f4f2"
+      },
+      {
+       "id": "thermal-gas-fissure",
+       "name": "Thermal Gas Fissure",
+       "note": "",
+       "maps": [
+        "The Aquatic Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Thermal_Gas_Fissure.png/64px-Thermal_Gas_Fissure.png?3e9111"
+      },
+      {
+       "id": "tidal-spring",
+       "name": "Tidal Spring",
+       "note": "",
+       "maps": [
+        "The Aquatic Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Tidal_Spring.png/64px-Tidal_Spring.png?a76c15"
+      },
+      {
+       "id": "volcano",
+       "name": "Volcano",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Volcano.png/64px-Volcano.png?5655f1"
+      },
+      {
+       "id": "water-geyser",
+       "name": "Water Geyser",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Water_Geyser.png/64px-Water_Geyser.png?883210"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "name": "Food",
+   "about": "Make or grow every food",
+   "source": "https://oxygennotincluded.wiki.gg/wiki/Food",
+   "groups": [
+    {
+     "name": "Cooked",
+     "items": [
+      {
+       "id": "barbeque",
+       "name": "Barbeque",
+       "note": "Quality +3",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Barbeque.png/64px-Resource_Barbeque.png?512e4c"
+      },
+      {
+       "id": "berry-sludge",
+       "name": "Berry Sludge",
+       "note": "Quality +3",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Berry_Sludge.png/64px-Resource_Berry_Sludge.png?f14372"
+      },
+      {
+       "id": "cooked-seafood",
+       "name": "Cooked Seafood",
+       "note": "Quality 3",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Cooked_Seafood.png/64px-Resource_Cooked_Seafood.png?8be41e"
+      },
+      {
+       "id": "curried-beans",
+       "name": "Curried Beans",
+       "note": "Quality +4",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_CurriedBeans.png/64px-Resource_CurriedBeans.png?d30f52"
+      },
+      {
+       "id": "dried-berry-pie",
+       "name": "Dried Berry Pie",
+       "note": "Quality +4",
+       "maps": [
+        "Spaced Out!"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Dried_Berry_Pie.png/64px-Dried_Berry_Pie.png?3a4434"
+      },
+      {
+       "id": "dried-curried-beans",
+       "name": "Dried Curried Beans",
+       "note": "Quality +4",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Dried_Curried_Beans.png/64px-Dried_Curried_Beans.png?9036bf"
+      },
+      {
+       "id": "dried-frost-burger",
+       "name": "Dried Frost Burger",
+       "note": "Quality +4",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Dried_Frost_Burger.png/64px-Dried_Frost_Burger.png?a999b3"
+      },
+      {
+       "id": "dried-mushroom-quiche",
+       "name": "Dried Mushroom Quiche",
+       "note": "Quality +4",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Dried_Mushroom_Quiche.png/64px-Dried_Mushroom_Quiche.png?e64653"
+      },
+      {
+       "id": "dried-mushroom-wrap",
+       "name": "Dried Mushroom Wrap",
+       "note": "Quality +4",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Dried_Mushroom_Wrap.png/64px-Dried_Mushroom_Wrap.png?6785cb"
+      },
+      {
+       "id": "dried-pepper-bread",
+       "name": "Dried Pepper Bread",
+       "note": "Quality +4",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Dried_Pepper_Bread.png/64px-Dried_Pepper_Bread.png?f5f605"
+      },
+      {
+       "id": "dried-spicy-tofu",
+       "name": "Dried Spicy Tofu",
+       "note": "Quality +4",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Dried_Spicy_Tofu.png/64px-Dried_Spicy_Tofu.png?3a96cc"
+      },
+      {
+       "id": "dried-stuffed-berry",
+       "name": "Dried Stuffed Berry",
+       "note": "Quality +4",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Dried_Stuffed_Berry.png/64px-Dried_Stuffed_Berry.png?2c8a77"
+      },
+      {
+       "id": "dried-surf-n-turf",
+       "name": "Dried Surf'n'Turf",
+       "note": "Quality +4",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Dried_Surf%27n%27Turf.png/64px-Dried_Surf%27n%27Turf.png?ab49f5"
+      },
+      {
+       "id": "edamame",
+       "name": "Edamame",
+       "note": "Quality +3",
+       "maps": [
+        "The Aquatic Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Edamame.png/64px-Edamame.png?e22cfa"
+      },
+      {
+       "id": "fish-taco",
+       "name": "Fish Taco",
+       "note": "Quality +4",
+       "maps": [
+        "The Frosty Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Fish_Taco.png/64px-Fish_Taco.png?5071b8"
+      },
+      {
+       "id": "fried-mushroom",
+       "name": "Fried Mushroom",
+       "note": "Quality +1",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Fried_Mushroom.png/64px-Resource_Fried_Mushroom.png?efc8d4"
+      },
+      {
+       "id": "frost-bun",
+       "name": "Frost Bun",
+       "note": "Quality +2",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Frost_Bun.png/64px-Resource_Frost_Bun.png?91f368"
+      },
+      {
+       "id": "frost-burger",
+       "name": "Frost Burger",
+       "note": "Quality +6",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Frost_Burger.png/64px-Resource_Frost_Burger.png?5bef19"
+      },
+      {
+       "id": "gristle-berry",
+       "name": "Gristle Berry",
+       "note": "Quality +1",
+       "image": "https://oxygennotincluded.wiki.gg/images/Resource_Gristle_Berry.png?54d4d8"
+      },
+      {
+       "id": "grubfruit-preserve",
+       "name": "Grubfruit Preserve",
+       "note": "Quality 3",
+       "maps": [
+        "Spaced Out!"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Grubfruit_Preserve.png/64px-Grubfruit_Preserve.png?bfb831"
+      },
+      {
+       "id": "liceloaf",
+       "name": "Liceloaf",
+       "note": "Quality 0",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Liceloaf.png/64px-Resource_Liceloaf.png?289d96"
+      },
+      {
+       "id": "mixed-berry-pie",
+       "name": "Mixed Berry Pie",
+       "note": "Quality +5",
+       "maps": [
+        "Spaced Out!"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Mixed_Berry_Pie.png/64px-Mixed_Berry_Pie.png?792079"
+      },
+      {
+       "id": "mush-bar",
+       "name": "Mush Bar",
+       "note": "Quality -1",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Mush_Bar.png/64px-Resource_Mush_Bar.png?2fba8e"
+      },
+      {
+       "id": "mush-fry",
+       "name": "Mush Fry",
+       "note": "Quality 0",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Mush_Fry.png/64px-Resource_Mush_Fry.png?abe50b"
+      },
+      {
+       "id": "mushroom-quiche",
+       "name": "Mushroom Quiche",
+       "note": "Quality +5",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Mushroom_Quiche.png/64px-Resource_Mushroom_Quiche.png?d61c42"
+      },
+      {
+       "id": "mushroom-wrap",
+       "name": "Mushroom Wrap",
+       "note": "Quality 4",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Mushroom_Wrap.png/64px-Resource_Mushroom_Wrap.png?16b8ff"
+      },
+      {
+       "id": "nigiri",
+       "name": "Nigiri",
+       "note": "Quality +5",
+       "maps": [
+        "The Aquatic Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Nigiri.png/64px-Nigiri.png?da2300"
+      },
+      {
+       "id": "nosh-noms",
+       "name": "Nosh Noms",
+       "note": "Quality +3",
+       "maps": [
+        "The Frosty Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Nosh_Noms.png/64px-Nosh_Noms.png?b07b87"
+      },
+      {
+       "id": "omelette",
+       "name": "Omelette",
+       "note": "Quality +2",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Omelette.png/64px-Resource_Omelette.png?502e8d"
+      },
+      {
+       "id": "pemmican",
+       "name": "Pemmican",
+       "note": "Quality +2",
+       "maps": [
+        "The Frosty Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Pemmican.png/64px-Pemmican.png?c90024"
+      },
+      {
+       "id": "pepper-bread",
+       "name": "Pepper Bread",
+       "note": "Quality 5",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Pepper_Bread.png/64px-Resource_Pepper_Bread.png?be2298"
+      },
+      {
+       "id": "pickled-meal",
+       "name": "Pickled Meal",
+       "note": "Quality -1",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Pickled_Meal.png/64px-Resource_Pickled_Meal.png?a08762"
+      },
+      {
+       "id": "roast-grubfruit-nut",
+       "name": "Roast Grubfruit Nut",
+       "note": "Quality +1",
+       "maps": [
+        "Spaced Out!"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Roast_Grubfruit_Nut.png/64px-Roast_Grubfruit_Nut.png?326819"
+      },
+      {
+       "id": "shellfish-tempura",
+       "name": "Shellfish Tempura",
+       "note": "Quality +4",
+       "maps": [
+        "The Frosty Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Shellfish_Tempura.png/64px-Shellfish_Tempura.png?d839a6"
+      },
+      {
+       "id": "souffl-pancakes",
+       "name": "Soufflé Pancakes",
+       "note": "Quality +3",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Souffle_Pancakes.png/64px-Resource_Souffle_Pancakes.png?554959"
+      },
+      {
+       "id": "spicy-tofu",
+       "name": "Spicy Tofu",
+       "note": "Quality +5",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Spicy_Tofu.png/64px-Resource_Spicy_Tofu.png?63e774"
+      },
+      {
+       "id": "squash-fries",
+       "name": "Squash Fries",
+       "note": "Quality 3",
+       "maps": [
+        "The Frosty Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Squash_Fries.png/64px-Squash_Fries.png?88b374"
+      },
+      {
+       "id": "stuffed-berry",
+       "name": "Stuffed Berry",
+       "note": "Quality +4",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Stuffed_Berry.png/64px-Resource_Stuffed_Berry.png?e883b0"
+      },
+      {
+       "id": "surf-n-turf",
+       "name": "Surf'n'Turf",
+       "note": "Quality +4",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_SurfnTurf.png/64px-Resource_SurfnTurf.png?23d06c"
+      },
+      {
+       "id": "sushi-roll",
+       "name": "Sushi Roll",
+       "note": "Quality +4",
+       "maps": [
+        "The Aquatic Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Sushi_Roll.png/64px-Sushi_Roll.png?3ade0b"
+      },
+      {
+       "id": "swampy-delights",
+       "name": "Swampy Delights",
+       "note": "Quality +1",
+       "maps": [
+        "Spaced Out!"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Swampy_Delights.png/64px-Swampy_Delights.png?ad02f3"
+      },
+      {
+       "id": "tofu",
+       "name": "Tofu",
+       "note": "Quality 2",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Tofu.png/64px-Resource_Tofu.png?8e21a2"
+      },
+      {
+       "id": "uni",
+       "name": "Uni",
+       "note": "Quality +3",
+       "maps": [
+        "The Aquatic Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Uni.png/64px-Uni.png?d343f8"
+      }
+     ]
+    },
+    {
+     "name": "Grown and raw",
+     "items": [
+      {
+       "id": "bog-jelly",
+       "name": "Bog Jelly",
+       "note": "Quality 0",
+       "maps": [
+        "Spaced Out!"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Bog_Jelly.png/64px-Bog_Jelly.png?a589c4"
+      },
+      {
+       "id": "bristle-berry",
+       "name": "Bristle Berry",
+       "note": "Quality 0",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Bristle_Berry.png/64px-Resource_Bristle_Berry.png?835cae"
+      },
+      {
+       "id": "calamari",
+       "name": "Calamari",
+       "note": "Quality +2",
+       "maps": [
+        "The Aquatic Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Calamari.png/64px-Calamari.png?ee394a"
+      },
+      {
+       "id": "fish-fillet",
+       "name": "Fish Fillet",
+       "note": "Quality 2",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Fish_Fillet.png/64px-Fish_Fillet.png?719b3f"
+      },
+      {
+       "id": "grubfruit",
+       "name": "Grubfruit",
+       "note": "Quality +1",
+       "maps": [
+        "Spaced Out!"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Grubfruit.png/64px-Grubfruit.png?c29391"
+      },
+      {
+       "id": "hexalent-fruit",
+       "name": "Hexalent Fruit",
+       "note": "Quality -1",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Hexalent_Fruit.png/64px-Resource_Hexalent_Fruit.png?68c3b5"
+      },
+      {
+       "id": "jawbo-fillet",
+       "name": "Jawbo Fillet",
+       "note": "Quality 3",
+       "maps": [
+        "The Prehistoric Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Jawbo_Fillet.png/64px-Jawbo_Fillet.png?f3bff3"
+      },
+      {
+       "id": "lettuce",
+       "name": "Lettuce",
+       "note": "Quality 0",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Lettuce.png/64px-Resource_Lettuce.png?bec0ba"
+      },
+      {
+       "id": "meal-lice",
+       "name": "Meal Lice",
+       "note": "Quality -1",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Meal_Lice.png/64px-Resource_Meal_Lice.png?c4ef2a"
+      },
+      {
+       "id": "meat",
+       "name": "Meat",
+       "note": "Quality -1",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Meat.png/64px-Resource_Meat.png?644dfa"
+      },
+      {
+       "id": "megafrond-grain",
+       "name": "Megafrond Grain",
+       "note": "Quality 2",
+       "maps": [
+        "The Prehistoric Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Megafrond_Grain.png/64px-Megafrond_Grain.png?e1ba81"
+      },
+      {
+       "id": "mimillet",
+       "name": "Mimillet",
+       "note": "",
+       "maps": [
+        "The Prehistoric Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Mimillet.png/64px-Mimillet.png?1d3802"
+      },
+      {
+       "id": "muckroot",
+       "name": "Muckroot",
+       "note": "Quality -1",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Muckroot.png/64px-Resource_Muckroot.png?dabb2d"
+      },
+      {
+       "id": "mushroom",
+       "name": "Mushroom",
+       "note": "Quality 0",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Mushroom.png/64px-Resource_Mushroom.png?b1ec8c"
+      },
+      {
+       "id": "mussel-tongue",
+       "name": "Mussel Tongue",
+       "note": "Quality -1",
+       "maps": [
+        "The Aquatic Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Mussel_Tongue.png/64px-Mussel_Tongue.png?c08139"
+      },
+      {
+       "id": "nori",
+       "name": "Nori",
+       "note": "Quality +2",
+       "maps": [
+        "The Aquatic Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Nori.png/64px-Nori.png?ebff4d"
+      },
+      {
+       "id": "nosh-bean",
+       "name": "Nosh Bean",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Nosh_Bean.png/64px-Nosh_Bean.png?712675"
+      },
+      {
+       "id": "nutrient-bar",
+       "name": "Nutrient Bar",
+       "note": "Quality -1",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Resource_Nutrient_Bar.png/64px-Resource_Nutrient_Bar.png?4e4e6c"
+      },
+      {
+       "id": "ovagro-fig",
+       "name": "Ovagro Fig",
+       "note": "Quality 0",
+       "maps": [
+        "The Prehistoric Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Ovagro_Fig.png/64px-Ovagro_Fig.png?45e22b"
+      },
+      {
+       "id": "pikeapple",
+       "name": "Pikeapple",
+       "note": "Quality -1",
+       "maps": [
+        "The Frosty Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Pikeapple.png/64px-Pikeapple.png?3c3775"
+      },
+      {
+       "id": "pikeapple-skewer",
+       "name": "Pikeapple Skewer",
+       "note": "Quality +1",
+       "maps": [
+        "The Frosty Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Pikeapple_Skewer.png/64px-Pikeapple_Skewer.png?52dc5c"
+      },
+      {
+       "id": "pincha-peppernut",
+       "name": "Pincha Peppernut",
+       "note": "Quality 0",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Pincha_Peppernut.png/64px-Pincha_Peppernut.png?63b8b0"
+      },
+      {
+       "id": "plant-meat",
+       "name": "Plant Meat",
+       "note": "Quality +1",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Plant_Meat.png/64px-Plant_Meat.png?b9c653"
+      },
+      {
+       "id": "plume-squash",
+       "name": "Plume Squash",
+       "note": "Quality 0",
+       "maps": [
+        "The Frosty Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Plume_Squash.png/64px-Plume_Squash.png?fa7208"
+      },
+      {
+       "id": "raw-egg",
+       "name": "Raw Egg",
+       "note": "Quality -1",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Raw_Egg.png/64px-Raw_Egg.png?81c6c8"
+      },
+      {
+       "id": "raw-shellfish",
+       "name": "Raw Shellfish",
+       "note": "Quality 2",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Raw_Shellfish.png/64px-Raw_Shellfish.png?d611a9"
+      },
+      {
+       "id": "salty-sticks",
+       "name": "Salty Sticks",
+       "note": "Quality -1",
+       "maps": [
+        "The Aquatic Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Salty_Sticks.png/64px-Salty_Sticks.png?f3fb3d"
+      },
+      {
+       "id": "sherberry",
+       "name": "Sherberry",
+       "note": "Quality -1",
+       "maps": [
+        "The Frosty Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Sherberry.png/64px-Sherberry.png?66b6fe"
+      },
+      {
+       "id": "sleet-wheat-grain",
+       "name": "Sleet Wheat Grain",
+       "note": "",
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Sleet_Wheat_Grain.png/64px-Sleet_Wheat_Grain.png?575cbd"
+      },
+      {
+       "id": "smoked-fish",
+       "name": "Smoked Fish",
+       "note": "Quality 3",
+       "maps": [
+        "The Prehistoric Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Smoked_Fish.png/64px-Smoked_Fish.png?1263cd"
+      },
+      {
+       "id": "snac-fruit",
+       "name": "Snac Fruit",
+       "note": "Quality -1",
+       "maps": [
+        "The Prehistoric Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Snac_Fruit.png/64px-Snac_Fruit.png?508ce7"
+      },
+      {
+       "id": "spindly-grubfruit",
+       "name": "Spindly Grubfruit",
+       "note": "Quality 0",
+       "maps": [
+        "Spaced Out!"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Spindly_Grubfruit.png/64px-Spindly_Grubfruit.png?8c717c"
+      },
+      {
+       "id": "swamp-chard-heart",
+       "name": "Swamp Chard Heart",
+       "note": "Quality -1",
+       "maps": [
+        "Spaced Out!"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Swamp_Chard_Heart.png/64px-Swamp_Chard_Heart.png?2ee21e"
+      },
+      {
+       "id": "sweatcorn",
+       "name": "Sweatcorn",
+       "note": "Quality -1",
+       "maps": [
+        "The Prehistoric Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Sweatcorn.png/64px-Sweatcorn.png?ed5aed"
+      },
+      {
+       "id": "tender-brisket",
+       "name": "Tender Brisket",
+       "note": "Quality 3",
+       "maps": [
+        "The Prehistoric Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Tender_Brisket.png/64px-Tender_Brisket.png?abd036"
+      },
+      {
+       "id": "toasted-mimillet",
+       "name": "Toasted Mimillet",
+       "note": "Quality 1",
+       "maps": [
+        "The Prehistoric Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Toasted_Mimillet.png/64px-Toasted_Mimillet.png?34bf9b"
+      },
+      {
+       "id": "tough-meat",
+       "name": "Tough Meat",
+       "note": "Quality -1",
+       "maps": [
+        "The Prehistoric Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Tough_Meat.png/64px-Tough_Meat.png?99ed9b"
+      },
+      {
+       "id": "veggie-poppers",
+       "name": "Veggie Poppers",
+       "note": "Quality 2",
+       "maps": [
+        "The Prehistoric Planet Pack"
+       ],
+       "image": "https://oxygennotincluded.wiki.gg/images/thumb/Veggie_Poppers.png/64px-Veggie_Poppers.png?64aa8e"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

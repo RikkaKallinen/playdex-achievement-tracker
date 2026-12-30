@@ -122,6 +122,39 @@ const catalogs = [
         wiki: "https://slimerancher.fandom.com",
         load: () => import("./slime-rancher-2.json").then((file) => file.default)
     },
+    {
+        // The first game only: Grounded 2's creatures and molars are different
+        matches: matchesGame([962130], /^grounded$/i),
+        wiki: "https://grounded.wiki.gg",
+        load: () => import("./grounded.json").then((file) => file.default)
+    },
+    {
+        matches: matchesGame([972660], /^spiritfarer/i),
+        wiki: "https://spiritfarer.fandom.com",
+        load: () => import("./spiritfarer.json").then((file) => file.default)
+    },
+    {
+        // Woolhaven and the four follower packs are picked like ARK's maps
+        matches: matchesGame([1313140], /^cult of the lamb/i),
+        wiki: "https://cult-of-the-lamb.fandom.com",
+        load: () => import("./cult-of-the-lamb.json").then((file) => file.default)
+    },
+    {
+        matches: matchesGame([599140], /^graveyard keeper/i),
+        wiki: "https://graveyardkeeper.fandom.com",
+        load: () => import("./graveyard-keeper.json").then((file) => file.default)
+    },
+    {
+        matches: matchesGame([1337760], /^potion permit/i),
+        wiki: "https://potion-permit.fandom.com",
+        load: () => import("./potion-permit.json").then((file) => file.default)
+    },
+    {
+        // Spaced Out! and the planet packs are picked like ARK's maps
+        matches: matchesGame([457140], /^oxygen not included/i),
+        wiki: "https://oxygennotincluded.wiki.gg",
+        load: () => import("./oxygen-not-included.json").then((file) => file.default)
+    },
     // The demo's made-up games
     ...Object.entries(demoCollections).map(([gameId, catalog]) => ({
         matches: (game) => game.id === gameId,

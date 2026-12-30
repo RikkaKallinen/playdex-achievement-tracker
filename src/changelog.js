@@ -3,6 +3,16 @@
 // Notes are written for players: one short sentence per change.
 export const changelog = [
     {
+        version: "1.9",
+        date: "2026-12-29",
+        notes: [
+            "Grounded has its creature cards, gold cards, Milk Molars (with where each one is) and data logs.",
+            "Cult of the Lamb has its follower forms, tarot cards, relics, fleeces and fish, with Woolhaven and the follower packs you own.",
+            "Oxygen Not Included has every critter morph, geyser and food, with Spaced Out! and the planet packs you own.",
+            "Spiritfarer, Graveyard Keeper and Potion Permit have their collections too."
+        ]
+    },
+    {
         version: "1.8",
         date: "2026-12-29",
         notes: [

@@ -1,0 +1,957 @@
+{
+ "game": "Graveyard Keeper",
+ "source": "https://graveyardkeeper.fandom.com",
+ "lists": [
+  {
+   "id": "recipes",
+   "name": "Recipes",
+   "about": "Cook every recipe",
+   "groups": [
+    {
+     "name": "Meals",
+     "items": [
+      {
+       "id": "a-bowl-of-lentils",
+       "name": "A bowl of lentils",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/0/04/A_bowl_of_lentils_item.png/revision/latest?cb=20180703051739"
+      },
+      {
+       "id": "a-bowl-of-pumpkin-soup",
+       "name": "A bowl of pumpkin soup",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/0/0e/A_bowl_of_pumpkin_soup_item.png/revision/latest?cb=20180703051740"
+      },
+      {
+       "id": "baked-fish",
+       "name": "Baked fish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/f/f7/Baked_fish_item.png/revision/latest?cb=20180703051752"
+      },
+      {
+       "id": "baked-kebab",
+       "name": "Baked kebab",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/e/ec/Baked_kebab_pumpkin_item.png/revision/latest?cb=20180703051753"
+      },
+      {
+       "id": "baked-meat",
+       "name": "Baked meat",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/1/1c/Baked_meat_item.png/revision/latest?cb=20180703051753"
+      },
+      {
+       "id": "baked-pumpkin",
+       "name": "Baked pumpkin",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/0/0c/Baked_pumpkin_item.png/revision/latest?cb=20180703051754"
+      },
+      {
+       "id": "baked-salmon",
+       "name": "Baked salmon",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/8e/Baked_salmon_item.png/revision/latest?cb=20180703051754"
+      },
+      {
+       "id": "beet-slices",
+       "name": "Beet slices",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/7/76/Beet_slices_item.png/revision/latest?cb=20180818070006"
+      },
+      {
+       "id": "burger",
+       "name": "Burger",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/f/f4/Burger_item.png/revision/latest?cb=20180703051510"
+      },
+      {
+       "id": "cabbage-soup",
+       "name": "Cabbage soup",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/bd/Cabbage_soup_item.png/revision/latest?cb=20180703051513"
+      },
+      {
+       "id": "carrot-cutlet",
+       "name": "Carrot cutlet",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/84/Carrot_cutlet_item.png/revision/latest?cb=20180703051516"
+      },
+      {
+       "id": "cream-of-mushroom-soup",
+       "name": "Cream of mushroom soup",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/a/aa/Cream_of_mushroom_soup_item.png/revision/latest/scale-to-width-down/64?cb=20201111190016"
+      },
+      {
+       "id": "creamy-vegetable-soup",
+       "name": "Creamy vegetable soup",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/87/Creamy_vegetable_soup_item.png/revision/latest/scale-to-width-down/64?cb=20201107221213"
+      },
+      {
+       "id": "fancy-lentil-soup",
+       "name": "Fancy lentil soup",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/6a/Fancy_lentil_soup_item.png/revision/latest/scale-to-width-down/64?cb=20201107222642"
+      },
+      {
+       "id": "fish-nuggets",
+       "name": "Fish nuggets",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/7/7e/Fish_nuggets_item.png/revision/latest?cb=20180703051537"
+      },
+      {
+       "id": "fish-soup",
+       "name": "Fish soup",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/d/d0/Fish_soup_item.png/revision/latest?cb=20180703051538"
+      },
+      {
+       "id": "grated-beets",
+       "name": "Grated beets",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/7/78/Grated_beets_item.png/revision/latest/scale-to-width-down/64?cb=20201030023254"
+      },
+      {
+       "id": "grated-carrot",
+       "name": "Grated carrot",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/2/2f/Grated_carrot_item.png/revision/latest/scale-to-width-down/64?cb=20201030022940"
+      },
+      {
+       "id": "lasagna",
+       "name": "Lasagna",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/f/f4/Lasagna_item.png/revision/latest?cb=20180703051611"
+      },
+      {
+       "id": "lentil-cutlets",
+       "name": "Lentil cutlets",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/bc/Lentil_cutlets_item.png/revision/latest/scale-to-width-down/64?cb=20201108022843"
+      },
+      {
+       "id": "lentil-porridge",
+       "name": "Lentil porridge",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/e/ee/Lentil_porridge_item.png/revision/latest/scale-to-width-down/64?cb=20201108020030"
+      },
+      {
+       "id": "mushroom-patty",
+       "name": "Mushroom patty",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/9/9c/Mushroom_patty_item.png/revision/latest/scale-to-width-down/64?cb=20201031011722"
+      },
+      {
+       "id": "omelette",
+       "name": "Omelette",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/84/Omelette_item.png/revision/latest?cb=20180703051624"
+      },
+      {
+       "id": "panna-cotta",
+       "name": "Panna cotta",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/1/16/Panna_cotta_item.png/revision/latest/scale-to-width-down/64?cb=20201030024212"
+      },
+      {
+       "id": "pasta",
+       "name": "Pasta",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/0/09/Pasta_item.png/revision/latest?cb=20180703051629"
+      },
+      {
+       "id": "pumpkin-soup",
+       "name": "Pumpkin soup",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/0/0b/Pumpkin_soup_item.png/revision/latest?cb=20180703051640"
+      },
+      {
+       "id": "royal-fish",
+       "name": "Royal fish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/5/54/Royal_fish_item.png/revision/latest?cb=20180818070006"
+      },
+      {
+       "id": "vegetable-patty",
+       "name": "Vegetable patty",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/9/9b/Vegetable_patty_item.png/revision/latest/scale-to-width-down/64?cb=20201108021207"
+      },
+      {
+       "id": "vegetable-salad",
+       "name": "Vegetable salad",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/c/c2/Vegetable_salad_item.png/revision/latest/scale-to-width-down/64?cb=20201103020746"
+      },
+      {
+       "id": "vegetable-soup",
+       "name": "Vegetable soup",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/0/04/Vegetable_soup_item.png/revision/latest?cb=20180703051729"
+      },
+      {
+       "id": "vegetable-stew",
+       "name": "Vegetable stew",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/88/Vegetable_stew_item.png/revision/latest/scale-to-width-down/64?cb=20201111183950"
+      }
+     ]
+    },
+    {
+     "name": "Snacks",
+     "items": [
+      {
+       "id": "a-bowl-of-sauerkraut",
+       "name": "A bowl of sauerkraut",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/e/e2/A_bowl_of_sauerkraut_item.png/revision/latest?cb=20180703051742"
+      },
+      {
+       "id": "baked-apple",
+       "name": "Baked apple",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/69/Baked_apple_item.png/revision/latest?cb=20180703051752"
+      },
+      {
+       "id": "baked-mushrooms",
+       "name": "Baked mushrooms",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/82/Baked_mushrooms_item.png/revision/latest?cb=20180703051753"
+      },
+      {
+       "id": "boiled-egg",
+       "name": "Boiled egg",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/6c/Boiled_egg_item.png/revision/latest/scale-to-width-down/64?cb=20201030021837"
+      },
+      {
+       "id": "bread",
+       "name": "Bread",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/5/52/Bread_item.png/revision/latest?cb=20180703051507"
+      },
+      {
+       "id": "cheese-patty",
+       "name": "Cheese patty",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/8f/Cheese_patty_item.png/revision/latest/scale-to-width-down/64?cb=20201031012712"
+      },
+      {
+       "id": "fried-egg",
+       "name": "Fried egg",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/d/db/Fried_egg_item.png/revision/latest?cb=20180703051541"
+      },
+      {
+       "id": "onion-rings",
+       "name": "Onion rings",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/2/2f/Onion_rings_item.png/revision/latest?cb=20180703051626"
+      },
+      {
+       "id": "pancakes",
+       "name": "Pancakes",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/9/9d/Pancakes_item.png/revision/latest?cb=20180703051628"
+      },
+      {
+       "id": "sandwich",
+       "name": "Sandwich",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/e/e8/Sandwich_item.png/revision/latest?cb=20180703051648"
+      },
+      {
+       "id": "toasts-with-onions",
+       "name": "Toasts with onions",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/1/1e/Toasts_with_onions_item.png/revision/latest?cb=20180703051726"
+      }
+     ]
+    },
+    {
+     "name": "Desserts",
+     "items": [
+      {
+       "id": "berry-pie",
+       "name": "Berry pie",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/bc/Berry_pie_item.png/revision/latest?cb=20180703051501"
+      },
+      {
+       "id": "berry-pudding",
+       "name": "Berry pudding",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/6d/Berry_pudding_item.png/revision/latest/scale-to-width-down/64?cb=20201030025525"
+      },
+      {
+       "id": "cake",
+       "name": "Cake",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/e/e0/Cake_item.png/revision/latest?cb=20180703051513"
+      },
+      {
+       "id": "cheese-cake",
+       "name": "Cheese cake",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/4/44/Cheese_cake_item.png/revision/latest/scale-to-width-down/64?cb=20201030025007"
+      },
+      {
+       "id": "croissant",
+       "name": "Croissant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/6b/Croissant_item.png/revision/latest?cb=20180703051525"
+      },
+      {
+       "id": "grape-pie",
+       "name": "Grape pie",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/5/55/Grape_pie_item.png/revision/latest?cb=20180703051550"
+      },
+      {
+       "id": "green-jelly-food",
+       "name": "Green jelly (food)",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/6b/Green_jelly_%28food%29_item.png/revision/latest?cb=20180703051553"
+      },
+      {
+       "id": "honey-cake",
+       "name": "Honey cake",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/82/Honey_cake_item.png/revision/latest/scale-to-width-down/64?cb=20201030025534"
+      },
+      {
+       "id": "honey-pudding",
+       "name": "Honey pudding",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/a/a6/Honey_pudding_item.png/revision/latest/scale-to-width-down/64?cb=20201030025205"
+      },
+      {
+       "id": "muffin",
+       "name": "Muffin",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/bc/Muffin_item.png/revision/latest?cb=20180703051621"
+      },
+      {
+       "id": "red-jelly",
+       "name": "Red jelly",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/82/Red_jelly_item.png/revision/latest?cb=20180703051644"
+      }
+     ]
+    },
+    {
+     "name": "Drinks",
+     "items": [
+      {
+       "id": "a-mug-of-beer",
+       "name": "A mug of beer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/0/05/A_mug_of_beer_item.png/revision/latest?cb=20180703051743"
+      },
+      {
+       "id": "a-mug-of-mead",
+       "name": "A mug of mead",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/7/78/A_mug_of_mead_item.png/revision/latest?cb=20180822161806"
+      },
+      {
+       "id": "booze",
+       "name": "Booze",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/b9/Booze_item.png/revision/latest?cb=20180821070547"
+      },
+      {
+       "id": "bottle-of-apple-ferment",
+       "name": "Bottle of apple ferment",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/d/df/Bottle_of_apple_ferment_item.png/revision/latest?cb=20180821093749"
+      },
+      {
+       "id": "bottle-of-apple-juice",
+       "name": "Bottle of apple juice",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/1/1e/Bottle_of_apple_juice_item.png/revision/latest?cb=20180909021128"
+      },
+      {
+       "id": "bottle-of-berry-ferment",
+       "name": "Bottle of berry ferment",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/2/29/Bottle_of_berry_ferment_item.png/revision/latest?cb=20180821094146"
+      },
+      {
+       "id": "bottle-of-berry-juice",
+       "name": "Bottle of berry juice",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/f/f8/Bottle_of_berry_juice_item.png/revision/latest?cb=20180909020839"
+      },
+      {
+       "id": "bottle-of-grape-juice",
+       "name": "Bottle of grape juice",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/3/3e/Bottle_of_grape_juice_item.png/revision/latest?cb=20180824121347"
+      },
+      {
+       "id": "infusion",
+       "name": "Infusion",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/5/58/Infusion_item.png/revision/latest?cb=20180821132128"
+      },
+      {
+       "id": "red-wine",
+       "name": "Red wine",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/8b/Red_wine_item.png/revision/latest?cb=20180703051644"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alchemy",
+   "name": "Alchemy",
+   "about": "Brew every alchemy product",
+   "groups": [
+    {
+     "name": "Alchemy products",
+     "items": [
+      {
+       "id": "acid",
+       "name": "Acid",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/0/09/Acid_item.png/revision/latest?cb=20180703051748"
+      },
+      {
+       "id": "alkali",
+       "name": "Alkali",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/e/e0/Alkali_item.png/revision/latest?cb=20180703051748"
+      },
+      {
+       "id": "aromatizer",
+       "name": "Aromatizer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/4/43/Aromatizer_item.png/revision/latest?cb=20180703051750"
+      },
+      {
+       "id": "balsamic-solution",
+       "name": "Balsamic solution",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/66/Balsamic_solution_item.png/revision/latest?cb=20180703051554"
+      },
+      {
+       "id": "berserk-potion",
+       "name": "Berserk potion",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/c/c6/Berserk_potion_item.png/revision/latest?cb=20180703051501"
+      },
+      {
+       "id": "black-paint",
+       "name": "Black paint",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/2/23/Black_paint_item.png/revision/latest?cb=20180703051502"
+      },
+      {
+       "id": "blue-paint",
+       "name": "Blue paint",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/4/4d/Blue_paint_item.png/revision/latest?cb=20260321063643"
+      },
+      {
+       "id": "brown-paint",
+       "name": "Brown Paint",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/4/46/Brown_paint_item.png/revision/latest?cb=20260321063430"
+      },
+      {
+       "id": "dark-elixir",
+       "name": "Dark elixir",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/7/7a/Dark_elixir_item.png/revision/latest?cb=20180703051528"
+      },
+      {
+       "id": "dark-green-paint",
+       "name": "Dark Green Paint",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/9/9f/Dark_Green_Paint_item.png/revision/latest?cb=20260321064305"
+      },
+      {
+       "id": "dark-violet-paint",
+       "name": "Dark Violet Paint",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/7/73/Dark_Violet_Paint_item.png/revision/latest?cb=20260321064218"
+      },
+      {
+       "id": "digestion-potion",
+       "name": "Digestion potion",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/8c/Digestion_potion_item.png/revision/latest?cb=20180703051749"
+      },
+      {
+       "id": "energy-elixir",
+       "name": "Energy elixir",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/f/f1/Energy_elixir_item.png/revision/latest?cb=20180703051532"
+      },
+      {
+       "id": "energy-potion",
+       "name": "Energy potion",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/65/Energy_potion_item.png/revision/latest?cb=20180703051532"
+      },
+      {
+       "id": "flavor-enhancer",
+       "name": "Flavor enhancer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/2/25/Flavor_enhancer_item.png/revision/latest?cb=20180703051538"
+      },
+      {
+       "id": "freshener",
+       "name": "Freshener",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/2/25/Freshener_item.png/revision/latest?cb=20180703051540"
+      },
+      {
+       "id": "glue",
+       "name": "Glue",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/6f/Glue_item.png/revision/latest?cb=20180703051543"
+      },
+      {
+       "id": "golden-elixir",
+       "name": "Golden elixir",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/3/3d/Golden_elixir_item.png/revision/latest?cb=20180703051547"
+      },
+      {
+       "id": "green-paint",
+       "name": "Green Paint",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/b8/Green_Paint_item.png/revision/latest?cb=20260321064129"
+      },
+      {
+       "id": "growth-enhancer",
+       "name": "Growth enhancer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/8b/Growth_enhancer_item.png/revision/latest?cb=20180703051554"
+      },
+      {
+       "id": "heal-potion",
+       "name": "Heal potion",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/5/52/Heal_potion_item.png/revision/latest?cb=20180703051557"
+      },
+      {
+       "id": "preservative",
+       "name": "Preservative",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/7/7a/Preservative_item.png/revision/latest?cb=20180703051639"
+      },
+      {
+       "id": "protection-potion",
+       "name": "Protection potion",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/63/Protection_potion_item.png/revision/latest?cb=20180703051750"
+      },
+      {
+       "id": "rage-potion",
+       "name": "Rage potion",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/2/2b/Rage_potion_item.png/revision/latest?cb=20180703051526"
+      },
+      {
+       "id": "red-paint",
+       "name": "Red Paint",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/e/ec/Red_Paint_item.png/revision/latest?cb=20260321063939"
+      },
+      {
+       "id": "restoring-potion",
+       "name": "Restoring potion",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/7/75/Restoring_potion_item.png/revision/latest?cb=20180703051613"
+      },
+      {
+       "id": "silver-elixir",
+       "name": "Silver elixir",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/f/fa/Silver_elixir_item.png/revision/latest?cb=20180703051652"
+      },
+      {
+       "id": "speed-potion",
+       "name": "Speed potion",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/4/4f/Speed_potion_item.png/revision/latest?cb=20180703051701"
+      },
+      {
+       "id": "tanning-agent",
+       "name": "Tanning agent",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/c/ca/Tanning_agent_item.png/revision/latest?cb=20180703051725"
+      },
+      {
+       "id": "violet-paint",
+       "name": "Violet Paint",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/e/e5/Violet_Paint_item.png/revision/latest?cb=20260321063114"
+      },
+      {
+       "id": "white-paint",
+       "name": "White paint",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/f/f1/White_paint_item.png/revision/latest?cb=20180703051732"
+      },
+      {
+       "id": "yellow-paint",
+       "name": "Yellow Paint",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/2/2b/Yellow_Paint_item.png/revision/latest?cb=20260321063802"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prayers",
+   "name": "Prayers",
+   "about": "Write every sermon's prayer",
+   "groups": [
+    {
+     "name": "Prayers",
+     "items": [
+      {
+       "id": "casual-prayer",
+       "name": "Casual prayer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/6e/Casual_prayer_item.png/revision/latest?cb=20180703051519"
+      },
+      {
+       "id": "combo-prayer",
+       "name": "Combo prayer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/1/1d/Combo_prayer_item.png/revision/latest?cb=20180703051523"
+      },
+      {
+       "id": "prayer-for-donations",
+       "name": "Prayer for donations",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/bf/Prayer_for_donations_item.png/revision/latest?cb=20180703051634"
+      },
+      {
+       "id": "prayer-for-excellence",
+       "name": "Prayer for excellence",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/4/44/Prayer_for_excellence_item.png/revision/latest?cb=20180703051635"
+      },
+      {
+       "id": "prayer-for-faith",
+       "name": "Prayer for faith",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/7/75/Prayer_for_faith_item.png/revision/latest?cb=20180703051636"
+      },
+      {
+       "id": "prayer-for-imagination",
+       "name": "Prayer for imagination",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/ba/Prayer_for_imagination_item.png/revision/latest?cb=20180703051637"
+      },
+      {
+       "id": "prayer-for-prosperity",
+       "name": "Prayer for prosperity",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/a/ad/Prayer_for_prosperity_item.png/revision/latest?cb=20180703051637"
+      },
+      {
+       "id": "prayer-for-protection",
+       "name": "Prayer for protection",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/d/d4/Prayer_for_protection_item.png/revision/latest?cb=20180703051637"
+      },
+      {
+       "id": "prayer-for-repentance",
+       "name": "Prayer for repentance",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/b0/Prayer_for_repentance_item.png/revision/latest?cb=20180703051638"
+      },
+      {
+       "id": "prayer-for-repose",
+       "name": "Prayer for repose",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/9/92/Prayer_for_repose_item.png/revision/latest?cb=20180703051638"
+      },
+      {
+       "id": "prayer-for-retribution",
+       "name": "Prayer for retribution",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/6f/Prayer_for_retribution_item.png/revision/latest?cb=20180703051638"
+      },
+      {
+       "id": "prayer-for-shoots-and-roots",
+       "name": "Prayer for shoots and roots",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/4/4d/Prayer_for_shoots_and_roots_item.png/revision/latest?cb=20180703051639"
+      },
+      {
+       "id": "prayer-for-souls-contentment",
+       "name": "Prayer for souls' contentment",
+       "note": ""
+      },
+      {
+       "id": "prayer-for-souls-repose",
+       "name": "Prayer for souls' repose",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/4/4f/Prayer_for_souls%27_repose_item.png/revision/latest?cb=20261209113438"
+      },
+      {
+       "id": "prayer-for-souls-thorough-cleansing",
+       "name": "Prayer for souls' thorough cleansing",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "graves",
+   "name": "Grave decorations",
+   "about": "Build every grave marker and fence",
+   "groups": [
+    {
+     "name": "Grave markers",
+     "items": [
+      {
+       "id": "gravestone",
+       "name": "Gravestone",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/62/Gravestone_item.png/revision/latest?cb=20180703051553"
+      },
+      {
+       "id": "gravestone-ii",
+       "name": "Gravestone II",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/5/50/Gravestone_II_item.png/revision/latest?cb=20180703051552"
+      },
+      {
+       "id": "marble-cross",
+       "name": "Marble cross",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/b6/Marble_cross_item.png/revision/latest?cb=20180703051616"
+      },
+      {
+       "id": "marble-cross-ii",
+       "name": "Marble cross II",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/bf/Marble_cross_II_item.png/revision/latest?cb=20180703051615"
+      },
+      {
+       "id": "marble-gravestone-ii",
+       "name": "Marble gravestone II",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/c/c8/Marble_gravestone_II_item.png/revision/latest?cb=20180703051617"
+      },
+      {
+       "id": "marble-gravestone-iii",
+       "name": "Marble gravestone III",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/d/d2/Marble_gravestone_III.png/revision/latest/scale-to-width-down/64?cb=20201113182652"
+      },
+      {
+       "id": "marble-plinth",
+       "name": "Marble plinth",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/1/16/Marble_plinth_item.png/revision/latest?cb=20180703051617"
+      },
+      {
+       "id": "marble-sarcophagus",
+       "name": "Marble sarcophagus",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/e/e2/Marble_sarcophagus_item.png/revision/latest?cb=20180703051618"
+      },
+      {
+       "id": "marble-sculpture",
+       "name": "Marble sculpture",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/0/00/Marble_sculpture_item.png/revision/latest?cb=20180703051619"
+      },
+      {
+       "id": "marble-sculpture-ii",
+       "name": "Marble sculpture II",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/1/19/Marble_sculpture_II_item.png/revision/latest?cb=20180703051618"
+      },
+      {
+       "id": "marble-sculpture-iii",
+       "name": "Marble sculpture III",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/bd/Marble_sculpture_III.png/revision/latest/scale-to-width-down/64?cb=20201113182535"
+      },
+      {
+       "id": "marble-sculpture-iv",
+       "name": "Marble sculpture IV",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/0/07/Marble_sculpture_IV.png/revision/latest/scale-to-width-down/64?cb=20201113182658"
+      },
+      {
+       "id": "stone-cross",
+       "name": "Stone cross",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/f/f2/Stone_cross_item.png/revision/latest?cb=20180703051713"
+      },
+      {
+       "id": "stone-cross-ii",
+       "name": "Stone cross II",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/c/c1/Stone_cross_II_item.png/revision/latest?cb=20180703051712"
+      },
+      {
+       "id": "stone-plinth",
+       "name": "Stone plinth",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/a/ae/Stone_plinth_item.png/revision/latest?cb=20180703051716"
+      },
+      {
+       "id": "stone-sarcophagus",
+       "name": "Stone sarcophagus",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/6/6d/Stone_sarcophagus_item.png/revision/latest?cb=20180703051718"
+      },
+      {
+       "id": "stone-sculpture",
+       "name": "Stone sculpture",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/4/46/Stone_sculpture_item.png/revision/latest?cb=20180703051720"
+      },
+      {
+       "id": "stone-sculpture-ii",
+       "name": "Stone sculpture II",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/d/d5/Stone_sculpture_II_item.png/revision/latest?cb=20180703051719"
+      },
+      {
+       "id": "stone-sculpture-iii",
+       "name": "Stone sculpture III",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/1/17/Stone_sculpture_III.png/revision/latest/scale-to-width-down/64?cb=20201113180737"
+      },
+      {
+       "id": "wooden-cross",
+       "name": "Wooden cross",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/4/45/Wooden_cross_item.png/revision/latest?cb=20180703051736"
+      },
+      {
+       "id": "wooden-marker",
+       "name": "Wooden marker",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/4/4f/Wooden_marker_item.png/revision/latest?cb=20180703051736"
+      }
+     ]
+    },
+    {
+     "name": "Grave fences",
+     "items": [
+      {
+       "id": "marble-grave-fence",
+       "name": "Marble grave fence",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/e/e1/Marble_grave_fence_item.png/revision/latest?cb=20180703051616"
+      },
+      {
+       "id": "marble-grave-fence-ii",
+       "name": "Marble grave fence II",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/0/03/Marble_grave_fence_II_item.png/revision/latest?cb=20180703051616"
+      },
+      {
+       "id": "marble-grave-fence-iii",
+       "name": "Marble grave fence III",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/84/Marble_grave_fence_III.png/revision/latest/scale-to-width-down/64?cb=20201113185313"
+      },
+      {
+       "id": "marble-grave-fence-iv",
+       "name": "Marble grave fence IV",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/2/29/Marble_grave_fence_IV.png/revision/latest/scale-to-width-down/64?cb=20201113185320"
+      },
+      {
+       "id": "marble-grave-fence-v",
+       "name": "Marble grave fence V",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/e/ef/Marble_grave_fence_V.png/revision/latest/scale-to-width-down/64?cb=20201113185328"
+      },
+      {
+       "id": "marble-grave-fence-vi",
+       "name": "Marble grave fence VI",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/c/c6/Marble_grave_fence_VI.png/revision/latest?cb=20211225202022"
+      },
+      {
+       "id": "marble-grave-fence-vii",
+       "name": "Marble grave fence VII",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/3/36/Marble_grave_fence_VII.png/revision/latest?cb=20211225202044"
+      },
+      {
+       "id": "marble-grave-fence-viii",
+       "name": "Marble grave fence VIII",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/b/b8/Marble_grave_fence_VIII.png/revision/latest?cb=20211225202118"
+      },
+      {
+       "id": "stone-grave-fence",
+       "name": "Stone grave fence",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/e/ed/Stone_grave_fence_item.png/revision/latest?cb=20180703051715"
+      },
+      {
+       "id": "stone-grave-fence-ii",
+       "name": "Stone grave fence II",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/1/19/Stone_grave_fence_II_item.png/revision/latest?cb=20180703051714"
+      },
+      {
+       "id": "stone-grave-fence-iii",
+       "name": "Stone grave fence III",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/0/0f/Stone_grave_fence_III.png/revision/latest/scale-to-width-down/64?cb=20201113185249"
+      },
+      {
+       "id": "stone-grave-fence-iv",
+       "name": "Stone grave fence IV",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/8e/Stone_grave_fence_IV.png/revision/latest/scale-to-width-down/64?cb=20201113185258"
+      },
+      {
+       "id": "stone-grave-fence-v",
+       "name": "Stone grave fence V",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/4/48/Stone_grave_fence_V.png/revision/latest/scale-to-width-down/64?cb=20201113185302"
+      },
+      {
+       "id": "stone-grave-fence-vi",
+       "name": "Stone grave fence VI",
+       "note": ""
+      },
+      {
+       "id": "stone-grave-fence-vii",
+       "name": "Stone grave fence VII",
+       "note": ""
+      },
+      {
+       "id": "stone-grave-fence-viii",
+       "name": "Stone grave fence VIII",
+       "note": ""
+      },
+      {
+       "id": "wooden-grave-fence",
+       "name": "Wooden grave fence",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/graveyardkeeper_gamepedia_en/images/8/81/Wooden_grave_fence_item.png/revision/latest?cb=20180703051736"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

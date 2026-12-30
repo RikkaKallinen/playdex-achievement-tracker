@@ -43,6 +43,12 @@ wikis = {
     "slime-rancher-2": ("slimerancher.fandom.com", ["{name} SR2.png", "{name}SR2.png", "Icon{joined}SR2.png", "{name}.png"]),
     "planet-zoo": ("planetzoo.fandom.com", ["{name}.png"]),
     "planet-zoo-2": ("planetzoo.fandom.com", ["PZ2{joined} Zoopedia.webp", "{name}.png"]),
+    "grounded": ("grounded.wiki.gg", ["creaturecard {name}.png", "creaturecardgold {name}.png", "{name}.png"]),
+    "spiritfarer": ("spiritfarer.fandom.com", ["{name}.png"]),
+    "cult-of-the-lamb": ("cult-of-the-lamb.fandom.com", ["{name} form.png", "{name}.png"]),
+    "graveyard-keeper": ("graveyardkeeper.fandom.com", ["{name} item.png", "{name}.png"]),
+    "potion-permit": ("potion-permit.fandom.com", ["{name}.png"]),
+    "oxygen-not-included": ("oxygennotincluded.wiki.gg", ["{name}.png"]),
 }
 
 

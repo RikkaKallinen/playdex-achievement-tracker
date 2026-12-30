@@ -1,0 +1,2168 @@
+{
+ "game": "Grounded",
+ "source": "https://grounded.wiki.gg",
+ "lists": [
+  {
+   "id": "creature-cards",
+   "name": "Creature cards",
+   "about": "PEEP.R every creature",
+   "source": "https://grounded.wiki.gg/wiki/Creature_Cards_(Grounded)",
+   "groups": [
+    {
+     "name": "Neutral",
+     "items": [
+      {
+       "id": "red-worker-ant",
+       "name": "Red Worker Ant",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Red_Worker_Ant.png/64px-Creaturecard_Red_Worker_Ant.png?d15fef"
+      },
+      {
+       "id": "black-worker-ant",
+       "name": "Black Worker Ant",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Black_Worker_Ant.png/64px-Creaturecard_Black_Worker_Ant.png?af47a1"
+      },
+      {
+       "id": "ladybug",
+       "name": "Ladybug",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Ladybug.png/64px-Creaturecard_Ladybug.png?f08ff0"
+      },
+      {
+       "id": "bee",
+       "name": "Bee",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Bee.png/64px-Creaturecard_Bee.png?f54961"
+      },
+      {
+       "id": "firefly",
+       "name": "Firefly",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Firefly.png/64px-Creaturecard_Firefly.png?b5d643"
+      },
+      {
+       "id": "sickly-roly-poly",
+       "name": "Sickly Roly Poly",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Sickly_Roly_Poly.png/64px-Creaturecard_Sickly_Roly_Poly.png?c5e2fd"
+      },
+      {
+       "id": "roly-poly",
+       "name": "Roly Poly",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Roly_Poly.png/64px-Creaturecard_Roly_Poly.png?df1e29"
+      },
+      {
+       "id": "moth",
+       "name": "Moth",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Moth.png/64px-Creaturecard_Moth.png?b320f8"
+      }
+     ]
+    },
+    {
+     "name": "Angry",
+     "items": [
+      {
+       "id": "red-soldier-ant",
+       "name": "Red Soldier Ant",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Red_Soldier_Ant.png/64px-Creaturecard_Red_Soldier_Ant.png?5200f2"
+      },
+      {
+       "id": "lawn-mite",
+       "name": "Lawn Mite",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Lawn_Mite.png/64px-Creaturecard_Lawn_Mite.png?e85e38"
+      },
+      {
+       "id": "larva",
+       "name": "Larva",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Larva.png/64px-Creaturecard_Larva.png?129650"
+      },
+      {
+       "id": "ruz-t",
+       "name": "RUZ.T",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_RUZ.T.png/64px-Creaturecard_RUZ.T.png?9d7de5"
+      },
+      {
+       "id": "water-flea",
+       "name": "Water Flea",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Water_Flea.png/64px-Creaturecard_Water_Flea.png?d236ee"
+      },
+      {
+       "id": "orb-weaver-jr",
+       "name": "Orb Weaver Jr",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Orb_Weaver_Jr.png/64px-Creaturecard_Orb_Weaver_Jr.png?edd4d7"
+      },
+      {
+       "id": "spiderling",
+       "name": "Spiderling",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Spiderling.png/64px-Creaturecard_Spiderling.png?e3e729"
+      },
+      {
+       "id": "black-soldier-ant",
+       "name": "Black Soldier Ant",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Black_Soldier_Ant.png/64px-Creaturecard_Black_Soldier_Ant.png?869c79"
+      },
+      {
+       "id": "tayz-t",
+       "name": "TAYZ.T",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_TAYZ.T.png/64px-Creaturecard_TAYZ.T.png?dca508"
+      },
+      {
+       "id": "arc-r",
+       "name": "ARC.R",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_ARC.R.png/64px-Creaturecard_ARC.R.png?da5fbd"
+      },
+      {
+       "id": "mosquito",
+       "name": "Mosquito",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Mosquito.png/64px-Creaturecard_Mosquito.png?37fed8"
+      },
+      {
+       "id": "infected-weevil",
+       "name": "Infected Weevil",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Weevil.png/64px-Creaturecard_Infected_Weevil.png?8a52d2"
+      },
+      {
+       "id": "infected-mite",
+       "name": "Infected Mite",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Mite.png/64px-Creaturecard_Infected_Mite.png?8170ee"
+      },
+      {
+       "id": "infected-ladybug",
+       "name": "Infected Ladybug",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Ladybug.png/64px-Creaturecard_Infected_Ladybug.png?dbb0e7"
+      },
+      {
+       "id": "infected-larva",
+       "name": "Infected Larva",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Larva.png/64px-Creaturecard_Infected_Larva.png?af2dc6"
+      },
+      {
+       "id": "infected-gnat",
+       "name": "Infected Gnat",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Gnat.png/64px-Creaturecard_Infected_Gnat.png?3a4d83"
+      },
+      {
+       "id": "stinkbug",
+       "name": "Stinkbug",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Stinkbug.png/64px-Creaturecard_Stinkbug.png?4f9923"
+      },
+      {
+       "id": "orb-weaver",
+       "name": "Orb Weaver",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Orb_Weaver.png/64px-Creaturecard_Orb_Weaver.png?925be6"
+      },
+      {
+       "id": "diving-bell-spider",
+       "name": "Diving Bell Spider",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Diving_Bell_Spider.png/64px-Creaturecard_Diving_Bell_Spider.png?fdad44"
+      },
+      {
+       "id": "wolf-spider",
+       "name": "Wolf Spider",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Wolf_Spider.png/64px-Creaturecard_Wolf_Spider.png?e299ed"
+      },
+      {
+       "id": "bombardier-beetle",
+       "name": "Bombardier Beetle",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Bombardier_Beetle.png/64px-Creaturecard_Bombardier_Beetle.png?6990ee"
+      },
+      {
+       "id": "fire-worker-ant",
+       "name": "Fire Worker Ant",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Fire_Worker_Ant.png/64px-Creaturecard_Fire_Worker_Ant.png?7ddcbe"
+      },
+      {
+       "id": "fire-soldier-ant",
+       "name": "Fire Soldier Ant",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Fire_Soldier_Ant.png/64px-Creaturecard_Fire_Soldier_Ant.png?a0daef"
+      },
+      {
+       "id": "dust-mite",
+       "name": "Dust Mite",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Dust_Mite.png/64px-Creaturecard_Dust_Mite.png?ff87d6"
+      },
+      {
+       "id": "ladybird-larva",
+       "name": "Ladybird Larva",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Ladybird_Larva.png/64px-Creaturecard_Ladybird_Larva.png?2f69ac"
+      },
+      {
+       "id": "antlion",
+       "name": "Antlion",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Antlion.png/64px-Creaturecard_Antlion.png?db90f9"
+      },
+      {
+       "id": "termite-worker",
+       "name": "Termite Worker",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Termite_Worker.png/64px-Creaturecard_Termite_Worker.png?3fc21c"
+      },
+      {
+       "id": "termite-soldier",
+       "name": "Termite Soldier",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Termite_Soldier.png/64px-Creaturecard_Termite_Soldier.png?89b6be"
+      },
+      {
+       "id": "termite-king",
+       "name": "Termite King",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Termite_King.png/64px-Creaturecard_Termite_King.png?a0f6ed"
+      },
+      {
+       "id": "black-ox-beetle",
+       "name": "Black Ox Beetle",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Black_Ox_Beetle.png/64px-Creaturecard_Black_Ox_Beetle.png?a8b83c"
+      },
+      {
+       "id": "ladybird",
+       "name": "Ladybird",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Ladybird.png/64px-Creaturecard_Ladybird.png?a99887"
+      },
+      {
+       "id": "green-shield-bug",
+       "name": "Green Shield Bug",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Green_Shield_Bug.png/64px-Creaturecard_Green_Shield_Bug.png?b10f84"
+      },
+      {
+       "id": "infected-wolf-spider",
+       "name": "Infected Wolf Spider",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Wolf_Spider.png/64px-Creaturecard_Infected_Wolf_Spider.png?8df71c"
+      },
+      {
+       "id": "black-widow",
+       "name": "Black Widow",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Black_Widow.png/64px-Creaturecard_Black_Widow.png?84b4b6"
+      },
+      {
+       "id": "spiny-water-flea",
+       "name": "Spiny Water Flea",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Spiny_Water_Flea.png/64px-Creaturecard_Spiny_Water_Flea.png?51a378"
+      },
+      {
+       "id": "tiger-mosquito",
+       "name": "Tiger Mosquito",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Tiger_Mosquito.png/64px-Creaturecard_Tiger_Mosquito.png?5c272d"
+      },
+      {
+       "id": "tick",
+       "name": "Tick",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Tick.png/64px-Creaturecard_Tick.png?49a3ed"
+      },
+      {
+       "id": "black-widowling",
+       "name": "Black Widowling",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Black_Widowling.png/64px-Creaturecard_Black_Widowling.png?84da62"
+      },
+      {
+       "id": "wasp",
+       "name": "Wasp",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Wasp.png/64px-Creaturecard_Wasp.png?871526"
+      },
+      {
+       "id": "wasp-drone",
+       "name": "Wasp Drone",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Wasp_Drone.png/64px-Creaturecard_Wasp_Drone.png?cee32b"
+      },
+      {
+       "id": "assistant-manager",
+       "name": "Assistant Manager",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Assistant_Manager.png/64px-Creaturecard_Assistant_Manager.png?7a616b"
+      },
+      {
+       "id": "hedge-broodmother",
+       "name": "Hedge Broodmother",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Hedge_Broodmother.png/64px-Creaturecard_Hedge_Broodmother.png?298da2"
+      },
+      {
+       "id": "mant",
+       "name": "Mant",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Mant.png/64px-Creaturecard_Mant.png?d79fc7"
+      },
+      {
+       "id": "orchid-mantis",
+       "name": "Orchid Mantis",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Orchid_Mantis.png/64px-Creaturecard_Orchid_Mantis.png?9a3000"
+      },
+      {
+       "id": "director-schmector",
+       "name": "Director Schmector",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Director_Schmector.png/64px-Creaturecard_Director_Schmector.png?46e2c6"
+      },
+      {
+       "id": "wasp-queen",
+       "name": "Wasp Queen",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Wasp_Queen.png/64px-Creaturecard_Wasp_Queen.png?a5f348"
+      },
+      {
+       "id": "infected-broodmother",
+       "name": "Infected Broodmother",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Broodmother.png/64px-Creaturecard_Infected_Broodmother.png?307d81"
+      }
+     ]
+    },
+    {
+     "name": "Harmless",
+     "items": [
+      {
+       "id": "aphid",
+       "name": "Aphid",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Aphid.png/64px-Creaturecard_Aphid.png?817e94"
+      },
+      {
+       "id": "weevil",
+       "name": "Weevil",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Weevil.png/64px-Creaturecard_Weevil.png?b2d56e"
+      },
+      {
+       "id": "grub",
+       "name": "Grub",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Grub.png/64px-Creaturecard_Grub.png?33de4a"
+      },
+      {
+       "id": "gnat",
+       "name": "Gnat",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Gnat.png/64px-Creaturecard_Gnat.png?8caaca"
+      },
+      {
+       "id": "meaty-gnat",
+       "name": "Meaty Gnat",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Meaty_Gnat.png/64px-Creaturecard_Meaty_Gnat.png?6af643"
+      },
+      {
+       "id": "tadpole",
+       "name": "Tadpole",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Tadpole.png/64px-Creaturecard_Tadpole.png?419f22"
+      },
+      {
+       "id": "water-boatman",
+       "name": "Water Boatman",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Water_Boatman.png/64px-Creaturecard_Water_Boatman.png?8bf023"
+      },
+      {
+       "id": "scarab",
+       "name": "Scarab",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Scarab.png/64px-Creaturecard_Scarab.png?4d6dc0"
+      }
+     ]
+    },
+    {
+     "name": "Dimensional Anomalies",
+     "items": [
+      {
+       "id": "infected-ant",
+       "name": "Infected Ant",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Ant.png/64px-Creaturecard_Infected_Ant.png?142417"
+      },
+      {
+       "id": "infected-soldier-ant",
+       "name": "Infected Soldier Ant",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Soldier_Ant.png/64px-Creaturecard_Infected_Soldier_Ant.png?19349e"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gold-cards",
+   "name": "Gold cards",
+   "about": "Find every creature's gold card",
+   "source": "https://grounded.wiki.gg/wiki/Creature_Cards_(Grounded)",
+   "groups": [
+    {
+     "name": "Neutral",
+     "items": [
+      {
+       "id": "red-worker-ant",
+       "name": "Red Worker Ant",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Red_Worker_Ant.png/64px-Creaturecard_Red_Worker_Ant.png?d15fef"
+      },
+      {
+       "id": "black-worker-ant",
+       "name": "Black Worker Ant",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Black_Worker_Ant.png/64px-Creaturecard_Black_Worker_Ant.png?af47a1"
+      },
+      {
+       "id": "ladybug",
+       "name": "Ladybug",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Ladybug.png/64px-Creaturecard_Ladybug.png?f08ff0"
+      },
+      {
+       "id": "bee",
+       "name": "Bee",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Bee.png/64px-Creaturecard_Bee.png?f54961"
+      },
+      {
+       "id": "firefly",
+       "name": "Firefly",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Firefly.png/64px-Creaturecard_Firefly.png?b5d643"
+      },
+      {
+       "id": "sickly-roly-poly",
+       "name": "Sickly Roly Poly",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Sickly_Roly_Poly.png/64px-Creaturecard_Sickly_Roly_Poly.png?c5e2fd"
+      },
+      {
+       "id": "roly-poly",
+       "name": "Roly Poly",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Roly_Poly.png/64px-Creaturecard_Roly_Poly.png?df1e29"
+      },
+      {
+       "id": "moth",
+       "name": "Moth",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Moth.png/64px-Creaturecard_Moth.png?b320f8"
+      }
+     ]
+    },
+    {
+     "name": "Angry",
+     "items": [
+      {
+       "id": "red-soldier-ant",
+       "name": "Red Soldier Ant",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Red_Soldier_Ant.png/64px-Creaturecard_Red_Soldier_Ant.png?5200f2"
+      },
+      {
+       "id": "lawn-mite",
+       "name": "Lawn Mite",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Lawn_Mite.png/64px-Creaturecard_Lawn_Mite.png?e85e38"
+      },
+      {
+       "id": "larva",
+       "name": "Larva",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Larva.png/64px-Creaturecard_Larva.png?129650"
+      },
+      {
+       "id": "ruz-t",
+       "name": "RUZ.T",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_RUZ.T.png/64px-Creaturecard_RUZ.T.png?9d7de5"
+      },
+      {
+       "id": "water-flea",
+       "name": "Water Flea",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Water_Flea.png/64px-Creaturecard_Water_Flea.png?d236ee"
+      },
+      {
+       "id": "orb-weaver-jr",
+       "name": "Orb Weaver Jr",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Orb_Weaver_Jr.png/64px-Creaturecard_Orb_Weaver_Jr.png?edd4d7"
+      },
+      {
+       "id": "spiderling",
+       "name": "Spiderling",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Spiderling.png/64px-Creaturecard_Spiderling.png?e3e729"
+      },
+      {
+       "id": "black-soldier-ant",
+       "name": "Black Soldier Ant",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Black_Soldier_Ant.png/64px-Creaturecard_Black_Soldier_Ant.png?869c79"
+      },
+      {
+       "id": "tayz-t",
+       "name": "TAYZ.T",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_TAYZ.T.png/64px-Creaturecard_TAYZ.T.png?dca508"
+      },
+      {
+       "id": "arc-r",
+       "name": "ARC.R",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_ARC.R.png/64px-Creaturecard_ARC.R.png?da5fbd"
+      },
+      {
+       "id": "mosquito",
+       "name": "Mosquito",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Mosquito.png/64px-Creaturecard_Mosquito.png?37fed8"
+      },
+      {
+       "id": "infected-weevil",
+       "name": "Infected Weevil",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Weevil.png/64px-Creaturecard_Infected_Weevil.png?8a52d2"
+      },
+      {
+       "id": "infected-mite",
+       "name": "Infected Mite",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Mite.png/64px-Creaturecard_Infected_Mite.png?8170ee"
+      },
+      {
+       "id": "infected-ladybug",
+       "name": "Infected Ladybug",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Ladybug.png/64px-Creaturecard_Infected_Ladybug.png?dbb0e7"
+      },
+      {
+       "id": "infected-larva",
+       "name": "Infected Larva",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Larva.png/64px-Creaturecard_Infected_Larva.png?af2dc6"
+      },
+      {
+       "id": "infected-gnat",
+       "name": "Infected Gnat",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Gnat.png/64px-Creaturecard_Infected_Gnat.png?3a4d83"
+      },
+      {
+       "id": "stinkbug",
+       "name": "Stinkbug",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Stinkbug.png/64px-Creaturecard_Stinkbug.png?4f9923"
+      },
+      {
+       "id": "orb-weaver",
+       "name": "Orb Weaver",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Orb_Weaver.png/64px-Creaturecard_Orb_Weaver.png?925be6"
+      },
+      {
+       "id": "diving-bell-spider",
+       "name": "Diving Bell Spider",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Diving_Bell_Spider.png/64px-Creaturecard_Diving_Bell_Spider.png?fdad44"
+      },
+      {
+       "id": "wolf-spider",
+       "name": "Wolf Spider",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Wolf_Spider.png/64px-Creaturecard_Wolf_Spider.png?e299ed"
+      },
+      {
+       "id": "bombardier-beetle",
+       "name": "Bombardier Beetle",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Bombardier_Beetle.png/64px-Creaturecard_Bombardier_Beetle.png?6990ee"
+      },
+      {
+       "id": "fire-worker-ant",
+       "name": "Fire Worker Ant",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Fire_Worker_Ant.png/64px-Creaturecard_Fire_Worker_Ant.png?7ddcbe"
+      },
+      {
+       "id": "fire-soldier-ant",
+       "name": "Fire Soldier Ant",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Fire_Soldier_Ant.png/64px-Creaturecard_Fire_Soldier_Ant.png?a0daef"
+      },
+      {
+       "id": "dust-mite",
+       "name": "Dust Mite",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Dust_Mite.png/64px-Creaturecard_Dust_Mite.png?ff87d6"
+      },
+      {
+       "id": "ladybird-larva",
+       "name": "Ladybird Larva",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Ladybird_Larva.png/64px-Creaturecard_Ladybird_Larva.png?2f69ac"
+      },
+      {
+       "id": "antlion",
+       "name": "Antlion",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Antlion.png/64px-Creaturecard_Antlion.png?db90f9"
+      },
+      {
+       "id": "termite-worker",
+       "name": "Termite Worker",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Termite_Worker.png/64px-Creaturecard_Termite_Worker.png?3fc21c"
+      },
+      {
+       "id": "termite-soldier",
+       "name": "Termite Soldier",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Termite_Soldier.png/64px-Creaturecard_Termite_Soldier.png?89b6be"
+      },
+      {
+       "id": "termite-king",
+       "name": "Termite King",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Termite_King.png/64px-Creaturecard_Termite_King.png?a0f6ed"
+      },
+      {
+       "id": "black-ox-beetle",
+       "name": "Black Ox Beetle",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Black_Ox_Beetle.png/64px-Creaturecard_Black_Ox_Beetle.png?a8b83c"
+      },
+      {
+       "id": "ladybird",
+       "name": "Ladybird",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Ladybird.png/64px-Creaturecard_Ladybird.png?a99887"
+      },
+      {
+       "id": "green-shield-bug",
+       "name": "Green Shield Bug",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Green_Shield_Bug.png/64px-Creaturecard_Green_Shield_Bug.png?b10f84"
+      },
+      {
+       "id": "infected-wolf-spider",
+       "name": "Infected Wolf Spider",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Wolf_Spider.png/64px-Creaturecard_Infected_Wolf_Spider.png?8df71c"
+      },
+      {
+       "id": "black-widow",
+       "name": "Black Widow",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Black_Widow.png/64px-Creaturecard_Black_Widow.png?84b4b6"
+      },
+      {
+       "id": "spiny-water-flea",
+       "name": "Spiny Water Flea",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Spiny_Water_Flea.png/64px-Creaturecard_Spiny_Water_Flea.png?51a378"
+      },
+      {
+       "id": "tiger-mosquito",
+       "name": "Tiger Mosquito",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Tiger_Mosquito.png/64px-Creaturecard_Tiger_Mosquito.png?5c272d"
+      },
+      {
+       "id": "tick",
+       "name": "Tick",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Tick.png/64px-Creaturecard_Tick.png?49a3ed"
+      },
+      {
+       "id": "black-widowling",
+       "name": "Black Widowling",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Black_Widowling.png/64px-Creaturecard_Black_Widowling.png?84da62"
+      },
+      {
+       "id": "wasp",
+       "name": "Wasp",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Wasp.png/64px-Creaturecard_Wasp.png?871526"
+      },
+      {
+       "id": "wasp-drone",
+       "name": "Wasp Drone",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Wasp_Drone.png/64px-Creaturecard_Wasp_Drone.png?cee32b"
+      },
+      {
+       "id": "assistant-manager",
+       "name": "Assistant Manager",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Assistant_Manager.png/64px-Creaturecard_Assistant_Manager.png?7a616b"
+      },
+      {
+       "id": "hedge-broodmother",
+       "name": "Hedge Broodmother",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Hedge_Broodmother.png/64px-Creaturecard_Hedge_Broodmother.png?298da2"
+      },
+      {
+       "id": "mant",
+       "name": "Mant",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Mant.png/64px-Creaturecard_Mant.png?d79fc7"
+      },
+      {
+       "id": "orchid-mantis",
+       "name": "Orchid Mantis",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Orchid_Mantis.png/64px-Creaturecard_Orchid_Mantis.png?9a3000"
+      },
+      {
+       "id": "director-schmector",
+       "name": "Director Schmector",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Director_Schmector.png/64px-Creaturecard_Director_Schmector.png?46e2c6"
+      },
+      {
+       "id": "wasp-queen",
+       "name": "Wasp Queen",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Wasp_Queen.png/64px-Creaturecard_Wasp_Queen.png?a5f348"
+      },
+      {
+       "id": "infected-broodmother",
+       "name": "Infected Broodmother",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Broodmother.png/64px-Creaturecard_Infected_Broodmother.png?307d81"
+      },
+      {
+       "id": "koi-fish",
+       "name": "Koi Fish",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecardgold_Koi_Fish.png/64px-Creaturecardgold_Koi_Fish.png?15b4dd"
+      }
+     ]
+    },
+    {
+     "name": "Harmless",
+     "items": [
+      {
+       "id": "aphid",
+       "name": "Aphid",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Aphid.png/64px-Creaturecard_Aphid.png?817e94"
+      },
+      {
+       "id": "weevil",
+       "name": "Weevil",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Weevil.png/64px-Creaturecard_Weevil.png?b2d56e"
+      },
+      {
+       "id": "grub",
+       "name": "Grub",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Grub.png/64px-Creaturecard_Grub.png?33de4a"
+      },
+      {
+       "id": "gnat",
+       "name": "Gnat",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Gnat.png/64px-Creaturecard_Gnat.png?8caaca"
+      },
+      {
+       "id": "meaty-gnat",
+       "name": "Meaty Gnat",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Meaty_Gnat.png/64px-Creaturecard_Meaty_Gnat.png?6af643"
+      },
+      {
+       "id": "tadpole",
+       "name": "Tadpole",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Tadpole.png/64px-Creaturecard_Tadpole.png?419f22"
+      },
+      {
+       "id": "water-boatman",
+       "name": "Water Boatman",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Water_Boatman.png/64px-Creaturecard_Water_Boatman.png?8bf023"
+      },
+      {
+       "id": "scarab",
+       "name": "Scarab",
+       "note": "",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Scarab.png/64px-Creaturecard_Scarab.png?4d6dc0"
+      },
+      {
+       "id": "red-ant-queen",
+       "name": "Red Ant Queen",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecardgold_Red_Ant_Queen.png/64px-Creaturecardgold_Red_Ant_Queen.png?198491"
+      },
+      {
+       "id": "baby-red-ant",
+       "name": "Baby Red Ant",
+       "note": "Tier 1",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecardgold_Baby_Red_Ant.png/64px-Creaturecardgold_Baby_Red_Ant.png?40b29f"
+      },
+      {
+       "id": "baby-black-ant",
+       "name": "Baby Black Ant",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecardgold_Baby_Black_Ant.png/64px-Creaturecardgold_Baby_Black_Ant.png?f2e524"
+      },
+      {
+       "id": "baby-fire-ant",
+       "name": "Baby Fire Ant",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecardgold_Baby_Fire_Ant.png/64px-Creaturecardgold_Baby_Fire_Ant.png?85bd80"
+      },
+      {
+       "id": "black-ant-queen",
+       "name": "Black Ant Queen",
+       "note": "Tier 2",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecardgold_Black_Ant_Queen.png/64px-Creaturecardgold_Black_Ant_Queen.png?2d1c5f"
+      },
+      {
+       "id": "fire-ant-queen",
+       "name": "Fire Ant Queen",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecardgold_Fire_Ant_Queen.png/64px-Creaturecardgold_Fire_Ant_Queen.png?a8733a"
+      },
+      {
+       "id": "crow",
+       "name": "Crow",
+       "note": "Boss",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Crow.png/64px-Creaturecard_Crow.png?c764b2"
+      }
+     ]
+    },
+    {
+     "name": "Dimensional Anomalies",
+     "items": [
+      {
+       "id": "infected-ant",
+       "name": "Infected Ant",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Ant.png/64px-Creaturecard_Infected_Ant.png?142417"
+      },
+      {
+       "id": "infected-soldier-ant",
+       "name": "Infected Soldier Ant",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecard_Infected_Soldier_Ant.png/64px-Creaturecard_Infected_Soldier_Ant.png?19349e"
+      },
+      {
+       "id": "infected-ant-queen",
+       "name": "Infected Ant Queen",
+       "note": "Tier 3",
+       "image": "https://grounded.wiki.gg/images/thumb/Creaturecardgold_Infected_Ant_Queen.png/64px-Creaturecardgold_Infected_Ant_Queen.png?283026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "milk-molars",
+   "name": "Milk Molars",
+   "about": "Crack every Milk Molar",
+   "pictures": false,
+   "source": "https://grounded.wiki.gg/wiki/Milk_Molars_(Grounded)",
+   "groups": [
+    {
+     "name": "Anthills",
+     "items": [
+      {
+       "id": "anthills-1",
+       "name": "Anthills #1",
+       "note": "The part of the cave near the Oak Lab that leads to the Old Anthill."
+      },
+      {
+       "id": "anthills-2",
+       "name": "Anthills #2",
+       "note": "In one of the main chambers of the Red Anthill near the entrance under a dirt shelf."
+      },
+      {
+       "id": "anthills-3",
+       "name": "Anthills #3",
+       "note": "Behind a bombable wall in the Black Anthill right of a sector B entrance."
+      },
+      {
+       "id": "anthills-4",
+       "name": "Anthills #4",
+       "note": "Inside a small cave chamber in the Black Anthill that requires sector B access."
+      },
+      {
+       "id": "anthills-5",
+       "name": "Anthills #5",
+       "note": "Inside a chamber of the Fire Anthill in a root above the Chewed Gum. |}"
+      }
+     ]
+    },
+    {
+     "name": "BBQ Spill",
+     "items": [
+      {
+       "id": "bbq-spill-1",
+       "name": "BBQ Spill #1",
+       "note": "Inside the charcoal bag near the base of the pile of charcoal. |}"
+      }
+     ]
+    },
+    {
+     "name": "Brawny Boy Bin",
+     "items": [
+      {
+       "id": "brawny-boy-bin-1",
+       "name": "Brawny Boy Bin #1",
+       "note": "A small crevice in-between a \"Onyx\" computer system and the wall of the bin. Located directly left of the Brawny Boy Bin Entrance."
+      },
+      {
+       "id": "brawny-boy-bin-2",
+       "name": "Brawny Boy Bin #2",
+       "note": "In the far lower-left side of the Brawny Boy Bin, behind the Black Widow in the area."
+      },
+      {
+       "id": "brawny-boy-bin-3",
+       "name": "Brawny Boy Bin #3",
+       "note": "On the floor of the bin, behind the large pile of books and other various items that leads to the Large Disassembled TAYZ.T."
+      },
+      {
+       "id": "brawny-boy-bin-4",
+       "name": "Brawny Boy Bin #4",
+       "note": "Beneath the Large Disassembled TAYZ.T inside the fan blades. |}"
+      }
+     ]
+    },
+    {
+     "name": "Caves",
+     "items": [
+      {
+       "id": "caves-1",
+       "name": "Caves #1",
+       "note": "Inside the cave under Plank Cliff next to the Wolf Spider. |}"
+      }
+     ]
+    },
+    {
+     "name": "Flower Bed",
+     "items": [
+      {
+       "id": "flower-bed-1",
+       "name": "Flower Bed #1",
+       "note": "On the eastern-most section of the Flower Bed against the stone wall."
+      },
+      {
+       "id": "flower-bed-2",
+       "name": "Flower Bed #2",
+       "note": "In the upper Flower Bed against the stone wall behind the floating log in the pond."
+      },
+      {
+       "id": "flower-bed-3",
+       "name": "Flower Bed #3",
+       "note": "On a brick located on the stone wall in the upper Flower Bed. Requires to be built up to or by jumping down from the Upper Grasslands above. |}"
+      }
+     ]
+    },
+    {
+     "name": "Grasslands",
+     "items": [
+      {
+       "id": "grasslands-1",
+       "name": "Grasslands #1",
+       "note": "Inside a puddle behind the Frankenline against the stone wall."
+      },
+      {
+       "id": "grasslands-2",
+       "name": "Grasslands #2",
+       "note": "Under the porch near a Wolf Spider spawn behind the Billy Hog Tray near the Fallen Oak Branch."
+      },
+      {
+       "id": "grasslands-3",
+       "name": "Grasslands #3",
+       "note": "Inside the Upper Yard Ascent. |}"
+      }
+     ]
+    },
+    {
+     "name": "Haze",
+     "items": [
+      {
+       "id": "haze-1",
+       "name": "Haze #1",
+       "note": "Inside a ravine below the Field Station of the area."
+      },
+      {
+       "id": "haze-2",
+       "name": "Haze #2",
+       "note": "Inside a ravine near the stepping stone area. |}"
+      }
+     ]
+    },
+    {
+     "name": "Hedge",
+     "items": [
+      {
+       "id": "hedge-1",
+       "name": "Hedge #1",
+       "note": "Inside some lab wreckage behind the Hedge Lab."
+      },
+      {
+       "id": "hedge-2",
+       "name": "Hedge #2",
+       "note": "In the farthest corner of the Hedge on the ground."
+      },
+      {
+       "id": "hedge-3",
+       "name": "Hedge #3",
+       "note": "Under the electric plug in the outskirts of the Hedge."
+      },
+      {
+       "id": "hedge-4",
+       "name": "Hedge #4",
+       "note": "On top of the Apricop Punch-O."
+      },
+      {
+       "id": "hedge-5",
+       "name": "Hedge #5",
+       "note": "On the roof of the Hedge Lab storage room."
+      },
+      {
+       "id": "hedge-6",
+       "name": "Hedge #6",
+       "note": "Below the Lab Outpost that holds the Broodmother BLT recipe. |}"
+      }
+     ]
+    },
+    {
+     "name": "Koi Pond",
+     "items": [
+      {
+       "id": "koi-pond-1",
+       "name": "Koi Pond #1",
+       "note": "Under the net against a sunken log in the pond."
+      },
+      {
+       "id": "koi-pond-2",
+       "name": "Koi Pond #2",
+       "note": "Inside a pond cave against the northern stone wall nearest to the pagoda."
+      },
+      {
+       "id": "koi-pond-3",
+       "name": "Koi Pond #3",
+       "note": "Inside the cave that connects the Koi Pond to the Oak Lab."
+      },
+      {
+       "id": "koi-pond-4",
+       "name": "Koi Pond #4",
+       "note": "On top of the left-most small berry bush."
+      },
+      {
+       "id": "koi-pond-5",
+       "name": "Koi Pond #5",
+       "note": "Inside the stone wall around the pond, on the right-most corner via a crevice under the upper stones."
+      },
+      {
+       "id": "koi-pond-6",
+       "name": "Koi Pond #6",
+       "note": "On the top of the Castle Moldorc Playset."
+      },
+      {
+       "id": "koi-pond-7",
+       "name": "Koi Pond #7",
+       "note": "Next to the Mysterious Lab."
+      },
+      {
+       "id": "koi-pond-8",
+       "name": "Koi Pond #8",
+       "note": "Inside the inactive waterfall stones, surrounded by 2 Black Ox Beetles. It can be entered via crevices near the inactive metal water dispenser. |}"
+      }
+     ]
+    },
+    {
+     "name": "Oak Hill",
+     "items": [
+      {
+       "id": "oak-hill-1",
+       "name": "Oak Hill #1",
+       "note": "Behind a Wolf Spider spawn on the north side of the tree in-between some roots."
+      },
+      {
+       "id": "oak-hill-2",
+       "name": "Oak Hill #2",
+       "note": "Underneath the Welp Flavordrink. |}"
+      }
+     ]
+    },
+    {
+     "name": "Picnic Table",
+     "items": [
+      {
+       "id": "picnic-table-1",
+       "name": "Picnic Table #1",
+       "note": "Inside the lunch box on the seat of the table."
+      },
+      {
+       "id": "picnic-table-2",
+       "name": "Picnic Table #2",
+       "note": "Inside the Milk Molar Bottle. |}"
+      }
+     ]
+    },
+    {
+     "name": "Pond Depths",
+     "items": [
+      {
+       "id": "pond-depths-1",
+       "name": "Pond Depths #1",
+       "note": "Inside the wreckage that holds the breaker for the Pond Lab. |}"
+      }
+     ]
+    },
+    {
+     "name": "Sandbox",
+     "items": [
+      {
+       "id": "sandbox-1",
+       "name": "Sandbox #1",
+       "note": "Inside the chest in the moat of the sandcastle. Requires the Melted Moat Key."
+      },
+      {
+       "id": "sandbox-2",
+       "name": "Sandbox #2",
+       "note": "On top of the sandcastle."
+      },
+      {
+       "id": "sandbox-3",
+       "name": "Sandbox #3",
+       "note": "Next to the sandbox, on the west side. |}"
+      }
+     ]
+    },
+    {
+     "name": "Shed Surroundings",
+     "items": [
+      {
+       "id": "shed-surroundings-1",
+       "name": "Shed Surroundings #1",
+       "note": "Inside a busted pipe hanging over one of the trenches near the back of the grill."
+      },
+      {
+       "id": "shed-surroundings-2",
+       "name": "Shed Surroundings #2",
+       "note": "Left of the Abandoned Gardening Glove on a ledge inside a trench."
+      },
+      {
+       "id": "shed-surroundings-3",
+       "name": "Shed Surroundings #3",
+       "note": "On the bike near the Woodpile, stuck in-between the two pedals."
+      },
+      {
+       "id": "shed-surroundings-4",
+       "name": "Shed Surroundings #4",
+       "note": "In the east most section under the sheds deck with many broken pot pieces. Near the Infected Wolf Spider spawn if the Haze is sealed. |}"
+      }
+     ]
+    },
+    {
+     "name": "Trash Heap",
+     "items": [
+      {
+       "id": "trash-heap-1",
+       "name": "Trash Heap #1",
+       "note": "Behind the yoked girth figure container to the north-east of the Black Anthill."
+      },
+      {
+       "id": "trash-heap-2",
+       "name": "Trash Heap #2",
+       "note": "Inside a blue cup on top of the standing trash can."
+      },
+      {
+       "id": "trash-heap-3",
+       "name": "Trash Heap #3",
+       "note": "On the wooden support pillar in front of the Undershed Entrance."
+      },
+      {
+       "id": "trash-heap-4",
+       "name": "Trash Heap #4",
+       "note": "At the end of the large ravine full of Orb Weavers."
+      },
+      {
+       "id": "trash-heap-5",
+       "name": "Trash Heap #5",
+       "note": "On top of a wooden support beam above the Undershed Lab side of the Undershed Sinkhole. It can be reached via a fallen wooden pillar on the right side of the Undershed Lab section of the biome."
+      },
+      {
+       "id": "trash-heap-6",
+       "name": "Trash Heap #6",
+       "note": "A wooden pillar on the left side of the Undershed Lab section of the biome."
+      },
+      {
+       "id": "trash-heap-7",
+       "name": "Trash Heap #7",
+       "note": "In the far right corner of the back of the biome, near the Undershed Lab against the wall. |}"
+      }
+     ]
+    },
+    {
+     "name": "Upper Grasslands",
+     "items": [
+      {
+       "id": "upper-grasslands-1",
+       "name": "Upper Grasslands #1",
+       "note": "Behind a leaf against the brick wall behind the JavaMatic."
+      },
+      {
+       "id": "upper-grasslands-2",
+       "name": "Upper Grasslands #2",
+       "note": "On the rim of the tire in the middle of the area."
+      },
+      {
+       "id": "upper-grasslands-3",
+       "name": "Upper Grasslands #3",
+       "note": "2 Molars. inside the chest inside the tire. Requires the Sticky Key."
+      },
+      {
+       "id": "upper-grasslands-4",
+       "name": "Upper Grasslands #4",
+       "note": "Inside the highest open drawer of the toolbox."
+      },
+      {
+       "id": "upper-grasslands-5",
+       "name": "Upper Grasslands #5",
+       "note": "Inside a tipped flower pot behind the Lawnmower."
+      },
+      {
+       "id": "upper-grasslands-6",
+       "name": "Upper Grasslands #6",
+       "note": "5 Molars. Inside a half-sunken Milk Molar Bottle near the Christy Doll Car. The entrance to it is located directly south of the bottle below its lid. Requires a tier 3 chopping tool."
+      },
+      {
+       "id": "upper-grasslands-7",
+       "name": "Upper Grasslands #7",
+       "note": "In the open ravine near the Stump that leads to the Fire Anthill."
+      },
+      {
+       "id": "upper-grasslands-8",
+       "name": "Upper Grasslands #8",
+       "note": "On the top of roof of the fallen section of the Stump"
+      },
+      {
+       "id": "upper-grasslands-9",
+       "name": "Upper Grasslands #9",
+       "note": "On the north side of the Stump in a small crevice slightly high in it."
+      },
+      {
+       "id": "upper-grasslands-10",
+       "name": "Upper Grasslands #10",
+       "note": "Under the roots of the Stump, near the waterlogged section."
+      },
+      {
+       "id": "upper-grasslands-11",
+       "name": "Upper Grasslands #11",
+       "note": "In the Stump Lab Outpost."
+      },
+      {
+       "id": "upper-grasslands-12",
+       "name": "Upper Grasslands #12",
+       "note": "In the lower sections of the fallen ladder."
+      },
+      {
+       "id": "upper-grasslands-13",
+       "name": "Upper Grasslands #13",
+       "note": "On a small bar near the top of the fallen ladder."
+      },
+      {
+       "id": "upper-grasslands-14",
+       "name": "Upper Grasslands #14",
+       "note": "On the handles of the Wheelbarrow."
+      },
+      {
+       "id": "upper-grasslands-15",
+       "name": "Upper Grasslands #15",
+       "note": "In the Ladybird Larva Burrow on a dirt shelf in the center of it."
+      },
+      {
+       "id": "upper-grasslands-16",
+       "name": "Upper Grasslands #16",
+       "note": "In the Ladybird Larva Burrow, in a small section in the main chamber closet to the Northen Grasslands entrance."
+      },
+      {
+       "id": "upper-grasslands-17",
+       "name": "Upper Grasslands #17",
+       "note": "In the Termite Den, in a dead end via taking the right tunnel inside the main chamber of the den."
+      },
+      {
+       "id": "upper-grasslands-18",
+       "name": "Upper Grasslands #18",
+       "note": "In the Black Widow Cave near the east side of the sheds decking. Requires a Bratburst to enter."
+      },
+      {
+       "id": "upper-grasslands-19",
+       "name": "Upper Grasslands #19",
+       "note": "At the end of the Bomb Cave. Requires a tier 3 chopping tool."
+      },
+      {
+       "id": "upper-grasslands-20",
+       "name": "Upper Grasslands #20",
+       "note": "In the Ball Cave on a dirt ledge. It is reached via balancing on a ball in the cave and moving it to the ledge. |}"
+      }
+     ]
+    },
+    {
+     "name": "Woodpile",
+     "items": [
+      {
+       "id": "woodpile-1",
+       "name": "Woodpile #1",
+       "note": "Under the tarp of the woodpile guarded by Spiderlings. |}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mega-milk-molars",
+   "name": "Mega Milk Molars",
+   "about": "Crack every Mega Milk Molar",
+   "pictures": false,
+   "source": "https://grounded.wiki.gg/wiki/Milk_Molars_(Grounded)",
+   "groups": [
+    {
+     "name": "Anthills",
+     "items": [
+      {
+       "id": "anthills-1",
+       "name": "Anthills #1",
+       "note": "Inside a room full of mushrooms in the Black Anthill that requires a bomb to destroy a rock."
+      },
+      {
+       "id": "anthills-2",
+       "name": "Anthills #2",
+       "note": "Inside the chamber in the Black Anthill that leads to the Assistant Manager arena in the corner."
+      },
+      {
+       "id": "anthills-3",
+       "name": "Anthills #3",
+       "note": "Inside the Fire Anthill in the roof a room on a dirt cliff that can be reached via some parkour on the roots."
+      },
+      {
+       "id": "anthills-4",
+       "name": "Anthills #4",
+       "note": "In a corridor of the Fire Anthill, near the center of the cave system."
+      },
+      {
+       "id": "anthills-5",
+       "name": "Anthills #5",
+       "note": "Inside the Fire Anthill behind a Cracked Rock. |}"
+      }
+     ]
+    },
+    {
+     "name": "BBQ Spill",
+     "items": [
+      {
+       "id": "bbq-spill-1",
+       "name": "BBQ Spill #1",
+       "note": "Behind the lid of the grill near the 2 Wolf Spider spawns."
+      },
+      {
+       "id": "bbq-spill-2",
+       "name": "BBQ Spill #2",
+       "note": "Inside the tipped grill behind some burning charcoal. |}"
+      }
+     ]
+    },
+    {
+     "name": "Caves",
+     "items": [
+      {
+       "id": "caves-1",
+       "name": "Caves #1",
+       "note": "Inside the Larva Cave inside the underwater section near the Field Station."
+      },
+      {
+       "id": "caves-2",
+       "name": "Caves #2",
+       "note": "On top of the Jabby Cola."
+      },
+      {
+       "id": "caves-3",
+       "name": "Caves #3",
+       "note": "In the smaller portion of the Grasslands against the Hedge with the molar being against the stone wall near the fence."
+      },
+      {
+       "id": "caves-4",
+       "name": "Caves #4",
+       "note": "In the upper northeastern section of the stone border of the pond behind the pagoda. |}"
+      }
+     ]
+    },
+    {
+     "name": "Haze",
+     "items": [
+      {
+       "id": "haze-1",
+       "name": "Haze #1",
+       "note": "Inside a ravine behind Rake Rock Point and near the porch."
+      },
+      {
+       "id": "haze-2",
+       "name": "Haze #2",
+       "note": "Inside a ravine near the end handle of the rake."
+      },
+      {
+       "id": "haze-3",
+       "name": "Haze #3",
+       "note": "Inside the opposite path in the pipe that leads to the Haze Lab."
+      },
+      {
+       "id": "haze-4",
+       "name": "Haze #4",
+       "note": "On a branch near the Hedge Lab."
+      },
+      {
+       "id": "haze-5",
+       "name": "Haze #5",
+       "note": "On the corner of the Bird Bath area."
+      },
+      {
+       "id": "haze-6",
+       "name": "Haze #6",
+       "note": "Inside a large chamber in the cave that connects the Koi Pond to the Oak Lab."
+      },
+      {
+       "id": "haze-7",
+       "name": "Haze #7",
+       "note": "In the cage on the side of the Castle Moldorc Playset."
+      },
+      {
+       "id": "haze-8",
+       "name": "Haze #8",
+       "note": "Under the pile of stones in the Black Widow cave. |}"
+      }
+     ]
+    },
+    {
+     "name": "Oak Hill",
+     "items": [
+      {
+       "id": "oak-hill-1",
+       "name": "Oak Hill #1",
+       "note": "In the inside of the oak tree, behind a bombable rock."
+      },
+      {
+       "id": "oak-hill-2",
+       "name": "Oak Hill #2",
+       "note": "In the battery room of the Oak Lab in the left-middle area in a crawlspace. |}"
+      }
+     ]
+    },
+    {
+     "name": "Picnic Table",
+     "items": [
+      {
+       "id": "picnic-table-1",
+       "name": "Picnic Table #1",
+       "note": "Inside the chest at the end of the maze on the table. Requires the Minotaur Maze Key"
+      },
+      {
+       "id": "picnic-table-2",
+       "name": "Picnic Table #2",
+       "note": "Under the table in a footprint, covered by some Chewed Gum |}"
+      }
+     ]
+    },
+    {
+     "name": "Pond Depths",
+     "items": [
+      {
+       "id": "pond-depths-1",
+       "name": "Pond Depths #1",
+       "note": "Inside the chest that holds the Sunken Outpost Chip. Requires the Mossy Key to open."
+      },
+      {
+       "id": "pond-depths-2",
+       "name": "Pond Depths #2",
+       "note": "Left of the chest in the area near the top of the celling against the wall. |}"
+      }
+     ]
+    },
+    {
+     "name": "Sandbox",
+     "items": [
+      {
+       "id": "sandbox-1",
+       "name": "Sandbox #1",
+       "note": "Inside the largest plant pot on the side of the Sandbox."
+      },
+      {
+       "id": "sandbox-2",
+       "name": "Sandbox #2",
+       "note": "Inside a Antlion Burrow right of the middle-most shovel. |}"
+      }
+     ]
+    },
+    {
+     "name": "Shed Surroundings",
+     "items": [
+      {
+       "id": "shed-surroundings-1",
+       "name": "Shed Surroundings #1",
+       "note": "Inside a small spider cave inside one of the trenches."
+      },
+      {
+       "id": "shed-surroundings-2",
+       "name": "Shed Surroundings #2",
+       "note": "Inside a plant pot at the back of the sheds deck that has to be built up to or glided to. |}"
+      }
+     ]
+    },
+    {
+     "name": "Trash Heap",
+     "items": [
+      {
+       "id": "trash-heap-1",
+       "name": "Trash Heap #1",
+       "note": "Inside a crushed can in some water next to the tipped cooler box near the Trashed AARTZ 3000."
+      },
+      {
+       "id": "trash-heap-2",
+       "name": "Trash Heap #2",
+       "note": "Under a pile of trash in the back of the tipped trash can."
+      },
+      {
+       "id": "trash-heap-3",
+       "name": "Trash Heap #3",
+       "note": "Inside the piping near the entrance to the biome."
+      },
+      {
+       "id": "trash-heap-4",
+       "name": "Trash Heap #4",
+       "note": "In the hanging pink insulation over the Undershed Sinkhole."
+      },
+      {
+       "id": "trash-heap-5",
+       "name": "Trash Heap #5",
+       "note": "On a rock hanging on the side of the Undershed Sinkhole, on the same side as the Black Widow cave."
+      },
+      {
+       "id": "trash-heap-6",
+       "name": "Trash Heap #6",
+       "note": "In the Black Widow cave."
+      },
+      {
+       "id": "trash-heap-7",
+       "name": "Trash Heap #7",
+       "note": "Left of the fallen wooden pillar on the left side of the Undershed Lab section of the biome."
+      }
+     ]
+    },
+    {
+     "name": "Upper Grasslands",
+     "items": [
+      {
+       "id": "upper-grasslands-1",
+       "name": "Upper Grasslands #1",
+       "note": "Inside the Christy Doll Car."
+      },
+      {
+       "id": "upper-grasslands-2",
+       "name": "Upper Grasslands #2",
+       "note": "On the top tip of the left side of the fallen part of the Stump, near a Moth."
+      },
+      {
+       "id": "upper-grasslands-3",
+       "name": "Upper Grasslands #3",
+       "note": "In a small wood pillar in the middle of the Stump."
+      },
+      {
+       "id": "upper-grasslands-4",
+       "name": "Upper Grasslands #4",
+       "note": "On the top of the Stump."
+      },
+      {
+       "id": "upper-grasslands-5",
+       "name": "Upper Grasslands #5",
+       "note": "In a pipe in the top right corner of the Backyard."
+      },
+      {
+       "id": "upper-grasslands-6",
+       "name": "Upper Grasslands #6",
+       "note": "In a missing brick in the brick wall reached via the Wheelbarrows handles. |}"
+      }
+     ]
+    },
+    {
+     "name": "Upper Yard Caves",
+     "items": [
+      {
+       "id": "upper-yard-caves-1",
+       "name": "Upper Yard Caves #1",
+       "note": "In the Termite Den chamber next to the Termite King."
+      },
+      {
+       "id": "upper-yard-caves-2",
+       "name": "Upper Yard Caves #2",
+       "note": "At the end of the Termite Cave. |}"
+      }
+     ]
+    },
+    {
+     "name": "Woodpile",
+     "items": [
+      {
+       "id": "woodpile-1",
+       "name": "Woodpile #1",
+       "note": "At the back of the top of the woodpile next to a baseball. |}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data",
+   "name": "Data",
+   "about": "Find every data log",
+   "pictures": false,
+   "source": "https://grounded.wiki.gg/wiki/Data_Items_(Grounded)",
+   "groups": [
+    {
+     "name": "Wendell",
+     "items": [
+      {
+       "id": "a-new-idea",
+       "name": "A New Idea",
+       "note": "Inside the Field Station behind the Trash Heap."
+      },
+      {
+       "id": "prototype-complete",
+       "name": "Prototype Complete",
+       "note": "Inside a Fresh Mint container in the Trash Heap inside the tipped can against the wall of the can behind a paper plate."
+      },
+      {
+       "id": "spac-r-operational",
+       "name": "SPAC.R Operational",
+       "note": "On a battery behind a paper plate at the back of the tipped trash can in the Trash Heap."
+      },
+      {
+       "id": "endless-possibilities",
+       "name": "Endless Possibilities",
+       "note": "In a skeleton located in the Sandbox, in the footprint near the zipline that connects it to the Picnic Table. It takes the form of a Buried Treasure."
+      },
+      {
+       "id": "recognition-at-last",
+       "name": "Recognition At Last!",
+       "note": "Inside a crushed pink and yellow can near the front of the tipped trash can in the Trash Heap."
+      },
+      {
+       "id": "yet-another-failure",
+       "name": "Yet Another Failure",
+       "note": "Inside a Billy Hog tray in front of the Sandbox leaning against a trash bag in the outskirts of the Trash Heap."
+      },
+      {
+       "id": "fired",
+       "name": "Fired!",
+       "note": "In the tipped trash can in the Trash Heap inside a Styrofoam cup slightly outside the can."
+      },
+      {
+       "id": "an-auspicious-beginning",
+       "name": "An Auspicious Beginning",
+       "note": "In the Field Station near the Chop Can."
+      },
+      {
+       "id": "raw-science",
+       "name": "Raw Science",
+       "note": "In the first room of the Oak Lab sitting on a desk in the front of the room."
+      },
+      {
+       "id": "embiggen-test-45",
+       "name": "Embiggen Test 45",
+       "note": ""
+      },
+      {
+       "id": "embiggen-test-50",
+       "name": "Embiggen Test 50",
+       "note": "In the server room in the Oak Lab on a desk against the window."
+      },
+      {
+       "id": "i-m-tiny",
+       "name": "I'm Tiny!",
+       "note": "In the middle platform on the Mysterious Machine."
+      },
+      {
+       "id": "embiggening-logistics",
+       "name": "Embiggening Logistics",
+       "note": "Field Station]] on the Picnic Table."
+      },
+      {
+       "id": "spac-r-safety-test",
+       "name": "SPAC.R Safety Test",
+       "note": "Field Station]] at the start of the game."
+      },
+      {
+       "id": "lab-modules",
+       "name": "Lab Modules",
+       "note": "In the battery room locked behind a Biometric Scanner in the Oak Lab."
+      },
+      {
+       "id": "a-little-exhausted",
+       "name": "A Little Exhausted",
+       "note": "The Broken Outpost on the floor of the Hedge."
+      },
+      {
+       "id": "kaiju-children",
+       "name": "Kaiju Children",
+       "note": "In the Field Station located in the Hedge."
+      },
+      {
+       "id": "spider-infestation",
+       "name": "Spider Infestation",
+       "note": "A outpost in the upper branches of the Hedge."
+      },
+      {
+       "id": "zip-it",
+       "name": "Zip It",
+       "note": "A outpost near the Hedge Lab."
+      },
+      {
+       "id": "reboot",
+       "name": "Reboot",
+       "note": "In the small Ominent Outpost that activates the Resource Surveyors, located near the Apricop Punch-O in the upper sections of the Hedge."
+      },
+      {
+       "id": "damage-control",
+       "name": "Damage Control",
+       "note": "Near the main console of the Hedge Lab on a desk next to it."
+      },
+      {
+       "id": "re-reboot",
+       "name": "Re-Reboot",
+       "note": "In the small Ominent Outpost that activates the Resource Surveyors, located near the Apricop Punch-O in the upper sections of the Hedge."
+      },
+      {
+       "id": "project-zip-p",
+       "name": "Project ZIP.P",
+       "note": "In the room holding a Resource Analyzer in the Hedge Lab."
+      },
+      {
+       "id": "evacuation",
+       "name": "Evacuation",
+       "note": "In the final room of the Hedge Lab."
+      },
+      {
+       "id": "pond-research-note",
+       "name": "Pond Research Note",
+       "note": ""
+      },
+      {
+       "id": "great-cabbage-of-belgium",
+       "name": "Great Cabbage of Belgium",
+       "note": "On a table in the room that turns on the breakers in the Pond Lab."
+      },
+      {
+       "id": "side-effects",
+       "name": "Side Effects",
+       "note": "On a desk against a window in the room with the console that unlocks the rest of the Pond Lab."
+      },
+      {
+       "id": "hams-test-day-1",
+       "name": "HAMS Test: Day 1",
+       "note": ""
+      },
+      {
+       "id": "fight-with-trudy",
+       "name": "Fight With Trudy",
+       "note": "On the edge of the final console in the Pond Dome."
+      },
+      {
+       "id": "hams-test-day-7",
+       "name": "HAMS Test: Day 7",
+       "note": "dome]] area of the Pond Lab on a desk."
+      },
+      {
+       "id": "hams-test-day-15",
+       "name": "HAMS Test: Day 15",
+       "note": ""
+      },
+      {
+       "id": "muscle-sprouts-test-kitchen",
+       "name": "Muscle Sprouts Test Kitchen",
+       "note": ""
+      },
+      {
+       "id": "hams-test-day-36",
+       "name": "HAMS Test: Day 36",
+       "note": ""
+      },
+      {
+       "id": "hams-test-day-91",
+       "name": "HAMS Test: Day 91",
+       "note": ""
+      },
+      {
+       "id": "pipe-problems",
+       "name": "Pipe Problems",
+       "note": ""
+      },
+      {
+       "id": "trudy-blues",
+       "name": "Trudy Blues",
+       "note": "On a table in the first room of the Haze Lab when taking the main entrance."
+      },
+      {
+       "id": "big-brain-time",
+       "name": "Big Brain Time",
+       "note": "In the hallway that leads to the switch that opens the greater portion of the Haze Lab. it is found on the shelf displaying the middle mushroom."
+      },
+      {
+       "id": "phase-iii-results",
+       "name": "Phase III Results",
+       "note": ""
+      },
+      {
+       "id": "blazed-earth-protocol",
+       "name": "Blazed Earth Protocol",
+       "note": "At the end of the Haze Lab near the Haze Chip."
+      },
+      {
+       "id": "mix-r-trial-summary",
+       "name": "MIX.R Trial Summary",
+       "note": "On a desk in a room located in the opposite direction of the hallway that leads to the Sector A console in the Black Anthill Lab."
+      },
+      {
+       "id": "mix-r-relocation-program",
+       "name": "MIX.R Relocation Program",
+       "note": "Above the Assistant Manager arena in the room to the right."
+      },
+      {
+       "id": "security-briefing",
+       "name": "Security Briefing",
+       "note": "On a desk next to the Sector B console in the Black Anthill Lab."
+      },
+      {
+       "id": "super-chip-protocol",
+       "name": "Super Chip Protocol",
+       "note": "In a small section of the Black Anthill Lab connected to the cave with the Sector B console room."
+      },
+      {
+       "id": "imminent-collapse",
+       "name": "Imminent Collapse",
+       "note": "In one of the Ominent Beds in the storage room of the Black Anthill Lab."
+      },
+      {
+       "id": "going-dark",
+       "name": "Going Dark",
+       "note": "In the Undershed Entrance on a shelf."
+      },
+      {
+       "id": "raw-storage",
+       "name": "Raw Storage",
+       "note": "In the Field Station in the Undershed."
+      },
+      {
+       "id": "last-resort",
+       "name": "Last Resort",
+       "note": "In the first room of the Undershed Lab."
+      },
+      {
+       "id": "project-mant-condensed-science",
+       "name": "Project MANT: Condensed Science",
+       "note": "In the large surgery room of the Undershed Lab near the door switch."
+      },
+      {
+       "id": "project-mant-zip-p-fiber",
+       "name": "Project MANT: ZIP.P Fiber",
+       "note": "In the large surgery room of the Undershed Lab near the door switch."
+      },
+      {
+       "id": "project-mant-test-drive-1",
+       "name": "Project MANT: Test Drive 1",
+       "note": "In the large surgery room of the Undershed Lab near the door switch."
+      },
+      {
+       "id": "muscle-sprout-bonding-test-18",
+       "name": "Muscle Sprout Bonding: Test 18",
+       "note": "In the large surgery room of the Undershed Lab near the door switch."
+      },
+      {
+       "id": "project-mant",
+       "name": "Project MANT",
+       "note": "Next to the door switch in the Undershed Lab."
+      },
+      {
+       "id": "local-fauna-report",
+       "name": "Local Fauna Report",
+       "note": "In the Field Station in the left-side Flower Bed."
+      },
+      {
+       "id": "new-lab-reconnaissance",
+       "name": "New Lab Reconnaissance",
+       "note": "On the floor of the Field Stations behind the Trash Heap."
+      },
+      {
+       "id": "reminder-do-not-open-the-brawny-boy-bin",
+       "name": "REMINDER: DO NOT OPEN THE BRAWNY BOY BIN!",
+       "note": "In the Field Station in the Brawny Boy Bin"
+      },
+      {
+       "id": "cctv-report",
+       "name": "CCTV Report",
+       "note": "The Field Station located in the upper right corner of the yard behind the Stump."
+      },
+      {
+       "id": "goodbye-wendell",
+       "name": "Goodbye Wendell",
+       "note": "On the table in the first room next to the entrance to the Haze Lab."
+      },
+      {
+       "id": "inventory-inspection",
+       "name": "Inventory Inspection",
+       "note": "Inside the Field Stations located in the Sandbox."
+      },
+      {
+       "id": "mixing-rigs",
+       "name": "Mixing Rigs",
+       "note": "On top of the Central Grasslands MIX.R."
+      },
+      {
+       "id": "exiled",
+       "name": "Exiled",
+       "note": "Inside the Sandbox Lab Outpost."
+      },
+      {
+       "id": "all-of-these-eyes",
+       "name": "All Of These Eyes",
+       "note": "Inside the Field Stations located on the wooden stump in front of the Woodpile."
+      },
+      {
+       "id": "goodbye",
+       "name": "Goodbye",
+       "note": "Repairing the Full-Sized SCA.B on the table on the shed deck."
+      },
+      {
+       "id": "grilled-science",
+       "name": "Grilled Science",
+       "note": "In the Undershed Lab, in the cooler room that is only unlocked after speaking to Dr. Wendell Tully."
+      },
+      {
+       "id": "research-notes-quantum-toast",
+       "name": "Research Notes: Quantum Toast",
+       "note": "Inside the lab holding the REMIX.R."
+      }
+     ]
+    },
+    {
+     "name": "Ominent",
+     "items": [
+      {
+       "id": "recon-journal-entomologist",
+       "name": "Recon Journal: Entomologist",
+       "note": "In a skeleton the BBQ Spill, crushed under a charcoal near the stone wall on the upward hill of ash."
+      },
+      {
+       "id": "recon-journal-compliance-officer",
+       "name": "Recon Journal: Compliance Officer",
+       "note": "In a skeleton located directly below the power outlet in-between the Hedge and the porch."
+      },
+      {
+       "id": "recon-journal-intern",
+       "name": "Recon Journal: Intern",
+       "note": "In the Ant Totem Cave."
+      },
+      {
+       "id": "recon-journal-special-forces",
+       "name": "Recon Journal: Special Forces",
+       "note": "In a skeleton located in the Haze Lab, in the back of the cave full of Infected Weevils."
+      },
+      {
+       "id": "recon-journal-health-and-safety-officer",
+       "name": "Recon Journal: Health And Safety Officer",
+       "note": "In a skeleton located in the Wasp Nest right of the Wasp Queen's spawning eggs."
+      },
+      {
+       "id": "a-sticky-situation",
+       "name": "A Sticky Situation",
+       "note": "At the end of the Termite Cave."
+      },
+      {
+       "id": "recon-journal-toxicologist",
+       "name": "Recon Journal: Toxicologist",
+       "note": "In a skeleton located in the Pond Depths, near the Pond Lab breaker underneath the large amount of wreckage."
+      },
+      {
+       "id": "recon-journal-biomedical-engineer",
+       "name": "Recon Journal: Biomedical Engineer",
+       "note": "In a skeleton located in the Sandbox, in the footprint near the zipline that connects it to the Picnic Table. It takes the form of a Buried Treasure."
+      },
+      {
+       "id": "suspicious-snapshot-1",
+       "name": "Suspicious Snapshot 1",
+       "note": "In a skeleton located directly below the power outlet in-between the Hedge and the porch."
+      },
+      {
+       "id": "suspicious-snapshot-2",
+       "name": "Suspicious Snapshot 2",
+       "note": "In a skeleton located directly below the power outlet in-between the Hedge and the porch."
+      },
+      {
+       "id": "suspicious-snapshot-3",
+       "name": "Suspicious Snapshot 3",
+       "note": "In a skeleton located in the Haze Lab, in the back of the cave full of Infected Weevils."
+      },
+      {
+       "id": "suspicious-snapshot-4",
+       "name": "Suspicious Snapshot 4",
+       "note": "In a skeleton located in the Pond Depths, near the Pond Lab breaker underneath the large amount of wreckage."
+      },
+      {
+       "id": "suspicious-snapshot-5",
+       "name": "Suspicious Snapshot 5",
+       "note": "In a skeleton the BBQ Spill, crushed under a charcoal near the stone wall on the upward hill of ash."
+      },
+      {
+       "id": "suspicious-snapshot-6",
+       "name": "Suspicious Snapshot 6",
+       "note": "In a skeleton the BBQ Spill, crushed under a charcoal near the stone wall on the upward hill of ash."
+      },
+      {
+       "id": "loyal-subjects",
+       "name": "Loyal Subjects",
+       "note": "In a skeleton located in a cave in the Upper Grasslands, near the abandoned Milk Molar Bottle under its detached lid."
+      },
+      {
+       "id": "ominent-data-disk",
+       "name": "Ominent Data Disk",
+       "note": "Dropped by Director Schmector."
+      }
+     ]
+    },
+    {
+     "name": "BURG.L",
+     "items": [
+      {
+       "id": "order-number-1",
+       "name": "Order Number 1",
+       "note": "From inside the Oak Lab, first find the smashed breach in the wall. It is outsite the lab to the right, next to the tree roots."
+      },
+      {
+       "id": "excellent-mustache",
+       "name": "Excellent Mustache",
+       "note": "In the Resource Surveyor Outpost in the Hedge near the two RUZ.Ts."
+      },
+      {
+       "id": "first-shrinking",
+       "name": "First Shrinking",
+       "note": "In the Field Station behind the Fallen Oak Branch."
+      },
+      {
+       "id": "web-samples",
+       "name": "Web Samples",
+       "note": "In a fallen section of a hallway directly below the Hedge Lab."
+      },
+      {
+       "id": "roby-s-song",
+       "name": "Roby's Song",
+       "note": "Inside the a small section of the Black Anthill Lab connected to the Sector B console."
+      }
+     ]
+    },
+    {
+     "name": "Stuff",
+     "items": [
+      {
+       "id": "password-scribbles",
+       "name": "Password Scribbles",
+       "note": ""
+      },
+      {
+       "id": "broodmother-research-notes",
+       "name": "Broodmother Research Notes",
+       "note": "Lab Outpost]] located next to the Hedge Lab in the outer area of the Hedge."
+      },
+      {
+       "id": "mantis-research-notes",
+       "name": "Mantis Research Notes",
+       "note": ""
+      },
+      {
+       "id": "memo-o-r-c-wasp-queen-research",
+       "name": "Memo: O.R.C. Wasp Queen Research",
+       "note": ""
+      },
+      {
+       "id": "moldy-note",
+       "name": "Moldy Note",
+       "note": ""
+      },
+      {
+       "id": "poison-mushroom-sandwich-recipe",
+       "name": "Poison Mushroom Sandwich Recipe",
+       "note": ""
+      },
+      {
+       "id": "infected-mushroom-sandwich-recipe",
+       "name": "Infected Mushroom Sandwich Recipe",
+       "note": ""
+      },
+      {
+       "id": "poison-gum-sandwich-recipe",
+       "name": "Poison Gum Sandwich Recipe",
+       "note": ""
+      },
+      {
+       "id": "infected-gum-sandwich-recipe",
+       "name": "Infected Gum Sandwich Recipe",
+       "note": ""
+      },
+      {
+       "id": "poison-toejam-sandwich-recipe",
+       "name": "Poison Toejam Sandwich Recipe",
+       "note": "Fire Anthill]], found by taking the Jungle Anthill entrance, which is the one marked by Yoked Girths body. From this entrance, proceed forward till the crossroads and take a right and break the Dead Roots. The recipe will be found leaning on the pillar deeper in the room."
+      },
+      {
+       "id": "infected-toejam-sandwich-recipe",
+       "name": "Infected Toejam Sandwich Recipe",
+       "note": "Fire Anthill]], found via taking the Lawnmower entrance and traveling forward. It will be found on the floor of a fairly open food room not too far in the cave. Only appears in New Game+2."
+      },
+      {
+       "id": "hastily-written-note",
+       "name": "Hastily Written Note",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

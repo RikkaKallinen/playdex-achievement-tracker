@@ -1,0 +1,1995 @@
+{
+ "game": "Cult of the Lamb",
+ "source": "https://cult-of-the-lamb.fandom.com",
+ "maps": {
+  "base": "Cult of the Lamb",
+  "choices": [
+   {
+    "name": "Cult of the Lamb"
+   },
+   {
+    "name": "Woolhaven"
+   },
+   {
+    "name": "Cultist Pack"
+   },
+   {
+    "name": "Heretic Pack"
+   },
+   {
+    "name": "Sinful Pack"
+   },
+   {
+    "name": "Pilgrim Pack"
+   }
+  ],
+  "showing": "Showing",
+  "button": "Choose DLC",
+  "hint": "Own Woolhaven or a follower pack? Add it and its forms, cards and fleeces join the lists."
+ },
+ "lists": [
+  {
+   "id": "follower-forms",
+   "name": "Follower forms",
+   "about": "Unlock every follower form",
+   "source": "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "groups": [
+    {
+     "name": "From the start",
+     "items": [
+      {
+       "id": "deer",
+       "name": "Deer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/77/Deer_form.png/revision/latest/scale-to-width-down/64?cb=20221026101108"
+      },
+      {
+       "id": "pig",
+       "name": "Pig",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/10/Pig_form.png/revision/latest/scale-to-width-down/64?cb=20221026101607"
+      },
+      {
+       "id": "dog",
+       "name": "Dog",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/3/37/Dog_form.png/revision/latest/scale-to-width-down/64?cb=20221026101132"
+      },
+      {
+       "id": "cat",
+       "name": "Cat",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/24/Cat_form.png/revision/latest/scale-to-width-down/64?cb=20221026100945"
+      },
+      {
+       "id": "fox",
+       "name": "Fox",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/c5/Fox_form.png/revision/latest/scale-to-width-down/64?cb=20221026101249"
+      }
+     ]
+    },
+    {
+     "name": "From the start (Cultist Pack)",
+     "items": [
+      {
+       "id": "bee",
+       "name": "Bee",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/8d/Bee_form.png/revision/latest/scale-to-width-down/64?cb=20221026100850"
+      },
+      {
+       "id": "tapir",
+       "name": "Tapir",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/0d/Tapir_form.png/revision/latest/scale-to-width-down/64?cb=20221026101826"
+      },
+      {
+       "id": "turtle",
+       "name": "Turtle",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/f/f8/Turtle_form.png/revision/latest/scale-to-width-down/64?cb=20221026101838"
+      },
+      {
+       "id": "monkey",
+       "name": "Monkey",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/7a/Monkey_form.png/revision/latest/scale-to-width-down/64?cb=20221026101450"
+      },
+      {
+       "id": "narwhal",
+       "name": "Narwhal",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/b/b4/Narwhal_form.png/revision/latest/scale-to-width-down/64?cb=20221026101519"
+      }
+     ],
+     "maps": [
+      "Cultist Pack"
+     ]
+    },
+    {
+     "name": "From the start (Heretic Pack)",
+     "items": [
+      {
+       "id": "moose",
+       "name": "Moose",
+       "note": ""
+      },
+      {
+       "id": "gorilla",
+       "name": "Gorilla",
+       "note": ""
+      },
+      {
+       "id": "mosquito",
+       "name": "Mosquito",
+       "note": ""
+      },
+      {
+       "id": "goldfish",
+       "name": "Goldfish",
+       "note": ""
+      },
+      {
+       "id": "possum",
+       "name": "Possum",
+       "note": ""
+      }
+     ],
+     "maps": [
+      "Heretic Pack"
+     ]
+    },
+    {
+     "name": "From the start (Sinful Pack)",
+     "items": [
+      {
+       "id": "hammerhead",
+       "name": "Hammerhead",
+       "note": ""
+      },
+      {
+       "id": "ladybug",
+       "name": "Ladybug",
+       "note": ""
+      },
+      {
+       "id": "tiger",
+       "name": "Tiger",
+       "note": ""
+      },
+      {
+       "id": "llama",
+       "name": "Llama",
+       "note": ""
+      },
+      {
+       "id": "sphynx",
+       "name": "Sphynx",
+       "note": ""
+      }
+     ],
+     "maps": [
+      "Sinful Pack"
+     ]
+    },
+    {
+     "name": "From the start (Pilgrim Pack)",
+     "items": [
+      {
+       "id": "panda",
+       "name": "Panda",
+       "note": ""
+      },
+      {
+       "id": "skunk",
+       "name": "Skunk",
+       "note": ""
+      },
+      {
+       "id": "anteater",
+       "name": "Anteater",
+       "note": ""
+      },
+      {
+       "id": "camel",
+       "name": "Camel",
+       "note": ""
+      },
+      {
+       "id": "echidna",
+       "name": "Echidna",
+       "note": ""
+      }
+     ],
+     "maps": [
+      "Pilgrim Pack"
+     ]
+    },
+    {
+     "name": "Found anywhere",
+     "items": [
+      {
+       "id": "pangolin",
+       "name": "Pangolin",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/4/47/Pangolin_form.png/revision/latest/scale-to-width-down/64?cb=20221026101557"
+      },
+      {
+       "id": "unicorn",
+       "name": "Unicorn",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/e7/Unicorn_form.png/revision/latest/scale-to-width-down/64?cb=20221026101910"
+      },
+      {
+       "id": "red-panda",
+       "name": "Red Panda",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/9e/Red_Panda_form.png/revision/latest/scale-to-width-down/64?cb=20220818045529"
+      }
+     ]
+    },
+    {
+     "name": "Darkwood",
+     "items": [
+      {
+       "id": "rabbit",
+       "name": "Rabbit",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/a/ad/Rabbit_form.png/revision/latest/scale-to-width-down/64?cb=20221026101639"
+      },
+      {
+       "id": "stag",
+       "name": "Stag",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/87/Stag_form.png/revision/latest/scale-to-width-down/64?cb=20221026101756"
+      },
+      {
+       "id": "hedgehog",
+       "name": "Hedgehog",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/0f/Hedgehog_form.png/revision/latest/scale-to-width-down/64?cb=20221026101402"
+      },
+      {
+       "id": "horse",
+       "name": "Horse",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/8f/Horse_form.png/revision/latest/scale-to-width-down/64?cb=20221026101434"
+      },
+      {
+       "id": "cow",
+       "name": "Cow",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/8b/Cow_form.png/revision/latest/scale-to-width-down/64?cb=20221026101001"
+      },
+      {
+       "id": "chicken",
+       "name": "Chicken",
+       "note": ""
+      },
+      {
+       "id": "cairn-terrier-poppy",
+       "name": "Cairn Terrier (Poppy)",
+       "note": ""
+      },
+      {
+       "id": "amdusias",
+       "name": "Amdusias",
+       "note": "Defeat and indoctrinate the respective miniboss.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/9d/Amdusias_form.png/revision/latest/scale-to-width-down/64?cb=20221026100655"
+      },
+      {
+       "id": "valefar",
+       "name": "Valefar",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/03/Valefar_form.png/revision/latest/scale-to-width-down/64?cb=20221026101921"
+      },
+      {
+       "id": "barbatos",
+       "name": "Barbatos",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/27/Barbatos_form.png/revision/latest/scale-to-width-down/64?cb=20221026100743"
+      },
+      {
+       "id": "witness-agares",
+       "name": "Witness Agares",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/3/3e/Witness_Agares.png/revision/latest/scale-to-width-down/64?cb=20220820092005"
+      }
+     ]
+    },
+    {
+     "name": "Anura",
+     "items": [
+      {
+       "id": "giraffe-sparkles",
+       "name": "Giraffe (Sparkles)",
+       "note": ""
+      },
+      {
+       "id": "bison",
+       "name": "Bison",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/b/b3/Bison_form.png/revision/latest/scale-to-width-down/64?cb=20221026100913"
+      },
+      {
+       "id": "frog",
+       "name": "Frog",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/da/Frog_form.png/revision/latest/scale-to-width-down/64?cb=20221026101307"
+      },
+      {
+       "id": "capybara",
+       "name": "Capybara",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/3/3a/Capybara_form.png/revision/latest/scale-to-width-down/64?cb=20221026100929"
+      },
+      {
+       "id": "fennec-fox",
+       "name": "Fennec Fox",
+       "note": ""
+      },
+      {
+       "id": "rhino",
+       "name": "Rhino",
+       "note": ""
+      },
+      {
+       "id": "eagle",
+       "name": "Eagle",
+       "note": ""
+      },
+      {
+       "id": "gusion",
+       "name": "Gusion",
+       "note": "Defeat and indoctrinate the respective miniboss.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/ef/Gusion_form.png/revision/latest/scale-to-width-down/64?cb=20221026101333"
+      },
+      {
+       "id": "eligos",
+       "name": "Eligos",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/2b/Eligos_form.png/revision/latest/scale-to-width-down/64?cb=20221026101158"
+      },
+      {
+       "id": "zepar",
+       "name": "Zepar",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/7a/Zepar_form.png/revision/latest/scale-to-width-down/64?cb=20221026101941"
+      },
+      {
+       "id": "witness-bathin",
+       "name": "Witness Bathin",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/a/aa/Witness_Bathin.png/revision/latest/scale-to-width-down/64?cb=20220822193201"
+      }
+     ]
+    },
+    {
+     "name": "Anchordeep",
+     "items": [
+      {
+       "id": "crocodile",
+       "name": "Crocodile",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/d9/Crocodile_form.png/revision/latest/scale-to-width-down/64?cb=20221026101031"
+      },
+      {
+       "id": "hippo",
+       "name": "Hippo",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/22/Hippo_form.png/revision/latest/scale-to-width-down/64?cb=20221026101418"
+      },
+      {
+       "id": "elephant",
+       "name": "Elephant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/3/32/Elephant_form.png/revision/latest/scale-to-width-down/64?cb=20221026101148"
+      },
+      {
+       "id": "otter",
+       "name": "Otter",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/14/Otter_form.png/revision/latest/scale-to-width-down/64?cb=20221026101543"
+      },
+      {
+       "id": "seahorse",
+       "name": "Seahorse",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/6/6d/Seahorse_form.png/revision/latest/scale-to-width-down/64?cb=20221026101716"
+      },
+      {
+       "id": "duck",
+       "name": "Duck",
+       "note": ""
+      },
+      {
+       "id": "saleos",
+       "name": "Saleos",
+       "note": "Defeat and indoctrinate the respective miniboss.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/4/42/Saleos_form.png/revision/latest/scale-to-width-down/64?cb=20221026101701"
+      },
+      {
+       "id": "haborym",
+       "name": "Haborym",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/88/Haborym_form.png/revision/latest/scale-to-width-down/64?cb=20220818042723"
+      },
+      {
+       "id": "baalzebub",
+       "name": "Baalzebub",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/cd/Baalzebub_form.png/revision/latest/scale-to-width-down/64?cb=20221026100732"
+      },
+      {
+       "id": "witness-astaroth",
+       "name": "Witness Astaroth",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/8c/Witness_Astaroth.png/revision/latest/scale-to-width-down/64?cb=20261010002851"
+      }
+     ]
+    },
+    {
+     "name": "Silk Cradle",
+     "items": [
+      {
+       "id": "bear",
+       "name": "Bear",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/a/a4/Bear_form.png/revision/latest/scale-to-width-down/64?cb=20221026100835"
+      },
+      {
+       "id": "bat",
+       "name": "Bat",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/17/Bat_form.png/revision/latest/scale-to-width-down/64?cb=20221026100800"
+      },
+      {
+       "id": "beetle",
+       "name": "Beetle",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/ee/Beetle_form.png/revision/latest/scale-to-width-down/64?cb=20221026100904"
+      },
+      {
+       "id": "raccoon",
+       "name": "Raccoon",
+       "note": ""
+      },
+      {
+       "id": "badger",
+       "name": "Badger",
+       "note": ""
+      },
+      {
+       "id": "focalor",
+       "name": "Focalor",
+       "note": "Defeat and indoctrinate the respective miniboss.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/e6/Focalor_form.png/revision/latest/scale-to-width-down/64?cb=20221026101233"
+      },
+      {
+       "id": "vephar",
+       "name": "Vephar",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/f/fc/Vephar_form.png/revision/latest/scale-to-width-down/64?cb=20221026101931"
+      },
+      {
+       "id": "hauras",
+       "name": "Hauras",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/a/a3/Hauras_form.png/revision/latest/scale-to-width-down/64?cb=20221026101347"
+      },
+      {
+       "id": "witness-allocer",
+       "name": "Witness Allocer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/b/b3/Witness_Allocer.png/revision/latest/scale-to-width-down/64?cb=20220825051731"
+      }
+     ]
+    },
+    {
+     "name": "Other methods",
+     "items": [
+      {
+       "id": "squirrel",
+       "name": "Squirrel",
+       "note": "Kill 5 squirrels on a Crusade."
+      },
+      {
+       "id": "butterfly",
+       "name": "Butterfly",
+       "note": "Catch 20 butterflies/fireflies at night."
+      },
+      {
+       "id": "starfish",
+       "name": "Starfish",
+       "note": "Found to the right of Midas' Throne.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/4/40/Starfish_form.png/revision/latest/scale-to-width-down/64?cb=20221026101811"
+      },
+      {
+       "id": "snail",
+       "name": "Snail",
+       "note": "Offer Shells to each of the five Snail Statues around the Lands of the Old Faith.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/6/64/Snail_form.png/revision/latest/scale-to-width-down/64?cb=20221026101740"
+      },
+      {
+       "id": "wolf",
+       "name": "Wolf",
+       "note": "Complete The Fox's quest.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/9c/Wolf_form.png/revision/latest/scale-to-width-down/64?cb=20220819030224"
+      },
+      {
+       "id": "rat",
+       "name": "Rat",
+       "note": "Found in the woodpile behind the Lonely Shack.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/2a/Rat_form.png/revision/latest/scale-to-width-down/64?cb=20220819030130"
+      },
+      {
+       "id": "poop",
+       "name": "Poop",
+       "note": "Prepare the maximum amount of Bowl of Poop at the same time (12), and it will spawn alongside a circle of Fertilizer.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/1e/Poop_form.png/revision/latest/scale-to-width-down/64?cb=20221026101623"
+      },
+      {
+       "id": "axolotl",
+       "name": "Axolotl",
+       "note": "Talk to the Lighthouse Keeper in Pilgrim's Passage, then refuel the lighthouse with 15 lumber and repair it with 25 Crystal Shards.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/7c/Axolotl_form.png/revision/latest/scale-to-width-down/64?cb=20221026100721"
+      },
+      {
+       "id": "crab",
+       "name": "Crab",
+       "note": "Go to Smuggler's Sanctuary. On the dock, find and catch a running crab and be rewarded with the Crab follower form.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/c6/Crab_form.png/revision/latest/scale-to-width-down/64?cb=20221026101017"
+      },
+      {
+       "id": "marlin",
+       "name": "Marlin",
+       "note": "Can be caught while fishing at Pilgrim's Passage."
+      },
+      {
+       "id": "monster",
+       "name": "Monster",
+       "note": "Find Rakshasa while on a crusade, then hit his love (the giant snail) until Rakshasa becomes enraged and fights you. Defeat him to get the Massive Monster Statue blueprint. Build it and then worship it at night to get the Monster follower form.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/d6/Monster_form.png/revision/latest/scale-to-width-down/64?cb=20221026101503"
+      },
+      {
+       "id": "spider-webber",
+       "name": "Spider (Webber)",
+       "note": "Capture spiders during the night at the campsite and Webber's Skull may drop. Bury the skull in a Body Pit or Grave to spawn Webber and some spiders."
+      },
+      {
+       "id": "koala",
+       "name": "Koala",
+       "note": "Trade God Tears with Mystic Seller."
+      },
+      {
+       "id": "owl",
+       "name": "Owl",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/5c/Owl.png/revision/latest/scale-to-width-down/64?cb=20260727025607"
+      },
+      {
+       "id": "shrimp",
+       "name": "Shrimp",
+       "note": ""
+      },
+      {
+       "id": "volvy",
+       "name": "Volvy",
+       "note": ""
+      },
+      {
+       "id": "lemur",
+       "name": "Lemur",
+       "note": "Hatch golden eggs. If the baby hatched has this form, it's permanently unlocked for the savefile, but no notification will be made for as much.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/76/Lemur_form.png/revision/latest/scale-to-width-down/64?cb=20240331204215"
+      },
+      {
+       "id": "caterpillar",
+       "name": "Caterpillar",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/59/Caterpillar_form.png/revision/latest/scale-to-width-down/64?cb=20240331204937"
+      },
+      {
+       "id": "seal",
+       "name": "Seal",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/56/Seal_form.png/revision/latest/scale-to-width-down/64?cb=20240331205245"
+      },
+      {
+       "id": "snake",
+       "name": "Snake",
+       "note": "Find and collect 10 Ancient Tablets. This follower form will be received as a reward.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/5a/Snake.png/revision/latest/scale-to-width-down/64?cb=20260727025545"
+      },
+      {
+       "id": "worm",
+       "name": "Worm",
+       "note": "Find Berith's shop on the crusade map. It is recommended to the player to destroy every prop on the map as the follower form will appear randomly.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/9c/Worm_form.png/revision/latest/scale-to-width-down/64?cb=20240331205549"
+      },
+      {
+       "id": "mushroomo",
+       "name": "Mushroomo",
+       "note": "Return Sozo back to his original self as Dr. Sozonius. Any followers of this type rescued during his quest will get eaten by him after being indoctrinated until he is reverted.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/de/Mushroomo_form.png/revision/latest/scale-to-width-down/64?cb=20240331205818"
+      }
+     ]
+    },
+    {
+     "name": "Ewefall",
+     "items": [
+      {
+       "id": "japanese-macaque",
+       "name": "Japanese Macaque",
+       "note": ""
+      },
+      {
+       "id": "reindeer",
+       "name": "Reindeer",
+       "note": ""
+      },
+      {
+       "id": "tuxedo-cat-pudding",
+       "name": "Tuxedo Cat (Pudding)",
+       "note": ""
+      },
+      {
+       "id": "snow-leopard",
+       "name": "Snow Leopard",
+       "note": ""
+      },
+      {
+       "id": "alpine-ibex",
+       "name": "Alpine Ibex",
+       "note": ""
+      },
+      {
+       "id": "beluga",
+       "name": "Beluga",
+       "note": ""
+      },
+      {
+       "id": "wooly-mammoth",
+       "name": "Wooly Mammoth",
+       "note": ""
+      },
+      {
+       "id": "jackalope",
+       "name": "Jackalope",
+       "note": ""
+      },
+      {
+       "id": "polar-bear",
+       "name": "Polar Bear",
+       "note": ""
+      },
+      {
+       "id": "armadillo",
+       "name": "Armadillo",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/b/ba/Armadillo_form.png/revision/latest/scale-to-width-down/64?cb=20220818045507"
+      },
+      {
+       "id": "abas",
+       "name": "Abas",
+       "note": "Defeat and indoctrinate the respective miniboss. Mestor, Festor, and Nestor are all unlocked together due to sharing a boss fight.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/6/64/Abas.png/revision/latest/scale-to-width-down/64?cb=20260321210723"
+      },
+      {
+       "id": "thoas",
+       "name": "Thoas",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/17/Thoas.png/revision/latest/scale-to-width-down/64?cb=20260407005433"
+      },
+      {
+       "id": "gorgo",
+       "name": "Gorgo",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/a/af/Gorgo.png/revision/latest/scale-to-width-down/64?cb=20260407005352"
+      },
+      {
+       "id": "mestor",
+       "name": "Mestor",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/86/Mestor.png/revision/latest/scale-to-width-down/64?cb=20260323024959"
+      },
+      {
+       "id": "festor",
+       "name": "Festor",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/5c/Festor.png/revision/latest/scale-to-width-down/64?cb=20260323025056"
+      },
+      {
+       "id": "nestor",
+       "name": "Nestor",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/07/Nestor.png/revision/latest/scale-to-width-down/64?cb=20260323025211"
+      },
+      {
+       "id": "witness-ipos",
+       "name": "Witness Ipos",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/75/Witness_Ipos.png/revision/latest/scale-to-width-down/64?cb=20260307235828"
+      }
+     ],
+     "maps": [
+      "Woolhaven"
+     ]
+    },
+    {
+     "name": "The Rot",
+     "items": [
+      {
+       "id": "praying-mantis",
+       "name": "Praying Mantis",
+       "note": "Obtained from Followers recruited by Gardener gambling or purchased from Helob. Once obtained, it's permanently unlocked for the savefile, but no notification will be made for as much."
+      },
+      {
+       "id": "fly",
+       "name": "Fly",
+       "note": ""
+      },
+      {
+       "id": "dragonfly",
+       "name": "Dragonfly",
+       "note": ""
+      },
+      {
+       "id": "centipede",
+       "name": "Centipede",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/99/Centipede_form.png/revision/latest/scale-to-width-down/64?cb=20220818042734"
+      },
+      {
+       "id": "rhinoceros-beetle",
+       "name": "Rhinoceros Beetle",
+       "note": ""
+      },
+      {
+       "id": "ant",
+       "name": "Ant",
+       "note": ""
+      },
+      {
+       "id": "vulture",
+       "name": "Vulture",
+       "note": ""
+      },
+      {
+       "id": "moth",
+       "name": "Moth",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/8f/Moth-idle.gif/revision/latest/scale-to-width-down/58?cb=20221120140350"
+      },
+      {
+       "id": "maggot",
+       "name": "Maggot",
+       "note": ""
+      },
+      {
+       "id": "iguana",
+       "name": "Iguana",
+       "note": ""
+      },
+      {
+       "id": "naked-mole-rat",
+       "name": "Naked Mole-rat",
+       "note": ""
+      },
+      {
+       "id": "hyena",
+       "name": "Hyena",
+       "note": ""
+      },
+      {
+       "id": "triceratops",
+       "name": "Triceratops",
+       "note": "Hatch Valac's eggs. If the baby hatched has the form, it's permanently unlocked for the savefile, but no notification will be made for as much."
+      },
+      {
+       "id": "parasaurolophus",
+       "name": "Parasaurolophus",
+       "note": ""
+      },
+      {
+       "id": "stegosaurus",
+       "name": "Stegosaurus",
+       "note": ""
+      },
+      {
+       "id": "theropod",
+       "name": "Theropod",
+       "note": ""
+      },
+      {
+       "id": "dragon",
+       "name": "Dragon",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/24/Dragon_form.png/revision/latest/scale-to-width-down/64?cb=20221025021852"
+      },
+      {
+       "id": "poyel",
+       "name": "Poyel",
+       "note": "Defeat and indoctrinate the respective miniboss. All but Witness Mammon will have their form hidden underneath their \"Rotten\" trait, and will require curing to be made visible.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/0b/Poyel.png/revision/latest/scale-to-width-down/64?cb=20260321201232"
+      },
+      {
+       "id": "asbeel",
+       "name": "Asbeel",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/6/62/Asbeel.png/revision/latest/scale-to-width-down/64?cb=20260321224740"
+      },
+      {
+       "id": "ophans",
+       "name": "Ophans",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/3/30/Ophans.png/revision/latest/scale-to-width-down/64?cb=20260325223212"
+      },
+      {
+       "id": "eleleth",
+       "name": "Eleleth",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/84/Eleleth.png/revision/latest/scale-to-width-down/64?cb=20260321225922"
+      },
+      {
+       "id": "witness-mammon",
+       "name": "Witness Mammon",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/57/Witness_Mammon.png/revision/latest/scale-to-width-down/64?cb=20260307235933"
+      }
+     ],
+     "maps": [
+      "Woolhaven"
+     ]
+    },
+    {
+     "name": "Woolhaven",
+     "items": [
+      {
+       "id": "star-nosed-mole",
+       "name": "Star-nosed Mole",
+       "note": "Complete Gofernon's questline."
+      },
+      {
+       "id": "orca",
+       "name": "Orca",
+       "note": "Found in Frozen Pilgrim's Passage, sealed within an ice bubble on the right side of the water."
+      },
+      {
+       "id": "wombat",
+       "name": "Wombat",
+       "note": "Using Ratau's Fleece, burrow underground on a crusade."
+      },
+      {
+       "id": "the-icegore",
+       "name": "The Icegore",
+       "note": "Perform at least five sacrifices at The Icegore altar in Woolhaven.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/f/f3/The_Icegore.png/revision/latest/scale-to-width-down/64?cb=20260209170423"
+      },
+      {
+       "id": "chosen-child",
+       "name": "Chosen Child",
+       "note": "Complete the Chosen Child questline.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/23/Chosen_Child.png/revision/latest/scale-to-width-down/64?cb=20260123222924"
+      },
+      {
+       "id": "chameleon",
+       "name": "Chameleon",
+       "note": "Obtained from Followers recruited by Gardener gambling."
+      }
+     ],
+     "maps": [
+      "Woolhaven"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarot-cards",
+   "name": "Tarot cards",
+   "about": "Unlock every tarot card",
+   "source": "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "groups": [
+    {
+     "name": "Tarot cards",
+     "items": [
+      {
+       "id": "the-hearts-i",
+       "name": "The Hearts I",
+       "note": "Gain an extra half red heart (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/77/The_Hearts_I.png/revision/latest/scale-to-width-down/64?cb=20220812131817"
+      },
+      {
+       "id": "the-hearts-ii",
+       "name": "The Hearts II",
+       "note": "Gain an extra red heart (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/b/bb/The_Hearts_II.png/revision/latest/scale-to-width-down/64?cb=20220813022355"
+      },
+      {
+       "id": "the-hearts-iii",
+       "name": "The Hearts III",
+       "note": "Gain an extra two red hearts (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/10/The_Hearts_III.png/revision/latest/scale-to-width-down/64?cb=20220813022356"
+      },
+      {
+       "id": "weeping-moon",
+       "name": "Weeping Moon",
+       "note": "30% more damage during the night",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/b/b1/Weeping_Moon.png/revision/latest/scale-to-width-down/64?cb=20220813022404"
+      },
+      {
+       "id": "nature-s-boon",
+       "name": "Nature's Boon",
+       "note": "Harvest bonus resources.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/4/47/Nature%27s_Boon.png/revision/latest/scale-to-width-down/64?cb=20220813022343"
+      },
+      {
+       "id": "the-lovers-i",
+       "name": "The Lovers I",
+       "note": "Gain an extra blue heart (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/98/The_Lovers_I.png/revision/latest/scale-to-width-down/64?cb=20220813022357"
+      },
+      {
+       "id": "the-lovers-ii",
+       "name": "The Lovers II",
+       "note": "Gain 2 extra blue heart (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/e5/The_Lovers_II.png/revision/latest/scale-to-width-down/64?cb=20220813022358"
+      },
+      {
+       "id": "all-seeing-sun",
+       "name": "All Seeing Sun",
+       "note": "20% more damage during the day.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/6/63/All_Seeing_Sun.png/revision/latest/scale-to-width-down/64?cb=20220813022325"
+      },
+      {
+       "id": "true-sight",
+       "name": "True Sight (+)",
+       "note": "10% (20%) chance of dealing a critical hit."
+      },
+      {
+       "id": "telescope",
+       "name": "Telescope",
+       "note": "Reveal the map. (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/6/6c/Telescope.png/revision/latest/scale-to-width-down/64?cb=20220813022350"
+      },
+      {
+       "id": "hands-of-rage",
+       "name": "Hands of Rage (+)",
+       "note": "Fire a projectile when you swing your weapon 10s (5s) cooldown."
+      },
+      {
+       "id": "the-burning-dead",
+       "name": "The Burning Dead",
+       "note": "Dead enemy bodies explode, damaging other enemies. (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/f/f7/The_Burning_Dead.png/revision/latest/scale-to-width-down/64?cb=20220813022353"
+      },
+      {
+       "id": "diseased-heart",
+       "name": "Diseased Heart",
+       "note": "Gain an extra diseased heart (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/9f/Diseased_Heart.png/revision/latest/scale-to-width-down/64?cb=20220813022328"
+      },
+      {
+       "id": "the-arachnid",
+       "name": "The Arachnid",
+       "note": "Deals poison damage to enemies struck. (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/28/The_Arachnid.png/revision/latest/scale-to-width-down/64?cb=20220813022351"
+      },
+      {
+       "id": "divine-strength",
+       "name": "Divine Strength (+) [++]",
+       "note": "Attack rate increased by 1.25x (1.5x) [2x]"
+      },
+      {
+       "id": "master-of-the-art",
+       "name": "Master of the Art (+)",
+       "note": "Overall weapon damage increased by 1.2x (1.5x)"
+      },
+      {
+       "id": "the-path",
+       "name": "The Path (+) [++]",
+       "note": "Increased movement speed by 1.25x (1.5x) [2x]"
+      },
+      {
+       "id": "fervour-s-harvest",
+       "name": "Fervour's Harvest (+)",
+       "note": "Enemies will drop 2x (3x) more Fervour"
+      },
+      {
+       "id": "soul-snatcher",
+       "name": "Soul Snatcher (+)",
+       "note": "When killing an enemy 10% (20%) chance of healing half red heart"
+      },
+      {
+       "id": "shield-of-faith",
+       "name": "Shield of Faith (+)",
+       "note": "When attacked 10% (20%) chance of negating damage"
+      },
+      {
+       "id": "the-bomb",
+       "name": "The Bomb (+)",
+       "note": "Drop an explosive when you roll 10s (5s) cooldown."
+      },
+      {
+       "id": "ichor-earned",
+       "name": "Ichor Earned",
+       "note": "Drop black Ichor on hit. (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/7c/Ichor_Earned.png/revision/latest/scale-to-width-down/64?cb=20220813022334"
+      },
+      {
+       "id": "ichor-lingered",
+       "name": "Ichor Lingered (+)",
+       "note": "Drop black Ichor when you roll 10s (5s) cooldown."
+      },
+      {
+       "id": "mithridatism",
+       "name": "Mithridatism",
+       "note": "Immune to poison. (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/90/Mithridatism.png/revision/latest/scale-to-width-down/64?cb=20220813022341"
+      },
+      {
+       "id": "blazing-trail",
+       "name": "Blazing Trail",
+       "note": "Rolling into an enemy will damage them.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/d7/Blazing_Trail.png/revision/latest/scale-to-width-down/64?cb=20220813022327"
+      },
+      {
+       "id": "divine-curse",
+       "name": "Divine Curse (+) [++]",
+       "note": "Curses consume 25% (50%) [75%] less Fervour."
+      },
+      {
+       "id": "strength-from-within",
+       "name": "Strength from Within (+)",
+       "note": "Fervour will slowly replenish over time 2.5s (1.5s) cooldown."
+      },
+      {
+       "id": "strength-from-without",
+       "name": "Strength from Without (+)",
+       "note": "Receive 5 (10) Fervour when hit"
+      },
+      {
+       "id": "neptune-s-curse",
+       "name": "Neptune's Curse",
+       "note": "Enemies have a chance to drop a fish. (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/70/Neptune%27s_Curse.png/revision/latest/scale-to-width-down/64?cb=20220813022344"
+      },
+      {
+       "id": "fortune-s-blessing",
+       "name": "Fortune's Blessing",
+       "note": "Receive double the health when healing. (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/a/a5/Fortune%27s_Blessing.png/revision/latest/scale-to-width-down/64?cb=20220813022331"
+      },
+      {
+       "id": "death-s-door",
+       "name": "Death's Door (+) [++]",
+       "note": "When hit down to Half red heart, all enemies will be dealt 2 (3) [10] damage."
+      },
+      {
+       "id": "the-deal",
+       "name": "The Deal",
+       "note": "When killed, resurrect with 1 Red heart. (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/73/The_Deal.png/revision/latest/scale-to-width-down/64?cb=20220813022354"
+      },
+      {
+       "id": "rabbit-s-foot",
+       "name": "Rabbit's Foot",
+       "note": "Increases the chance to spawn better chests. (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/ca/Rabbit%27s_Foot.png/revision/latest/scale-to-width-down/64?cb=20220812125243"
+      },
+      {
+       "id": "ambrosia",
+       "name": "Ambrosia (+) [++]",
+       "note": "Increased curse attack damage by 1.25x (1.5x) [2x]."
+      },
+      {
+       "id": "gift-from-below",
+       "name": "Gift From Below (+)",
+       "note": "10% (20%) chance of gaining half blue heart when killing an enemy."
+      },
+      {
+       "id": "fervour-s-host",
+       "name": "Fervour's Host",
+       "note": "Fervour replenishes fully when entering a new combat room (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/a/ae/Fervour%27s_Host.png/revision/latest/scale-to-width-down/64?cb=20220813022330"
+      },
+      {
+       "id": "the-intangible",
+       "name": "The Intangible",
+       "note": "Environmental traps cause no damage.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/89/The_Intangible.png/revision/latest/scale-to-width-down/64?cb=20260217045646"
+      },
+      {
+       "id": "retribution",
+       "name": "Retribution",
+       "note": "Drop a friendly bomb when hit.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/4/47/Retirbution.png/revision/latest/scale-to-width-down/40?cb=20260217045730"
+      },
+      {
+       "id": "wraith-s-will",
+       "name": "Wraith's Will",
+       "note": "Destroy breakable rocks on touch. (no + or ++)",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/d0/Wraiths_Will.png/revision/latest/scale-to-width-down/40?cb=20260217045811"
+      },
+      {
+       "id": "godly-moment",
+       "name": "Godly Moment",
+       "note": "Begin each room with a brief moment of invincibility.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/d4/Godly_Moment.png/revision/latest/scale-to-width-down/64?cb=20260217045848"
+      },
+      {
+       "id": "kin-of-turua",
+       "name": "Kin of Turua",
+       "note": "When hit, spawn a tentacle that damages enemies on contact.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/22/Kin_of_Turua.png/revision/latest/scale-to-width-down/64?cb=20251206214052"
+      },
+      {
+       "id": "the-collector",
+       "name": "The Collector",
+       "note": "Higher chance of relics spawning.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/3/37/The_Collector.png/revision/latest/scale-to-width-down/64?cb=20260217045923"
+      },
+      {
+       "id": "consecrated-oil",
+       "name": "Consecrated Oil (+) [++]",
+       "note": "Relics Charge 1.25x (1.5x) [2x] as fast."
+      },
+      {
+       "id": "the-reaching-tree",
+       "name": "The Reaching Tree",
+       "note": "Travel to any chamber in a row of the adventure map.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/18/The_Reaching_Tree.png/revision/latest/scale-to-width-down/64?cb=20240818091128"
+      },
+      {
+       "id": "spirit-salvager",
+       "name": "Spirit Salvager",
+       "note": "Recycle any Weapon or Curse to gain half a Blue Heart.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/9b/Spirit_Salvager.png/revision/latest/scale-to-width-down/64?cb=20240819143639"
+      },
+      {
+       "id": "blind-wrath",
+       "name": "Blind Wrath",
+       "note": "A random enemy will be struck by lightning when hit.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/6/66/Blind_Wrath.png/revision/latest/scale-to-width-down/64?cb=20240819143603"
+      },
+      {
+       "id": "the-vanquisher",
+       "name": "The Vanquisher (+) [++]",
+       "note": "When an enemy is killed, 10% (?) [30%] chance of striking a random enemy with lightning."
+      },
+      {
+       "id": "usurper-blessed",
+       "name": "Usurper Blessed",
+       "note": "Heal fully when entering a boss room.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/a/a1/Usurper_Blessed.png/revision/latest/scale-to-width-down/64?cb=20240819143304"
+      },
+      {
+       "id": "temptation-s-fate",
+       "name": "Temptation's Fate",
+       "note": "10% chance of enemies dropping Sin.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/3/33/Temptation%27s_Fate.png/revision/latest/scale-to-width-down/64?cb=20240819143648"
+      },
+      {
+       "id": "favorable-winds",
+       "name": "Favorable Winds",
+       "note": "Move 2 rows forward on the adventure map.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/17/Favourable_Winds.png/revision/latest/scale-to-width-down/64?cb=20240819143618"
+      },
+      {
+       "id": "the-labyrinth",
+       "name": "The Labyrinth",
+       "note": "Once per row on the adventure map, shuffle any chamber of your choosing.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/f/fc/The_Labyrinth.png/revision/latest/scale-to-width-down/64?cb=20240819143656"
+      },
+      {
+       "id": "the-comrades",
+       "name": "The Comrades",
+       "note": "When fighting close together, deal 2x weapon damage.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/8f/The_Comrades.png/revision/latest/scale-to-width-down/64?cb=20240817234248"
+      },
+      {
+       "id": "the-rivals",
+       "name": "The Rivals",
+       "note": "When fighting far apart, deal 2x weapon damage.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/9b/The_Rivals.png/revision/latest/scale-to-width-down/64?cb=20240819143913"
+      },
+      {
+       "id": "bonds-of-battle",
+       "name": "Bonds of Battle",
+       "note": "Both players are connected by a beam that damages enemies on touch.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/c0/Bonds_of_Battle.png/revision/latest/scale-to-width-down/64?cb=20240819143613"
+      },
+      {
+       "id": "the-synchronous",
+       "name": "The Synchronous",
+       "note": "Deal critical hits when both players attack at the same time.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/4/4f/The_Synchronous.png/revision/latest/scale-to-width-down/64?cb=20240819143707"
+      },
+      {
+       "id": "flint-and-steel",
+       "name": "Flint and Steel",
+       "note": "Rolling through one another has a 20% chance to cause an explosion.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/7e/Flint_and_Steel.png/revision/latest/scale-to-width-down/64?cb=20240819143630"
+      },
+      {
+       "id": "reckoning",
+       "name": "Reckoning",
+       "note": "Gain a Spirit Heart, enemy bombs spawn at your feet when hit.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/20/Reckoning.png/revision/latest/scale-to-width-down/64?cb=20260217050059"
+      },
+      {
+       "id": "mortal-oath",
+       "name": "Mortal Oath",
+       "note": "Heavy attacks no longer require Fervour, movement speed is lowered by 25%.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/b/b9/Mortal_Oath.png/revision/latest/scale-to-width-down/64?cb=20240819144020"
+      },
+      {
+       "id": "blighted-core",
+       "name": "Blighted Core",
+       "note": "When you are hit all enemies take big damage, you take 2x damage.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/c9/Blighted_Core.png/revision/latest/scale-to-width-down/64?cb=20260217050145"
+      },
+      {
+       "id": "the-loathed",
+       "name": "The Loathed",
+       "note": "Gain 2 Diseased Hearts, all Relic become fragile.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/c6/The_Loathed.png/revision/latest/scale-to-width-down/64?cb=20240819144034"
+      },
+      {
+       "id": "the-hoarder",
+       "name": "The Hoarder",
+       "note": "Heal when a Relic is equipped, take damage when a Relic is used. You lose a half red heart",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/eb/The_Hoarder.png/revision/latest/scale-to-width-down/64?cb=20240819144041"
+      },
+      {
+       "id": "renegade-victorious",
+       "name": "Renegade Victorious",
+       "note": "Weapon and Curse damage increased by 3x, positive effects of corrupted Tarot Cards and Relics are removed.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/22/Renegade_Victorious.png/revision/latest/scale-to-width-down/64?cb=20240819144052"
+      },
+      {
+       "id": "poison-taster",
+       "name": "Poison Taster",
+       "note": "2x the amount of Coins drop, recieve 2x damage from poison.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/9f/Poison_Taster.png/revision/latest/scale-to-width-down/64?cb=20240819144058"
+      },
+      {
+       "id": "sullied-oil",
+       "name": "Sullied Oil",
+       "note": "Relics deal 2x damage, Relics start uncharged.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/f/fd/Sullied_Oil.png/revision/latest/scale-to-width-down/64?cb=20240819144107"
+      },
+      {
+       "id": "ichor-drained",
+       "name": "Ichor Drained",
+       "note": "Spawn black Ichor as you walk, attack rate is lowered by 25%.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/dd/Ichor_Drained.png/revision/latest/scale-to-width-down/64?cb=20240819144114"
+      },
+      {
+       "id": "order-of-purity",
+       "name": "Order of Purity",
+       "note": "Removes the negative effects from corrupted Relics and Tarot Cards.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/ea/Order_of_Purity.png/revision/latest/scale-to-width-down/64?cb=20240819144119"
+      },
+      {
+       "id": "the-joker",
+       "name": "The Joker",
+       "note": "Gain or lose when entering a room.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/85/The_Joker.png/revision/latest/scale-to-width-down/64?cb=20260217023118"
+      },
+      {
+       "id": "stolen-bile",
+       "name": "Stolen Bile",
+       "note": "Sacrifice a Rotten Follower when resurrecting yourself to return with full health.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/b/b6/Stolen_Bile.png/revision/latest/scale-to-width-down/64?cb=20260217023244"
+      },
+      {
+       "id": "lost-bones",
+       "name": "Lost Bones",
+       "note": "Enemies have a chance of dropping Rotburn on death.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/d4/Lost_Bones.png/revision/latest/scale-to-width-down/64?cb=20260217023346"
+      },
+      {
+       "id": "bared-teeth",
+       "name": "Bared Teeth",
+       "note": "25% of freezing time when hit.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/a/a2/Bared_Teeth.png/revision/latest/scale-to-width-down/64?cb=20260217023424"
+      },
+      {
+       "id": "unbent-spirit",
+       "name": "Unbent Spirit (+) [++]",
+       "note": "Gain 1 (?) [3] minute of invincibility."
+      },
+      {
+       "id": "false-eyes",
+       "name": "False Eyes (+) [++]",
+       "note": "20% (?%) [50%] chance of negating damage and instead damaging the enemy."
+      },
+      {
+       "id": "wayward-dreams",
+       "name": "Wayward Dreams",
+       "note": "Summons 1 Rot Demon.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/59/Wayward_Dreams.png/revision/latest/scale-to-width-down/64?cb=20260217023649"
+      }
+     ]
+    },
+    {
+     "name": "Woolhaven",
+     "maps": [
+      "Woolhaven"
+     ],
+     "items": [
+      {
+       "id": "frozen-heart",
+       "name": "Frozen Heart",
+       "note": "Gain 1 Frozen Heart",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/18/Frozen_Heart.png/revision/latest/scale-to-width-down/64?cb=20260725002650"
+      },
+      {
+       "id": "molten-heart",
+       "name": "Molten Heart",
+       "note": "Gain 1 Molten Heart",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/50/Molten_Heart.png/revision/latest/scale-to-width-down/64?cb=20260725002810"
+      },
+      {
+       "id": "shearing-blade",
+       "name": "Shearing Blade (+) [++]",
+       "note": "10% (?%) [30%] chance to drop Wool on hit."
+      },
+      {
+       "id": "verglas-shard",
+       "name": "Verglas Shard",
+       "note": "Leave a trail of icy spikes when dodging.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/d4/Verglas_Shard.png/revision/latest/scale-to-width-down/64?cb=20260217022936"
+      },
+      {
+       "id": "winter-welcomed",
+       "name": "Winter Welcomed",
+       "note": "When entering a new room, enemies start frozen.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/d3/Winter_Welcomed.png/revision/latest/scale-to-width-down/64?cb=20260217023012"
+      },
+      {
+       "id": "frost-s-bite",
+       "name": "Frost's Bite",
+       "note": "When down to destroy this Tarot Card and gain 1 Frozen Heart",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/d7/Frost%27s_Bite.png/revision/latest/scale-to-width-down/64?cb=20260217023048"
+      },
+      {
+       "id": "the-faithless",
+       "name": "The Faithless",
+       "note": "Deal Critical Hits when Fervour is empty.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/e0/The_Faithless.png/revision/latest/scale-to-width-down/64?cb=20260217023742"
+      },
+      {
+       "id": "as-above-so-below",
+       "name": "As Above, So Below",
+       "note": "Kill all non-boss enemies when you are resurrected.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/3/3c/As_Above%2C_So_Below.png/revision/latest/scale-to-width-down/64?cb=20260217023843"
+      },
+      {
+       "id": "the-alchemist",
+       "name": "The Alchemist",
+       "note": "When entering a room, turn a random enemy into a critter.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/6/6b/The_Alchemist.png/revision/latest/scale-to-width-down/64?cb=20260217023943"
+      },
+      {
+       "id": "the-stray",
+       "name": "The Stray",
+       "note": "Kill a random non-boss enemy when hit.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/0a/The_Stray.png/revision/latest/scale-to-width-down/64?cb=20260217024100"
+      },
+      {
+       "id": "the-bellwether",
+       "name": "The Bellwether",
+       "note": "Summon a ghost that distracts enemies.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/71/The_Bellwether.png/revision/latest/scale-to-width-down/64?cb=20260217024203"
+      },
+      {
+       "id": "solstice-night",
+       "name": "Solstice Night",
+       "note": "Gain a Frozen Heart when a Tarot Card is drawn.",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/93/Solstice_Night.png/revision/latest/scale-to-width-down/64?cb=20260217024247"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relics",
+   "name": "Relics",
+   "about": "Unlock every relic",
+   "source": "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "groups": [
+    {
+     "name": "Relics",
+     "items": [
+      {
+       "id": "blessed-beads-of-the-anchorite",
+       "name": "Blessed Beads of the Anchorite",
+       "note": "Damage all enemies based on how many Elderly Followers you have."
+      },
+      {
+       "id": "damned-beads-of-the-anchorite",
+       "name": "Damned Beads of the Anchorite",
+       "note": "Damage all enemies based on how many Dissenting Followers you have."
+      },
+      {
+       "id": "beads-of-the-anchorite",
+       "name": "Beads of the Anchorite",
+       "note": "Damage all enemies based on how many Followers you have."
+      },
+      {
+       "id": "blessed-clauneck-s-mirror",
+       "name": "Blessed Clauneck's Mirror",
+       "note": "Destroy all active Tarot Cards. Each destroyed card will give half a Blue Heart."
+      },
+      {
+       "id": "damned-clauneck-s-mirror",
+       "name": "Damned Clauneck's Mirror",
+       "note": "Destroy all active Tarot Cards. Each destroyed card will give half a Diseased Heart."
+      },
+      {
+       "id": "clauneck-s-mirror",
+       "name": "Clauneck's Mirror",
+       "note": "Destroy all active Tarot Cards. Weapon and Curse level increases per destroyed Tarot Card."
+      },
+      {
+       "id": "blessed-clauneck-s-hair",
+       "name": "Blessed Clauneck's Hair",
+       "note": "Deal damage to all enemies based on the amount of Tarot Cards you hold. Chance to gain Blue Hearts."
+      },
+      {
+       "id": "damned-clauneck-s-hair",
+       "name": "Damned Clauneck's Hair",
+       "note": "Deal damage to all enemies based of the amount of Tarot Cards you hold. Chance to gain Diseased Hearts."
+      },
+      {
+       "id": "clauneck-s-hair",
+       "name": "Clauneck's Hair",
+       "note": "Deal damage to all enemies based of the amount of Tarot Cards you hold."
+      },
+      {
+       "id": "blessed-laplace-s-dice",
+       "name": "Blessed Laplace's Dice",
+       "note": "50% chance to become invincible for 10 seconds, or a 50% chance to gain a Blue Heart."
+      },
+      {
+       "id": "damned-laplace-s-dice",
+       "name": "Damned Laplace's Dice",
+       "note": "50% chance to gain a Diseased Heart, or a 50% chance to deal damage to all enemies."
+      },
+      {
+       "id": "laplace-s-dice",
+       "name": "Laplace's Dice",
+       "note": "50% chance to heal a Heart or a 50% chance to gain a Spirit Heart."
+      },
+      {
+       "id": "blessed-balm-of-the-anchorite",
+       "name": "Blessed Balm of the Anchorite",
+       "note": "Gain half a Spirit Heart per Elderly Follower"
+      },
+      {
+       "id": "damned-balm-of-the-anchorite",
+       "name": "Damned Balm of the Anchorite",
+       "note": "Gail half a Spirit Heart per Dissenting Follower"
+      },
+      {
+       "id": "balm-of-the-anchorite",
+       "name": "Balm of the Anchorite",
+       "note": "For every 5 followers, gain half a Spirit Heart."
+      },
+      {
+       "id": "blessed-tears-of-the-vengeful-father",
+       "name": "Blessed Tears of the Vengeful Father",
+       "note": "Convert Blue Hearts to Spirit Hearts."
+      },
+      {
+       "id": "damned-tears-of-the-merciful-mother",
+       "name": "Damned Tears of the Merciful Mother",
+       "note": "Convert Blue Hearts into double the amount of Diseased Hearts."
+      },
+      {
+       "id": "blessed-ala-s-teeth",
+       "name": "Blessed Ala's Teeth",
+       "note": "Rain down a storm of lightning. Chance to drop Blue Hearts."
+      },
+      {
+       "id": "damned-ala-s-teeth",
+       "name": "Damned Ala's Teeth",
+       "note": "Rain down a storm of lightning. Chance to drop Diseased Hearts."
+      },
+      {
+       "id": "blessed-exorcist-s-finger",
+       "name": "Blessed Exorcist's Finger",
+       "note": "Summon two Demons to assist in battle."
+      },
+      {
+       "id": "damned-exorcist-s-finger",
+       "name": "Damned Exorcist's Finger",
+       "note": "Summon a powerful Demon to assist in battle."
+      },
+      {
+       "id": "blessed-aethrile-s-powder-box",
+       "name": "Blessed Aethrile's Powder Box",
+       "note": "Use a random Blessed Relic."
+      },
+      {
+       "id": "damned-aethrile-s-powder-box",
+       "name": "Damned Aethrile's Powder Box",
+       "note": "Use a random Damned Relic."
+      },
+      {
+       "id": "cross-eye-of-the-crow",
+       "name": "Cross Eye of the Crow",
+       "note": "Spawns an eye that travels between both players, dealing big damage to enemies on contact"
+      },
+      {
+       "id": "ashes-of-the-mercurial-mun",
+       "name": "Ashes of the Mercurial Mun",
+       "note": "Create an explosive ring around both players."
+      },
+      {
+       "id": "the-clasped-hands",
+       "name": "The Clasped Hands",
+       "note": "Both players heal half a heart."
+      },
+      {
+       "id": "kudaai-s-lost-tooth",
+       "name": "Kudaai's Lost Tooth",
+       "note": "Swap your Weapon and Curse with the other player."
+      },
+      {
+       "id": "wishbone-of-the-marbais",
+       "name": "Wishbone of the Marbais",
+       "note": "Take damage, other player will receive 10 seconds of invincibility."
+      },
+      {
+       "id": "pouch-of-the-kephomite",
+       "name": "Pouch of the Kephomite",
+       "note": "Gain half a Blue Heart, lose 50 coins."
+      },
+      {
+       "id": "scales-of-the-anchorite",
+       "name": "Scales of the Anchorite",
+       "note": "Heal to full health, a random Follower dies."
+      },
+      {
+       "id": "little-yaca-s-doll",
+       "name": "Little Yaca's Doll",
+       "note": "All enemies take big damage when you take damage."
+      },
+      {
+       "id": "ewer-of-the-widow",
+       "name": "Ewer of the Widow",
+       "note": "Gain half a Diseased Heart, spawn poison around the player."
+      },
+      {
+       "id": "laplace-s-coin",
+       "name": "Laplace's Coin",
+       "note": "50% chance to spawn an undead Follower, 50% chance to spawn an enemy."
+      },
+      {
+       "id": "bones-of-the-fowler",
+       "name": "Bones of the Fowler",
+       "note": "Gain random resources, Fervour is drained."
+      },
+      {
+       "id": "knuckle-of-the-tachach",
+       "name": "Knuckle of the Tachach",
+       "note": "Weapon damage is significantly increased for 5 seconds, movement speed is significantly decreased for 5 seconds."
+      },
+      {
+       "id": "fang-of-the-starved",
+       "name": "Fang of the Starved",
+       "note": "Deal 2x damage for 5 seconds, take 2x damage for 5 seconds."
+      },
+      {
+       "id": "galvar-s-charm",
+       "name": "Galvar's Charm",
+       "note": "Increase in size."
+      },
+      {
+       "id": "eye-of-leshy",
+       "name": "Eye of Leshy",
+       "note": "Orbiting eyes that damages enemies on contact."
+      },
+      {
+       "id": "eye-of-the-icegore",
+       "name": "Eye of the Icegore",
+       "note": "Orbiting eyes that freezes enemies on contact."
+      },
+      {
+       "id": "eye-of-the-slythor",
+       "name": "Eye of the Slythor",
+       "note": "Orbiting eyes that poisons enemies on contact."
+      },
+      {
+       "id": "eye-of-the-fervant",
+       "name": "Eye of the Fervant",
+       "note": "An orbiting eye that mimics any Curses cast."
+      },
+      {
+       "id": "beak-of-the-fowler",
+       "name": "Beak of the Fowler",
+       "note": "Instantly refill Fervour."
+      },
+      {
+       "id": "toe-of-the-icegore",
+       "name": "Toe of the Icegore",
+       "note": "Freeze all active enemies."
+      },
+      {
+       "id": "seal-of-the-bishops",
+       "name": "Seal of the Bishops",
+       "note": "Freezes time for a short duration."
+      },
+      {
+       "id": "shamura-s-skull",
+       "name": "Shamura's Skull",
+       "note": "Gain 8 seconds of invincibility."
+      },
+      {
+       "id": "heket-s-throat",
+       "name": "Heket's Throat",
+       "note": "Increases attack damage for 10 seconds."
+      },
+      {
+       "id": "narinder-s-claw",
+       "name": "Narinder's Claw",
+       "note": "Kill all non-boss enemies."
+      },
+      {
+       "id": "ala-s-teeth",
+       "name": "Ala's Teeth",
+       "note": "Rain down a storm of lightning upon the non-believers."
+      },
+      {
+       "id": "tail-of-the-slythor",
+       "name": "Tail of the Slythor",
+       "note": "Poison all active enemies."
+      },
+      {
+       "id": "clauneck-s-shoe",
+       "name": "Clauneck's Shoe",
+       "note": "Fire three projectiles for each equipped Tarot Card. If you have no Tarot Cards, fire two projectiles."
+      },
+      {
+       "id": "the-transmogricon",
+       "name": "The Transmogricon",
+       "note": "Turn a random enemy into a critter."
+      },
+      {
+       "id": "kudaai-s-toenail",
+       "name": "Kudaai's Toenail",
+       "note": "Summon a new Curse with an increased level."
+      },
+      {
+       "id": "kudaai-s-fingernail",
+       "name": "Kudaai's Fingernail",
+       "note": "Summon a new Weapon with an increased level."
+      },
+      {
+       "id": "shunrue-s-charm",
+       "name": "Shunrue's Charm",
+       "note": "Decrease in size."
+      },
+      {
+       "id": "grand-mancer-s-bomb",
+       "name": "Grand Mancer's Bomb",
+       "note": "Spawns black Ichor around the player."
+      },
+      {
+       "id": "stihi-s-tongue",
+       "name": "Stihi's Tongue",
+       "note": "Spawn bombs across the room."
+      },
+      {
+       "id": "kallamar-s-ear",
+       "name": "Kallamar's Ear",
+       "note": "Summon an undead Follower to help you in your Crusade."
+      },
+      {
+       "id": "warracka-s-right-fist",
+       "name": "Warracka's Right Fist",
+       "note": "Chance for dead bodies to reanimate and fight for you while Crusading."
+      },
+      {
+       "id": "exorcist-s-finger",
+       "name": "Exorcist's Finger",
+       "note": "Summon a Demon to assist in battle."
+      },
+      {
+       "id": "turua-s-tentacle",
+       "name": "Turua's Tentacle",
+       "note": "Spawn a tentacle that inflicts damage when touched."
+      },
+      {
+       "id": "nectar-of-the-crowns",
+       "name": "Nectar of the Crowns",
+       "note": "Gain unlimited Fervour for 5 seconds."
+      },
+      {
+       "id": "aethrile-s-powder-box",
+       "name": "Aethrile's Powder Box",
+       "note": "Use a random Relic."
+      },
+      {
+       "id": "idol-of-the-immolated",
+       "name": "Idol of the Immolated",
+       "note": "Replace all hearts with Molten Hearts."
+      },
+      {
+       "id": "first-head-of-din",
+       "name": "First Head of Din",
+       "note": "Burrow underground for 4 seconds, creating spikes that burn enemies on touch."
+      },
+      {
+       "id": "ember-s-amber",
+       "name": "Ember's Amber",
+       "note": "Rain down a flurry of fireballs upon the non-believers."
+      },
+      {
+       "id": "pelt-of-the-lost-kin",
+       "name": "Pelt of the Lost Kin",
+       "note": "Deal 2x damage per Follower that has frozen to death."
+      },
+      {
+       "id": "snout-of-the-trapper",
+       "name": "Snout of the Trapper",
+       "note": "Spawn spikes of ice that damage and freeze enemies."
+      },
+      {
+       "id": "veil-of-the-unmoved",
+       "name": "Veil of the Unmoved",
+       "note": "Replace all hearts with Frozen Hearts."
+      },
+      {
+       "id": "second-head-of-din",
+       "name": "Second Head of Din",
+       "note": "Burrow underground for 4 seconds, creating spikes that freeze enemies on touch."
+      },
+      {
+       "id": "husk-of-the-tundrane",
+       "name": "Husk of the Tundrane",
+       "note": "Immune to projectiles for 10 seconds."
+      },
+      {
+       "id": "spine-of-the-cinderfolk",
+       "name": "Spine of the Cinderfolk",
+       "note": "Burn all active enemies."
+      },
+      {
+       "id": "eye-of-the-cinderfolk",
+       "name": "Eye of the Cinderfolk",
+       "note": "Orbiting eyes that burn enemies on contact."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fleeces",
+   "name": "Fleeces",
+   "about": "Unlock every fleece",
+   "source": "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "groups": [
+    {
+     "name": "Functional fleeces",
+     "items": [
+      {
+       "id": "fleece-of-the-lamb",
+       "name": "Fleece of the Lamb",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/e4/Lamb-red.gif/revision/latest/scale-to-width-down/58?cb=20221119142636"
+      },
+      {
+       "id": "golden-fleece",
+       "name": "Golden Fleece",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/29/Golden_Fleece.png/revision/latest/scale-to-width-down/64?cb=20220816183858"
+      },
+      {
+       "id": "fleece-of-the-glass-cannon",
+       "name": "Fleece of the Glass Cannon",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/3/3e/Lamb-idle-up_%282%29.gif/revision/latest/scale-to-width-down/58?cb=20231020094645"
+      },
+      {
+       "id": "fleece-of-the-diseased-heart",
+       "name": "Fleece of the Diseased Heart",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/b/b0/Lamb-idle-up.gif/revision/latest/scale-to-width-down/58?cb=20231020094645"
+      },
+      {
+       "id": "fleece-of-the-fates",
+       "name": "Fleece of the Fates",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/0e/Lamb-white.gif/revision/latest/scale-to-width-down/58?cb=20221119142636"
+      },
+      {
+       "id": "fleece-of-fragile-fortitude",
+       "name": "Fleece of Fragile Fortitude",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/77/A_lot_of_Diseased_Hearts.png/revision/latest/scale-to-width-down/64?cb=20241102190827"
+      },
+      {
+       "id": "fleece-of-a-cursed-crusade",
+       "name": "Fleece of a Cursed Crusade",
+       "note": "After the story",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/dc/Fleece_of_a_Cursed_Crusade.png/revision/latest/scale-to-width-down/64?cb=20230501135332"
+      },
+      {
+       "id": "fleece-of-the-berserker",
+       "name": "Fleece of the Berserker",
+       "note": "After the story",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/84/Fleece_of_the_Berserker.png/revision/latest/scale-to-width-down/64?cb=20230501135333"
+      },
+      {
+       "id": "fleece-of-fervor-s-favor",
+       "name": "Fleece of Fervor's Favor",
+       "note": "After the story",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/75/Fleece_of_Fervor%27s_Favor.png/revision/latest/scale-to-width-down/64?cb=20230501135333"
+      },
+      {
+       "id": "fleece-of-the-hobbled-heels",
+       "name": "Fleece of the Hobbled Heels",
+       "note": "After the story",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/0c/Fleece_of_the_Hobbled_Heels.png/revision/latest/scale-to-width-down/64?cb=20230501135333"
+      },
+      {
+       "id": "cowboy",
+       "name": "Cowboy",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/89/Cowboy.png/revision/latest/scale-to-width-down/64?cb=20240817233417"
+      },
+      {
+       "id": "god-of-death-fleece",
+       "name": "God of Death Fleece",
+       "note": "After the story",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/4/4c/God_of_Death_Fleece.png/revision/latest/scale-to-width-down/64?cb=20230501135808"
+      },
+      {
+       "id": "ratau-s-cloak-bloody",
+       "name": "Ratau's Cloak (Bloody)",
+       "note": "",
+       "maps": [
+        "Woolhaven"
+       ],
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/dd/Ratau%27s_Cloak_%28Bloody%29.png/revision/latest/scale-to-width-down/64?cb=20260214161447"
+      },
+      {
+       "id": "ratau-s-cloak",
+       "name": "Ratau's Cloak",
+       "note": "",
+       "maps": [
+        "Woolhaven"
+       ],
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/01/Ratau%27s_Cloak.png/revision/latest/scale-to-width-down/64?cb=20260214161419"
+      },
+      {
+       "id": "yngya-s-fleece",
+       "name": "Yngya's Fleece",
+       "note": "After Woolhaven's story",
+       "maps": [
+        "Woolhaven"
+       ],
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/f/fe/Yngya%27s_Fleece.png/revision/latest/scale-to-width-down/64?cb=20260214161738"
+      }
+     ]
+    },
+    {
+     "name": "Cosmetic fleeces",
+     "items": [
+      {
+       "id": "fleece-of-the-heretics",
+       "name": "Fleece of the Heretics",
+       "note": "",
+       "maps": [
+        "Heretic Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/11/Fleece_of_the_Heretics.png/revision/latest/scale-to-width-down/64?cb=20230501135333"
+      },
+      {
+       "id": "fleece-of-the-natural",
+       "name": "Fleece of the Natural",
+       "note": "",
+       "maps": [
+        "Sinful Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/00/Lamb_with_Fleece_of_the_Natural.png/revision/latest/scale-to-width-down/56?cb=20240129131714"
+      },
+      {
+       "id": "fleece-of-the-silken-touch",
+       "name": "Fleece of the Silken Touch",
+       "note": "",
+       "maps": [
+        "Pilgrim Pack"
+       ],
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/a/aa/Fleece_of_the_Silken_Touch.png/revision/latest/scale-to-width-down/64?cb=20240817233756"
+      },
+      {
+       "id": "the-goat",
+       "name": "The Goat",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/b/b4/The_Goat.png/revision/latest/scale-to-width-down/64?cb=20240813113445"
+      },
+      {
+       "id": "fleece-of-the-verdant",
+       "name": "Fleece of the Verdant",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/07/Fleece_of_the_Verdant.png/revision/latest/scale-to-width-down/64?cb=20260214154523"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fish",
+   "name": "Fish",
+   "about": "Catch every fish",
+   "source": "https://cult-of-the-lamb.fandom.com/wiki/Fishing",
+   "groups": [
+    {
+     "name": "Fish",
+     "items": [
+      {
+       "id": "blowfish",
+       "name": "Blowfish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/c2/Blowfish.png/revision/latest/scale-to-width-down/64?cb=20220815142704"
+      },
+      {
+       "id": "crab",
+       "name": "Crab",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/c6/Crab_form.png/revision/latest/scale-to-width-down/64?cb=20221026101017"
+      },
+      {
+       "id": "lobster",
+       "name": "Lobster",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/9f/Lobster.png/revision/latest/scale-to-width-down/64?cb=20220815142712"
+      },
+      {
+       "id": "minnow",
+       "name": "Minnow",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/8e/Minnow.png/revision/latest/scale-to-width-down/64?cb=20220815142701"
+      },
+      {
+       "id": "octopus",
+       "name": "Octopus",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/5a/Octopus.png/revision/latest/scale-to-width-down/64?cb=20220815142716"
+      },
+      {
+       "id": "salmon",
+       "name": "Salmon",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/e0/Salmon.png/revision/latest/scale-to-width-down/64?cb=20220815142652"
+      },
+      {
+       "id": "squid",
+       "name": "Squid",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/81/Squid.png/revision/latest/scale-to-width-down/64?cb=20220815142719"
+      },
+      {
+       "id": "swordfish",
+       "name": "Swordfish",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/f/f7/Swordfish.png/revision/latest/scale-to-width-down/64?cb=20220815142722"
+      },
+      {
+       "id": "tuna",
+       "name": "Tuna",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/c5/Tuna.png/revision/latest/scale-to-width-down/64?cb=20220815142656"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

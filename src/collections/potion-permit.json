@@ -1,0 +1,964 @@
+{
+ "game": "Potion Permit",
+ "source": "https://potion-permit.fandom.com",
+ "lists": [
+  {
+   "id": "fish",
+   "name": "Fish",
+   "about": "Catch every fish in the Medical Journal",
+   "source": "https://potion-permit.fandom.com/wiki/Fish",
+   "groups": [
+    {
+     "name": "Fish",
+     "items": [
+      {
+       "id": "anchovy",
+       "name": "Anchovy",
+       "note": "Basic · Park Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/7/79/Anchovy.png/revision/latest/scale-to-width-down/64?cb=20221014013752"
+      },
+      {
+       "id": "crayfish",
+       "name": "Crayfish",
+       "note": "Basic · Park Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/5/53/Crayfish.png/revision/latest/scale-to-width-down/64?cb=20221014013819"
+      },
+      {
+       "id": "eel",
+       "name": "Eel",
+       "note": "Basic · Park Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/9/91/Eel.png/revision/latest/scale-to-width-down/64?cb=20221014013855"
+      },
+      {
+       "id": "mackerel",
+       "name": "Mackerel",
+       "note": "Basic · Park Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/7/7e/Mackerel.png/revision/latest/scale-to-width-down/64?cb=20221014013919"
+      },
+      {
+       "id": "sardine",
+       "name": "Sardine",
+       "note": "Basic · Park Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/0/04/Sardine.png/revision/latest/scale-to-width-down/64?cb=20221014013945"
+      },
+      {
+       "id": "shrimp",
+       "name": "Shrimp",
+       "note": "Basic · Park Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/9/91/Shrimp.png/revision/latest/scale-to-width-down/64?cb=20221014014009"
+      },
+      {
+       "id": "blue-marlin",
+       "name": "Blue Marlin",
+       "note": "Intermediate · River Fishing"
+      },
+      {
+       "id": "catfish",
+       "name": "Catfish",
+       "note": "Intermediate · River Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/9/99/Catfish.png/revision/latest/scale-to-width-down/64?cb=20221014014133"
+      },
+      {
+       "id": "goldfish",
+       "name": "Goldfish",
+       "note": "Intermediate · River Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/0/02/Goldfish.png/revision/latest/scale-to-width-down/64?cb=20221014014154"
+      },
+      {
+       "id": "seabass",
+       "name": "Seabass",
+       "note": "Intermediate · River Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/f6/Seabass.png/revision/latest/scale-to-width-down/64?cb=20221014014206"
+      },
+      {
+       "id": "squid",
+       "name": "Squid",
+       "note": "Intermediate · River Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/8/81/Squid.png/revision/latest/scale-to-width-down/64?cb=20221014014222"
+      },
+      {
+       "id": "sturgeon",
+       "name": "Sturgeon",
+       "note": "Intermediate · River Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/4/42/Sturgeon.png/revision/latest/scale-to-width-down/64?cb=20221023223210"
+      },
+      {
+       "id": "crab",
+       "name": "Crab",
+       "note": "Advanced · Ocean Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/63/Crab.png/revision/latest/scale-to-width-down/64?cb=20221023223322"
+      },
+      {
+       "id": "fairy",
+       "name": "Fairy",
+       "note": "Advanced · Ocean Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/4/43/Fairy.png/revision/latest/scale-to-width-down/64?cb=20221023223349"
+      },
+      {
+       "id": "blue-octopus",
+       "name": "Blue Octopus",
+       "note": "Advanced · Ocean Fishing"
+      },
+      {
+       "id": "salmon",
+       "name": "Salmon",
+       "note": "Advanced · Ocean Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/e0/Salmon.png/revision/latest/scale-to-width-down/64?cb=20221023223439"
+      },
+      {
+       "id": "blue-sea-cucumber",
+       "name": "Blue Sea Cucumber",
+       "note": "Advanced · Ocean Fishing"
+      },
+      {
+       "id": "shellfish",
+       "name": "Shellfish",
+       "note": "Advanced · Ocean Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/8/8e/Shellfish.png/revision/latest/scale-to-width-down/64?cb=20221023223537"
+      },
+      {
+       "id": "tuna",
+       "name": "Tuna",
+       "note": "Advanced · Ocean Fishing",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/c/c5/Tuna.png/revision/latest/scale-to-width-down/64?cb=20221023223608"
+      },
+      {
+       "id": "lingcod",
+       "name": "Lingcod",
+       "note": "Advanced · Glaze Grotto",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/8/87/Lingcod.png/revision/latest/scale-to-width-down/64?cb=20221023223649"
+      },
+      {
+       "id": "lobster",
+       "name": "Lobster",
+       "note": "Advanced · Glaze Grotto",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/9/9f/Lobster.png/revision/latest/scale-to-width-down/64?cb=20221023223717"
+      },
+      {
+       "id": "mussel",
+       "name": "Mussel",
+       "note": "Advanced · Glaze Grotto",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/a/aa/Mussel.png/revision/latest/scale-to-width-down/64?cb=20221023223731"
+      },
+      {
+       "id": "rainbow-trout",
+       "name": "Rainbow Trout",
+       "note": "Advanced · Glaze Grotto"
+      },
+      {
+       "id": "flying-dragon-fish",
+       "name": "Flying Dragon Fish",
+       "note": "Advanced · Glaze Grotto"
+      },
+      {
+       "id": "big-chest",
+       "name": "Big Chest",
+       "note": "Any"
+      },
+      {
+       "id": "small-chest",
+       "name": "Small Chest",
+       "note": "Any |}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "potions",
+   "name": "Potions",
+   "about": "Brew every potion",
+   "groups": [
+    {
+     "name": "Potions",
+     "items": [
+      {
+       "id": "advanced-serum",
+       "name": "Advanced Serum",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/9/98/Advanced_Serum.png/revision/latest/scale-to-width-down/64?cb=20230327041526"
+      },
+      {
+       "id": "alacrity-concoction",
+       "name": "Alacrity Concoction",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/e1/Alacrity_Concoction.png/revision/latest/scale-to-width-down/64?cb=20230321193539"
+      },
+      {
+       "id": "angel-wine",
+       "name": "Angel Wine",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/0/04/AngelWine.png/revision/latest/scale-to-width-down/64?cb=20221015210450"
+      },
+      {
+       "id": "appetite-suppressor",
+       "name": "Appetite Suppressor",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/ef/AppetiteSuppressor.png/revision/latest/scale-to-width-down/64?cb=20221014023628"
+      },
+      {
+       "id": "basic-serum",
+       "name": "Basic Serum",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/f8/Basic_Serum.png/revision/latest/scale-to-width-down/64?cb=20230322155821"
+      },
+      {
+       "id": "beat-reagent",
+       "name": "Beat Reagent",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/5/53/BeatReagent.png/revision/latest/scale-to-width-down/64?cb=20221011225450"
+      },
+      {
+       "id": "blade-tonic",
+       "name": "Blade Tonic",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/fb/Blade_Tonic.png/revision/latest/scale-to-width-down/64?cb=20221014021256"
+      },
+      {
+       "id": "blue-blood",
+       "name": "Blue Blood",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/b/bf/Blue_Blood.png/revision/latest/scale-to-width-down/64?cb=20230322154857"
+      },
+      {
+       "id": "bone-enhancer",
+       "name": "Bone Enhancer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/1/1e/Bone_Enhancer.png/revision/latest/scale-to-width-down/64?cb=20230327031050"
+      },
+      {
+       "id": "calming-wind",
+       "name": "Calming Wind",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/a/a3/CalmingWind.png/revision/latest/scale-to-width-down/64?cb=20221011225609"
+      },
+      {
+       "id": "cerulean-scrub",
+       "name": "Cerulean Scrub",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/f3/CeruleanScrub.png/revision/latest/scale-to-width-down/64?cb=20221011224940"
+      },
+      {
+       "id": "clear-potion",
+       "name": "Clear Potion",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/c/cf/Clear_Potion.png/revision/latest/scale-to-width-down/64?cb=20230406190356"
+      },
+      {
+       "id": "cloud-fairy",
+       "name": "Cloud Fairy",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/2/2f/CloudFairy.png/revision/latest/scale-to-width-down/64?cb=20221011225531"
+      },
+      {
+       "id": "cooling-spray",
+       "name": "Cooling Spray",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/0/02/CoolingSpray.png/revision/latest/scale-to-width-down/64?cb=20221011225210"
+      },
+      {
+       "id": "dark-tranquilizer",
+       "name": "Dark Tranquilizer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/c/c2/DarkTranquilizer.png/revision/latest/scale-to-width-down/64?cb=20221011225552"
+      },
+      {
+       "id": "draconic-temper",
+       "name": "Draconic Temper",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/7/73/DraconicTemper.png/revision/latest/scale-to-width-down/64?cb=20221014021453"
+      },
+      {
+       "id": "energizer",
+       "name": "Energizer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/69/Energizer.png/revision/latest/scale-to-width-down/64?cb=20221014023750"
+      },
+      {
+       "id": "fancy-aromatic",
+       "name": "Fancy Aromatic",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/1/18/Fancy_Aromatic.png/revision/latest/scale-to-width-down/64?cb=20230323132716"
+      },
+      {
+       "id": "fiery-ointment",
+       "name": "Fiery Ointment",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/1/15/Fiery_Ointment.png/revision/latest/scale-to-width-down/64?cb=20230327031051"
+      },
+      {
+       "id": "fortified-bone-broth",
+       "name": "Fortified Bone Broth",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/5/58/Fortified_Bone_Broth.png/revision/latest/scale-to-width-down/64?cb=20230328022929"
+      },
+      {
+       "id": "freezing-draught",
+       "name": "Freezing Draught",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/a/a7/Freezing_Draught.png/revision/latest/scale-to-width-down/64?cb=20230323043054"
+      },
+      {
+       "id": "frostmite-repellent",
+       "name": "Frostmite Repellent",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/3/31/Frostmite_Repellent.png/revision/latest/scale-to-width-down/64?cb=20230322024756"
+      },
+      {
+       "id": "fungi-duster",
+       "name": "Fungi Duster",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/ec/FungiDuster.png/revision/latest/scale-to-width-down/64?cb=20221014021540"
+      },
+      {
+       "id": "glowing-purified-water",
+       "name": "Glowing Purified Water",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/2/29/GlowingPurifiedWater.png/revision/latest/scale-to-width-down/64?cb=20221014021602"
+      },
+      {
+       "id": "gunpowder",
+       "name": "Gunpowder",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/a/ae/Gunpowder.png/revision/latest/scale-to-width-down/64?cb=20221022211234"
+      },
+      {
+       "id": "heat-paste",
+       "name": "Heat Paste",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/3/37/Heat_Paste.png/revision/latest/scale-to-width-down/64?cb=20230321220327"
+      },
+      {
+       "id": "herbal-wax",
+       "name": "Herbal Wax",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/4/4c/Herbal_Wax.png/revision/latest/scale-to-width-down/64?cb=20230406190356"
+      },
+      {
+       "id": "intermediate-serum",
+       "name": "Intermediate Serum",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/62/IntermediateSerum.png/revision/latest/scale-to-width-down/64?cb=20221011225143"
+      },
+      {
+       "id": "iris-vial",
+       "name": "Iris Vial",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/b/bd/Iris_Vial.png/revision/latest/scale-to-width-down/64?cb=20230322024757"
+      },
+      {
+       "id": "liquid-fertiliser",
+       "name": "Liquid Fertiliser",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/6c/Liquid_Fertiliser.png/revision/latest/scale-to-width-down/64?cb=20230322191944"
+      },
+      {
+       "id": "maggot-removal",
+       "name": "Maggot Removal",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/2/2c/MaggotRemoval.png/revision/latest/scale-to-width-down/64?cb=20221014021333"
+      },
+      {
+       "id": "metal-rust-gel",
+       "name": "Metal Rust Gel",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/8/81/Metal_Rust_Gel.png/revision/latest/scale-to-width-down/64?cb=20230327031051"
+      },
+      {
+       "id": "minty-goblet",
+       "name": "Minty Goblet",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/b/bd/Minty_Goblet.png/revision/latest/scale-to-width-down/64?cb=20230327031052"
+      },
+      {
+       "id": "moonbrine",
+       "name": "Moonbrine",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/eb/Moonbrine.png/revision/latest/scale-to-width-down/64?cb=20221014021136"
+      },
+      {
+       "id": "moss-crusher",
+       "name": "Moss Crusher",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/e4/Moss_Crusher.png/revision/latest/scale-to-width-down/64?cb=20230322191944"
+      },
+      {
+       "id": "neutralizing-herbal-balm",
+       "name": "Neutralizing Herbal Balm",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/69/NeutralizingHerbalBalm.png/revision/latest/scale-to-width-down/64?cb=20221011224639"
+      },
+      {
+       "id": "peppers-ointment",
+       "name": "Peppers Ointment",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/eb/Peppers_Ointment.png/revision/latest/scale-to-width-down/64?cb=20230321193325"
+      },
+      {
+       "id": "popping-aid",
+       "name": "Popping Aid",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/7/77/Popping_Aid.png/revision/latest/scale-to-width-down/64?cb=20230321193011"
+      },
+      {
+       "id": "pungent-draught",
+       "name": "Pungent Draught",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/66/Pungent_Draught.png/revision/latest/scale-to-width-down/64?cb=20230322191944"
+      },
+      {
+       "id": "rejuvenating-tears",
+       "name": "Rejuvenating Tears",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/f7/Rejuvenating_Tears.png/revision/latest/scale-to-width-down/64?cb=20230323043054"
+      },
+      {
+       "id": "relaxing-balm",
+       "name": "Relaxing Balm",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/7/76/RelaxingBalm.png/revision/latest/scale-to-width-down/64?cb=20221011224712"
+      },
+      {
+       "id": "relaxing-soother",
+       "name": "Relaxing Soother",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/7/7a/Relaxing_Soother.png/revision/latest/scale-to-width-down/64?cb=20230322154857"
+      },
+      {
+       "id": "scalp-tonic",
+       "name": "Scalp Tonic",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/5/5b/Scalp_Tonic.png/revision/latest/scale-to-width-down/64?cb=20230327032423"
+      },
+      {
+       "id": "slime-kisser",
+       "name": "Slime Kisser",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/1/1b/SlimeKisser.png/revision/latest/scale-to-width-down/64?cb=20221014021316"
+      },
+      {
+       "id": "soil-fertiliser",
+       "name": "Soil Fertiliser",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/60/Soil_Fertiliser.png/revision/latest/scale-to-width-down/64?cb=20230322155822"
+      },
+      {
+       "id": "stomach-cleanser",
+       "name": "Stomach Cleanser",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/d/d0/Stomach_Cleanser.png/revision/latest/scale-to-width-down/64?cb=20230322191944"
+      },
+      {
+       "id": "sun-drops",
+       "name": "Sun Drops",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/fd/Sun_Drops.png/revision/latest/scale-to-width-down/64?cb=20230321201349"
+      },
+      {
+       "id": "sun-elixir",
+       "name": "Sun Elixir",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/4/4f/SunElixir.png/revision/latest/scale-to-width-down/64?cb=20221023225547"
+      },
+      {
+       "id": "sweet-crystals",
+       "name": "Sweet Crystals",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/b/bd/SweetCrystals.png/revision/latest/scale-to-width-down/64?cb=20221014023737"
+      },
+      {
+       "id": "sweet-slumber",
+       "name": "Sweet Slumber",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/3/3e/Sweet_Slumber.png/revision/latest/scale-to-width-down/64?cb=20230323043054"
+      },
+      {
+       "id": "thunder-kiss",
+       "name": "Thunder Kiss",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/2/26/Thunder_Kiss.png/revision/latest/scale-to-width-down/64?cb=20230323043055"
+      },
+      {
+       "id": "tongue-cooler",
+       "name": "Tongue Cooler",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/d/d9/TongueCooler.png/revision/latest/scale-to-width-down/64?cb=20221017023432"
+      },
+      {
+       "id": "twirl-solution",
+       "name": "Twirl Solution",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/9/9f/Twirl_Solution.png/revision/latest/scale-to-width-down/64?cb=20230321192638"
+      },
+      {
+       "id": "violet-mist",
+       "name": "Violet Mist",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/8/83/Violet_Mist.png/revision/latest/scale-to-width-down/64?cb=20230321201350"
+      },
+      {
+       "id": "vision-ward",
+       "name": "Vision Ward",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/a/ac/Vision_Ward.png/revision/latest/scale-to-width-down/64?cb=20230323043055"
+      },
+      {
+       "id": "weight-enhancer",
+       "name": "Weight Enhancer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/a/a0/Weight_Enhancer.png/revision/latest/scale-to-width-down/64?cb=20230327031052"
+      },
+      {
+       "id": "white-breeze",
+       "name": "White Breeze",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/9/96/White_Breeze.png/revision/latest/scale-to-width-down/64?cb=20230322191944"
+      },
+      {
+       "id": "wound-cleanser",
+       "name": "Wound Cleanser",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/b/b4/WoundCleanser.png/revision/latest/scale-to-width-down/64?cb=20221011224739"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "materials",
+   "name": "Materials",
+   "about": "Gather every material",
+   "groups": [
+    {
+     "name": "Materials",
+     "items": [
+      {
+       "id": "basil",
+       "name": "Basil",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/6e/Basil.png/revision/latest/scale-to-width-down/64?cb=20221001224009"
+      },
+      {
+       "id": "bear-s-claw",
+       "name": "Bear's Claw",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/a/a8/BearsClaw.png/revision/latest/scale-to-width-down/64?cb=20221006014922"
+      },
+      {
+       "id": "bitter-tasting-sap",
+       "name": "Bitter-Tasting Sap",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/a/a8/Bitter-TastingSap.png/revision/latest/scale-to-width-down/64?cb=20221006015055"
+      },
+      {
+       "id": "black-fur",
+       "name": "Black Fur",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/0/06/BlackFur.png/revision/latest/scale-to-width-down/64?cb=20221006015651"
+      },
+      {
+       "id": "black-lotus",
+       "name": "Black Lotus",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/ef/Black_Lotus.png/revision/latest/scale-to-width-down/64?cb=20221002204945"
+      },
+      {
+       "id": "bug-leg",
+       "name": "Bug Leg",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/e5/BugLeg.png/revision/latest/scale-to-width-down/64?cb=20221006015713"
+      },
+      {
+       "id": "cold-bloom",
+       "name": "Cold Bloom",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/d/d0/Cold_Bloom.png/revision/latest/scale-to-width-down/64?cb=20221002204640"
+      },
+      {
+       "id": "copper-nugget",
+       "name": "Copper Nugget",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/3/39/CopperNugget.png/revision/latest/scale-to-width-down/64?cb=20221006015406"
+      },
+      {
+       "id": "daisy",
+       "name": "Daisy",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/c/c1/Daisy.png/revision/latest/scale-to-width-down/64?cb=20221002203920"
+      },
+      {
+       "id": "dark-crystal",
+       "name": "Dark Crystal",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/7/70/Dark_Crystal.png/revision/latest/scale-to-width-down/64?cb=20221006213915"
+      },
+      {
+       "id": "dark-shards",
+       "name": "Dark Shards",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/5/51/DarkShards.png/revision/latest/scale-to-width-down/64?cb=20221006015855"
+      },
+      {
+       "id": "desert-datura",
+       "name": "Desert Datura",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/eb/Desert_Datura.png/revision/latest/scale-to-width-down/64?cb=20221002204726"
+      },
+      {
+       "id": "drake-aloe",
+       "name": "Drake Aloe",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/f8/Drake_Aloe.png/revision/latest/scale-to-width-down/64?cb=20221002205003"
+      },
+      {
+       "id": "feverfew",
+       "name": "Feverfew",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/b/bf/Feverfew.png/revision/latest/scale-to-width-down/64?cb=20221002204122"
+      },
+      {
+       "id": "giant-pincer",
+       "name": "Giant Pincer",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/c/c3/Giant_Pincer.png/revision/latest/scale-to-width-down/64?cb=20221006213631"
+      },
+      {
+       "id": "gold-nugget",
+       "name": "Gold Nugget",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/f8/GoldNugget.png/revision/latest/scale-to-width-down/64?cb=20221006015959"
+      },
+      {
+       "id": "golden-shell",
+       "name": "Golden Shell",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/fd/GoldenShell.png/revision/latest/scale-to-width-down/64?cb=20221006015322"
+      },
+      {
+       "id": "hard-shell",
+       "name": "Hard Shell",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/7/7f/Hard_Shell.png/revision/latest/scale-to-width-down/64?cb=20221006213648"
+      },
+      {
+       "id": "hibiscus",
+       "name": "Hibiscus",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/6a/Hibiscus.png/revision/latest/scale-to-width-down/64?cb=20221002204841"
+      },
+      {
+       "id": "iron-ore",
+       "name": "Iron Ore",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/1/1a/IronOre.png/revision/latest/scale-to-width-down/64?cb=20221006015256"
+      },
+      {
+       "id": "jasmine",
+       "name": "Jasmine",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/c/c1/Jasmine.png/revision/latest/scale-to-width-down/64?cb=20221002203954"
+      },
+      {
+       "id": "konjac",
+       "name": "Konjac",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/b/b0/Konjac.png/revision/latest/scale-to-width-down/64?cb=20221002204324"
+      },
+      {
+       "id": "lacrima",
+       "name": "Lacrima",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/8/8f/Lacrima.png/revision/latest/scale-to-width-down/64?cb=20221002204911"
+      },
+      {
+       "id": "lavender",
+       "name": "Lavender",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/8/80/Lavender.png/revision/latest/scale-to-width-down/64?cb=20221002204208"
+      },
+      {
+       "id": "lemon-balm",
+       "name": "Lemon Balm",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/60/LemonBalm.png/revision/latest/scale-to-width-down/64?cb=20221002204030"
+      },
+      {
+       "id": "luminous-crystal",
+       "name": "Luminous Crystal",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/9/90/Luminous_Crystal.png/revision/latest/scale-to-width-down/64?cb=20221006213703"
+      },
+      {
+       "id": "majestic-horn",
+       "name": "Majestic Horn",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/9/95/Majestic_Horn.png/revision/latest/scale-to-width-down/64?cb=20221006213721"
+      },
+      {
+       "id": "marigold",
+       "name": "Marigold",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/3/3c/Marigold.png/revision/latest/scale-to-width-down/64?cb=20221002204523"
+      },
+      {
+       "id": "moonite",
+       "name": "Moonite",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/a/ae/Moonite.png/revision/latest/scale-to-width-down/64?cb=20221006213743"
+      },
+      {
+       "id": "ominous-tongue",
+       "name": "Ominous Tongue",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/4/46/OminousTongue.png/revision/latest/scale-to-width-down/64?cb=20221006015745"
+      },
+      {
+       "id": "orchid",
+       "name": "Orchid",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/3/3f/Orchid.png/revision/latest/scale-to-width-down/64?cb=20221002204436"
+      },
+      {
+       "id": "premium-pelt",
+       "name": "Premium Pelt",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/69/PremiumPelt.png/revision/latest/scale-to-width-down/64?cb=20221006015805"
+      },
+      {
+       "id": "quality-nut",
+       "name": "Quality Nut",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/f0/QualityNut.png/revision/latest/scale-to-width-down/64?cb=20221006020026"
+      },
+      {
+       "id": "rainbow-dew",
+       "name": "Rainbow Dew",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/f2/RainbowDew.png/revision/latest/scale-to-width-down/64?cb=20221002204352"
+      },
+      {
+       "id": "razor-fin",
+       "name": "Razor Fin",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/9/9c/Razor_Fin.png/revision/latest/scale-to-width-down/64?cb=20221006213800"
+      },
+      {
+       "id": "rigid-pelt",
+       "name": "Rigid Pelt",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/fe/RigidPelt.png/revision/latest/scale-to-width-down/64?cb=20221006015552"
+      },
+      {
+       "id": "rose",
+       "name": "Rose",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/4/4f/Rose.png/revision/latest/scale-to-width-down/64?cb=20221002204547"
+      },
+      {
+       "id": "savage-mane",
+       "name": "Savage Mane",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/e9/SavageMane.png/revision/latest/scale-to-width-down/64?cb=20221006015527"
+      },
+      {
+       "id": "savoury-tasting-sap",
+       "name": "Savoury-tasting Sap",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/d/d1/Savory-tasting_Sap.png/revision/latest/scale-to-width-down/64?cb=20221006213818"
+      },
+      {
+       "id": "silver-nugget",
+       "name": "Silver Nugget",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/9/9c/SilverNugget.png/revision/latest/scale-to-width-down/64?cb=20221006015442"
+      },
+      {
+       "id": "sour-tasting-sap",
+       "name": "Sour-Tasting Sap",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/8/86/Sour-TastingSap.png/revision/latest/scale-to-width-down/64?cb=20221006015622"
+      },
+      {
+       "id": "spores",
+       "name": "Spores",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/5/56/Spores.png/revision/latest/scale-to-width-down/64?cb=20221006014846"
+      },
+      {
+       "id": "sticky-jelly",
+       "name": "Sticky Jelly",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/4/47/StickyJelly.png/revision/latest/scale-to-width-down/64?cb=20221006013341"
+      },
+      {
+       "id": "stone",
+       "name": "Stone",
+       "note": ""
+      },
+      {
+       "id": "sunflower",
+       "name": "Sunflower",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/8/81/Sunflower.png/revision/latest/scale-to-width-down/64?cb=20221002204255"
+      },
+      {
+       "id": "sweet-tasting-sap",
+       "name": "Sweet-tasting Sap",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/2/22/Sweet-tastingSap.png/revision/latest/scale-to-width-down/64?cb=20221006015937"
+      },
+      {
+       "id": "tasteless-sap",
+       "name": "Tasteless Sap",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/5/53/TastelessSap.png/revision/latest/scale-to-width-down/64?cb=20221006015015"
+      },
+      {
+       "id": "timber-fruit",
+       "name": "Timber Fruit",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/6b/TimberFruit.png/revision/latest/scale-to-width-down/64?cb=20221006015829"
+      },
+      {
+       "id": "wood",
+       "name": "Wood",
+       "note": ""
+      },
+      {
+       "id": "yggdrasil",
+       "name": "Yggdrasil",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/3/3b/Yggdrasil.png/revision/latest/scale-to-width-down/64?cb=20221002204615"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monsters",
+   "name": "Monsters",
+   "about": "Meet every monster",
+   "groups": [
+    {
+     "name": "Monsters",
+     "items": [
+      {
+       "id": "blackpaw",
+       "name": "Blackpaw",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/5/51/Blackpaw.png/revision/latest/scale-to-width-down/64?cb=20221029222903"
+      },
+      {
+       "id": "blossom-shooter",
+       "name": "Blossom Shooter",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/a/ad/BlossomShooter.png/revision/latest/scale-to-width-down/64?cb=20221002020549"
+      },
+      {
+       "id": "bomber-bee",
+       "name": "Bomber Bee",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/e2/BomberBee.png/revision/latest/scale-to-width-down/64?cb=20221002020547"
+      },
+      {
+       "id": "bonemask",
+       "name": "Bonemask",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/3/38/Bonemask.png/revision/latest/scale-to-width-down/64?cb=20220711003153"
+      },
+      {
+       "id": "crownmite",
+       "name": "Crownmite",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/4/40/Crownmite.png/revision/latest/scale-to-width-down/64?cb=20221101234533"
+      },
+      {
+       "id": "elder-wolf",
+       "name": "Elder Wolf",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/a/ae/ElderWolf.png/revision/latest/scale-to-width-down/43?cb=20221101235105"
+      },
+      {
+       "id": "goldenhorn",
+       "name": "Goldenhorn",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/8/87/Goldenhorn.png/revision/latest/scale-to-width-down/64?cb=20221002020548"
+      },
+      {
+       "id": "grandhorn",
+       "name": "Grandhorn",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/fd/Grandhorn.png/revision/latest/scale-to-width-down/64?cb=20221008231859"
+      },
+      {
+       "id": "greedbonnet",
+       "name": "Greedbonnet",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/0/09/Greedbonnet.png/revision/latest/scale-to-width-down/64?cb=20221104225946"
+      },
+      {
+       "id": "green-blob",
+       "name": "Green Blob",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/6/65/GreenBlob.png/revision/latest/scale-to-width-down/64?cb=20221104230041"
+      },
+      {
+       "id": "honeypaw",
+       "name": "Honeypaw",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/f/ff/Honeypaw.png/revision/latest/scale-to-width-down/64?cb=20221101234212"
+      },
+      {
+       "id": "ironfin",
+       "name": "Ironfin",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/2/2a/Ironfin.png/revision/latest/scale-to-width-down/64?cb=20221009031004"
+      },
+      {
+       "id": "koblin-assassin",
+       "name": "Koblin Assassin",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/9/98/KoblinAssassin.png/revision/latest/scale-to-width-down/56?cb=20221002020546"
+      },
+      {
+       "id": "koblin-general",
+       "name": "Koblin General",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/b/bd/KoblinGeneral.png/revision/latest/scale-to-width-down/64?cb=20221104231230"
+      },
+      {
+       "id": "koblin-mage",
+       "name": "Koblin Mage",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/e3/KoblinMage.png/revision/latest/scale-to-width-down/50?cb=20221008231857"
+      },
+      {
+       "id": "pangol",
+       "name": "Pangol",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/ee/Pangol.png/revision/latest/scale-to-width-down/64?cb=20220711003147"
+      },
+      {
+       "id": "sandcrawl",
+       "name": "Sandcrawl",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/8/8a/Sandcrawl.png/revision/latest/scale-to-width-down/64?cb=20221101234925"
+      },
+      {
+       "id": "spook-digger",
+       "name": "Spook Digger",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/d/d2/SpookDigger.png/revision/latest/scale-to-width-down/64?cb=20221002020544"
+      },
+      {
+       "id": "sunclaw",
+       "name": "Sunclaw",
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/potion-permit/images/e/e6/Sunclaw.png/revision/latest/scale-to-width-down/64?cb=20221101234721"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
