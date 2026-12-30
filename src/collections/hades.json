@@ -14,17 +14,20 @@
       {
        "id": "stygian-blade",
        "name": "Stygian Blade",
-       "note": "Stygius · Unlocked by default"
+       "note": "Stygius · Unlocked by default",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/f/f7/Stygian_Blade.png/revision/latest/scale-to-width-down/64?cb=20181213044607"
       },
       {
        "id": "eternal-spear",
        "name": "Eternal Spear",
-       "note": "Varatha · Unlocked with 4 Chthonic Keys"
+       "note": "Varatha · Unlocked with 4 Chthonic Keys",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/c/c1/Eternal_Spear.png/revision/latest/scale-to-width-down/64?cb=20181214234725"
       },
       {
        "id": "shield-of-chaos",
        "name": "Shield of Chaos",
-       "note": "Aegis · Unlocked with 3 Chthonic Keys"
+       "note": "Aegis · Unlocked with 3 Chthonic Keys",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/0/02/Shield_of_Chaos.png/revision/latest/scale-to-width-down/64?cb=20181213193429"
       },
       {
        "id": "heart-seeking-bow",
@@ -39,7 +42,8 @@
       {
        "id": "adamant-rail",
        "name": "Adamant Rail",
-       "note": "Exagryph · Unlocked with 8 Chthonic Keys, once all other weapons are unlocked"
+       "note": "Exagryph · Unlocked with 8 Chthonic Keys, once all other weapons are unlocked",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/3/36/Adamant_Rail.png/revision/latest/scale-to-width-down/64?cb=20210120004027"
       }
      ]
     }
@@ -215,82 +219,98 @@
       {
        "id": "old-spiked-collar",
        "name": "Old Spiked Collar",
-       "note": "From Cerberus"
+       "note": "From Cerberus",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/e/ed/Old_Spiked_Collar.png/revision/latest/scale-to-width-down/64?cb=20181214232216"
       },
       {
        "id": "myrmidon-bracer",
        "name": "Myrmidon Bracer",
-       "note": "From Achilles"
+       "note": "From Achilles",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/9/92/Myrmidon_Bracer.png/revision/latest/scale-to-width-down/64?cb=20181214232107"
       },
       {
        "id": "black-shawl",
        "name": "Black Shawl",
-       "note": "From Nyx"
+       "note": "From Nyx",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/7/7d/Black_Shawl.png/revision/latest/scale-to-width-down/64?cb=20181214231305"
       },
       {
        "id": "pierced-butterfly",
        "name": "Pierced Butterfly",
-       "note": "From Thanatos"
+       "note": "From Thanatos",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/5/58/Pierced_Butterfly.png/revision/latest/scale-to-width-down/64?cb=20190510030913"
       },
       {
        "id": "bone-hourglass",
        "name": "Bone Hourglass",
-       "note": "From Charon"
+       "note": "From Charon",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/f/fe/Bone_Hourglass.png/revision/latest/scale-to-width-down/64?cb=20200707134204"
       },
       {
        "id": "chthonic-coin-purse",
        "name": "Chthonic Coin Purse",
-       "note": "From Hypnos"
+       "note": "From Hypnos",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/d/d0/Chthonic_Coin_Purse.png/revision/latest/scale-to-width-down/64?cb=20181214231435"
       },
       {
        "id": "skull-earring",
        "name": "Skull Earring",
-       "note": "From Megaera"
+       "note": "From Megaera",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/8/8b/Skull_Earring.png/revision/latest/scale-to-width-down/64?cb=20181215040952"
       },
       {
        "id": "distant-memory",
        "name": "Distant Memory",
-       "note": "From Orpheus"
+       "note": "From Orpheus",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/8/88/Distant_Memory.png/revision/latest/scale-to-width-down/64?cb=20181214231613"
       },
       {
        "id": "harpy-feather-duster",
        "name": "Harpy Feather Duster",
-       "note": "From Dusa"
+       "note": "From Dusa",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/b/b5/Harpy_Feather_Duster.png/revision/latest/scale-to-width-down/64?cb=20181214231809"
       },
       {
        "id": "lucky-tooth",
        "name": "Lucky Tooth",
-       "note": "From Skelly"
+       "note": "From Skelly",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/b/b1/Lucky_Tooth.png/revision/latest/scale-to-width-down/64?cb=20181214231951"
       },
       {
        "id": "cosmic-egg",
        "name": "Cosmic Egg",
-       "note": "From Primordial Chaos"
+       "note": "From Primordial Chaos",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/1/19/Cosmic_Egg.png/revision/latest/scale-to-width-down/64?cb=20190122001310"
       },
       {
        "id": "shattered-shackle",
        "name": "Shattered Shackle",
-       "note": "From Sisyphus"
+       "note": "From Sisyphus",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/4/47/Shattered_Shackle.png/revision/latest/scale-to-width-down/64?cb=20181214232336"
       },
       {
        "id": "evergreen-acorn",
        "name": "Evergreen Acorn",
-       "note": "From Eurydice"
+       "note": "From Eurydice",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/e/e5/Evergreen_Acorn.png/revision/latest/scale-to-width-down/64?cb=20200106001142"
       },
       {
        "id": "broken-spearpoint",
        "name": "Broken Spearpoint",
-       "note": "From Patroclus"
+       "note": "From Patroclus",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/f/f1/Broken_Spearpoint.png/revision/latest/scale-to-width-down/64?cb=20190508060736"
       },
       {
        "id": "pom-blossom",
        "name": "Pom Blossom",
-       "note": "From Persephone"
+       "note": "From Persephone",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/d/d1/Pom_Blossom.png/revision/latest/scale-to-width-down/64?cb=20200925012154"
       },
       {
        "id": "sigil-of-the-dead",
        "name": "Sigil of the Dead",
-       "note": "From Hades"
+       "note": "From Hades",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/f/fa/Sigil_of_the_Dead.png/revision/latest/scale-to-width-down/64?cb=20200925220738"
       }
      ]
     },
@@ -300,47 +320,56 @@
       {
        "id": "thunder-signet",
        "name": "Thunder Signet",
-       "note": "From Zeus"
+       "note": "From Zeus",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/1/19/Thunder_Signet.png/revision/latest/scale-to-width-down/64?cb=20181214231524"
       },
       {
        "id": "conch-shell",
        "name": "Conch Shell",
-       "note": "From Poseidon"
+       "note": "From Poseidon",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/e/ed/Conch_Shell.png/revision/latest/scale-to-width-down/64?cb=20181214230636"
       },
       {
        "id": "owl-pendant",
        "name": "Owl Pendant",
-       "note": "From Athena"
+       "note": "From Athena",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/f/f9/Owl_Pendant.png/revision/latest/scale-to-width-down/64?cb=20181214232304"
       },
       {
        "id": "eternal-rose",
        "name": "Eternal Rose",
-       "note": "From Aphrodite"
+       "note": "From Aphrodite",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/5/55/Eternal_Rose.png/revision/latest/scale-to-width-down/64?cb=20181214231918"
       },
       {
        "id": "blood-filled-vial",
        "name": "Blood-Filled Vial",
-       "note": "From Ares"
+       "note": "From Ares",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/d/d2/Blood-Filled_Vial.png/revision/latest/scale-to-width-down/64?cb=20181214231345"
       },
       {
        "id": "adamant-arrowhead",
        "name": "Adamant Arrowhead",
-       "note": "From Artemis"
+       "note": "From Artemis",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/7/70/Adamant_Arrowhead.png/revision/latest/scale-to-width-down/64?cb=20181213005219"
       },
       {
        "id": "overflowing-cup",
        "name": "Overflowing Cup",
-       "note": "From Dionysus"
+       "note": "From Dionysus",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/3/3f/Overflowing_Cup.png/revision/latest/scale-to-width-down/64?cb=20190215165516"
       },
       {
        "id": "lambent-plume",
        "name": "Lambent Plume",
-       "note": "From Hermes"
+       "note": "From Hermes",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/1/12/Lambent_Plume.png/revision/latest/scale-to-width-down/64?cb=20190611232130"
       },
       {
        "id": "frostbitten-horn",
        "name": "Frostbitten Horn",
-       "note": "From Demeter"
+       "note": "From Demeter",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/4/42/Frostbitten_Horn.png/revision/latest/scale-to-width-down/64?cb=20200313011952"
       }
      ]
     }
@@ -358,32 +387,38 @@
       {
        "id": "battie",
        "name": "Battie",
-       "note": "From Megaera"
+       "note": "From Megaera",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/3/33/Battie.png/revision/latest/scale-to-width-down/64?cb=20191221051314"
       },
       {
        "id": "mort",
        "name": "Mort",
-       "note": "From Thanatos"
+       "note": "From Thanatos",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/5/55/Mort.png/revision/latest/scale-to-width-down/64?cb=20191221052814"
       },
       {
        "id": "rib",
        "name": "Rib",
-       "note": "From Skelly"
+       "note": "From Skelly",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/b/b9/Rib.png/revision/latest/scale-to-width-down/64?cb=20191221053218"
       },
       {
        "id": "shady",
        "name": "Shady",
-       "note": "From Sisyphus"
+       "note": "From Sisyphus",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/1/18/Shady.png/revision/latest/scale-to-width-down/64?cb=20191221053445"
       },
       {
        "id": "fidi",
        "name": "Fidi",
-       "note": "From Dusa"
+       "note": "From Dusa",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/0/05/Fidi.png/revision/latest/scale-to-width-down/64?cb=20200706211718"
       },
       {
        "id": "antos",
        "name": "Antos",
-       "note": "From Achilles"
+       "note": "From Achilles",
+       "image": "https://static.wikia.nocookie.net/hades_gamepedia_en/images/6/66/Antos.png/revision/latest/scale-to-width-down/64?cb=20200706211643"
       }
      ]
     }

@@ -14,162 +14,194 @@
       {
        "id": "ship-s-wheel",
        "name": "Ship's wheel",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/79/Ship%27s_wheel.png/revision/latest/scale-to-width-down/64?cb=20221024224628"
       },
       {
        "id": "hammerstone",
        "name": "Hammerstone",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/b9/Hammerstone.png/revision/latest/scale-to-width-down/64?cb=20221021185501"
       },
       {
        "id": "harpoon",
        "name": "Harpoon",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/dc/Harpoon.png/revision/latest/scale-to-width-down/64?cb=20221021185504"
       },
       {
        "id": "clay-vessel",
        "name": "Clay vessel",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7a/Clay_vessel.png/revision/latest/scale-to-width-down/64?cb=20221018042038"
       },
       {
        "id": "shadow-puppet",
        "name": "Shadow puppet",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/e5/Shadow_puppet.png/revision/latest/scale-to-width-down/64?cb=20221021185520"
       },
       {
        "id": "chipped-pottery-jug",
        "name": "Chipped pottery jug",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/3c/Chipped_pottery_jug.png/revision/latest/scale-to-width-down/64?cb=20221018042035"
       },
       {
        "id": "ancient-compass",
        "name": "Ancient compass",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7f/Ancient_compass.png/revision/latest/scale-to-width-down/64?cb=20221018042001"
       },
       {
        "id": "wooden-hand-fan",
        "name": "Wooden hand fan",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/9b/Wooden_hand_fan.png/revision/latest/scale-to-width-down/64?cb=20221024225240"
       },
       {
        "id": "unfinished-clay-statue",
        "name": "Unfinished clay statue",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/bd/Unfinished_clay_statue.png/revision/latest/scale-to-width-down/64?cb=20221021185527"
       },
       {
        "id": "gardonite-ring",
        "name": "Gardonite ring",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f2/Gardonite_ring.png/revision/latest/scale-to-width-down/64?cb=20221018041957"
       },
       {
        "id": "jasmine-crown",
        "name": "Jasmine crown",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/6b/Jasmine_crown.png/revision/latest/scale-to-width-down/64?cb=20221024223812"
       },
       {
        "id": "jade-locket",
        "name": "Jade locket",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/0f/Jade_locket.png/revision/latest/scale-to-width-down/64?cb=20221021185506"
       },
       {
        "id": "masquerade-mask",
        "name": "Masquerade mask",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/39/Masquerade_mask.png/revision/latest/scale-to-width-down/64?cb=20221024223851"
       },
       {
        "id": "gold-earring",
        "name": "Gold earring",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/57/Gold_earring.png/revision/latest/scale-to-width-down/64?cb=20221024223644"
       },
       {
        "id": "shell-anklet",
        "name": "Shell anklet",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/56/Shell_anklet.png/revision/latest/scale-to-width-down/64?cb=20221024224614"
       },
       {
        "id": "ancient-rainbow-armband",
        "name": "Ancient rainbow armband",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/b7/Ancient_rainbow_armband.png/revision/latest/scale-to-width-down/64?cb=20221018042006"
       },
       {
        "id": "stingray-jewel-plate",
        "name": "Stingray jewel plate",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/02/Stingray_jewel_plate.png/revision/latest/scale-to-width-down/64?cb=20221024225021"
       },
       {
        "id": "moonlight-earrings",
        "name": "Moonlight earrings",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f7/Moonlight_earrings.png/revision/latest/scale-to-width-down/64?cb=20221109034104"
       },
       {
        "id": "carved-ring-holder",
        "name": "Carved ring holder",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f8/Carved_ring_holder.png/revision/latest/scale-to-width-down/64?cb=20221018042028"
       },
       {
        "id": "broken-blade",
        "name": "Broken blade",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/88/Broken_blade.png/revision/latest/scale-to-width-down/64?cb=20221018042018"
       },
       {
        "id": "batik-shawl",
        "name": "Batik shawl",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f4/Batik_shawl.png/revision/latest/scale-to-width-down/64?cb=20221018042009"
       },
       {
        "id": "royal-bowl",
        "name": "Royal bowl",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/97/Royal_bowl.png/revision/latest/scale-to-width-down/64?cb=20221024224439"
       },
       {
        "id": "beach-snow-globe",
        "name": "Beach snow globe",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7d/Beach_snow_globe.png/revision/latest/scale-to-width-down/64?cb=20221026195830"
       },
       {
        "id": "glass-bowl",
        "name": "Glass bowl",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/c6/Glass_bowl.png/revision/latest/scale-to-width-down/64?cb=20221024223526"
       },
       {
        "id": "gold-fish",
        "name": "Gold fish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a6/Gold_fish.png/revision/latest/scale-to-width-down/64?cb=20221024223657"
       },
       {
        "id": "gemstone-candlestick",
        "name": "Gemstone candlestick",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/b3/Gemstone_candlestick.png/revision/latest/scale-to-width-down/64?cb=20221024223441"
       },
       {
        "id": "broken-sundial",
        "name": "Broken sundial",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/ad/Broken_sundial.png/revision/latest/scale-to-width-down/64?cb=20221018042021"
       },
       {
        "id": "salt-lamp",
        "name": "Salt lamp",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/4a/Salt_lamp.png/revision/latest/scale-to-width-down/64?cb=20221024224541"
       },
       {
        "id": "glass-star",
        "name": "Glass star",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/04/Glass_star.png/revision/latest/scale-to-width-down/64?cb=20221024223538"
       },
       {
        "id": "cassete-player",
        "name": "Cassete player",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/71/Cassete_player.png/revision/latest/scale-to-width-down/64?cb=20221121053239"
       },
       {
        "id": "dumbphone",
        "name": "Dumbphone",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f4/Dumbphone.png/revision/latest/scale-to-width-down/64?cb=20221121053541"
       },
       {
        "id": "gemstone-beads",
        "name": "Gemstone beads",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/9e/Gemstone_beads.png/revision/latest/scale-to-width-down/64?cb=20221109011856"
       }
      ]
     },
@@ -179,117 +211,140 @@
       {
        "id": "small-figurine",
        "name": "Small figurine",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/72/Small_figurine.png/revision/latest/scale-to-width-down/64?cb=20221024224936"
       },
       {
        "id": "stone-hand-axe",
        "name": "Stone hand axe",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a0/Stone_hand_axe.png/revision/latest/scale-to-width-down/64?cb=20221021185522"
       },
       {
        "id": "rusty-spear",
        "name": "Rusty spear",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/61/Rusty_spear.png/revision/latest/scale-to-width-down/64?cb=20221021185518"
       },
       {
        "id": "underwater-tablet",
        "name": "Underwater tablet",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/95/Underwater_tablet.png/revision/latest/scale-to-width-down/64?cb=20221024225204"
       },
       {
        "id": "green-mask",
        "name": "Green mask",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f3/Green_mask.png/revision/latest/scale-to-width-down/64?cb=20221021185459"
       },
       {
        "id": "red-mask",
        "name": "Red mask",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/c8/Red_mask.png/revision/latest/scale-to-width-down/64?cb=20221021185515"
       },
       {
        "id": "blue-mask",
        "name": "Blue mask",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/ab/Blue_mask.png/revision/latest/scale-to-width-down/64?cb=20221018042016"
       },
       {
        "id": "prehistoric-bowl",
        "name": "Prehistoric bowl",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f1/Prehistoric_bowl.png/revision/latest/scale-to-width-down/64?cb=20221021185513"
       },
       {
        "id": "leather-parchment",
        "name": "Leather parchment",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/0a/Leather_parchment.png/revision/latest/scale-to-width-down/64?cb=20221021185508"
       },
       {
        "id": "chipped-helmet",
        "name": "Chipped helmet",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/ef/Chipped_helmet.png/revision/latest/scale-to-width-down/64?cb=20221018042033"
       },
       {
        "id": "beaded-necklace",
        "name": "Beaded necklace",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/4e/Beaded_necklace.png/revision/latest/scale-to-width-down/64?cb=20221018042013"
       },
       {
        "id": "metal-boot",
        "name": "Metal boot",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/0e/Metal_boot.png/revision/latest/scale-to-width-down/64?cb=20221021185511"
       },
       {
        "id": "pearl-chain",
        "name": "Pearl chain",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f2/Pearl_chain.png/revision/latest/scale-to-width-down/64?cb=20221024224409"
       },
       {
        "id": "dragon-s-tears",
        "name": "Dragon's tears",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/b1/Dragon%27s_tears.png/revision/latest/scale-to-width-down/64?cb=20221018042042"
       },
       {
        "id": "dragon-s-trisula",
        "name": "Dragon's trisula",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/64/Dragon%27s_trisula.png/revision/latest/scale-to-width-down/64?cb=20221018042045"
       },
       {
        "id": "gemstone-bonsai",
        "name": "Gemstone bonsai",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/71/Gemstone_bonsai.png/revision/latest/scale-to-width-down/64?cb=20221024221337"
       },
       {
        "id": "crystal-ball",
        "name": "Crystal ball",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/91/Crystal_ball.png/revision/latest/scale-to-width-down/64?cb=20221018042040"
       },
       {
        "id": "gemstone-hourglass",
        "name": "Gemstone hourglass",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/d3/Gemstone_hourglass.png/revision/latest/scale-to-width-down/64?cb=20221024223507"
       },
       {
        "id": "magic-lamp",
        "name": "Magic lamp",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/43/Magic_lamp.png/revision/latest/scale-to-width-down/64?cb=20221024223832"
       },
       {
        "id": "silver-sandal",
        "name": "Silver sandal",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/e4/Silver_sandal.png/revision/latest/scale-to-width-down/64?cb=20221024224653"
       },
       {
        "id": "c-i-jo",
        "name": "C.I. Jo",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/05/C.I._Jo.png/revision/latest/scale-to-width-down/64?cb=20221121053428"
       },
       {
        "id": "water-bottle",
        "name": "Water bottle",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a0/Water_bottle.png/revision/latest/scale-to-width-down/64?cb=20221121053740"
       },
       {
        "id": "vinyl-record",
        "name": "Vinyl record",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/5f/Vinyl_record.png/revision/latest/scale-to-width-down/64?cb=20221121053642"
       }
      ]
     },
@@ -299,57 +354,68 @@
       {
        "id": "rusty-anchor",
        "name": "Rusty anchor",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/53/Rusty_anchor.png/revision/latest/scale-to-width-down/64?cb=20221024224513"
       },
       {
        "id": "snow-globe",
        "name": "Snow globe",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/bb/Snow_globe.png/revision/latest/scale-to-width-down/64?cb=20221018042050"
       },
       {
        "id": "bronze-hammer",
        "name": "Bronze hammer",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/23/Bronze_hammer.png/revision/latest/scale-to-width-down/64?cb=20221018042023"
       },
       {
        "id": "sky-disk",
        "name": "Sky disk",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/6c/Sky_disk.png/revision/latest/scale-to-width-down/64?cb=20221024224920"
       },
       {
        "id": "golden-bell",
        "name": "Golden bell",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/03/Golden_bell.png/revision/latest/scale-to-width-down/64?cb=20221021185455"
       },
       {
        "id": "optical-glass-prism",
        "name": "Optical glass prism",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/20/Optical_glass_prism.png/revision/latest/scale-to-width-down/64?cb=20221024223949"
       },
       {
        "id": "wood-carving",
        "name": "Wood carving",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/64/Wood_carving.png/revision/latest/scale-to-width-down/64?cb=20221024225226"
       },
       {
        "id": "terrarium-pendant",
        "name": "Terrarium pendant",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/ad/Terrarium_pendant.png/revision/latest/scale-to-width-down/64?cb=20221021185525"
       },
       {
        "id": "jade-hair-stick",
        "name": "Jade hair stick",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/96/Jade_hair_stick.png/revision/latest/scale-to-width-down/64?cb=20221024223757"
       },
       {
        "id": "pearl-brooch",
        "name": "Pearl brooch",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/39/Pearl_brooch.png/revision/latest/scale-to-width-down/64?cb=20221024224337"
       },
       {
        "id": "town-model",
        "name": "Town model",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/ba/Town_model.png/revision/latest/scale-to-width-down/64?cb=20221024225143"
       }
      ]
     },
@@ -359,37 +425,44 @@
       {
        "id": "oversized-spoon",
        "name": "Oversized spoon",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/77/Oversized_spoon.png/revision/latest/scale-to-width-down/64?cb=20221024223959"
       },
       {
        "id": "terracotta-soldier",
        "name": "Terracotta soldier",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/ab/Terracotta_soldier.png/revision/latest/scale-to-width-down/64?cb=20221024225113"
       },
       {
        "id": "ancient-map",
        "name": "Ancient map",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/15/Ancient_map.png/revision/latest/scale-to-width-down/64?cb=20221018042004"
       },
       {
        "id": "stone-portrait",
        "name": "Stone portrait",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/e3/Stone_portrait.png/revision/latest/scale-to-width-down/64?cb=20221024225044"
       },
       {
        "id": "ancient-battery",
        "name": "Ancient battery",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/31/Ancient_battery.png/revision/latest/scale-to-width-down/64?cb=20221018041959"
       },
       {
        "id": "golden-keris",
        "name": "Golden keris",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f7/Golden_keris.png/revision/latest/scale-to-width-down/64?cb=20221021185457"
       },
       {
        "id": "bronze-statue",
        "name": "Bronze statue",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/5a/Bronze_statue.png/revision/latest/scale-to-width-down/64?cb=20221018042026"
       }
      ]
     },
@@ -399,27 +472,32 @@
       {
        "id": "silver-spoon",
        "name": "Silver spoon",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/39/Silver_spoon.png/revision/latest/scale-to-width-down/64?cb=20221024224720"
       },
       {
        "id": "silver-fork",
        "name": "Silver fork",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/79/Silver_fork.png/revision/latest/scale-to-width-down/64?cb=20221024224638"
       },
       {
        "id": "ruby-hairpin",
        "name": "Ruby hairpin",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7c/Ruby_hairpin.png/revision/latest/scale-to-width-down/64?cb=20221024224459"
       },
       {
        "id": "ceramic-vase",
        "name": "Ceramic vase",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/5e/Ceramic_vase.png/revision/latest/scale-to-width-down/64?cb=20221018042030"
       },
       {
        "id": "flying-dragon-teapot",
        "name": "Flying dragon teapot",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a5/Flying_dragon_teapot.png/revision/latest/scale-to-width-down/64?cb=20221018042047"
       }
      ]
     }
@@ -437,32 +515,38 @@
       {
        "id": "brontosaurus-hip",
        "name": "Brontosaurus hip",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/2a/Brontosaurus_hip.png/revision/latest/scale-to-width-down/64?cb=20221121194706"
       },
       {
        "id": "brontosaurus-leg",
        "name": "Brontosaurus leg",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/8f/Brontosaurus_leg.png/revision/latest/scale-to-width-down/64?cb=20221121194948"
       },
       {
        "id": "brontosaurus-skull",
        "name": "Brontosaurus skull",
-       "note": "Legendary"
+       "note": "Legendary",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f1/Brontosaurus_skull.png/revision/latest/scale-to-width-down/64?cb=20221121194534"
       },
       {
        "id": "brontosaurus-spine",
        "name": "Brontosaurus spine",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a9/Brontosaurus_spine.png/revision/latest/scale-to-width-down/64?cb=20221121194805"
       },
       {
        "id": "brontosaurus-tail",
        "name": "Brontosaurus tail",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a9/Brontosaurus_tail.png/revision/latest/scale-to-width-down/64?cb=20221121194839"
       },
       {
        "id": "brontosaurus-torso",
        "name": "Brontosaurus torso",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7b/Brontosaurus_torso.png/revision/latest/scale-to-width-down/64?cb=20221121194623"
       }
      ]
     },
@@ -472,32 +556,38 @@
       {
        "id": "gallimimus-claw",
        "name": "Gallimimus claw",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/4d/Gallimimus_claw.png/revision/latest/scale-to-width-down/64?cb=20221121195330"
       },
       {
        "id": "gallimimus-pelvis",
        "name": "Gallimimus pelvis",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/51/Gallimimus_pelvis.png/revision/latest/scale-to-width-down/64?cb=20221121195331"
       },
       {
        "id": "gallimimus-skull",
        "name": "Gallimimus skull",
-       "note": "Legendary"
+       "note": "Legendary",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/62/Gallimimus_skull.png/revision/latest/scale-to-width-down/64?cb=20221121195332"
       },
       {
        "id": "gallimimus-spine",
        "name": "Gallimimus spine",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/2d/Gallimimus_spine.png/revision/latest/scale-to-width-down/64?cb=20221121195333"
       },
       {
        "id": "gallimimus-tail",
        "name": "Gallimimus tail",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/49/Gallimimus_tail.png/revision/latest/scale-to-width-down/64?cb=20221121195333"
       },
       {
        "id": "gallimimus-torso",
        "name": "Gallimimus torso",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/0a/Gallimimus_torso.png/revision/latest/scale-to-width-down/64?cb=20221121195334"
       }
      ]
     },
@@ -507,32 +597,38 @@
       {
        "id": "mammoth-claw",
        "name": "Mammoth claw",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/cc/Mammoth_claw.png/revision/latest/scale-to-width-down/64?cb=20221121195700"
       },
       {
        "id": "mammoth-leg",
        "name": "Mammoth leg",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7a/Mammoth_leg.png/revision/latest/scale-to-width-down/64?cb=20221121195701"
       },
       {
        "id": "mammoth-skull",
        "name": "Mammoth skull",
-       "note": "Legendary"
+       "note": "Legendary",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/2e/Mammoth_skull.png/revision/latest/scale-to-width-down/64?cb=20221121195702"
       },
       {
        "id": "mammoth-spine",
        "name": "Mammoth spine",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/3f/Mammoth_spine.png/revision/latest/scale-to-width-down/64?cb=20221121195703"
       },
       {
        "id": "mammoth-tail",
        "name": "Mammoth tail",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/76/Mammoth_tail.png/revision/latest/scale-to-width-down/64?cb=20221121195704"
       },
       {
        "id": "mammoth-torso",
        "name": "Mammoth torso",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/27/Mammoth_torso.png/revision/latest/scale-to-width-down/64?cb=20221121195704"
       }
      ]
     },
@@ -542,32 +638,38 @@
       {
        "id": "mosasaurus-arm",
        "name": "Mosasaurus arm",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f8/Mosasaurus_arm.png/revision/latest/scale-to-width-down/64?cb=20221121200137"
       },
       {
        "id": "mosasaurus-leg",
        "name": "Mosasaurus leg",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/37/Mosasaurus_leg.png/revision/latest/scale-to-width-down/64?cb=20221121200138"
       },
       {
        "id": "mosasaurus-skull",
        "name": "Mosasaurus skull",
-       "note": "Legendary"
+       "note": "Legendary",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/1f/Mosasaurus_skull.png/revision/latest/scale-to-width-down/64?cb=20221121200139"
       },
       {
        "id": "mosasaurus-spine",
        "name": "Mosasaurus spine",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/66/Mosasaurus_spine.png/revision/latest/scale-to-width-down/64?cb=20221121200140"
       },
       {
        "id": "mosasaurus-tail",
        "name": "Mosasaurus tail",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/81/Mosasaurus_tail.png/revision/latest/scale-to-width-down/64?cb=20221121200140"
       },
       {
        "id": "mosasaurus-torso",
        "name": "Mosasaurus torso",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/90/Mosasaurus_torso.png/revision/latest/scale-to-width-down/64?cb=20221121200141"
       }
      ]
     },
@@ -577,32 +679,38 @@
       {
        "id": "plesiosaurus-leg",
        "name": "Plesiosaurus leg",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/32/Plesiosaurus_leg.png/revision/latest/scale-to-width-down/64?cb=20221121210734"
       },
       {
        "id": "plesiosaurus-pelvis",
        "name": "Plesiosaurus pelvis",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/0d/Plesiosaurus_pelvis.png/revision/latest/scale-to-width-down/64?cb=20221121210735"
       },
       {
        "id": "plesiosaurus-skull",
        "name": "Plesiosaurus skull",
-       "note": "Legendary"
+       "note": "Legendary",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/1a/Plesiosaurus_skull.png/revision/latest/scale-to-width-down/64?cb=20221121210735"
       },
       {
        "id": "plesiosaurus-spine",
        "name": "Plesiosaurus spine",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/16/Plesiosaurus_spine.png/revision/latest/scale-to-width-down/64?cb=20221121210736"
       },
       {
        "id": "plesiosaurus-tail",
        "name": "Plesiosaurus tail",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/3e/Plesiosaurus_tail.png/revision/latest/scale-to-width-down/64?cb=20221121210737"
       },
       {
        "id": "plesiosaurus-torso",
        "name": "Plesiosaurus torso",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a9/Plesiosaurus_torso.png/revision/latest/scale-to-width-down/64?cb=20221121210737"
       }
      ]
     },
@@ -612,32 +720,38 @@
       {
        "id": "pterodactyl-arm",
        "name": "Pterodactyl arm",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7f/Pterodactyl_arm.png/revision/latest/scale-to-width-down/64?cb=20221121211245"
       },
       {
        "id": "pterodactyl-leg",
        "name": "Pterodactyl leg",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/77/Pterodactyl_leg.png/revision/latest/scale-to-width-down/64?cb=20221121211245"
       },
       {
        "id": "pterodactyl-skull",
        "name": "Pterodactyl skull",
-       "note": "Legendary"
+       "note": "Legendary",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/4c/Pterodactyl_skull.png/revision/latest/scale-to-width-down/64?cb=20221121211246"
       },
       {
        "id": "pterodactyl-spine",
        "name": "Pterodactyl spine",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/03/Pterodactyl_spine.png/revision/latest/scale-to-width-down/64?cb=20221121211247"
       },
       {
        "id": "pterodactyl-tail",
        "name": "Pterodactyl tail",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/92/Pterodactyl_tail.png/revision/latest/scale-to-width-down/64?cb=20221121211248"
       },
       {
        "id": "pterodactyl-torso",
        "name": "Pterodactyl torso",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/de/Pterodactyl_torso.png/revision/latest/scale-to-width-down/64?cb=20221121211249"
       }
      ]
     },
@@ -647,32 +761,38 @@
       {
        "id": "stegosaurus-claw",
        "name": "Stegosaurus claw",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/72/Stegosaurus_claw.png/revision/latest/scale-to-width-down/64?cb=20221121220715"
       },
       {
        "id": "stegosaurus-leg",
        "name": "Stegosaurus leg",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a3/Stegosaurus_leg.png/revision/latest/scale-to-width-down/64?cb=20221121220716"
       },
       {
        "id": "stegosaurus-skull",
        "name": "Stegosaurus skull",
-       "note": "Legendary"
+       "note": "Legendary",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/04/Stegosaurus_skull.png/revision/latest/scale-to-width-down/64?cb=20221121220717"
       },
       {
        "id": "stegosaurus-spine",
        "name": "Stegosaurus spine",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f0/Stegosaurus_spine.png/revision/latest/scale-to-width-down/64?cb=20221121220718"
       },
       {
        "id": "stegosaurus-tail",
        "name": "Stegosaurus tail",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/ea/Stegosaurus_tail.png/revision/latest/scale-to-width-down/64?cb=20221121220718"
       },
       {
        "id": "stegosaurus-torso",
        "name": "Stegosaurus torso",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/23/Stegosaurus_torso.png/revision/latest/scale-to-width-down/64?cb=20221121220719"
       }
      ]
     },
@@ -682,32 +802,38 @@
       {
        "id": "triceratops-arm",
        "name": "Triceratops arm",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/98/Triceratops_arm.png/revision/latest/scale-to-width-down/64?cb=20221121221229"
       },
       {
        "id": "triceratops-leg",
        "name": "Triceratops leg",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/27/Triceratops_leg.png/revision/latest/scale-to-width-down/64?cb=20250105221623"
       },
       {
        "id": "triceratops-pelvis",
        "name": "Triceratops pelvis",
-       "note": "Legendary"
+       "note": "Legendary",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/d1/Triceratops_pelvis.png/revision/latest/scale-to-width-down/64?cb=20250105221707"
       },
       {
        "id": "triceratops-skull",
        "name": "Triceratops skull",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/59/Triceratops_skull.png/revision/latest/scale-to-width-down/64?cb=20221121221231"
       },
       {
        "id": "triceratops-tail",
        "name": "Triceratops tail",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/bc/Triceratops_tail.png/revision/latest/scale-to-width-down/64?cb=20221121221231"
       },
       {
        "id": "triceratops-torso",
        "name": "Triceratops torso",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/23/Triceratops_torso.png/revision/latest/scale-to-width-down/64?cb=20221121221232"
       }
      ]
     },
@@ -717,32 +843,38 @@
       {
        "id": "tyrannosaurus-arm",
        "name": "Tyrannosaurus arm",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/d0/Tyrannosaurus_arm.png/revision/latest/scale-to-width-down/64?cb=20221121221736"
       },
       {
        "id": "tyrannosaurus-claw",
        "name": "Tyrannosaurus claw",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/72/Tyrannosaurus_claw.png/revision/latest/scale-to-width-down/64?cb=20221121221737"
       },
       {
        "id": "tyrannosaurus-leg",
        "name": "Tyrannosaurus leg",
-       "note": "Legendary"
+       "note": "Legendary",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/60/Tyrannosaurus_leg.png/revision/latest/scale-to-width-down/64?cb=20221121221737"
       },
       {
        "id": "tyrannosaurus-skull",
        "name": "Tyrannosaurus skull",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/3d/Tyrannosaurus_skull.png/revision/latest/scale-to-width-down/64?cb=20221121221738"
       },
       {
        "id": "tyrannosaurus-spine",
        "name": "Tyrannosaurus spine",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/46/Tyrannosaurus_spine.png/revision/latest/scale-to-width-down/64?cb=20221121221739"
       },
       {
        "id": "tyrannosaurus-torso",
        "name": "Tyrannosaurus torso",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/9c/Tyrannosaurus_torso.png/revision/latest/scale-to-width-down/64?cb=20221121221740"
       }
      ]
     },
@@ -752,32 +884,38 @@
       {
        "id": "velociraptor-claw",
        "name": "Velociraptor claw",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/0d/Velociraptor_claw.png/revision/latest/scale-to-width-down/64?cb=20221121222109"
       },
       {
        "id": "velociraptor-leg",
        "name": "Velociraptor leg",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/56/Velociraptor_leg.png/revision/latest/scale-to-width-down/64?cb=20221121222109"
       },
       {
        "id": "velociraptor-skull",
        "name": "Velociraptor skull",
-       "note": "Legendary"
+       "note": "Legendary",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/1c/Velociraptor_skull.png/revision/latest/scale-to-width-down/64?cb=20221121222110"
       },
       {
        "id": "velociraptor-spine",
        "name": "Velociraptor spine",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/1a/Velociraptor_spine.png/revision/latest/scale-to-width-down/64?cb=20221121222111"
       },
       {
        "id": "velociraptor-tail",
        "name": "Velociraptor tail",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/74/Velociraptor_tail.png/revision/latest/scale-to-width-down/64?cb=20221121222112"
       },
       {
        "id": "velociraptor-torso",
        "name": "Velociraptor torso",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/3a/Velociraptor_torso.png/revision/latest/scale-to-width-down/64?cb=20221121222112"
       }
      ]
     }
@@ -795,52 +933,62 @@
       {
        "id": "morganite",
        "name": "Morganite",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/b8/Morganite.png/revision/latest/scale-to-width-down/64?cb=20221018173643"
       },
       {
        "id": "lepidolite",
        "name": "Lepidolite",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/dd/Lepidolite.png/revision/latest/scale-to-width-down/64?cb=20221016044052"
       },
       {
        "id": "fire-agate",
        "name": "Fire agate",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/50/Fire_agate.png/revision/latest/scale-to-width-down/64?cb=20221018173631"
       },
       {
        "id": "diorite",
        "name": "Diorite",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/08/Diorite.png/revision/latest/scale-to-width-down/64?cb=20221016044034"
       },
       {
        "id": "jasper",
        "name": "Jasper",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/9b/Jasper.png/revision/latest/scale-to-width-down/64?cb=20221016044046"
       },
       {
        "id": "granite",
        "name": "Granite",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/4a/Granite.png/revision/latest/scale-to-width-down/64?cb=20221018173636"
       },
       {
        "id": "marble",
        "name": "Marble",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/82/Marble.png/revision/latest/scale-to-width-down/64?cb=20221018173638"
       },
       {
        "id": "black-opal",
        "name": "Black opal",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/43/Black_opal.png/revision/latest/scale-to-width-down/64?cb=20221016044031"
       },
       {
        "id": "red-beryl",
        "name": "Red beryl",
-       "note": "Legendary"
+       "note": "Legendary",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/dd/Red_beryl.png/revision/latest/scale-to-width-down/64?cb=20221018173651"
       },
       {
        "id": "pink-crystal",
        "name": "Pink crystal",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/5e/Pink_crystal.png/revision/latest/scale-to-width-down/64?cb=20221016044055"
       }
      ]
     },
@@ -850,42 +998,50 @@
       {
        "id": "aquamarine",
        "name": "Aquamarine",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a2/Aquamarine.png/revision/latest/scale-to-width-down/64?cb=20221018173621"
       },
       {
        "id": "diamond",
        "name": "Diamond",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/ea/Diamond.png/revision/latest/scale-to-width-down/64?cb=20221016022950"
       },
       {
        "id": "moonstone",
        "name": "Moonstone",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/b6/Moonstone.png/revision/latest/scale-to-width-down/64?cb=20221018173641"
       },
       {
        "id": "quartz",
        "name": "Quartz",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/cf/Quartz.png/revision/latest/scale-to-width-down/64?cb=20221018173649"
       },
       {
        "id": "blue-quartz",
        "name": "Blue quartz",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/01/Blue_quartz.png/revision/latest/scale-to-width-down/64?cb=20221016022041"
       },
       {
        "id": "azurite",
        "name": "Azurite",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/ee/Azurite.png/revision/latest/scale-to-width-down/64?cb=20221016022011"
       },
       {
        "id": "beryl",
        "name": "Beryl",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/98/Beryl.png/revision/latest/scale-to-width-down/64?cb=20221018173624"
       },
       {
        "id": "crystal",
        "name": "Crystal",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/31/Crystal.png/revision/latest/scale-to-width-down/64?cb=20221018173626"
       }
      ]
     },
@@ -895,42 +1051,50 @@
       {
        "id": "emerald",
        "name": "Emerald",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/6a/Emerald.png/revision/latest/scale-to-width-down/64?cb=20221018173629"
       },
       {
        "id": "amethyst",
        "name": "Amethyst",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/2e/Amethyst.png/revision/latest/scale-to-width-down/64?cb=20221018173618"
       },
       {
        "id": "jade",
        "name": "Jade",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7e/Jade.png/revision/latest/scale-to-width-down/64?cb=20221019050632"
       },
       {
        "id": "peridot",
        "name": "Peridot",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/24/Peridot.png/revision/latest/scale-to-width-down/64?cb=20221018173646"
       },
       {
        "id": "variscite",
        "name": "Variscite",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/bd/Variscite.png/revision/latest/scale-to-width-down/64?cb=20221016044058"
       },
       {
        "id": "serpentine",
        "name": "Serpentine",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/05/Serpentine.png/revision/latest/scale-to-width-down/64?cb=20221016023334"
       },
       {
        "id": "amber",
        "name": "Amber",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/01/Amber.png/revision/latest/scale-to-width-down/64?cb=20221018173616"
       },
       {
        "id": "pink-diamond",
        "name": "Pink diamond",
-       "note": "Legendary"
+       "note": "Legendary",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/53/Pink_diamond.png/revision/latest/scale-to-width-down/64?cb=20221016023239"
       }
      ]
     },
@@ -940,47 +1104,56 @@
       {
        "id": "topaz",
        "name": "Topaz",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a5/Topaz.png/revision/latest/scale-to-width-down/64?cb=20221018173658"
       },
       {
        "id": "opal",
        "name": "Opal",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/3c/Opal.png/revision/latest/scale-to-width-down/64?cb=20221019050251"
       },
       {
        "id": "onyx",
        "name": "Onyx",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/fb/Onyx.png/revision/latest/scale-to-width-down/64?cb=20221016023218"
       },
       {
        "id": "labradorite",
        "name": "Labradorite",
-       "note": "Rare"
+       "note": "Rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/ca/Labradorite.png/revision/latest/scale-to-width-down/64?cb=20221016044049"
       },
       {
        "id": "rose-quartz",
        "name": "Rose quartz",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/3b/Rose_quartz.png/revision/latest/scale-to-width-down/64?cb=20221016023320"
       },
       {
        "id": "rhodonite",
        "name": "Rhodonite",
-       "note": "Common"
+       "note": "Common",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/ba/Rhodonite.png/revision/latest/scale-to-width-down/64?cb=20221018173653"
       },
       {
        "id": "garnet",
        "name": "Garnet",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/5a/Garnet.png/revision/latest/scale-to-width-down/64?cb=20221018173633"
       },
       {
        "id": "purple-crystal",
        "name": "Purple crystal",
-       "note": "Uncommon"
+       "note": "Uncommon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/80/Purple_crystal.png/revision/latest/scale-to-width-down/64?cb=20221019050625"
       },
       {
        "id": "ruby",
        "name": "Ruby",
-       "note": "Super rare"
+       "note": "Super rare",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a9/Ruby.png/revision/latest/scale-to-width-down/64?cb=20221018173656"
       }
      ]
     }
@@ -998,267 +1171,320 @@
       {
        "id": "polyphemus-moth",
        "name": "Polyphemus moth",
-       "note": "Beach, Town, Lookout · Spring, Summer · Night"
+       "note": "Beach, Town, Lookout · Spring, Summer · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/5d/Polyphemus_moth.png/revision/latest/scale-to-width-down/64?cb=20221016032138"
       },
       {
        "id": "ghost-mantis",
        "name": "Ghost mantis",
-       "note": "Garden Lane, Forest (Mid) · Spring, Summer, Fall · All Day"
+       "note": "Garden Lane, Forest (Mid) · Spring, Summer, Fall · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/15/Ghost_mantis.png/revision/latest/scale-to-width-down/64?cb=20221016023036"
       },
       {
        "id": "tiger-beetle",
        "name": "Tiger beetle",
-       "note": "Beach, Garden Lane, Lake, Lookout, Town, Woodlands · Spring · Noon: 06:00 - 18:00"
+       "note": "Beach, Garden Lane, Lake, Lookout, Town, Woodlands · Spring · Noon: 06:00 - 18:00",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/18/Tiger_beetle.png/revision/latest/scale-to-width-down/64?cb=20221016032531"
       },
       {
        "id": "harpalus-beetle",
        "name": "Harpalus beetle",
-       "note": "Forest (Farm), Hot Spring, Lookout, Town, Vineyard · Spring, Fall · Day"
+       "note": "Forest (Farm), Hot Spring, Lookout, Town, Vineyard · Spring, Fall · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/50/Harpalus_beetle.png/revision/latest/scale-to-width-down/64?cb=20221016031935"
       },
       {
        "id": "firefly",
        "name": "Firefly",
-       "note": "Forest (Farm, High, Low), Garden Lane, Lake, Woodlands, Deep Forest · Spring, Summer · Night"
+       "note": "Forest (Farm, High, Low), Garden Lane, Lake, Woodlands, Deep Forest · Spring, Summer · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/d7/Firefly.png/revision/latest/scale-to-width-down/64?cb=20221016031855"
       },
       {
        "id": "pipevine-swallowtail-butterfly",
        "name": "Pipevine swallowtail butterfly",
-       "note": "Forest (Farm, Low), Garden Lane, Lake, Woodlands, Deep Forest · Day"
+       "note": "Forest (Farm, Low), Garden Lane, Lake, Woodlands, Deep Forest · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/58/Pipevine_swallowtail_butterfly.png/revision/latest/scale-to-width-down/64?cb=20221016032218"
       },
       {
        "id": "little-wood-satyr-butterfly",
        "name": "Little wood satyr butterfly",
-       "note": "Garden Lane, Lake, Woodlands · Spring, Summer · Day"
+       "note": "Garden Lane, Lake, Woodlands · Spring, Summer · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/47/Little_wood_satyr_butterfly.png/revision/latest/scale-to-width-down/64?cb=20221016032007"
       },
       {
        "id": "wolf-spider",
        "name": "Wolf spider",
-       "note": "Forest (Low, Mid), Hot Spring, Vineyard · Summer · Night"
+       "note": "Forest (Low, Mid), Hot Spring, Vineyard · Summer · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/6a/Wolf_spider.png/revision/latest/scale-to-width-down/64?cb=20221016023451"
       },
       {
        "id": "yucca-moth",
        "name": "Yucca moth",
-       "note": "Spring, Summer: Beach, Town, Hot Spring, Any season: Savannah · Day"
+       "note": "Spring, Summer: Beach, Town, Hot Spring, Any season: Savannah · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/ff/Yucca_moth.png/revision/latest/scale-to-width-down/64?cb=20221016032452"
       },
       {
        "id": "puss-moth",
        "name": "Puss moth",
-       "note": "Forest (High), Hot Spring, Lake, Vineyard · Spring, Summer · All Day"
+       "note": "Forest (High), Hot Spring, Lake, Vineyard · Spring, Summer · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7d/Puss_moth.png/revision/latest/scale-to-width-down/64?cb=20221016032424"
       },
       {
        "id": "lady-beetle",
        "name": "Lady beetle",
-       "note": "Deep forest, Garden Lane, Hot Spring, Lookout, Town · Spring, Summer, Fall · Day"
+       "note": "Deep forest, Garden Lane, Hot Spring, Lookout, Town · Spring, Summer, Fall · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/b3/Lady_beetle.png/revision/latest/scale-to-width-down/64?cb=20221015222127"
       },
       {
        "id": "violin-beetle",
        "name": "Violin beetle",
-       "note": "Woodlands, Forest, Vineyard · Summer, Fall · All Day"
+       "note": "Woodlands, Forest, Vineyard · Summer, Fall · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/c2/Violin_beetle.png/revision/latest/scale-to-width-down/64?cb=20221015223210"
       },
       {
        "id": "scarites-beetle",
        "name": "Scarites beetle",
-       "note": "Forest (High, Low), Garden Lane, Vineyard, Woodlands · Spring, Summer · Night"
+       "note": "Forest (High, Low), Garden Lane, Vineyard, Woodlands · Spring, Summer · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/6b/Scarites_beetle.png/revision/latest/scale-to-width-down/64?cb=20221016032326"
       },
       {
        "id": "orchid-mantis",
        "name": "Orchid mantis",
-       "note": "Summer, Fall: Deep forest, Mid Forest, Garden Lane, Any season: Savannah · Day"
+       "note": "Summer, Fall: Deep forest, Mid Forest, Garden Lane, Any season: Savannah · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/8e/Orchid_mantis.png/revision/latest/scale-to-width-down/64?cb=20221015223208"
       },
       {
        "id": "fly",
        "name": "Fly",
-       "note": "Beach, Recycling Center, Garden Lane, Lake, Lookout, Town, Woodlands · Day"
+       "note": "Beach, Recycling Center, Garden Lane, Lake, Lookout, Town, Woodlands · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/0c/Fly.png/revision/latest/scale-to-width-down/64?cb=20221015193852"
       },
       {
        "id": "blue-morpho-butterfly",
        "name": "Blue morpho butterfly",
-       "note": "Forest (Mid), Lake, Deep Forest · Summer · Day"
+       "note": "Forest (Mid), Lake, Deep Forest · Summer · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/36/Blue_morpho_butterfly.png/revision/latest/scale-to-width-down/64?cb=20221015221347"
       },
       {
        "id": "crowned-hairstreak-butterfly",
        "name": "Crowned hairstreak butterfly",
-       "note": "Beach, Mid Forest · Summer · All day"
+       "note": "Beach, Mid Forest · Summer · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/ec/Crowned_hairstreak_butterfly.png/revision/latest/scale-to-width-down/64?cb=20221015222121"
       },
       {
        "id": "widow-spider",
        "name": "Widow spider",
-       "note": "Beach, Forest (All), Lookout, Town, Woodlands, Deep Forest · Spring, Fall · Night"
+       "note": "Beach, Forest (All), Lookout, Town, Woodlands, Deep Forest · Spring, Fall · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/48/Widow_spider.png/revision/latest/scale-to-width-down/64?cb=20221015223212"
       },
       {
        "id": "assam-silk-moth",
        "name": "Assam silk moth",
-       "note": "Forest (Farm, High), Garden Lane, Hot Spring, Lookout, Vineyard · Spring, Fall · Day"
+       "note": "Forest (Farm, High), Garden Lane, Hot Spring, Lookout, Vineyard · Spring, Fall · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/41/Assam_silk_moth.png/revision/latest/scale-to-width-down/64?cb=20221015221344"
       },
       {
        "id": "dragonfly",
        "name": "Dragonfly",
-       "note": "Beach, Lake, Town · Summer, Fall · Day"
+       "note": "Beach, Lake, Town · Summer, Fall · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/84/Dragonfly.png/revision/latest/scale-to-width-down/64?cb=20221015222122"
       },
       {
        "id": "rove-beetle",
        "name": "Rove beetle",
-       "note": "Garden Lane, Vineyard · Fall, Winter · Night"
+       "note": "Garden Lane, Vineyard · Fall, Winter · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f7/Rove_beetle.png/revision/latest/scale-to-width-down/64?cb=20221015223654"
       },
       {
        "id": "soldier-beetle",
        "name": "Soldier beetle",
-       "note": "Beach, Garden Lane, Hot Spring, Lake, Lookout, Town, Woodlands · Summer, Fall · All Day"
+       "note": "Beach, Garden Lane, Hot Spring, Lake, Lookout, Town, Woodlands · Summer, Fall · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/20/Soldier_beetle.png/revision/latest/scale-to-width-down/64?cb=20221015223656"
       },
       {
        "id": "praying-mantis",
        "name": "Praying mantis",
-       "note": "Spring, Fall, Winter: Beach, Forest (Low), Garden Lane, Any: Savannah · Day"
+       "note": "Spring, Fall, Winter: Beach, Forest (Low), Garden Lane, Any: Savannah · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/69/Praying_mantis.png/revision/latest/scale-to-width-down/64?cb=20221016032254"
       },
       {
        "id": "tiger-swallowtail-butterfly",
        "name": "Tiger swallowtail butterfly",
-       "note": "Forest (Farm, Low), Hot Spring, Vineyard, Woodlands · Spring, Summer, Fall · Day"
+       "note": "Forest (Farm, Low), Hot Spring, Vineyard, Woodlands · Spring, Summer, Fall · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/12/Tiger_swallowtail_butterfly.png/revision/latest/scale-to-width-down/64?cb=20221016032617"
       },
       {
        "id": "janetta-forester-butterfly",
        "name": "Janetta forester butterfly",
-       "note": "Forest (Farm, High), Hot Spring, Vineyard · Fall, Winter · Day"
+       "note": "Forest (Farm, High), Hot Spring, Vineyard · Fall, Winter · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/e3/Janetta_forester_butterfly.png/revision/latest/scale-to-width-down/64?cb=20221015222126"
       },
       {
        "id": "tarantula",
        "name": "Tarantula",
-       "note": "Beach, Town, Deep Forest · Fall · Night"
+       "note": "Beach, Town, Deep Forest · Fall · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f4/Tarantula.png/revision/latest/scale-to-width-down/64?cb=20221015223657"
       },
       {
        "id": "atlas-moth",
        "name": "Atlas moth",
-       "note": "Forest (Mid, Low) · Fall, Winter · Night"
+       "note": "Forest (Mid, Low) · Fall, Winter · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/35/Atlas_moth.png/revision/latest/scale-to-width-down/64?cb=20221015221345"
       },
       {
        "id": "grasshopper",
        "name": "Grasshopper",
-       "note": "Beach, Forest (High), Garden Lane, Lake, Woodlands · Fall, Winter · All Day"
+       "note": "Beach, Forest (High), Garden Lane, Lake, Woodlands · Fall, Winter · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/fc/Grasshopper.png/revision/latest/scale-to-width-down/64?cb=20221015222123"
       },
       {
        "id": "ground-beetle",
        "name": "Ground beetle",
-       "note": "Garden Lane, Lake, Lookout, Town, Vineyard, Tilling soil · Fall, Winter, Any (tilling only) · Night, All Day (tilling only)"
+       "note": "Garden Lane, Lake, Lookout, Town, Vineyard, Tilling soil · Fall, Winter, Any (tilling only) · Night, All Day (tilling only)",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/58/Ground_beetle.png/revision/latest/scale-to-width-down/64?cb=20221015222124"
       },
       {
        "id": "leaf-beetle",
        "name": "Leaf beetle",
-       "note": "Forest (High), Hot Spring, Vineyard, Deep Forest · Spring, Winter · All Day"
+       "note": "Forest (High), Hot Spring, Vineyard, Deep Forest · Spring, Winter · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/2b/Leaf_beetle.png/revision/latest/scale-to-width-down/64?cb=20221015222128"
       },
       {
        "id": "monarch-caterpillar",
        "name": "Monarch caterpillar",
-       "note": "Beach, Garden Lane, Woodlands, Deep Forest · Fall, Winter · Day"
+       "note": "Beach, Garden Lane, Woodlands, Deep Forest · Fall, Winter · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/08/Monarch_caterpillar.png/revision/latest/scale-to-width-down/64?cb=20221015223652"
       },
       {
        "id": "spicebush-swallowtail-butterfly",
        "name": "Spicebush swallowtail butterfly",
-       "note": "Beach, Garden Lane, Woodlands, Deep Forest · Spring, Winter · Day"
+       "note": "Beach, Garden Lane, Woodlands, Deep Forest · Spring, Winter · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/df/Spicebush_swallowtail_butterfly.png/revision/latest/scale-to-width-down/64?cb=20221015223656"
       },
       {
        "id": "birdwing-butterfly",
        "name": "Birdwing butterfly",
-       "note": "Lookout, Forest (Mid, Farm) · Winter · Day"
+       "note": "Lookout, Forest (Mid, Farm) · Winter · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/eb/Birdwing_butterfly.png/revision/latest/scale-to-width-down/64?cb=20221015221346"
       },
       {
        "id": "cecropia-caterpillar",
        "name": "Cecropia caterpillar",
-       "note": "Forest (Low, Mid), Garden Lane, Lake, Lookout, Vineyard · Spring, Summer · Night"
+       "note": "Forest (Low, Mid), Garden Lane, Lake, Lookout, Vineyard · Spring, Summer · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/1b/Cecropia_caterpillar.png/revision/latest/scale-to-width-down/64?cb=20221015221348"
       },
       {
        "id": "maple-leafcutter-moth",
        "name": "Maple leafcutter moth",
-       "note": "Beach, Garden Lane, Lake, Woodlands · Summer, Fall · All Day"
+       "note": "Beach, Garden Lane, Lake, Woodlands · Summer, Fall · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/fd/Maple_leafcutter_moth.png/revision/latest/scale-to-width-down/64?cb=20221015223206"
       },
       {
        "id": "man-faced-stink-bug",
        "name": "Man-faced stink bug",
-       "note": "Forest (High, Low), Lookout · Summer, Fall · Night"
+       "note": "Forest (High, Low), Lookout · Summer, Fall · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/30/Man-faced_stink_bug.png/revision/latest/scale-to-width-down/64?cb=20221015223204"
       },
       {
        "id": "snail",
        "name": "Snail",
-       "note": "Beach, Forest (Farm, High, Low), Lake, Town, Vineyard, Woodlands · Spring, Summer, Fall · All Day"
+       "note": "Beach, Forest (Farm, High, Low), Lake, Town, Vineyard, Woodlands · Spring, Summer, Fall · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/d2/Snail.png/revision/latest/scale-to-width-down/64?cb=20221015223208"
       },
       {
        "id": "cricket",
        "name": "Cricket",
-       "note": "Beach, Forest (Farm, High, Low), Garden Lane, Lake, Lookout, Vineyard, Woodlands · Spring, Summer · Night"
+       "note": "Beach, Forest (Farm, High, Low), Garden Lane, Lake, Lookout, Vineyard, Woodlands · Spring, Summer · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/3d/Cricket.png/revision/latest/scale-to-width-down/64?cb=20221016031823"
       },
       {
        "id": "wasp",
        "name": "Wasp",
-       "note": "Forest (Farm, High, Low), Hot Spring, Vineyard · All day"
+       "note": "Forest (Farm, High, Low), Hot Spring, Vineyard · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f8/Wasp.png/revision/latest/scale-to-width-down/64?cb=20221015223211"
       },
       {
        "id": "centipede",
        "name": "Centipede",
-       "note": "Beach, Forest (Higher), Garden Lane, Town, Vineyard, Woodlands · Night"
+       "note": "Beach, Forest (Higher), Garden Lane, Town, Vineyard, Woodlands · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/43/Centipede.png/revision/latest/scale-to-width-down/64?cb=20221015221349"
       },
       {
        "id": "moth",
        "name": "Moth",
-       "note": "Garden Lane, Hot Spring, Town, Vineyard · Night"
+       "note": "Garden Lane, Hot Spring, Town, Vineyard · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/09/Moth.png/revision/latest/scale-to-width-down/64?cb=20221015223207"
       },
       {
        "id": "magnolia-green-jumper",
        "name": "Magnolia green jumper",
-       "note": "Lake, Forest (Farm), Deep Forest · Spring, Summer · All Day"
+       "note": "Lake, Forest (Farm), Deep Forest · Spring, Summer · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/9c/Magnolia_green_jumper.png/revision/latest/scale-to-width-down/64?cb=20221015223203"
       },
       {
        "id": "pine-sphinx",
        "name": "Pine sphinx",
-       "note": "Beach, Lookout, Town · Spring, Summer, Fall · All day"
+       "note": "Beach, Lookout, Town · Spring, Summer, Fall · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/c6/Pine_sphinx.png/revision/latest/scale-to-width-down/64?cb=20221016032039"
       },
       {
        "id": "luna-moth",
        "name": "Luna moth",
-       "note": "Forest (Low, Mid), Town, Deep Forest · Spring, Summer, Fall · All day"
+       "note": "Forest (Low, Mid), Town, Deep Forest · Spring, Summer, Fall · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/04/Luna_moth.png/revision/latest/scale-to-width-down/64?cb=20221015222129"
       },
       {
        "id": "striped-garden-caterpillar",
        "name": "Striped garden caterpillar",
-       "note": "Beach, Garden Lane, Hot Spring · Spring, Summer, Fall · All Day"
+       "note": "Beach, Garden Lane, Hot Spring · Spring, Summer, Fall · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/5b/Striped_garden_caterpillar.png/revision/latest/scale-to-width-down/64?cb=20221015223209"
       },
       {
        "id": "hickory-horned-devil",
        "name": "Hickory horned devil",
-       "note": "Forest (Low), Lookout, Woodlands, Deep Forest · Spring, Summer · Night"
+       "note": "Forest (Low), Lookout, Woodlands, Deep Forest · Spring, Summer · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/72/Hickory_horned_devil.png/revision/latest/scale-to-width-down/64?cb=20221015222126"
       },
       {
        "id": "western-tiger-swallowtail",
        "name": "Western tiger swallowtail",
-       "note": "Garden Lane, Hot Spring, Lake, Town · Summer, Winter · Day"
+       "note": "Garden Lane, Hot Spring, Lake, Town · Summer, Winter · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/45/Western_tiger_swallowtail.png/revision/latest/scale-to-width-down/64?cb=20221015223658"
       },
       {
        "id": "saddleback",
        "name": "Saddleback",
-       "note": "Beach, Forest (Farm), Lookout · Summer, Fall · All day"
+       "note": "Beach, Forest (Farm), Lookout · Summer, Fall · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a2/Saddleback.png/revision/latest/scale-to-width-down/64?cb=20221015223655"
       },
       {
        "id": "eastern-black-swallowtail",
        "name": "Eastern black swallowtail",
-       "note": "Beach, Forest (Farm, Mid), Hot Spring, Lake, Lookout · Fall · Night"
+       "note": "Beach, Forest (Farm, Mid), Hot Spring, Lake, Lookout · Fall · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/26/Eastern_black_swallowtail.png/revision/latest/scale-to-width-down/64?cb=20221015222122"
       },
       {
        "id": "gulf-fritillary",
        "name": "Gulf fritillary",
-       "note": "Garden Lane, Lookout, Vineyard, Woodlands · Summer, Fall · All day"
+       "note": "Garden Lane, Lookout, Vineyard, Woodlands · Summer, Fall · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/28/Gulf_fritillary.png/revision/latest/scale-to-width-down/64?cb=20221015222125"
       },
       {
        "id": "red-admiral",
        "name": "Red admiral",
-       "note": "Forest (Low), Garden Lane, Vineyard · Spring, Summer, Fall · Day"
+       "note": "Forest (Low), Garden Lane, Vineyard · Spring, Summer, Fall · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/e9/Red_admiral.png/revision/latest/scale-to-width-down/64?cb=20221016032357"
       },
       {
        "id": "banded-woollybear",
        "name": "Banded woollybear",
-       "note": "Fall, Winter: Lake, Lookout, Town, Woodlands, Any season: Savannah · Day"
+       "note": "Fall, Winter: Lake, Lookout, Town, Woodlands, Any season: Savannah · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/fc/Banded_woollybear.png/revision/latest/scale-to-width-down/64?cb=20221015221346"
       },
       {
        "id": "olivewing-butterfly",
        "name": "Olivewing butterfly",
-       "note": "Forest (Farm, High), Lake, Woodlands · Fall, Winter · All day"
+       "note": "Forest (Farm, High), Lake, Woodlands · Fall, Winter · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/cd/Olivewing_butterfly.png/revision/latest/scale-to-width-down/64?cb=20221015223653"
       }
      ]
     }
@@ -1276,347 +1502,416 @@
       {
        "id": "salmon",
        "name": "Salmon",
-       "note": "Spring, Winter: Estuary, Lake, Fall: River (Farm, Forest, Town) · Spring, Fall, Winter · All Day"
+       "note": "Spring, Winter: Estuary, Lake, Fall: River (Farm, Forest, Town) · Spring, Fall, Winter · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/e0/Salmon.png/revision/latest/scale-to-width-down/64?cb=20221016222334"
       },
       {
        "id": "giant-snakehead",
        "name": "Giant snakehead",
-       "note": "River (Forest, Town) · Summer, Fall · Morning, Evening, Night"
+       "note": "River (Forest, Town) · Summer, Fall · Morning, Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/79/Giant_snakehead.png/revision/latest/scale-to-width-down/64?cb=20221018163432"
       },
       {
        "id": "catfish",
        "name": "Catfish",
-       "note": "Rice Field, Pond, River (Forest) · Spring, Summer · Evening, Night"
+       "note": "Rice Field, Pond, River (Forest) · Spring, Summer · Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/99/Catfish.png/revision/latest/scale-to-width-down/64?cb=20221018054508"
       },
       {
        "id": "flowerhorn",
        "name": "Flowerhorn",
-       "note": "Cavern Entrance · All Day"
+       "note": "Cavern Entrance · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/90/Flowerhorn.png/revision/latest/scale-to-width-down/64?cb=20221018163427"
       },
       {
        "id": "tilapia",
        "name": "Tilapia",
-       "note": "Pond, Lake, Earth Mine · Surface: Spring, Winter , Mine: Any · All Day"
+       "note": "Pond, Lake, Earth Mine · Surface: Spring, Winter , Mine: Any · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/73/Tilapia.png/revision/latest/scale-to-width-down/64?cb=20221016030940"
       },
       {
        "id": "red-king-arowana",
        "name": "Red king arowana",
-       "note": "Fall 22-28: Water Mine, Wind Mine, Fire Mine (Water, Lava), Any season: Savannah · Savannah: All Day, Mines: Afternoon, Evening"
+       "note": "Fall 22-28: Water Mine, Wind Mine, Fire Mine (Water, Lava), Any season: Savannah · Savannah: All Day, Mines: Afternoon, Evening",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/06/Red_king_arowana.png/revision/latest/scale-to-width-down/64?cb=20221016065537"
       },
       {
        "id": "silver-arowana",
        "name": "Silver arowana",
-       "note": "Earth Mine, Water Mine, Wind Mine · Winter · Morning, Afternoon"
+       "note": "Earth Mine, Water Mine, Wind Mine · Winter · Morning, Afternoon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/3b/Silver_arowana.png/revision/latest/scale-to-width-down/64?cb=20221022205135"
       },
       {
        "id": "koi",
        "name": "Koi",
-       "note": "River (Town), Cavern Entrance, Lake · Spring, Summer · Morning, Afternoon"
+       "note": "River (Town), Cavern Entrance, Lake · Spring, Summer · Morning, Afternoon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/66/Koi.png/revision/latest/scale-to-width-down/64?cb=20221022205126"
       },
       {
        "id": "black-phantom-ghost-fish",
        "name": "Black phantom ghost fish",
-       "note": "River (Farm, Forest), Lake · Spring · All Day"
+       "note": "River (Farm, Forest), Lake · Spring · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/c4/Black_phantom_ghost_fish.png/revision/latest/scale-to-width-down/64?cb=20221016030538"
       },
       {
        "id": "gator-gar",
        "name": "Gator gar",
-       "note": "River (Forest), Lake · Spring 3-28 · Morning, Afternoon"
+       "note": "River (Forest), Lake · Spring 3-28 · Morning, Afternoon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/6a/Gator_gar.png/revision/latest/scale-to-width-down/64?cb=20221026182721"
       },
       {
        "id": "rainbow-fish",
        "name": "Rainbow fish",
-       "note": "Spring, Winter: River (Town), Any season: Deep Forest · All Day"
+       "note": "Spring, Winter: River (Town), Any season: Deep Forest · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/bb/Rainbow_fish.png/revision/latest/scale-to-width-down/64?cb=20221018054517"
       },
       {
        "id": "tiger-barb",
        "name": "Tiger barb",
-       "note": "Pond, Lake · Fall · All Day"
+       "note": "Pond, Lake · Fall · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/49/Tiger_barb.png/revision/latest/scale-to-width-down/64?cb=20221018163437"
       },
       {
        "id": "crayfish",
        "name": "Crayfish",
-       "note": "Pond, River (Farm), Savannah · All Day"
+       "note": "Pond, River (Farm), Savannah · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/53/Crayfish.png/revision/latest/scale-to-width-down/64?cb=20221016030725"
       },
       {
        "id": "freshwater-eel",
        "name": "Freshwater eel",
-       "note": "Estuary, River (Farm), Water Mine · Surface: Spring, Summer, Fall, Mine: Any · Surface: Afternoon, Evening, Night, Mine: All Day"
+       "note": "Estuary, River (Farm), Water Mine · Surface: Spring, Summer, Fall, Mine: Any · Surface: Afternoon, Evening, Night, Mine: All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/46/Freshwater_eel.png/revision/latest/scale-to-width-down/64?cb=20221026184444"
       },
       {
        "id": "goldfish",
        "name": "Goldfish",
-       "note": "River (Farm, Forest), Lake · Summer, Fall · All Day"
+       "note": "River (Farm, Forest), Lake · Summer, Fall · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/02/Goldfish.png/revision/latest/scale-to-width-down/64?cb=20221018163434"
       },
       {
        "id": "snakehead",
        "name": "Snakehead",
-       "note": "Lake · Spring, Summer, Fall · Morning, Night"
+       "note": "Lake · Spring, Summer, Fall · Morning, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/e9/Snakehead.png/revision/latest/scale-to-width-down/64?cb=20221026184457"
       },
       {
        "id": "bluegill",
        "name": "Bluegill",
-       "note": "Pond, River (Town), Lake · Summer · Afternoon, Evening, Night"
+       "note": "Pond, River (Town), Lake · Summer · Afternoon, Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a2/Bluegill.png/revision/latest/scale-to-width-down/64?cb=20221018163422"
       },
       {
        "id": "arapaima",
        "name": "Arapaima",
-       "note": "Spring, Winter: Deep Forest , Fall, Winter: River (Forest), Any season: Savannah · All Day"
+       "note": "Spring, Winter: Deep Forest , Fall, Winter: River (Forest), Any season: Savannah · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/06/Arapaima.png/revision/latest/scale-to-width-down/64?cb=20221026184645"
       },
       {
        "id": "zebra-fish",
        "name": "Zebra fish",
-       "note": "Spring: River (Farm, Forest), All Year: Rice Field · All Day"
+       "note": "Spring: River (Farm, Forest), All Year: Rice Field · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/01/Zebra_fish.png/revision/latest/scale-to-width-down/64?cb=20221018054520"
       },
       {
        "id": "golden-gar",
        "name": "Golden gar",
-       "note": "Summer: River (Farm), Lake , Any season: Savannah · All Day"
+       "note": "Summer: River (Farm), Lake , Any season: Savannah · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/3c/Golden_gar.png/revision/latest/scale-to-width-down/64?cb=20221026184657"
       },
       {
        "id": "chub",
        "name": "Chub",
-       "note": "River (Forest, Town), Lake · Summer, Winter · All Day"
+       "note": "River (Forest, Town), Lake · Summer, Winter · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/bd/Chub.png/revision/latest/scale-to-width-down/64?cb=20221024225812"
       },
       {
        "id": "brown-trout",
        "name": "Brown trout",
-       "note": "River (Farm) · Afternoon, Evening, Night"
+       "note": "River (Farm) · Afternoon, Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/ac/Brown_trout.png/revision/latest/scale-to-width-down/64?cb=20221018054505"
       },
       {
        "id": "cobia",
        "name": "Cobia",
-       "note": "Estuary, Ocean (Dock), Water Mine · Surface: Spring, Summer, Fall, Mine: Any · Surface: Morning, Afternoon, Mine: All Day"
+       "note": "Estuary, Ocean (Dock), Water Mine · Surface: Spring, Summer, Fall, Mine: Any · Surface: Morning, Afternoon, Mine: All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/37/Cobia.png/revision/latest/scale-to-width-down/64?cb=20221018163830"
       },
       {
        "id": "frogfish",
        "name": "Frogfish",
-       "note": "Estuary, Ocean (Lookout) · All Day"
+       "note": "Estuary, Ocean (Lookout) · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/65/Frogfish.png/revision/latest/scale-to-width-down/64?cb=20221016023021"
       },
       {
        "id": "monkfish",
        "name": "Monkfish",
-       "note": "Spring: Deep Forest, Spring 1-14: Ocean (Forest) · Spring · Evening, Night"
+       "note": "Spring: Deep Forest, Spring 1-14: Ocean (Forest) · Spring · Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/1b/Monkfish.png/revision/latest/scale-to-width-down/64?cb=20221016220601"
       },
       {
        "id": "yellowtail",
        "name": "Yellowtail",
-       "note": "Ocean (Dock), Fire Mine (Water) · All Day"
+       "note": "Ocean (Dock), Fire Mine (Water) · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/0b/Yellowtail.png/revision/latest/scale-to-width-down/64?cb=20221017191900"
       },
       {
        "id": "tuna",
        "name": "Tuna",
-       "note": "Ocean (Dock, Lookout), Fire Mine (Water) · Surface: Fall, Mine: Any · Surface: Afternoon, Evening, Mine: All Day"
+       "note": "Ocean (Dock, Lookout), Fire Mine (Water) · Surface: Fall, Mine: Any · Surface: Afternoon, Evening, Mine: All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/c5/Tuna.png/revision/latest/scale-to-width-down/64?cb=20221026184947"
       },
       {
        "id": "pufferfish",
        "name": "Pufferfish",
-       "note": "Ocean (Dock, Lookout), Wind Mine · Surface: Winter, Mine: Any · Surface: Morning, Afternoon, Mine: All Day"
+       "note": "Ocean (Dock, Lookout), Wind Mine · Surface: Winter, Mine: Any · Surface: Morning, Afternoon, Mine: All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/ba/Pufferfish.png/revision/latest/scale-to-width-down/64?cb=20221016211956"
       },
       {
        "id": "ruby-red-dragonet",
        "name": "Ruby red dragonet",
-       "note": "Ocean (Beach), Cavern Entrance · All Day"
+       "note": "Ocean (Beach), Cavern Entrance · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/c0/Ruby_red_dragonet.png/revision/latest/scale-to-width-down/64?cb=20221016030853"
       },
       {
        "id": "yellow-moray-eel",
        "name": "Yellow moray eel",
-       "note": "Any season: Deep Forest, Spring 15-28: Ocean (Beach), Summer 15-28: Ocean (Beach) · Deep Forest: All Day, Ocean (Beach): Night"
+       "note": "Any season: Deep Forest, Spring 15-28: Ocean (Beach), Summer 15-28: Ocean (Beach) · Deep Forest: All Day, Ocean (Beach): Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/07/Yellow_moray_eel.png/revision/latest/scale-to-width-down/64?cb=20221016065540"
       },
       {
        "id": "pink-snapper",
        "name": "Pink snapper",
-       "note": "Ocean (Dock), Wind Mine · Surface: Spring, Winter, Mine: Any · All Day"
+       "note": "Ocean (Dock), Wind Mine · Surface: Spring, Winter, Mine: Any · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/20/Pink_snapper.png/revision/latest/scale-to-width-down/64?cb=20221018054515"
       },
       {
        "id": "squid",
        "name": "Squid",
-       "note": "Ocean (Lookout) · Summer, Fall · Evening, Night"
+       "note": "Ocean (Lookout) · Summer, Fall · Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/81/Squid.png/revision/latest/scale-to-width-down/64?cb=20221017030222"
       },
       {
        "id": "octopus",
        "name": "Octopus",
-       "note": "Ocean (Dock, Beach) · Spring, Summer, Fall · Evening, Night"
+       "note": "Ocean (Dock, Beach) · Spring, Summer, Fall · Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/5a/Octopus.png/revision/latest/scale-to-width-down/64?cb=20221016220601"
       },
       {
        "id": "giant-mudskipper",
        "name": "Giant mudskipper",
-       "note": "Rice Field, Estuary, Fire Mine (Lava) · Fall, Winter · All Day"
+       "note": "Rice Field, Estuary, Fire Mine (Lava) · Fall, Winter · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/23/Giant_mudskipper.png/revision/latest/scale-to-width-down/64?cb=20221018163430"
       },
       {
        "id": "grouper",
        "name": "Grouper",
-       "note": "Estuary, Ocean (Dock), Cavern Entrance · Spring, Summer, Fall · All Day"
+       "note": "Estuary, Ocean (Dock), Cavern Entrance · Spring, Summer, Fall · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/c4/Grouper.png/revision/latest/scale-to-width-down/64?cb=20221026184722"
       },
       {
        "id": "sea-cucumber",
        "name": "Sea cucumber",
-       "note": "Ocean (Forest) · All Day"
+       "note": "Ocean (Forest) · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/0d/Sea_cucumber.png/revision/latest/scale-to-width-down/64?cb=20221022205133"
       },
       {
        "id": "parrotfish",
        "name": "Parrotfish",
-       "note": "Ocean (Beach, Lookout) · Summer, Fall, Winter · Morning, Afternoon"
+       "note": "Ocean (Beach, Lookout) · Summer, Fall, Winter · Morning, Afternoon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7e/Parrotfish.png/revision/latest/scale-to-width-down/64?cb=20221026184736"
       },
       {
        "id": "polka-dot-batfish",
        "name": "Polka-dot batfish",
-       "note": "Ocean (Forest), Wind Mine · All Day"
+       "note": "Ocean (Forest), Wind Mine · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/87/Polka-dot_batfish.png/revision/latest/scale-to-width-down/64?cb=20221026184753"
       },
       {
        "id": "flameback-fish",
        "name": "Flameback fish",
-       "note": "Ocean (Dock) · Afternoon, Evening, Night"
+       "note": "Ocean (Dock) · Afternoon, Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/bb/Flameback_fish.png/revision/latest/scale-to-width-down/64?cb=20221016031524"
       },
       {
        "id": "giant-stingray",
        "name": "Giant stingray",
-       "note": "Any season: Deep Forest, Spring 15-28: River (Forest), Summer 15-28: River (Forest) · Spring 15-28, Summer 15-28 · Deep Forest: All Day, River (Forest): Afternoon, Evening"
+       "note": "Any season: Deep Forest, Spring 15-28: River (Forest), Summer 15-28: River (Forest) · Spring 15-28, Summer 15-28 · Deep Forest: All Day, River (Forest): Afternoon, Evening",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a2/Giant_stingray.png/revision/latest/scale-to-width-down/64?cb=20221016065537"
       },
       {
        "id": "lobster",
        "name": "Lobster",
-       "note": "Ocean (Beach), Fire Mine (Water) · All Day"
+       "note": "Ocean (Beach), Fire Mine (Water) · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/9f/Lobster.png/revision/latest/scale-to-width-down/64?cb=20221016023133"
       },
       {
        "id": "lionfish",
        "name": "Lionfish",
-       "note": "Ocean (Beach, Forest) · Spring, Summer · Morning, Afternoon, Evening"
+       "note": "Ocean (Beach, Forest) · Spring, Summer · Morning, Afternoon, Evening",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/bb/Lionfish.png/revision/latest/scale-to-width-down/64?cb=20221022205129"
       },
       {
        "id": "damselfish",
        "name": "Damselfish",
-       "note": "Ocean (Beach) · Morning, Afternoon, Evening"
+       "note": "Ocean (Beach) · Morning, Afternoon, Evening",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a6/Damselfish.png/revision/latest/scale-to-width-down/64?cb=20221016030811"
       },
       {
        "id": "mandarin",
        "name": "Mandarin",
-       "note": "Ocean (Forest) · Evening, Night"
+       "note": "Ocean (Forest) · Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/19/Mandarin.png/revision/latest/scale-to-width-down/64?cb=20221018054510"
       },
       {
        "id": "archer",
        "name": "Archer",
-       "note": "Fall, Winter: River (Farm), Cavern Entrance, Any season: Savannah · All Day"
+       "note": "Fall, Winter: River (Farm), Cavern Entrance, Any season: Savannah · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/29/Archer.png/revision/latest/scale-to-width-down/64?cb=20221024225749"
       },
       {
        "id": "angelfish",
        "name": "Angelfish",
-       "note": "Deep Forest, River (Forest) · Morning, Afternoon, Evening"
+       "note": "Deep Forest, River (Forest) · Morning, Afternoon, Evening",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/5c/Angelfish.png/revision/latest/scale-to-width-down/64?cb=20221018054503"
       },
       {
        "id": "blue-tang",
        "name": "Blue tang",
-       "note": "Ocean (Beach), Earth Mine · Surface: Spring, Fall, Winter, Mine: Any · All Day"
+       "note": "Ocean (Beach), Earth Mine · Surface: Spring, Fall, Winter, Mine: Any · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/67/Blue_tang.png/revision/latest/scale-to-width-down/64?cb=20221016030614"
       },
       {
        "id": "clownfish",
        "name": "Clownfish",
-       "note": "Ocean (Dock) · Spring, Summer · Afternoon, Evening, Night"
+       "note": "Ocean (Dock) · Spring, Summer · Afternoon, Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/ca/Clownfish.png/revision/latest/scale-to-width-down/64?cb=20221018163828"
       },
       {
        "id": "firefish",
        "name": "Firefish",
-       "note": "Ocean (Forest) · All Day"
+       "note": "Ocean (Forest) · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/16/Firefish.png/revision/latest/scale-to-width-down/64?cb=20221018163833"
       },
       {
        "id": "asian-sheepshead",
        "name": "Asian sheepshead",
-       "note": "Ocean (Forest) · Winter · All Day"
+       "note": "Ocean (Forest) · Winter · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/d0/Asian_sheepshead.png/revision/latest/scale-to-width-down/64?cb=20221022205117"
       },
       {
        "id": "boxfish",
        "name": "Boxfish",
-       "note": "Ocean (Lookout) · Spring, Winter · Afternoon, Evening, Night"
+       "note": "Ocean (Lookout) · Spring, Winter · Afternoon, Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/b5/Boxfish.png/revision/latest/scale-to-width-down/64?cb=20221016030649"
       },
       {
        "id": "mackerel",
        "name": "Mackerel",
-       "note": "Ocean (Lookout, Forest), Fire Mine (Lava) · All Day"
+       "note": "Ocean (Lookout, Forest), Fire Mine (Lava) · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7e/Mackerel.png/revision/latest/scale-to-width-down/64?cb=20221016031202"
       },
       {
        "id": "yellowfin-tuna",
        "name": "Yellowfin tuna",
-       "note": "Ocean (Dock, Beach) · Winter · Afternoon, Evening"
+       "note": "Ocean (Dock, Beach) · Winter · Afternoon, Evening",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/e0/Yellowfin_tuna.png/revision/latest/scale-to-width-down/64?cb=20221022205138"
       },
       {
        "id": "crab",
        "name": "Crab",
-       "note": "Rice Field, River (Forest), Ocean (Lookout) · All day"
+       "note": "Rice Field, River (Forest), Ocean (Lookout) · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/63/Crab.png/revision/latest/scale-to-width-down/64?cb=20221017191858"
       },
       {
        "id": "swordfish",
        "name": "Swordfish",
-       "note": "Ocean (Dock) · Spring, Winter · All Day"
+       "note": "Ocean (Dock) · Spring, Winter · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f7/Swordfish.png/revision/latest/scale-to-width-down/64?cb=20221018163840"
       },
       {
        "id": "cod",
        "name": "Cod",
-       "note": "Estuary · Summer, Fall, Winter · Evening, Night"
+       "note": "Estuary · Summer, Fall, Winter · Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/41/Cod.png/revision/latest/scale-to-width-down/64?cb=20221018163425"
       },
       {
        "id": "barracuda",
        "name": "Barracuda",
-       "note": "Ocean (Beach, Dock) · Spring, Summer, Fall · Morning, Afternoon, Evening"
+       "note": "Ocean (Beach, Dock) · Spring, Summer, Fall · Morning, Afternoon, Evening",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/62/Barracuda.png/revision/latest/scale-to-width-down/64?cb=20221026184809"
       },
       {
        "id": "giant-sea-bass",
        "name": "Giant sea bass",
-       "note": "Fall: Deep Forest, Fall 1-7: Ocean (Forest) · Fall · Morning, Night"
+       "note": "Fall: Deep Forest, Fall 1-7: Ocean (Forest) · Fall · Morning, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/ac/Giant_sea_bass.png/revision/latest/scale-to-width-down/64?cb=20221026182744"
       },
       {
        "id": "sardine",
        "name": "Sardine",
-       "note": "Ocean (Beach, Lookout), Fire Mine (Lava) · Summer, Fall · Surface: Evening, Night, Mine: All Day"
+       "note": "Ocean (Beach, Lookout), Fire Mine (Lava) · Summer, Fall · Surface: Evening, Night, Mine: All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/04/Sardine.png/revision/latest/scale-to-width-down/64?cb=20221022205131"
       },
       {
        "id": "red-snapper",
        "name": "Red snapper",
-       "note": "River (Town), Estuary, Lake · All Day"
+       "note": "River (Town), Estuary, Lake · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a1/Red_snapper.png/revision/latest/scale-to-width-down/64?cb=20221025141932"
       },
       {
        "id": "green-sawfish",
        "name": "Green sawfish",
-       "note": "Deep Forest, Estuary · Winter · Afternoon, Evening, Night"
+       "note": "Deep Forest, Estuary · Winter · Afternoon, Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7c/Green_sawfish.png/revision/latest/scale-to-width-down/64?cb=20221016220600"
       },
       {
        "id": "sturgeon",
        "name": "Sturgeon",
-       "note": "Fall to Spring: Deep Forest, Summer to Winter: River (Farm), Lake · Evening, Night"
+       "note": "Fall to Spring: Deep Forest, Summer to Winter: River (Farm), Lake · Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/42/Sturgeon.png/revision/latest/scale-to-width-down/64?cb=20221018163838"
       },
       {
        "id": "sockeye-salmon",
        "name": "Sockeye salmon",
-       "note": "Fall: River (Farm, Forest, Town), Winter: Estuary, Lake · Fall, Winter · All Day"
+       "note": "Fall: River (Farm, Forest, Town), Winter: Estuary, Lake · Fall, Winter · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/a4/Sockeye_salmon.png/revision/latest/scale-to-width-down/64?cb=20221018212536"
       },
       {
        "id": "shrimp",
        "name": "Shrimp",
-       "note": "Pond · All Day"
+       "note": "Pond · All Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/91/Shrimp.png/revision/latest/scale-to-width-down/64?cb=20221016031110"
       },
       {
        "id": "barramundi",
        "name": "Barramundi",
-       "note": "River (Town), Estuary · Spring, Fall · All day"
+       "note": "River (Town), Estuary · Spring, Fall · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/c5/Barramundi.png/revision/latest/scale-to-width-down/64?cb=20221018163826"
       },
       {
        "id": "jellyfish",
        "name": "Jellyfish",
-       "note": "Ocean (Beach, Lookout) · Spring · Evening, Night"
+       "note": "Ocean (Beach, Lookout) · Spring · Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/22/Jellyfish.png/revision/latest/scale-to-width-down/64?cb=20221022205124"
       },
       {
        "id": "great-white-shark",
        "name": "Great white shark",
-       "note": "Ocean (Dock) Zarah\"s Boat · Summer 1-14 · Morning, Afternoon"
+       "note": "Ocean (Dock) Zarah\"s Boat · Summer 1-14 · Morning, Afternoon",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/5a/Great_white_shark.png/revision/latest/scale-to-width-down/64?cb=20221018163835"
       },
       {
        "id": "hammerhead",
        "name": "Hammerhead",
-       "note": "Fall 8-21, Winter 8-21 Ocean (Lookout) · Fall 8-21, Winter 8-21 · Morning, Evening, Night"
+       "note": "Fall 8-21, Winter 8-21 Ocean (Lookout) · Fall 8-21, Winter 8-21 · Morning, Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/e1/Hammerhead.png/revision/latest/scale-to-width-down/64?cb=20221024172914"
       },
       {
        "id": "raja-ampat-shark",
        "name": "Raja Ampat shark",
-       "note": "Summer: Deep Forest, Summer 1-14: Ocean (Lookout) · Summer · Evening, Night"
+       "note": "Summer: Deep Forest, Summer 1-14: Ocean (Lookout) · Summer · Evening, Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f2/Raja_Ampat_shark.png/revision/latest/scale-to-width-down/64?cb=20221026184826"
       }
      ]
     }
@@ -1634,227 +1929,272 @@
       {
        "id": "arrow-crab",
        "name": "Arrow crab",
-       "note": "10-20m: Natural Area, Orchestra Area · Spring, Winter · Night"
+       "note": "10-20m: Natural Area, Orchestra Area · Spring, Winter · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/59/Arrow_crab.png/revision/latest/scale-to-width-down/64?cb=20221022205114"
       },
       {
        "id": "common-starfish",
        "name": "Common starfish",
-       "note": "10-20m: Natural Area, Herding Area, Land: Trash cans · All day"
+       "note": "10-20m: Natural Area, Herding Area, Land: Trash cans · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/2a/Common_starfish.png/revision/latest/scale-to-width-down/64?cb=20221022205122"
       },
       {
        "id": "flowerhat-jellyfish",
        "name": "Flowerhat jellyfish",
-       "note": "20-30m: Seahorse Area, Orchestra Area · Spring, Summer, Winter · Night"
+       "note": "20-30m: Seahorse Area, Orchestra Area · Spring, Summer, Winter · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/3f/Flowerhat_jellyfish.png/revision/latest/scale-to-width-down/64?cb=20221025131552"
       },
       {
        "id": "tigertail-seahorse",
        "name": "Tigertail seahorse",
-       "note": "10-20m: Jellyfish Area, Herding Area, Land: Trash cans · Spring, Fall, Winter · Night"
+       "note": "10-20m: Jellyfish Area, Herding Area, Land: Trash cans · Spring, Fall, Winter · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/84/Tigertail_seahorse.png/revision/latest/scale-to-width-down/64?cb=20221025131833"
       },
       {
        "id": "jayakar-s-seahorse",
        "name": "Jayakar's seahorse",
-       "note": "20-30m: Seahorse Area, Orchestra Area · Spring, Fall · All day"
+       "note": "20-30m: Seahorse Area, Orchestra Area · Spring, Fall · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/35/Jayakar%27s_seahorse.png/revision/latest/scale-to-width-down/64?cb=20230504130538"
       },
       {
        "id": "skunk-cleaner-shrimp",
        "name": "Skunk cleaner shrimp",
-       "note": "20-30m: Herding Area, Kelp Forest Area · All day"
+       "note": "20-30m: Herding Area, Kelp Forest Area · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/33/Skunk_cleaner_shrimp.png/revision/latest/scale-to-width-down/64?cb=20230504130815"
       },
       {
        "id": "eight-armed-sea-star",
        "name": "Eight-armed sea star",
-       "note": "20-30m: Herding Area, Orchestra Area · Day"
+       "note": "20-30m: Herding Area, Orchestra Area · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/eb/Eight-armed_sea_star.png/revision/latest/scale-to-width-down/64?cb=20221025131849"
       },
       {
        "id": "whelk",
        "name": "Whelk",
-       "note": "20-30m: Seahorse Area, Kelp Forest Area, Orchestra Area, Land: Trash cans · Spring, Summer (trash cans only) · All day"
+       "note": "20-30m: Seahorse Area, Kelp Forest Area, Orchestra Area, Land: Trash cans · Spring, Summer (trash cans only) · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/5d/Whelk.png/revision/latest/scale-to-width-down/64?cb=20221108112611"
       },
       {
        "id": "mantis-shrimp",
        "name": "Mantis shrimp",
-       "note": "20-30m: Herding Area, Orchestra Area · Spring, Winter · All day"
+       "note": "20-30m: Herding Area, Orchestra Area · Spring, Winter · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/21/Mantis_shrimp.png/revision/latest/scale-to-width-down/64?cb=20221016031104"
       },
       {
        "id": "blue-lobster",
        "name": "Blue lobster",
-       "note": "10-20m: Natural Area, Herding Area · Fall, Winter · Night"
+       "note": "10-20m: Natural Area, Herding Area · Fall, Winter · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/35/Blue_lobster.png/revision/latest/scale-to-width-down/64?cb=20221025131902"
       },
       {
        "id": "giraffe-seahorse",
        "name": "Giraffe seahorse",
-       "note": "40-50m: Orchestra Area, Mid Area, Yoga Retreat Area · All day"
+       "note": "40-50m: Orchestra Area, Mid Area, Yoga Retreat Area · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/e/e2/Giraffe_seahorse.png/revision/latest/scale-to-width-down/64?cb=20221025131820"
       },
       {
        "id": "hermit-crab",
        "name": "Hermit crab",
-       "note": "20-30m: Kelp Forest Area, Herding Area, Mid Area · All day"
+       "note": "20-30m: Kelp Forest Area, Herding Area, Mid Area · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/a/ac/Hermit_crab.png/revision/latest/scale-to-width-down/64?cb=20221025131531"
       },
       {
        "id": "mauve-stinger-jellyfish",
        "name": "Mauve stinger jellyfish",
-       "note": "10-20m: Jellyfish Area, Mid Area · Summer, Fall · Night"
+       "note": "10-20m: Jellyfish Area, Mid Area · Summer, Fall · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/08/Mauve_stinger_jellyfish.png/revision/latest/scale-to-width-down/64?cb=20221025131620"
       },
       {
        "id": "cannonball-jellyfish",
        "name": "Cannonball jellyfish",
-       "note": "10-20m: Jellyfish Area · Spring, Summer, Fall · Any"
+       "note": "10-20m: Jellyfish Area · Spring, Summer, Fall · Any",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/b6/Cannonball_jellyfish.png/revision/latest/scale-to-width-down/64?cb=20221108115253"
       },
       {
        "id": "upside-down-jellyfish",
        "name": "Upside-down jellyfish",
-       "note": "10-20m: Jellyfish Area · Day"
+       "note": "10-20m: Jellyfish Area · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/2f/Upside-down_jellyfish.png/revision/latest/scale-to-width-down/64?cb=20221108115423"
       },
       {
        "id": "pom-pom-crab",
        "name": "Pom-pom crab",
-       "note": "10-20m: Orchestra Area, Herding Area · Spring, Summer · All day"
+       "note": "10-20m: Orchestra Area, Herding Area · Spring, Summer · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/4/40/Pom-pom_crab.png/revision/latest/scale-to-width-down/64?cb=20221108115308"
       },
       {
        "id": "sea-slug",
        "name": "Sea slug",
-       "note": "10-20m: Natural Area, Orchestra Area · All day"
+       "note": "10-20m: Natural Area, Orchestra Area · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7b/Sea_slug.png/revision/latest/scale-to-width-down/64?cb=20221108115409"
       },
       {
        "id": "venus-s-flower-basket",
        "name": "Venus's flower basket",
-       "note": "10-20m: Orchestra Area · Spring, Fall, Winter · All day"
+       "note": "10-20m: Orchestra Area · Spring, Fall, Winter · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/bf/Venus%27s_flower_basket.png/revision/latest/scale-to-width-down/64?cb=20230504131111"
       },
       {
        "id": "bloodbelly-comb-jellyfish",
        "name": "Bloodbelly comb jellyfish",
-       "note": "50-60m: Zone 1, Zone 4 · All day"
+       "note": "50-60m: Zone 1, Zone 4 · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f5/Bloodbelly_comb_jellyfish.png/revision/latest/scale-to-width-down/64?cb=20230504131253"
       },
       {
        "id": "pink-meanie-jellyfish",
        "name": "Pink meanie jellyfish",
-       "note": "50-60m: Orchestra Area · Winter · All day"
+       "note": "50-60m: Orchestra Area · Winter · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/cc/Pink_meanie_jellyfish.png/revision/latest/scale-to-width-down/64?cb=20230504131311"
       },
       {
        "id": "atolla-jellyfish",
        "name": "Atolla jellyfish",
-       "note": "40-50m: Orchestra Area, Yoga Retreat Area · Spring, Summer, Fall · All day"
+       "note": "40-50m: Orchestra Area, Yoga Retreat Area · Spring, Summer, Fall · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/5/50/Atolla_jellyfish.png/revision/latest/scale-to-width-down/64?cb=20230504131319"
       },
       {
        "id": "white-spotted-jellyfish",
        "name": "White-spotted jellyfish",
-       "note": "20-30m: Herding Area · Fall, Winter · Night"
+       "note": "20-30m: Herding Area · Fall, Winter · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/88/White-spotted_jellyfish.png/revision/latest/scale-to-width-down/64?cb=20230504131331"
       },
       {
        "id": "cauliflower-jellyfish",
        "name": "Cauliflower jellyfish",
-       "note": "40-50m: Orchestra Area, Zone 5 · Summer, Fall · Any"
+       "note": "40-50m: Orchestra Area, Zone 5 · Summer, Fall · Any",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/3b/Cauliflower_jellyfish.png/revision/latest/scale-to-width-down/64?cb=20230504131401"
       },
       {
        "id": "horseshoe-crab",
        "name": "Horseshoe crab",
-       "note": "40-50m: Zone 1, Zone 3 · Spring, Summer · Night"
+       "note": "40-50m: Zone 1, Zone 3 · Spring, Summer · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/6e/Horseshoe_crab.png/revision/latest/scale-to-width-down/64?cb=20230504131416"
       },
       {
        "id": "blue-crab",
        "name": "Blue crab",
-       "note": "40m-50m: Zone 1, Mid Area · Spring, Summer, Fall · Night"
+       "note": "40m-50m: Zone 1, Mid Area · Spring, Summer, Fall · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/67/Blue_crab.png/revision/latest/scale-to-width-down/64?cb=20230504131425"
       },
       {
        "id": "sexy-shrimp",
        "name": "Sexy shrimp",
-       "note": "40-50m: Zone 1, Mid Area · Day"
+       "note": "40-50m: Zone 1, Mid Area · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/f/f0/Sexy_shrimp.png/revision/latest/scale-to-width-down/64?cb=20230504131458"
       },
       {
        "id": "harlequin-shrimp",
        "name": "Harlequin shrimp",
-       "note": "50-60m: Mid Area, Orchestra Area · Summer, Winter · Night"
+       "note": "50-60m: Mid Area, Orchestra Area · Summer, Winter · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/db/Harlequin_shrimp.png/revision/latest/scale-to-width-down/64?cb=20230504131522"
       },
       {
        "id": "calico-lobster",
        "name": "Calico lobster",
-       "note": "20-30m: Kelp Forest Area · Summer, Fall, Winter · Night"
+       "note": "20-30m: Kelp Forest Area · Summer, Fall, Winter · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/b3/Calico_lobster.png/revision/latest/scale-to-width-down/64?cb=20230504131537"
       },
       {
        "id": "split-colored-lobster",
        "name": "Split-colored lobster",
-       "note": "40-50m: Yoga Retreat Area · Spring, Winter · Night"
+       "note": "40-50m: Yoga Retreat Area · Spring, Winter · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/d/d6/Split-colored_lobster.png/revision/latest/scale-to-width-down/64?cb=20230504131556"
       },
       {
        "id": "cotton-candy-lobster",
        "name": "Cotton candy lobster",
-       "note": "50-60m: Zone 5 · Fall · Night"
+       "note": "50-60m: Zone 5 · Fall · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/97/Cotton_candy_lobster.png/revision/latest/scale-to-width-down/64?cb=20230504131645"
       },
       {
        "id": "sunflower-sea-star",
        "name": "Sunflower sea star",
-       "note": "50-60m: , Zone 1, Zone 5 · Spring, Summer · All day"
+       "note": "50-60m: , Zone 1, Zone 5 · Spring, Summer · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/36/Sunflower_sea_star.png/revision/latest/scale-to-width-down/64?cb=20230504131713"
       },
       {
        "id": "crown-of-thorns-starfish",
        "name": "Crown-of-thorns starfish",
-       "note": "40-50m: Mid Area, Zone 5 · Spring, Summer, Winter · All day"
+       "note": "40-50m: Mid Area, Zone 5 · Spring, Summer, Winter · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/37/Crown-of-thorns_starfish.png/revision/latest/scale-to-width-down/64?cb=20230504131724"
       },
       {
        "id": "brisingida-starfish",
        "name": "Brisingida starfish",
-       "note": "20-30m: Herding Area, Orchestra Area · Fall, Winter · Any"
+       "note": "20-30m: Herding Area, Orchestra Area · Fall, Winter · Any",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/8c/Brisingida_starfish.png/revision/latest/scale-to-width-down/64?cb=20230504131732"
       },
       {
        "id": "red-knob-starfish",
        "name": "Red knob starfish",
-       "note": "50-60m: Zone 1, Orchestra Area · Summer, Winter · All day"
+       "note": "50-60m: Zone 1, Orchestra Area · Summer, Winter · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/2/29/Red_knob_starfish.png/revision/latest/scale-to-width-down/64?cb=20230504131745"
       },
       {
        "id": "blue-starfish",
        "name": "Blue starfish",
-       "note": "50-60m: Mid Area, Zone 4 · Spring, Summer, Fall · Night"
+       "note": "50-60m: Mid Area, Zone 4 · Spring, Summer, Fall · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/9/93/Blue_starfish.png/revision/latest/scale-to-width-down/64?cb=20230504131752"
       },
       {
        "id": "leafy-seadragon",
        "name": "Leafy seadragon",
-       "note": "50-60m: Zone 4 · Fall · Day"
+       "note": "50-60m: Zone 4 · Fall · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/7/7a/Leafy_seadragon.png/revision/latest/scale-to-width-down/64?cb=20230504131805"
       },
       {
        "id": "hedgehog-seahorse",
        "name": "Hedgehog seahorse",
-       "note": "40-50m: Zone 4, Yoga Retreat Area · All day"
+       "note": "40-50m: Zone 4, Yoga Retreat Area · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/3/34/Hedgehog_seahorse.png/revision/latest/scale-to-width-down/64?cb=20230504131816"
       },
       {
        "id": "shiho-s-seahorse",
        "name": "Shiho's seahorse",
-       "note": "50-60m: Zone 1, Zone 4 · Fall, Winter · All day"
+       "note": "50-60m: Zone 1, Zone 4 · Fall, Winter · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/c/cf/Shiho%27s_seahorse.png/revision/latest/scale-to-width-down/64?cb=20230504131827"
       },
       {
        "id": "sea-anemone",
        "name": "Sea anemone",
-       "note": "50-60m: Orchestra Area, Zone 5 · All day"
+       "note": "50-60m: Orchestra Area, Zone 5 · All day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/8d/Sea_anemone.png/revision/latest/scale-to-width-down/64?cb=20230504131838"
       },
       {
        "id": "chambered-nautilus",
        "name": "Chambered nautilus",
-       "note": "40-50m: Zone 5 · Spring · Day"
+       "note": "40-50m: Zone 5 · Spring · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/84/Chambered_nautilus.png/revision/latest/scale-to-width-down/64?cb=20230504131847"
       },
       {
        "id": "giant-isopod",
        "name": "Giant isopod",
-       "note": "50-60m: Zone 1, Mid Area · Summer, Fall · Day"
+       "note": "50-60m: Zone 1, Mid Area · Summer, Fall · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/b/b0/Giant_isopod.png/revision/latest/scale-to-width-down/64?cb=20230504131909"
       },
       {
        "id": "fuchsia-flatworm",
        "name": "Fuchsia flatworm",
-       "note": "40-50m: Zone 3, Zone 5 · Summer, Fall, Winter · Day"
+       "note": "40-50m: Zone 3, Zone 5 · Summer, Fall, Winter · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/6/6c/Fuchsia_flatworm.png/revision/latest/scale-to-width-down/64?cb=20230504131924"
       },
       {
        "id": "ruby-seadragon",
        "name": "Ruby seadragon",
-       "note": "20-30m: Seahorse Area · Summer, Winter · Day"
+       "note": "20-30m: Seahorse Area · Summer, Winter · Day",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/1/16/Ruby_seadragon.png/revision/latest/scale-to-width-down/64?cb=20230504131951"
       },
       {
        "id": "stone-crab",
        "name": "Stone crab",
-       "note": "50-60m: Mid Area, Zone 5 · Spring, Fall, Winter · Night"
+       "note": "50-60m: Mid Area, Zone 5 · Spring, Fall, Winter · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/8/83/Stone_crab.png/revision/latest/scale-to-width-down/64?cb=20230504132003"
       },
       {
        "id": "yeti-crab",
        "name": "Yeti crab",
-       "note": "10-20m: Natural Area, Herding Area, Orchestra Area · Spring, Summer · Night"
+       "note": "10-20m: Natural Area, Herding Area, Orchestra Area · Spring, Summer · Night",
+       "image": "https://static.wikia.nocookie.net/coralisland/images/0/00/Yeti_crab.png/revision/latest/scale-to-width-down/64?cb=20230504132013"
       }
      ]
     }

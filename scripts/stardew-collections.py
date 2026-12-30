@@ -7,6 +7,7 @@
 #   Data/CraftingRecipes.json, Data/BigCraftables.json, Data/Bundles.json, Strings/Objects.json, Strings/1_6_Strings.json,
 #   Strings/BigCraftables.json
 # then run: python3 scripts/stardew-collections.py <that folder>
+# and then python3 -I scripts/collection-images.py stardew-valley to add the items' pictures
 #
 # Which items count for "Items shipped" follows the game's Object.isPotentialBasicShipped, as copied by stardew.app
 # (scripts/helpers/utils.py, MIT licence)

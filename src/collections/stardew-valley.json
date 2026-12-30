@@ -14,137 +14,164 @@
       {
        "id": "24",
        "name": "Parsnip",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Parsnip.png"
       },
       {
        "id": "188",
        "name": "Green Bean",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5c/Green_Bean.png"
       },
       {
        "id": "190",
        "name": "Cauliflower",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Cauliflower.png"
       },
       {
        "id": "192",
        "name": "Potato",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c2/Potato.png"
       },
       {
        "id": "248",
        "name": "Garlic",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cc/Garlic.png"
       },
       {
        "id": "250",
        "name": "Kale",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d1/Kale.png"
       },
       {
        "id": "256",
        "name": "Tomato",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9d/Tomato.png"
       },
       {
        "id": "259",
        "name": "Fiddlehead Fern",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/48/Fiddlehead_Fern.png"
       },
       {
        "id": "262",
        "name": "Wheat",
-       "note": "Summer, Fall"
+       "note": "Summer, Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e2/Wheat.png"
       },
       {
        "id": "264",
        "name": "Radish",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d5/Radish.png"
       },
       {
        "id": "266",
        "name": "Red Cabbage",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2d/Red_Cabbage.png"
       },
       {
        "id": "270",
        "name": "Corn",
-       "note": "Summer, Fall"
+       "note": "Summer, Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f8/Corn.png"
       },
       {
        "id": "271",
        "name": "Unmilled Rice",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fe/Unmilled_Rice.png"
       },
       {
        "id": "272",
        "name": "Eggplant",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8f/Eggplant.png"
       },
       {
        "id": "274",
        "name": "Artichoke",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/dd/Artichoke.png"
       },
       {
        "id": "276",
        "name": "Pumpkin",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/64/Pumpkin.png"
       },
       {
        "id": "278",
        "name": "Bok Choy",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/40/Bok_Choy.png"
       },
       {
        "id": "280",
        "name": "Yam",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/52/Yam.png"
       },
       {
        "id": "284",
        "name": "Beet",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a4/Beet.png"
       },
       {
        "id": "300",
        "name": "Amaranth",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f6/Amaranth.png"
       },
       {
        "id": "304",
        "name": "Hops",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/59/Hops.png"
       },
       {
        "id": "433",
        "name": "Coffee Bean",
-       "note": "Spring, Summer"
+       "note": "Spring, Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/33/Coffee_Bean.png"
       },
       {
        "id": "815",
        "name": "Tea Leaves",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5b/Tea_Leaves.png"
       },
       {
        "id": "830",
        "name": "Taro Root",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Taro_Root.png"
       },
       {
        "id": "Carrot",
        "name": "Carrot",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Carrot.png"
       },
       {
        "id": "SummerSquash",
        "name": "Summer Squash",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/43/Summer_Squash.png"
       },
       {
        "id": "Broccoli",
        "name": "Broccoli",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Broccoli.png"
       }
      ]
     },
@@ -154,132 +181,158 @@
       {
        "id": "88",
        "name": "Coconut",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Coconut.png"
       },
       {
        "id": "90",
        "name": "Cactus Fruit",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/32/Cactus_Fruit.png"
       },
       {
        "id": "252",
        "name": "Rhubarb",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Rhubarb.png"
       },
       {
        "id": "254",
        "name": "Melon",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/19/Melon.png"
       },
       {
        "id": "258",
        "name": "Blueberry",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9e/Blueberry.png"
       },
       {
        "id": "260",
        "name": "Hot Pepper",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Hot_Pepper.png"
       },
       {
        "id": "268",
        "name": "Starfruit",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Starfruit.png"
       },
       {
        "id": "282",
        "name": "Cranberries",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Cranberries.png"
       },
       {
        "id": "296",
        "name": "Salmonberry",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/59/Salmonberry.png"
       },
       {
        "id": "396",
        "name": "Spice Berry",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c6/Spice_Berry.png"
       },
       {
        "id": "398",
        "name": "Grape",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c2/Grape.png"
       },
       {
        "id": "400",
        "name": "Strawberry",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6d/Strawberry.png"
       },
       {
        "id": "406",
        "name": "Wild Plum",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/Wild_Plum.png"
       },
       {
        "id": "410",
        "name": "Blackberry",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/25/Blackberry.png"
       },
       {
        "id": "414",
        "name": "Crystal Fruit",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/16/Crystal_Fruit.png"
       },
       {
        "id": "454",
        "name": "Ancient Fruit",
-       "note": "Spring, Summer, Fall"
+       "note": "Spring, Summer, Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Ancient_Fruit.png"
       },
       {
        "id": "613",
        "name": "Apple",
-       "note": "Fall (fruit tree)"
+       "note": "Fall (fruit tree)",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7d/Apple.png"
       },
       {
        "id": "634",
        "name": "Apricot",
-       "note": "Spring (fruit tree)"
+       "note": "Spring (fruit tree)",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fc/Apricot.png"
       },
       {
        "id": "635",
        "name": "Orange",
-       "note": "Summer (fruit tree)"
+       "note": "Summer (fruit tree)",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/43/Orange.png"
       },
       {
        "id": "636",
        "name": "Peach",
-       "note": "Summer (fruit tree)"
+       "note": "Summer (fruit tree)",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e2/Peach.png"
       },
       {
        "id": "637",
        "name": "Pomegranate",
-       "note": "Fall (fruit tree)"
+       "note": "Fall (fruit tree)",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Pomegranate.png"
       },
       {
        "id": "638",
        "name": "Cherry",
-       "note": "Spring (fruit tree)"
+       "note": "Spring (fruit tree)",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/20/Cherry.png"
       },
       {
        "id": "91",
        "name": "Banana",
-       "note": "Summer (fruit tree)"
+       "note": "Summer (fruit tree)",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/69/Banana.png"
       },
       {
        "id": "832",
        "name": "Pineapple",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fb/Pineapple.png"
       },
       {
        "id": "834",
        "name": "Mango",
-       "note": "Summer (fruit tree)"
+       "note": "Summer (fruit tree)",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/38/Mango.png"
       },
       {
        "id": "Powdermelon",
        "name": "Powdermelon",
-       "note": "Winter"
+       "note": "Winter",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Powdermelon.png"
       }
      ]
     },
@@ -289,42 +342,50 @@
       {
        "id": "402",
        "name": "Sweet Pea",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d9/Sweet_Pea.png"
       },
       {
        "id": "418",
        "name": "Crocus",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Crocus.png"
       },
       {
        "id": "421",
        "name": "Sunflower",
-       "note": "Summer, Fall"
+       "note": "Summer, Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/81/Sunflower.png"
       },
       {
        "id": "591",
        "name": "Tulip",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cf/Tulip.png"
       },
       {
        "id": "593",
        "name": "Summer Spangle",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9f/Summer_Spangle.png"
       },
       {
        "id": "595",
        "name": "Fairy Rose",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5c/Fairy_Rose.png"
       },
       {
        "id": "597",
        "name": "Blue Jazz",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Blue_Jazz.png"
       },
       {
        "id": "376",
        "name": "Poppy",
-       "note": "Summer"
+       "note": "Summer",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/37/Poppy.png"
       }
      ]
     },
@@ -334,122 +395,146 @@
       {
        "id": "16",
        "name": "Wild Horseradish",
-       "note": "Spring"
+       "note": "Spring",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/90/Wild_Horseradish.png"
       },
       {
        "id": "18",
        "name": "Daffodil",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Daffodil.png"
       },
       {
        "id": "20",
        "name": "Leek",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/57/Leek.png"
       },
       {
        "id": "22",
        "name": "Dandelion",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b1/Dandelion.png"
       },
       {
        "id": "78",
        "name": "Cave Carrot",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/34/Cave_Carrot.png"
       },
       {
        "id": "92",
        "name": "Sap",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Sap.png"
       },
       {
        "id": "257",
        "name": "Morel",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b1/Morel.png"
       },
       {
        "id": "281",
        "name": "Chanterelle",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1d/Chanterelle.png"
       },
       {
        "id": "283",
        "name": "Holly",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b8/Holly.png"
       },
       {
        "id": "392",
        "name": "Nautilus Shell",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a4/Nautilus_Shell.png"
       },
       {
        "id": "393",
        "name": "Coral",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b1/Coral.png"
       },
       {
        "id": "394",
        "name": "Rainbow Shell",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3d/Rainbow_Shell.png"
       },
       {
        "id": "397",
        "name": "Sea Urchin",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e7/Sea_Urchin.png"
       },
       {
        "id": "399",
        "name": "Spring Onion",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0c/Spring_Onion.png"
       },
       {
        "id": "404",
        "name": "Common Mushroom",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2e/Common_Mushroom.png"
       },
       {
        "id": "408",
        "name": "Hazelnut",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Hazelnut.png"
       },
       {
        "id": "412",
        "name": "Winter Root",
-       "note": "Winter"
+       "note": "Winter",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/11/Winter_Root.png"
       },
       {
        "id": "416",
        "name": "Snow Yam",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3f/Snow_Yam.png"
       },
       {
        "id": "420",
        "name": "Red Mushroom",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Red_Mushroom.png"
       },
       {
        "id": "422",
        "name": "Purple Mushroom",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Purple_Mushroom.png"
       },
       {
        "id": "812",
        "name": "Roe",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/56/Roe.png"
       },
       {
        "id": "814",
        "name": "Squid Ink",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ac/Squid_Ink.png"
       },
       {
        "id": "829",
        "name": "Ginger",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/85/Ginger.png"
       },
       {
        "id": "851",
        "name": "Magma Cap",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/77/Magma_Cap.png"
       }
      ]
     },
@@ -479,32 +564,38 @@
       {
        "id": "184",
        "name": "Milk",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/92/Milk.png"
       },
       {
        "id": "186",
        "name": "Large Milk",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/67/Large_Milk.png"
       },
       {
        "id": "305",
        "name": "Void Egg",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/58/Void_Egg.png"
       },
       {
        "id": "417",
        "name": "Sweet Gem Berry",
-       "note": "Fall"
+       "note": "Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/88/Sweet_Gem_Berry.png"
       },
       {
        "id": "430",
        "name": "Truffle",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Truffle.png"
       },
       {
        "id": "436",
        "name": "Goat Milk",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/45/Goat_Milk.png"
       },
       {
        "id": "438",
@@ -514,27 +605,32 @@
       {
        "id": "440",
        "name": "Wool",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/34/Wool.png"
       },
       {
        "id": "442",
        "name": "Duck Egg",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Duck_Egg.png"
       },
       {
        "id": "444",
        "name": "Duck Feather",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f9/Duck_Feather.png"
       },
       {
        "id": "446",
        "name": "Rabbit's Foot",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ca/Rabbit%27s_Foot.png"
       },
       {
        "id": "289",
        "name": "Ostrich Egg",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Ostrich_Egg.png"
       }
      ]
     },
@@ -544,137 +640,164 @@
       {
        "id": "303",
        "name": "Pale Ale",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/78/Pale_Ale.png"
       },
       {
        "id": "306",
        "name": "Mayonnaise",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Mayonnaise.png"
       },
       {
        "id": "307",
        "name": "Duck Mayonnaise",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/23/Duck_Mayonnaise.png"
       },
       {
        "id": "308",
        "name": "Void Mayonnaise",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f3/Void_Mayonnaise.png"
       },
       {
        "id": "340",
        "name": "Honey",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c6/Honey.png"
       },
       {
        "id": "342",
        "name": "Pickles",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c7/Pickles.png"
       },
       {
        "id": "344",
        "name": "Jelly",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Jelly.png"
       },
       {
        "id": "346",
        "name": "Beer",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b3/Beer.png"
       },
       {
        "id": "348",
        "name": "Wine",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/69/Wine.png"
       },
       {
        "id": "350",
        "name": "Juice",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Juice.png"
       },
       {
        "id": "424",
        "name": "Cheese",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a5/Cheese.png"
       },
       {
        "id": "426",
        "name": "Goat Cheese",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c8/Goat_Cheese.png"
       },
       {
        "id": "428",
        "name": "Cloth",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/51/Cloth.png"
       },
       {
        "id": "432",
        "name": "Truffle Oil",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3d/Truffle_Oil.png"
       },
       {
        "id": "447",
        "name": "Aged Roe",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0e/Aged_Roe.png"
       },
       {
        "id": "459",
        "name": "Mead",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/84/Mead.png"
       },
       {
        "id": "614",
        "name": "Green Tea",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8f/Green_Tea.png"
       },
       {
        "id": "724",
        "name": "Maple Syrup",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6a/Maple_Syrup.png"
       },
       {
        "id": "725",
        "name": "Oak Resin",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/40/Oak_Resin.png"
       },
       {
        "id": "726",
        "name": "Pine Tar",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ce/Pine_Tar.png"
       },
       {
        "id": "807",
        "name": "Dinosaur Mayonnaise",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Dinosaur_Mayonnaise.png"
       },
       {
        "id": "445",
        "name": "Caviar",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/89/Caviar.png"
       },
       {
        "id": "MysticSyrup",
        "name": "Mystic Syrup",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5a/Mystic_Syrup.png"
       },
       {
        "id": "Raisins",
        "name": "Raisins",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/06/Raisins.png"
       },
       {
        "id": "DriedFruit",
        "name": "Dried Fruit",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/66/Dried_Fruit.png"
       },
       {
        "id": "DriedMushrooms",
        "name": "Dried Mushrooms",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1a/Dried_Mushrooms.png"
       },
       {
        "id": "SmokedFish",
        "name": "Smoked Fish",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4c/Smoked_Fish.png"
       }
      ]
     },
@@ -684,27 +807,32 @@
       {
        "id": "684",
        "name": "Bug Meat",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b6/Bug_Meat.png"
       },
       {
        "id": "766",
        "name": "Slime",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/38/Slime.png"
       },
       {
        "id": "767",
        "name": "Bat Wing",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/35/Bat_Wing.png"
       },
       {
        "id": "768",
        "name": "Solar Essence",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f4/Solar_Essence.png"
       },
       {
        "id": "769",
        "name": "Void Essence",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1f/Void_Essence.png"
       }
      ]
     },
@@ -714,107 +842,128 @@
       {
        "id": "330",
        "name": "Clay",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a2/Clay.png"
       },
       {
        "id": "334",
        "name": "Copper Bar",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Copper_Bar.png"
       },
       {
        "id": "335",
        "name": "Iron Bar",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6c/Iron_Bar.png"
       },
       {
        "id": "336",
        "name": "Gold Bar",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Gold_Bar.png"
       },
       {
        "id": "337",
        "name": "Iridium Bar",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c4/Iridium_Bar.png"
       },
       {
        "id": "338",
        "name": "Refined Quartz",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/98/Refined_Quartz.png"
       },
       {
        "id": "378",
        "name": "Copper Ore",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/78/Copper_Ore.png"
       },
       {
        "id": "380",
        "name": "Iron Ore",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/87/Iron_Ore.png"
       },
       {
        "id": "382",
        "name": "Coal",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a7/Coal.png"
       },
       {
        "id": "384",
        "name": "Gold Ore",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f7/Gold_Ore.png"
       },
       {
        "id": "386",
        "name": "Iridium Ore",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e9/Iridium_Ore.png"
       },
       {
        "id": "388",
        "name": "Wood",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/df/Wood.png"
       },
       {
        "id": "390",
        "name": "Stone",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d4/Stone.png"
       },
       {
        "id": "709",
        "name": "Hardwood",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ed/Hardwood.png"
       },
       {
        "id": "771",
        "name": "Fiber",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/45/Fiber.png"
       },
       {
        "id": "787",
        "name": "Battery Pack",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/25/Battery_Pack.png"
       },
       {
        "id": "848",
        "name": "Cinder Shard",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fd/Cinder_Shard.png"
       },
       {
        "id": "881",
        "name": "Bone Fragment",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/97/Bone_Fragment.png"
       },
       {
        "id": "909",
        "name": "Radioactive Ore",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9f/Radioactive_Ore.png"
       },
       {
        "id": "910",
        "name": "Radioactive Bar",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7e/Radioactive_Bar.png"
       },
       {
        "id": "Moss",
        "name": "Moss",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/64/Moss.png"
       }
      ]
     }
@@ -835,22 +984,26 @@
       {
        "id": "Pantry/0:0",
        "name": "Parsnip",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Parsnip.png"
       },
       {
        "id": "Pantry/0:1",
        "name": "Green Bean",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5c/Green_Bean.png"
       },
       {
        "id": "Pantry/0:2",
        "name": "Cauliflower",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Cauliflower.png"
       },
       {
        "id": "Pantry/0:3",
        "name": "Potato",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c2/Potato.png"
       }
      ]
     },
@@ -862,22 +1015,26 @@
       {
        "id": "Pantry/1:0",
        "name": "Tomato",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9d/Tomato.png"
       },
       {
        "id": "Pantry/1:1",
        "name": "Hot Pepper",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Hot_Pepper.png"
       },
       {
        "id": "Pantry/1:2",
        "name": "Blueberry",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9e/Blueberry.png"
       },
       {
        "id": "Pantry/1:3",
        "name": "Melon",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/19/Melon.png"
       }
      ]
     },
@@ -889,22 +1046,26 @@
       {
        "id": "Pantry/2:0",
        "name": "Corn",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f8/Corn.png"
       },
       {
        "id": "Pantry/2:1",
        "name": "Eggplant",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8f/Eggplant.png"
       },
       {
        "id": "Pantry/2:2",
        "name": "Pumpkin",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/64/Pumpkin.png"
       },
       {
        "id": "Pantry/2:3",
        "name": "Yam",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/52/Yam.png"
       }
      ]
     },
@@ -916,22 +1077,26 @@
       {
        "id": "Pantry/3:0",
        "name": "Parsnip",
-       "note": "×5 · Gold"
+       "note": "×5 · Gold",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Parsnip.png"
       },
       {
        "id": "Pantry/3:1",
        "name": "Melon",
-       "note": "×5 · Gold"
+       "note": "×5 · Gold",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/19/Melon.png"
       },
       {
        "id": "Pantry/3:2",
        "name": "Pumpkin",
-       "note": "×5 · Gold"
+       "note": "×5 · Gold",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/64/Pumpkin.png"
       },
       {
        "id": "Pantry/3:3",
        "name": "Corn",
-       "note": "×5 · Gold"
+       "note": "×5 · Gold",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f8/Corn.png"
       }
      ]
     },
@@ -943,7 +1108,8 @@
       {
        "id": "Pantry/4:0",
        "name": "Large Milk",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/67/Large_Milk.png"
       },
       {
        "id": "Pantry/4:1",
@@ -963,12 +1129,14 @@
       {
        "id": "Pantry/4:4",
        "name": "Wool",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/34/Wool.png"
       },
       {
        "id": "Pantry/4:5",
        "name": "Duck Egg",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Duck_Egg.png"
       }
      ]
     },
@@ -980,62 +1148,74 @@
       {
        "id": "Pantry/5:0",
        "name": "Truffle Oil",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3d/Truffle_Oil.png"
       },
       {
        "id": "Pantry/5:1",
        "name": "Cloth",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/51/Cloth.png"
       },
       {
        "id": "Pantry/5:2",
        "name": "Goat Cheese",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c8/Goat_Cheese.png"
       },
       {
        "id": "Pantry/5:3",
        "name": "Cheese",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a5/Cheese.png"
       },
       {
        "id": "Pantry/5:4",
        "name": "Honey",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c6/Honey.png"
       },
       {
        "id": "Pantry/5:5",
        "name": "Jelly",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Jelly.png"
       },
       {
        "id": "Pantry/5:6",
        "name": "Apple",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7d/Apple.png"
       },
       {
        "id": "Pantry/5:7",
        "name": "Apricot",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fc/Apricot.png"
       },
       {
        "id": "Pantry/5:8",
        "name": "Orange",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/43/Orange.png"
       },
       {
        "id": "Pantry/5:9",
        "name": "Peach",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e2/Peach.png"
       },
       {
        "id": "Pantry/5:10",
        "name": "Pomegranate",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Pomegranate.png"
       },
       {
        "id": "Pantry/5:11",
        "name": "Cherry",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/20/Cherry.png"
       }
      ]
     },
@@ -1047,22 +1227,26 @@
       {
        "id": "Crafts Room/13:0",
        "name": "Wild Horseradish",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/90/Wild_Horseradish.png"
       },
       {
        "id": "Crafts Room/13:1",
        "name": "Daffodil",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Daffodil.png"
       },
       {
        "id": "Crafts Room/13:2",
        "name": "Leek",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/57/Leek.png"
       },
       {
        "id": "Crafts Room/13:3",
        "name": "Dandelion",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b1/Dandelion.png"
       }
      ]
     },
@@ -1074,17 +1258,20 @@
       {
        "id": "Crafts Room/14:0",
        "name": "Spice Berry",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c6/Spice_Berry.png"
       },
       {
        "id": "Crafts Room/14:1",
        "name": "Grape",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c2/Grape.png"
       },
       {
        "id": "Crafts Room/14:2",
        "name": "Sweet Pea",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d9/Sweet_Pea.png"
       }
      ]
     },
@@ -1096,22 +1283,26 @@
       {
        "id": "Crafts Room/15:0",
        "name": "Common Mushroom",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2e/Common_Mushroom.png"
       },
       {
        "id": "Crafts Room/15:1",
        "name": "Wild Plum",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/Wild_Plum.png"
       },
       {
        "id": "Crafts Room/15:2",
        "name": "Hazelnut",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Hazelnut.png"
       },
       {
        "id": "Crafts Room/15:3",
        "name": "Blackberry",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/25/Blackberry.png"
       }
      ]
     },
@@ -1123,22 +1314,26 @@
       {
        "id": "Crafts Room/16:0",
        "name": "Winter Root",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/11/Winter_Root.png"
       },
       {
        "id": "Crafts Room/16:1",
        "name": "Crystal Fruit",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/16/Crystal_Fruit.png"
       },
       {
        "id": "Crafts Room/16:2",
        "name": "Snow Yam",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3f/Snow_Yam.png"
       },
       {
        "id": "Crafts Room/16:3",
        "name": "Crocus",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Crocus.png"
       }
      ]
     },
@@ -1150,22 +1345,26 @@
       {
        "id": "Crafts Room/17:0",
        "name": "Wood",
-       "note": "×99"
+       "note": "×99",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/df/Wood.png"
       },
       {
        "id": "Crafts Room/17:1",
        "name": "Wood",
-       "note": "×99"
+       "note": "×99",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/df/Wood.png"
       },
       {
        "id": "Crafts Room/17:2",
        "name": "Stone",
-       "note": "×99"
+       "note": "×99",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d4/Stone.png"
       },
       {
        "id": "Crafts Room/17:3",
        "name": "Hardwood",
-       "note": "×10"
+       "note": "×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ed/Hardwood.png"
       }
      ]
     },
@@ -1177,47 +1376,56 @@
       {
        "id": "Crafts Room/19:0",
        "name": "Coconut",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Coconut.png"
       },
       {
        "id": "Crafts Room/19:1",
        "name": "Cactus Fruit",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/32/Cactus_Fruit.png"
       },
       {
        "id": "Crafts Room/19:2",
        "name": "Cave Carrot",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/34/Cave_Carrot.png"
       },
       {
        "id": "Crafts Room/19:3",
        "name": "Red Mushroom",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Red_Mushroom.png"
       },
       {
        "id": "Crafts Room/19:4",
        "name": "Purple Mushroom",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Purple_Mushroom.png"
       },
       {
        "id": "Crafts Room/19:5",
        "name": "Maple Syrup",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6a/Maple_Syrup.png"
       },
       {
        "id": "Crafts Room/19:6",
        "name": "Oak Resin",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/40/Oak_Resin.png"
       },
       {
        "id": "Crafts Room/19:7",
        "name": "Pine Tar",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ce/Pine_Tar.png"
       },
       {
        "id": "Crafts Room/19:8",
        "name": "Morel",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b1/Morel.png"
       }
      ]
     },
@@ -1229,22 +1437,26 @@
       {
        "id": "Fish Tank/6:0",
        "name": "Sunfish",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/56/Sunfish.png"
       },
       {
        "id": "Fish Tank/6:1",
        "name": "Catfish",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/99/Catfish.png"
       },
       {
        "id": "Fish Tank/6:2",
        "name": "Shad",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ef/Shad.png"
       },
       {
        "id": "Fish Tank/6:3",
        "name": "Tiger Trout",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Tiger_Trout.png"
       }
      ]
     },
@@ -1256,22 +1468,26 @@
       {
        "id": "Fish Tank/7:0",
        "name": "Largemouth Bass",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/11/Largemouth_Bass.png"
       },
       {
        "id": "Fish Tank/7:1",
        "name": "Carp",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a8/Carp.png"
       },
       {
        "id": "Fish Tank/7:2",
        "name": "Bullhead",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Bullhead.png"
       },
       {
        "id": "Fish Tank/7:3",
        "name": "Sturgeon",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/42/Sturgeon.png"
       }
      ]
     },
@@ -1283,22 +1499,26 @@
       {
        "id": "Fish Tank/8:0",
        "name": "Sardine",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/04/Sardine.png"
       },
       {
        "id": "Fish Tank/8:1",
        "name": "Tuna",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c5/Tuna.png"
       },
       {
        "id": "Fish Tank/8:2",
        "name": "Red Snapper",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d3/Red_Snapper.png"
       },
       {
        "id": "Fish Tank/8:3",
        "name": "Tilapia",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Tilapia.png"
       }
      ]
     },
@@ -1310,17 +1530,20 @@
       {
        "id": "Fish Tank/9:0",
        "name": "Walleye",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Walleye.png"
       },
       {
        "id": "Fish Tank/9:1",
        "name": "Bream",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/82/Bream.png"
       },
       {
        "id": "Fish Tank/9:2",
        "name": "Eel",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/91/Eel.png"
       }
      ]
     },
@@ -1332,22 +1555,26 @@
       {
        "id": "Fish Tank/10:0",
        "name": "Pufferfish",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/ba/Pufferfish.png"
       },
       {
        "id": "Fish Tank/10:1",
        "name": "Ghostfish",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/72/Ghostfish.png"
       },
       {
        "id": "Fish Tank/10:2",
        "name": "Sandfish",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bb/Sandfish.png"
       },
       {
        "id": "Fish Tank/10:3",
        "name": "Woodskip",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/97/Woodskip.png"
       }
      ]
     },
@@ -1359,52 +1586,62 @@
       {
        "id": "Fish Tank/11:0",
        "name": "Lobster",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9f/Lobster.png"
       },
       {
        "id": "Fish Tank/11:1",
        "name": "Crayfish",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/53/Crayfish.png"
       },
       {
        "id": "Fish Tank/11:2",
        "name": "Crab",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/63/Crab.png"
       },
       {
        "id": "Fish Tank/11:3",
        "name": "Cockle",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ad/Cockle.png"
       },
       {
        "id": "Fish Tank/11:4",
        "name": "Mussel",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Mussel.png"
       },
       {
        "id": "Fish Tank/11:5",
        "name": "Shrimp",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/91/Shrimp.png"
       },
       {
        "id": "Fish Tank/11:6",
        "name": "Snail",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d2/Snail.png"
       },
       {
        "id": "Fish Tank/11:7",
        "name": "Periwinkle",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1d/Periwinkle.png"
       },
       {
        "id": "Fish Tank/11:8",
        "name": "Oyster",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/54/Oyster.png"
       },
       {
        "id": "Fish Tank/11:9",
        "name": "Clam",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ed/Clam.png"
       }
      ]
     },
@@ -1416,17 +1653,20 @@
       {
        "id": "Boiler Room/20:0",
        "name": "Copper Bar",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Copper_Bar.png"
       },
       {
        "id": "Boiler Room/20:1",
        "name": "Iron Bar",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6c/Iron_Bar.png"
       },
       {
        "id": "Boiler Room/20:2",
        "name": "Gold Bar",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Gold_Bar.png"
       }
      ]
     },
@@ -1438,22 +1678,26 @@
       {
        "id": "Boiler Room/21:0",
        "name": "Quartz",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cf/Quartz.png"
       },
       {
        "id": "Boiler Room/21:1",
        "name": "Earth Crystal",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/74/Earth_Crystal.png"
       },
       {
        "id": "Boiler Room/21:2",
        "name": "Frozen Tear",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ec/Frozen_Tear.png"
       },
       {
        "id": "Boiler Room/21:3",
        "name": "Fire Quartz",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5b/Fire_Quartz.png"
       }
      ]
     },
@@ -1465,22 +1709,26 @@
       {
        "id": "Boiler Room/22:0",
        "name": "Slime",
-       "note": "×99"
+       "note": "×99",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/38/Slime.png"
       },
       {
        "id": "Boiler Room/22:1",
        "name": "Bat Wing",
-       "note": "×10"
+       "note": "×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/35/Bat_Wing.png"
       },
       {
        "id": "Boiler Room/22:2",
        "name": "Solar Essence",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f4/Solar_Essence.png"
       },
       {
        "id": "Boiler Room/22:3",
        "name": "Void Essence",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1f/Void_Essence.png"
       }
      ]
     },
@@ -1540,32 +1788,38 @@
       {
        "id": "Bulletin Board/31:0",
        "name": "Maple Syrup",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6a/Maple_Syrup.png"
       },
       {
        "id": "Bulletin Board/31:1",
        "name": "Fiddlehead Fern",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/48/Fiddlehead_Fern.png"
       },
       {
        "id": "Bulletin Board/31:2",
        "name": "Truffle",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Truffle.png"
       },
       {
        "id": "Bulletin Board/31:3",
        "name": "Poppy",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/37/Poppy.png"
       },
       {
        "id": "Bulletin Board/31:4",
        "name": "Maki Roll",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b6/Maki_Roll.png"
       },
       {
        "id": "Bulletin Board/31:5",
        "name": "Fried Egg",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Fried_Egg.png"
       }
      ]
     },
@@ -1577,22 +1831,26 @@
       {
        "id": "Bulletin Board/32:0",
        "name": "Purple Mushroom",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Purple_Mushroom.png"
       },
       {
        "id": "Bulletin Board/32:1",
        "name": "Nautilus Shell",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a4/Nautilus_Shell.png"
       },
       {
        "id": "Bulletin Board/32:2",
        "name": "Chub",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bd/Chub.png"
       },
       {
        "id": "Bulletin Board/32:3",
        "name": "Frozen Geode",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bf/Frozen_Geode.png"
       }
      ]
     },
@@ -1604,22 +1862,26 @@
       {
        "id": "Bulletin Board/33:0",
        "name": "Oak Resin",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/40/Oak_Resin.png"
       },
       {
        "id": "Bulletin Board/33:1",
        "name": "Wine",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/69/Wine.png"
       },
       {
        "id": "Bulletin Board/33:2",
        "name": "Rabbit's Foot",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ca/Rabbit%27s_Foot.png"
       },
       {
        "id": "Bulletin Board/33:3",
        "name": "Pomegranate",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Pomegranate.png"
       }
      ]
     },
@@ -1631,32 +1893,38 @@
       {
        "id": "Bulletin Board/34:0",
        "name": "Red Mushroom",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Red_Mushroom.png"
       },
       {
        "id": "Bulletin Board/34:1",
        "name": "Sea Urchin",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e7/Sea_Urchin.png"
       },
       {
        "id": "Bulletin Board/34:2",
        "name": "Sunflower",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/81/Sunflower.png"
       },
       {
        "id": "Bulletin Board/34:3",
        "name": "Duck Feather",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f9/Duck_Feather.png"
       },
       {
        "id": "Bulletin Board/34:4",
        "name": "Aquamarine",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a2/Aquamarine.png"
       },
       {
        "id": "Bulletin Board/34:5",
        "name": "Red Cabbage",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2d/Red_Cabbage.png"
       }
      ]
     },
@@ -1668,17 +1936,20 @@
       {
        "id": "Bulletin Board/35:0",
        "name": "Wheat",
-       "note": "×10"
+       "note": "×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e2/Wheat.png"
       },
       {
        "id": "Bulletin Board/35:1",
        "name": "Hay",
-       "note": "×10"
+       "note": "×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Hay.png"
       },
       {
        "id": "Bulletin Board/35:2",
        "name": "Apple",
-       "note": "×3"
+       "note": "×3",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7d/Apple.png"
       }
      ]
     },
@@ -1690,32 +1961,38 @@
       {
        "id": "Abandoned Joja Mart/36:0",
        "name": "Wine",
-       "note": "Silver"
+       "note": "Silver",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/69/Wine.png"
       },
       {
        "id": "Abandoned Joja Mart/36:1",
        "name": "Dinosaur Mayonnaise",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Dinosaur_Mayonnaise.png"
       },
       {
        "id": "Abandoned Joja Mart/36:2",
        "name": "Prismatic Shard",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/56/Prismatic_Shard.png"
       },
       {
        "id": "Abandoned Joja Mart/36:3",
        "name": "Ancient Fruit",
-       "note": "×5 · Gold"
+       "note": "×5 · Gold",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Ancient_Fruit.png"
       },
       {
        "id": "Abandoned Joja Mart/36:4",
        "name": "Void Salmon",
-       "note": "Gold"
+       "note": "Gold",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ad/Void_Salmon.png"
       },
       {
        "id": "Abandoned Joja Mart/36:5",
        "name": "Caviar",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/89/Caviar.png"
       }
      ]
     }
@@ -1733,287 +2010,344 @@
       {
        "id": "128",
        "name": "Pufferfish",
-       "note": "Summer · Sun · 12pm-4pm"
+       "note": "Summer · Sun · 12pm-4pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/ba/Pufferfish.png"
       },
       {
        "id": "129",
        "name": "Anchovy",
-       "note": "Spring, Fall"
+       "note": "Spring, Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/79/Anchovy.png"
       },
       {
        "id": "130",
        "name": "Tuna",
-       "note": "Summer, Winter · 6am-7pm"
+       "note": "Summer, Winter · 6am-7pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c5/Tuna.png"
       },
       {
        "id": "131",
        "name": "Sardine",
-       "note": "Any season · 6am-7pm"
+       "note": "Any season · 6am-7pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/04/Sardine.png"
       },
       {
        "id": "132",
        "name": "Bream",
-       "note": "Any season · 6pm-2am"
+       "note": "Any season · 6pm-2am",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/82/Bream.png"
       },
       {
        "id": "136",
        "name": "Largemouth Bass",
-       "note": "Any season · 6am-7pm"
+       "note": "Any season · 6am-7pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/11/Largemouth_Bass.png"
       },
       {
        "id": "137",
        "name": "Smallmouth Bass",
-       "note": "Spring, Fall"
+       "note": "Spring, Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a5/Smallmouth_Bass.png"
       },
       {
        "id": "138",
        "name": "Rainbow Trout",
-       "note": "Summer · Sun · 6am-7pm"
+       "note": "Summer · Sun · 6am-7pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/14/Rainbow_Trout.png"
       },
       {
        "id": "139",
        "name": "Salmon",
-       "note": "Fall · 6am-7pm"
+       "note": "Fall · 6am-7pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e0/Salmon.png"
       },
       {
        "id": "140",
        "name": "Walleye",
-       "note": "Fall, Winter · Rain · 12pm-2am"
+       "note": "Fall, Winter · Rain · 12pm-2am",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Walleye.png"
       },
       {
        "id": "141",
        "name": "Perch",
-       "note": "Winter"
+       "note": "Winter",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/43/Perch.png"
       },
       {
        "id": "142",
        "name": "Carp",
-       "note": "Spring, Summer, Fall"
+       "note": "Spring, Summer, Fall",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a8/Carp.png"
       },
       {
        "id": "143",
        "name": "Catfish",
-       "note": "Spring, Fall, Winter · Rain · 6am-12am"
+       "note": "Spring, Fall, Winter · Rain · 6am-12am",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/99/Catfish.png"
       },
       {
        "id": "144",
        "name": "Pike",
-       "note": "Summer, Winter"
+       "note": "Summer, Winter",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Pike.png"
       },
       {
        "id": "145",
        "name": "Sunfish",
-       "note": "Spring, Summer · Sun · 6am-7pm"
+       "note": "Spring, Summer · Sun · 6am-7pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/56/Sunfish.png"
       },
       {
        "id": "146",
        "name": "Red Mullet",
-       "note": "Summer, Winter · 6am-7pm"
+       "note": "Summer, Winter · 6am-7pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Red_Mullet.png"
       },
       {
        "id": "147",
        "name": "Herring",
-       "note": "Spring, Winter"
+       "note": "Spring, Winter",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Herring.png"
       },
       {
        "id": "148",
        "name": "Eel",
-       "note": "Spring, Fall · Rain · 4pm-2am"
+       "note": "Spring, Fall · Rain · 4pm-2am",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/91/Eel.png"
       },
       {
        "id": "149",
        "name": "Octopus",
-       "note": "Summer · 6am-1pm"
+       "note": "Summer · 6am-1pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5a/Octopus.png"
       },
       {
        "id": "150",
        "name": "Red Snapper",
-       "note": "Summer, Fall, Winter · Rain · 6am-7pm"
+       "note": "Summer, Fall, Winter · Rain · 6am-7pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d3/Red_Snapper.png"
       },
       {
        "id": "151",
        "name": "Squid",
-       "note": "Winter · 6pm-2am"
+       "note": "Winter · 6pm-2am",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/81/Squid.png"
       },
       {
        "id": "152",
        "name": "Seaweed",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/13/Seaweed.png"
       },
       {
        "id": "153",
        "name": "Green Algae",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6d/Green_Algae.png"
       },
       {
        "id": "154",
        "name": "Sea Cucumber",
-       "note": "Fall, Winter · 6am-7pm"
+       "note": "Fall, Winter · 6am-7pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a9/Sea_Cucumber.png"
       },
       {
        "id": "155",
        "name": "Super Cucumber",
-       "note": "Summer, Winter · 6pm-2am"
+       "note": "Summer, Winter · 6pm-2am",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d5/Super_Cucumber.png"
       },
       {
        "id": "156",
        "name": "Ghostfish",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/72/Ghostfish.png"
       },
       {
        "id": "157",
        "name": "White Algae",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f7/White_Algae.png"
       },
       {
        "id": "158",
        "name": "Stonefish",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/03/Stonefish.png"
       },
       {
        "id": "161",
        "name": "Ice Pip",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/63/Ice_Pip.png"
       },
       {
        "id": "162",
        "name": "Lava Eel",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/12/Lava_Eel.png"
       },
       {
        "id": "164",
        "name": "Sandfish",
-       "note": "Any season · 6am-8pm"
+       "note": "Any season · 6am-8pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bb/Sandfish.png"
       },
       {
        "id": "165",
        "name": "Scorpion Carp",
-       "note": "Any season · 6am-8pm"
+       "note": "Any season · 6am-8pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/76/Scorpion_Carp.png"
       },
       {
        "id": "698",
        "name": "Sturgeon",
-       "note": "Summer, Winter · 6am-7pm"
+       "note": "Summer, Winter · 6am-7pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/42/Sturgeon.png"
       },
       {
        "id": "699",
        "name": "Tiger Trout",
-       "note": "Any season · 6am-7pm"
+       "note": "Any season · 6am-7pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Tiger_Trout.png"
       },
       {
        "id": "700",
        "name": "Bullhead",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Bullhead.png"
       },
       {
        "id": "701",
        "name": "Tilapia",
-       "note": "Summer, Fall · 6am-2pm"
+       "note": "Summer, Fall · 6am-2pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Tilapia.png"
       },
       {
        "id": "702",
        "name": "Chub",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bd/Chub.png"
       },
       {
        "id": "704",
        "name": "Dorado",
-       "note": "Summer · 6am-7pm"
+       "note": "Summer · 6am-7pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Dorado.png"
       },
       {
        "id": "705",
        "name": "Albacore",
-       "note": "Fall, Winter · 6am-11am, 6pm-2am"
+       "note": "Fall, Winter · 6am-11am, 6pm-2am",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Albacore.png"
       },
       {
        "id": "706",
        "name": "Shad",
-       "note": "Spring, Summer, Fall · Rain · 9am-2am"
+       "note": "Spring, Summer, Fall · Rain · 9am-2am",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ef/Shad.png"
       },
       {
        "id": "707",
        "name": "Lingcod",
-       "note": "Winter"
+       "note": "Winter",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/87/Lingcod.png"
       },
       {
        "id": "708",
        "name": "Halibut",
-       "note": "Spring, Summer, Winter · 6am-11am, 7pm-2am"
+       "note": "Spring, Summer, Winter · 6am-11am, 7pm-2am",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/02/Halibut.png"
       },
       {
        "id": "734",
        "name": "Woodskip",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/97/Woodskip.png"
       },
       {
        "id": "795",
        "name": "Void Salmon",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ad/Void_Salmon.png"
       },
       {
        "id": "796",
        "name": "Slimejack",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/34/Slimejack.png"
       },
       {
        "id": "798",
        "name": "Midnight Squid",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/83/Midnight_Squid.png"
       },
       {
        "id": "799",
        "name": "Spook Fish",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8c/Spook_Fish.png"
       },
       {
        "id": "800",
        "name": "Blobfish",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7f/Blobfish.png"
       },
       {
        "id": "267",
        "name": "Flounder",
-       "note": "Spring, Summer · 6am-8pm"
+       "note": "Spring, Summer · 6am-8pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/85/Flounder.png"
       },
       {
        "id": "269",
        "name": "Midnight Carp",
-       "note": "Fall, Winter · 10pm-2am"
+       "note": "Fall, Winter · 10pm-2am",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/33/Midnight_Carp.png"
       },
       {
        "id": "836",
        "name": "Stingray",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3a/Stingray.png"
       },
       {
        "id": "837",
        "name": "Lionfish",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bb/Lionfish.png"
       },
       {
        "id": "838",
        "name": "Blue Discus",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ee/Blue_Discus.png"
       },
       {
        "id": "SeaJelly",
        "name": "Sea Jelly",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d5/Sea_Jelly.png"
       },
       {
        "id": "CaveJelly",
        "name": "Cave Jelly",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0a/Cave_Jelly.png"
       },
       {
        "id": "RiverJelly",
        "name": "River Jelly",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/80/River_Jelly.png"
       },
       {
        "id": "Goby",
        "name": "Goby",
-       "note": "Spring, Summer, Fall · 8am-6pm"
+       "note": "Spring, Summer, Fall · 8am-6pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/67/Goby.png"
       }
      ]
     },
@@ -2023,52 +2357,62 @@
       {
        "id": "372",
        "name": "Clam",
-       "note": "Crab pot, ocean"
+       "note": "Crab pot, ocean",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ed/Clam.png"
       },
       {
        "id": "715",
        "name": "Lobster",
-       "note": "Crab pot, ocean"
+       "note": "Crab pot, ocean",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9f/Lobster.png"
       },
       {
        "id": "716",
        "name": "Crayfish",
-       "note": "Crab pot, fresh water"
+       "note": "Crab pot, fresh water",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/53/Crayfish.png"
       },
       {
        "id": "717",
        "name": "Crab",
-       "note": "Crab pot, ocean"
+       "note": "Crab pot, ocean",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/63/Crab.png"
       },
       {
        "id": "718",
        "name": "Cockle",
-       "note": "Crab pot, ocean"
+       "note": "Crab pot, ocean",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ad/Cockle.png"
       },
       {
        "id": "719",
        "name": "Mussel",
-       "note": "Crab pot, ocean"
+       "note": "Crab pot, ocean",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Mussel.png"
       },
       {
        "id": "720",
        "name": "Shrimp",
-       "note": "Crab pot, ocean"
+       "note": "Crab pot, ocean",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/91/Shrimp.png"
       },
       {
        "id": "721",
        "name": "Snail",
-       "note": "Crab pot, fresh water"
+       "note": "Crab pot, fresh water",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d2/Snail.png"
       },
       {
        "id": "722",
        "name": "Periwinkle",
-       "note": "Crab pot, fresh water"
+       "note": "Crab pot, fresh water",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1d/Periwinkle.png"
       },
       {
        "id": "723",
        "name": "Oyster",
-       "note": "Crab pot, ocean"
+       "note": "Crab pot, ocean",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/54/Oyster.png"
       }
      ]
     },
@@ -2078,27 +2422,32 @@
       {
        "id": "159",
        "name": "Crimsonfish",
-       "note": "Winter · 6am-8pm"
+       "note": "Winter · 6am-8pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/dc/Crimsonfish.png"
       },
       {
        "id": "160",
        "name": "Angler",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bf/Angler.png"
       },
       {
        "id": "163",
        "name": "Legend",
-       "note": "Any season · Rain · 6am-8pm"
+       "note": "Any season · Rain · 6am-8pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/10/Legend.png"
       },
       {
        "id": "682",
        "name": "Mutant Carp",
-       "note": "Any season"
+       "note": "Any season",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cb/Mutant_Carp.png"
       },
       {
        "id": "775",
        "name": "Glacierfish",
-       "note": "Winter · Sun · 6am-8pm"
+       "note": "Winter · Sun · 6am-8pm",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fd/Glacierfish.png"
       }
      ]
     }
@@ -2117,212 +2466,254 @@
       {
        "id": "96",
        "name": "Dwarf Scroll I",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b9/Dwarf_Scroll_I.png"
       },
       {
        "id": "97",
        "name": "Dwarf Scroll II",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ca/Dwarf_Scroll_II.png"
       },
       {
        "id": "98",
        "name": "Dwarf Scroll III",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ec/Dwarf_Scroll_III.png"
       },
       {
        "id": "99",
        "name": "Dwarf Scroll IV",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/85/Dwarf_Scroll_IV.png"
       },
       {
        "id": "100",
        "name": "Chipped Amphora",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9e/Chipped_Amphora.png"
       },
       {
        "id": "101",
        "name": "Arrowhead",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d1/Arrowhead.png"
       },
       {
        "id": "103",
        "name": "Ancient Doll",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c0/Ancient_Doll.png"
       },
       {
        "id": "104",
        "name": "Elvish Jewelry",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9d/Elvish_Jewelry.png"
       },
       {
        "id": "105",
        "name": "Chewing Stick",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d2/Chewing_Stick.png"
       },
       {
        "id": "106",
        "name": "Ornamental Fan",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ab/Ornamental_Fan.png"
       },
       {
        "id": "107",
        "name": "Dinosaur Egg",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a1/Dinosaur_Egg.png"
       },
       {
        "id": "108",
        "name": "Rare Disc",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e0/Rare_Disc.png"
       },
       {
        "id": "109",
        "name": "Ancient Sword",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/76/Ancient_Sword.png"
       },
       {
        "id": "110",
        "name": "Rusty Spoon",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Rusty_Spoon.png"
       },
       {
        "id": "111",
        "name": "Rusty Spur",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cd/Rusty_Spur.png"
       },
       {
        "id": "112",
        "name": "Rusty Cog",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/74/Rusty_Cog.png"
       },
       {
        "id": "113",
        "name": "Chicken Statue",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/af/Chicken_Statue.png"
       },
       {
        "id": "114",
        "name": "Ancient Seed",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/af/Ancient_Seed.png"
       },
       {
        "id": "115",
        "name": "Prehistoric Tool",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/26/Prehistoric_Tool.png"
       },
       {
        "id": "116",
        "name": "Dried Starfish",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/df/Dried_Starfish.png"
       },
       {
        "id": "117",
        "name": "Anchor",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c0/Anchor.png"
       },
       {
        "id": "118",
        "name": "Glass Shards",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b9/Glass_Shards.png"
       },
       {
        "id": "119",
        "name": "Bone Flute",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fc/Bone_Flute.png"
       },
       {
        "id": "120",
        "name": "Prehistoric Handaxe",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/07/Prehistoric_Handaxe.png"
       },
       {
        "id": "121",
        "name": "Dwarvish Helm",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8b/Dwarvish_Helm.png"
       },
       {
        "id": "122",
        "name": "Dwarf Gadget",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/58/Dwarf_Gadget.png"
       },
       {
        "id": "123",
        "name": "Ancient Drum",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1e/Ancient_Drum.png"
       },
       {
        "id": "124",
        "name": "Golden Mask",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7e/Golden_Mask.png"
       },
       {
        "id": "125",
        "name": "Golden Relic",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/37/Golden_Relic.png"
       },
       {
        "id": "126",
        "name": "Strange Doll (green)",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/39/Strange_Doll_%28green%29.png"
       },
       {
        "id": "127",
        "name": "Strange Doll (yellow)",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ef/Strange_Doll_%28yellow%29.png"
       },
       {
        "id": "579",
        "name": "Prehistoric Scapula",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ee/Prehistoric_Scapula.png"
       },
       {
        "id": "580",
        "name": "Prehistoric Tibia",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ce/Prehistoric_Tibia.png"
       },
       {
        "id": "581",
        "name": "Prehistoric Skull",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/58/Prehistoric_Skull.png"
       },
       {
        "id": "582",
        "name": "Skeletal Hand",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/da/Skeletal_Hand.png"
       },
       {
        "id": "583",
        "name": "Prehistoric Rib",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/62/Prehistoric_Rib.png"
       },
       {
        "id": "584",
        "name": "Prehistoric Vertebra",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e9/Prehistoric_Vertebra.png"
       },
       {
        "id": "585",
        "name": "Skeletal Tail",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/29/Skeletal_Tail.png"
       },
       {
        "id": "586",
        "name": "Nautilus Fossil",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/Nautilus_Fossil.png"
       },
       {
        "id": "587",
        "name": "Amphibian Fossil",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cf/Amphibian_Fossil.png"
       },
       {
        "id": "588",
        "name": "Palm Fossil",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Palm_Fossil.png"
       },
       {
        "id": "589",
        "name": "Trilobite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2b/Trilobite.png"
       }
      ]
     }
@@ -2341,62 +2732,74 @@
       {
        "id": "60",
        "name": "Emerald",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6a/Emerald.png"
       },
       {
        "id": "62",
        "name": "Aquamarine",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a2/Aquamarine.png"
       },
       {
        "id": "64",
        "name": "Ruby",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a9/Ruby.png"
       },
       {
        "id": "66",
        "name": "Amethyst",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2e/Amethyst.png"
       },
       {
        "id": "68",
        "name": "Topaz",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a5/Topaz.png"
       },
       {
        "id": "70",
        "name": "Jade",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7e/Jade.png"
       },
       {
        "id": "72",
        "name": "Diamond",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ea/Diamond.png"
       },
       {
        "id": "74",
        "name": "Prismatic Shard",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/56/Prismatic_Shard.png"
       },
       {
        "id": "80",
        "name": "Quartz",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cf/Quartz.png"
       },
       {
        "id": "82",
        "name": "Fire Quartz",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5b/Fire_Quartz.png"
       },
       {
        "id": "84",
        "name": "Frozen Tear",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ec/Frozen_Tear.png"
       },
       {
        "id": "86",
        "name": "Earth Crystal",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/74/Earth_Crystal.png"
       }
      ]
     },
@@ -2406,207 +2809,248 @@
       {
        "id": "538",
        "name": "Alamite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7c/Alamite.png"
       },
       {
        "id": "539",
        "name": "Bixite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/98/Bixite.png"
       },
       {
        "id": "540",
        "name": "Baryte",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Baryte.png"
       },
       {
        "id": "541",
        "name": "Aerinite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6b/Aerinite.png"
       },
       {
        "id": "542",
        "name": "Calcite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/97/Calcite.png"
       },
       {
        "id": "543",
        "name": "Dolomite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d4/Dolomite.png"
       },
       {
        "id": "544",
        "name": "Esperite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Esperite.png"
       },
       {
        "id": "545",
        "name": "Fluorapatite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4a/Fluorapatite.png"
       },
       {
        "id": "546",
        "name": "Geminite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/54/Geminite.png"
       },
       {
        "id": "547",
        "name": "Helvite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3f/Helvite.png"
       },
       {
        "id": "548",
        "name": "Jamborite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Jamborite.png"
       },
       {
        "id": "549",
        "name": "Jagoite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Jagoite.png"
       },
       {
        "id": "550",
        "name": "Kyanite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e4/Kyanite.png"
       },
       {
        "id": "551",
        "name": "Lunarite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/06/Lunarite.png"
       },
       {
        "id": "552",
        "name": "Malachite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ad/Malachite.png"
       },
       {
        "id": "553",
        "name": "Neptunite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Neptunite.png"
       },
       {
        "id": "554",
        "name": "Lemon Stone",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Lemon_Stone.png"
       },
       {
        "id": "555",
        "name": "Nekoite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/53/Nekoite.png"
       },
       {
        "id": "556",
        "name": "Orpiment",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/41/Orpiment.png"
       },
       {
        "id": "557",
        "name": "Petrified Slime",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/24/Petrified_Slime.png"
       },
       {
        "id": "558",
        "name": "Thunder Egg",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/14/Thunder_Egg.png"
       },
       {
        "id": "559",
        "name": "Pyrite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/64/Pyrite.png"
       },
       {
        "id": "560",
        "name": "Ocean Stone",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Ocean_Stone.png"
       },
       {
        "id": "561",
        "name": "Ghost Crystal",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d0/Ghost_Crystal.png"
       },
       {
        "id": "562",
        "name": "Tigerseye",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Tigerseye.png"
       },
       {
        "id": "563",
        "name": "Jasper",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9b/Jasper.png"
       },
       {
        "id": "564",
        "name": "Opal",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3c/Opal.png"
       },
       {
        "id": "565",
        "name": "Fire Opal",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/60/Fire_Opal.png"
       },
       {
        "id": "566",
        "name": "Celestine",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/19/Celestine.png"
       },
       {
        "id": "567",
        "name": "Marble",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/82/Marble.png"
       },
       {
        "id": "568",
        "name": "Sandstone",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d6/Sandstone.png"
       },
       {
        "id": "569",
        "name": "Granite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4a/Granite.png"
       },
       {
        "id": "570",
        "name": "Basalt",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/22/Basalt.png"
       },
       {
        "id": "571",
        "name": "Limestone",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Limestone.png"
       },
       {
        "id": "572",
        "name": "Soapstone",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/81/Soapstone.png"
       },
       {
        "id": "573",
        "name": "Hematite",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b1/Hematite.png"
       },
       {
        "id": "574",
        "name": "Mudstone",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/52/Mudstone.png"
       },
       {
        "id": "575",
        "name": "Obsidian",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/23/Obsidian.png"
       },
       {
        "id": "576",
        "name": "Slate",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/97/Slate.png"
       },
       {
        "id": "577",
        "name": "Fairy Stone",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d9/Fairy_Stone.png"
       },
       {
        "id": "578",
        "name": "Star Shards",
-       "note": ""
+       "note": "",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3f/Star_Shards.png"
       }
      ]
     }
@@ -2624,407 +3068,488 @@
       {
        "id": "194",
        "name": "Fried Egg",
-       "note": "Any egg"
+       "note": "Any egg",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Fried_Egg.png"
       },
       {
        "id": "195",
        "name": "Omelet",
-       "note": "Any egg, Any milk"
+       "note": "Any egg, Any milk",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/12/Omelet.png"
       },
       {
        "id": "196",
        "name": "Salad",
-       "note": "Leek, Dandelion, Vinegar"
+       "note": "Leek, Dandelion, Vinegar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7e/Salad.png"
       },
       {
        "id": "197",
        "name": "Cheese Cauliflower",
-       "note": "Cauliflower, Cheese"
+       "note": "Cauliflower, Cheese",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Cheese_Cauliflower.png"
       },
       {
        "id": "198",
        "name": "Baked Fish",
-       "note": "Sunfish, Bream, Wheat Flour"
+       "note": "Sunfish, Bream, Wheat Flour",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/94/Baked_Fish.png"
       },
       {
        "id": "199",
        "name": "Parsnip Soup",
-       "note": "Parsnip, Any milk, Vinegar"
+       "note": "Parsnip, Any milk, Vinegar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/76/Parsnip_Soup.png"
       },
       {
        "id": "200",
        "name": "Vegetable Medley",
-       "note": "Tomato, Beet"
+       "note": "Tomato, Beet",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0a/Vegetable_Medley.png"
       },
       {
        "id": "201",
        "name": "Complete Breakfast",
-       "note": "Fried Egg, Any milk, Hashbrowns, Pancakes"
+       "note": "Fried Egg, Any milk, Hashbrowns, Pancakes",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3d/Complete_Breakfast.png"
       },
       {
        "id": "202",
        "name": "Fried Calamari",
-       "note": "Squid, Wheat Flour, Oil"
+       "note": "Squid, Wheat Flour, Oil",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/25/Fried_Calamari.png"
       },
       {
        "id": "203",
        "name": "Strange Bun",
-       "note": "Wheat Flour, Periwinkle, Void Mayonnaise"
+       "note": "Wheat Flour, Periwinkle, Void Mayonnaise",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5e/Strange_Bun.png"
       },
       {
        "id": "204",
        "name": "Lucky Lunch",
-       "note": "Sea Cucumber, Tortilla, Blue Jazz"
+       "note": "Sea Cucumber, Tortilla, Blue Jazz",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5d/Lucky_Lunch.png"
       },
       {
        "id": "205",
        "name": "Fried Mushroom",
-       "note": "Common Mushroom, Morel, Oil"
+       "note": "Common Mushroom, Morel, Oil",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4a/Fried_Mushroom.png"
       },
       {
        "id": "206",
        "name": "Pizza",
-       "note": "Wheat Flour, Tomato, Cheese"
+       "note": "Wheat Flour, Tomato, Cheese",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f4/Pizza.png"
       },
       {
        "id": "207",
        "name": "Bean Hotpot",
-       "note": "Green Bean ×2"
+       "note": "Green Bean ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/24/Bean_Hotpot.png"
       },
       {
        "id": "208",
        "name": "Glazed Yams",
-       "note": "Yam, Sugar"
+       "note": "Yam, Sugar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/30/Glazed_Yams.png"
       },
       {
        "id": "209",
        "name": "Carp Surprise",
-       "note": "Carp ×4"
+       "note": "Carp ×4",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cc/Carp_Surprise.png"
       },
       {
        "id": "210",
        "name": "Hashbrowns",
-       "note": "Potato, Oil"
+       "note": "Potato, Oil",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8f/Hashbrowns.png"
       },
       {
        "id": "211",
        "name": "Pancakes",
-       "note": "Wheat Flour, Any egg"
+       "note": "Wheat Flour, Any egg",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6b/Pancakes.png"
       },
       {
        "id": "212",
        "name": "Salmon Dinner",
-       "note": "Salmon, Amaranth, Kale"
+       "note": "Salmon, Amaranth, Kale",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8b/Salmon_Dinner.png"
       },
       {
        "id": "213",
        "name": "Fish Taco",
-       "note": "Tuna, Tortilla, Red Cabbage, Mayonnaise"
+       "note": "Tuna, Tortilla, Red Cabbage, Mayonnaise",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d5/Fish_Taco.png"
       },
       {
        "id": "214",
        "name": "Crispy Bass",
-       "note": "Largemouth Bass, Wheat Flour, Oil"
+       "note": "Largemouth Bass, Wheat Flour, Oil",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/53/Crispy_Bass.png"
       },
       {
        "id": "215",
        "name": "Pepper Poppers",
-       "note": "Hot Pepper, Cheese"
+       "note": "Hot Pepper, Cheese",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/08/Pepper_Poppers.png"
       },
       {
        "id": "216",
        "name": "Bread",
-       "note": "Wheat Flour"
+       "note": "Wheat Flour",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Bread.png"
       },
       {
        "id": "218",
        "name": "Tom Kha Soup",
-       "note": "Coconut, Shrimp, Common Mushroom"
+       "note": "Coconut, Shrimp, Common Mushroom",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/Tom_Kha_Soup.png"
       },
       {
        "id": "219",
        "name": "Trout Soup",
-       "note": "Rainbow Trout, Green Algae"
+       "note": "Rainbow Trout, Green Algae",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/48/Trout_Soup.png"
       },
       {
        "id": "220",
        "name": "Chocolate Cake",
-       "note": "Wheat Flour, Sugar, Any egg"
+       "note": "Wheat Flour, Sugar, Any egg",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/87/Chocolate_Cake.png"
       },
       {
        "id": "221",
        "name": "Pink Cake",
-       "note": "Melon, Wheat Flour, Sugar, Any egg"
+       "note": "Melon, Wheat Flour, Sugar, Any egg",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/32/Pink_Cake.png"
       },
       {
        "id": "222",
        "name": "Rhubarb Pie",
-       "note": "Rhubarb, Wheat Flour, Sugar"
+       "note": "Rhubarb, Wheat Flour, Sugar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/21/Rhubarb_Pie.png"
       },
       {
        "id": "223",
        "name": "Cookies",
-       "note": "Wheat Flour, Sugar, Any egg"
+       "note": "Wheat Flour, Sugar, Any egg",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/70/Cookie.png"
       },
       {
        "id": "224",
        "name": "Spaghetti",
-       "note": "Wheat Flour, Tomato"
+       "note": "Wheat Flour, Tomato",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/08/Spaghetti.png"
       },
       {
        "id": "225",
        "name": "Fried Eel",
-       "note": "Eel, Oil"
+       "note": "Eel, Oil",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/84/Fried_Eel.png"
       },
       {
        "id": "226",
        "name": "Spicy Eel",
-       "note": "Eel, Hot Pepper"
+       "note": "Eel, Hot Pepper",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Spicy_Eel.png"
       },
       {
        "id": "227",
        "name": "Sashimi",
-       "note": "Any fish"
+       "note": "Any fish",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/41/Sashimi.png"
       },
       {
        "id": "228",
        "name": "Maki Roll",
-       "note": "Any fish, Seaweed, Rice"
+       "note": "Any fish, Seaweed, Rice",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b6/Maki_Roll.png"
       },
       {
        "id": "229",
        "name": "Tortilla",
-       "note": "Corn"
+       "note": "Corn",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d7/Tortilla.png"
       },
       {
        "id": "230",
        "name": "Red Plate",
-       "note": "Red Cabbage, Radish"
+       "note": "Red Cabbage, Radish",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/45/Red_Plate.png"
       },
       {
        "id": "231",
        "name": "Eggplant Parmesan",
-       "note": "Eggplant, Tomato"
+       "note": "Eggplant, Tomato",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Eggplant_Parmesan.png"
       },
       {
        "id": "232",
        "name": "Rice Pudding",
-       "note": "Any milk, Sugar, Rice"
+       "note": "Any milk, Sugar, Rice",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ec/Rice_Pudding.png"
       },
       {
        "id": "233",
        "name": "Ice Cream",
-       "note": "Any milk, Sugar"
+       "note": "Any milk, Sugar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5d/Ice_Cream.png"
       },
       {
        "id": "234",
        "name": "Blueberry Tart",
-       "note": "Blueberry, Wheat Flour, Sugar, Any egg"
+       "note": "Blueberry, Wheat Flour, Sugar, Any egg",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9b/Blueberry_Tart.png"
       },
       {
        "id": "235",
        "name": "Autumn's Bounty",
-       "note": "Yam, Pumpkin"
+       "note": "Yam, Pumpkin",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f4/Autumn%27s_Bounty.png"
       },
       {
        "id": "236",
        "name": "Pumpkin Soup",
-       "note": "Pumpkin, Any milk"
+       "note": "Pumpkin, Any milk",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/59/Pumpkin_Soup.png"
       },
       {
        "id": "237",
        "name": "Super Meal",
-       "note": "Bok Choy, Cranberries, Artichoke"
+       "note": "Bok Choy, Cranberries, Artichoke",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d2/Super_Meal.png"
       },
       {
        "id": "238",
        "name": "Cranberry Sauce",
-       "note": "Cranberries, Sugar"
+       "note": "Cranberries, Sugar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0b/Cranberry_Sauce.png"
       },
       {
        "id": "239",
        "name": "Stuffing",
-       "note": "Bread, Cranberries, Hazelnut"
+       "note": "Bread, Cranberries, Hazelnut",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9a/Stuffing.png"
       },
       {
        "id": "240",
        "name": "Farmer's Lunch",
-       "note": "Omelet, Parsnip"
+       "note": "Omelet, Parsnip",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/79/Farmer%27s_Lunch.png"
       },
       {
        "id": "241",
        "name": "Survival Burger",
-       "note": "Bread, Cave Carrot, Eggplant"
+       "note": "Bread, Cave Carrot, Eggplant",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/87/Survival_Burger.png"
       },
       {
        "id": "242",
        "name": "Dish O' The Sea",
-       "note": "Sardine ×2, Hashbrowns"
+       "note": "Sardine ×2, Hashbrowns",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/ff/Dish_O%27_The_Sea.png"
       },
       {
        "id": "243",
        "name": "Miner's Treat",
-       "note": "Cave Carrot ×2, Sugar, Any milk"
+       "note": "Cave Carrot ×2, Sugar, Any milk",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/12/Miner%27s_Treat.png"
       },
       {
        "id": "244",
        "name": "Roots Platter",
-       "note": "Cave Carrot, Winter Root"
+       "note": "Cave Carrot, Winter Root",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e0/Roots_Platter.png"
       },
       {
        "id": "456",
        "name": "Algae Soup",
-       "note": "Green Algae ×4"
+       "note": "Green Algae ×4",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/53/Algae_Soup.png"
       },
       {
        "id": "457",
        "name": "Pale Broth",
-       "note": "White Algae ×2"
+       "note": "White Algae ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7e/Pale_Broth.png"
       },
       {
        "id": "604",
        "name": "Plum Pudding",
-       "note": "Wild Plum ×2, Wheat Flour, Sugar"
+       "note": "Wild Plum ×2, Wheat Flour, Sugar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a0/Plum_Pudding.png"
       },
       {
        "id": "605",
        "name": "Artichoke Dip",
-       "note": "Artichoke, Any milk"
+       "note": "Artichoke, Any milk",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/77/Artichoke_Dip.png"
       },
       {
        "id": "606",
        "name": "Stir Fry",
-       "note": "Cave Carrot, Common Mushroom, Kale, Oil"
+       "note": "Cave Carrot, Common Mushroom, Kale, Oil",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ed/Stir_Fry.png"
       },
       {
        "id": "607",
        "name": "Roasted Hazelnuts",
-       "note": "Hazelnut ×3"
+       "note": "Hazelnut ×3",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Roasted_Hazelnuts.png"
       },
       {
        "id": "608",
        "name": "Pumpkin Pie",
-       "note": "Pumpkin, Wheat Flour, Any milk, Sugar"
+       "note": "Pumpkin, Wheat Flour, Any milk, Sugar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7d/Pumpkin_Pie.png"
       },
       {
        "id": "609",
        "name": "Radish Salad",
-       "note": "Oil, Vinegar, Radish"
+       "note": "Oil, Vinegar, Radish",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b9/Radish_Salad.png"
       },
       {
        "id": "610",
        "name": "Fruit Salad",
-       "note": "Blueberry, Melon, Apricot"
+       "note": "Blueberry, Melon, Apricot",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9e/Fruit_Salad.png"
       },
       {
        "id": "611",
        "name": "Blackberry Cobbler",
-       "note": "Blackberry ×2, Sugar, Wheat Flour"
+       "note": "Blackberry ×2, Sugar, Wheat Flour",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/70/Blackberry_Cobbler.png"
       },
       {
        "id": "612",
        "name": "Cranberry Candy",
-       "note": "Cranberries, Apple, Sugar"
+       "note": "Cranberries, Apple, Sugar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9d/Cranberry_Candy.png"
       },
       {
        "id": "618",
        "name": "Bruschetta",
-       "note": "Bread, Oil, Tomato"
+       "note": "Bread, Oil, Tomato",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ca/Bruschetta.png"
       },
       {
        "id": "648",
        "name": "Coleslaw",
-       "note": "Red Cabbage, Vinegar, Mayonnaise"
+       "note": "Red Cabbage, Vinegar, Mayonnaise",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Coleslaw.png"
       },
       {
        "id": "649",
        "name": "Fiddlehead Risotto",
-       "note": "Oil, Fiddlehead Fern, Garlic"
+       "note": "Oil, Fiddlehead Fern, Garlic",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2d/Fiddlehead_Risotto.png"
       },
       {
        "id": "651",
        "name": "Poppyseed Muffin",
-       "note": "Poppy, Wheat Flour, Sugar"
+       "note": "Poppy, Wheat Flour, Sugar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8e/Poppyseed_Muffin.png"
       },
       {
        "id": "727",
        "name": "Chowder",
-       "note": "Clam, Any milk"
+       "note": "Clam, Any milk",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/95/Chowder.png"
       },
       {
        "id": "730",
        "name": "Lobster Bisque",
-       "note": "Lobster, Any milk"
+       "note": "Lobster, Any milk",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0a/Lobster_Bisque.png"
       },
       {
        "id": "728",
        "name": "Fish Stew",
-       "note": "Crayfish, Mussel, Periwinkle, Tomato"
+       "note": "Crayfish, Mussel, Periwinkle, Tomato",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6f/Fish_Stew.png"
       },
       {
        "id": "729",
        "name": "Escargot",
-       "note": "Snail, Garlic"
+       "note": "Snail, Garlic",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/78/Escargot.png"
       },
       {
        "id": "731",
        "name": "Maple Bar",
-       "note": "Maple Syrup, Sugar, Wheat Flour"
+       "note": "Maple Syrup, Sugar, Wheat Flour",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Maple_Bar.png"
       },
       {
        "id": "732",
        "name": "Crab Cakes",
-       "note": "Crab, Wheat Flour, Any egg, Oil"
+       "note": "Crab, Wheat Flour, Any egg, Oil",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/70/Crab_Cakes.png"
       },
       {
        "id": "253",
        "name": "Triple Shot Espresso",
-       "note": "Coffee ×3"
+       "note": "Coffee ×3",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/36/Triple_Shot_Espresso.png"
       },
       {
        "id": "733",
        "name": "Shrimp Cocktail",
-       "note": "Shrimp, Tomato, Wild Horseradish"
+       "note": "Shrimp, Tomato, Wild Horseradish",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8e/Shrimp_Cocktail.png"
       },
       {
        "id": "265",
        "name": "Seafoam Pudding",
-       "note": "Flounder, Midnight Carp, Squid Ink"
+       "note": "Flounder, Midnight Carp, Squid Ink",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/33/Seafoam_Pudding.png"
       },
       {
        "id": "903",
        "name": "Ginger Ale",
-       "note": "Ginger ×3, Sugar"
+       "note": "Ginger ×3, Sugar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1a/Ginger_Ale.png"
       },
       {
        "id": "904",
        "name": "Banana Pudding",
-       "note": "Banana, Any milk, Sugar"
+       "note": "Banana, Any milk, Sugar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/40/Banana_Pudding.png"
       },
       {
        "id": "905",
        "name": "Mango Sticky Rice",
-       "note": "Mango, Coconut, Rice"
+       "note": "Mango, Coconut, Rice",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Mango_Sticky_Rice.png"
       },
       {
        "id": "906",
        "name": "Poi",
-       "note": "Taro Root ×4"
+       "note": "Taro Root ×4",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Poi.png"
       },
       {
        "id": "907",
        "name": "Tropical Curry",
-       "note": "Coconut, Pineapple, Hot Pepper"
+       "note": "Coconut, Pineapple, Hot Pepper",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/32/Tropical_Curry.png"
       },
       {
        "id": "921",
        "name": "Squid Ink Ravioli",
-       "note": "Squid Ink, Wheat Flour, Tomato"
+       "note": "Squid Ink, Wheat Flour, Tomato",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/86/Squid_Ink_Ravioli.png"
       },
       {
        "id": "MossSoup",
        "name": "Moss Soup",
-       "note": "Moss ×20"
+       "note": "Moss ×20",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/df/Moss_Soup.png"
       }
      ]
     }
@@ -3042,747 +3567,896 @@
       {
        "id": "Wood Fence",
        "name": "Wood Fence",
-       "note": "Wood ×2"
+       "note": "Wood ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1e/Wood_Fence.png"
       },
       {
        "id": "Stone Fence",
        "name": "Stone Fence",
-       "note": "Stone ×2"
+       "note": "Stone ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2d/Stone_Fence.png"
       },
       {
        "id": "Iron Fence",
        "name": "Iron Fence",
-       "note": "Iron Bar"
+       "note": "Iron Bar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9d/Iron_Fence.png"
       },
       {
        "id": "Hardwood Fence",
        "name": "Hardwood Fence",
-       "note": "Hardwood"
+       "note": "Hardwood",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5c/Hardwood_Fence.png"
       },
       {
        "id": "Grass Starter",
        "name": "Grass Starter",
-       "note": "Fiber ×10"
+       "note": "Fiber ×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/14/Grass_Starter.png"
       },
       {
        "id": "Blue Grass Starter",
        "name": "Blue Grass Starter",
-       "note": "Fiber ×25, Moss ×10, Mystic Syrup"
+       "note": "Fiber ×25, Moss ×10, Mystic Syrup",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Blue_Grass_Starter.png"
       },
       {
        "id": "Gate",
        "name": "Gate",
-       "note": "Wood ×10"
+       "note": "Wood ×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/94/Gate.png"
       },
       {
        "id": "Chest",
        "name": "Chest",
-       "note": "Wood ×50"
+       "note": "Wood ×50",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b3/Chest.png"
       },
       {
        "id": "Big Chest",
        "name": "Big Chest",
-       "note": "Wood ×120, Copper Bar ×2"
+       "note": "Wood ×120, Copper Bar ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/89/Big_Chest.png"
       },
       {
        "id": "Stone Chest",
        "name": "Stone Chest",
-       "note": "Stone ×50"
+       "note": "Stone ×50",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Stone_Chest.png"
       },
       {
        "id": "Big Stone Chest",
        "name": "Big Stone Chest",
-       "note": "Stone ×250"
+       "note": "Stone ×250",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a6/Big_Stone_Chest.png"
       },
       {
        "id": "Torch",
        "name": "Torch",
-       "note": "Wood, Sap ×2"
+       "note": "Wood, Sap ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b2/Torch.png"
       },
       {
        "id": "Scarecrow",
        "name": "Scarecrow",
-       "note": "Wood ×50, Coal, Fiber ×20"
+       "note": "Wood ×50, Coal, Fiber ×20",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/75/Scarecrow.png"
       },
       {
        "id": "Deluxe Scarecrow",
        "name": "Deluxe Scarecrow",
-       "note": "Wood ×50, Iridium Ore, Fiber ×40"
+       "note": "Wood ×50, Iridium Ore, Fiber ×40",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/59/Deluxe_Scarecrow.png"
       },
       {
        "id": "Bee House",
        "name": "Bee House",
-       "note": "Wood ×40, Coal ×8, Iron Bar, Maple Syrup"
+       "note": "Wood ×40, Coal ×8, Iron Bar, Maple Syrup",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ce/Bee_House.png"
       },
       {
        "id": "Keg",
        "name": "Keg",
-       "note": "Wood ×30, Copper Bar, Iron Bar, Oak Resin"
+       "note": "Wood ×30, Copper Bar, Iron Bar, Oak Resin",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7c/Keg.png"
       },
       {
        "id": "Cask",
        "name": "Cask",
-       "note": "Wood ×20, Hardwood"
+       "note": "Wood ×20, Hardwood",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7c/Cask.png"
       },
       {
        "id": "Dehydrator",
        "name": "Dehydrator",
-       "note": "Wood ×30, Clay ×2, Fire Quartz"
+       "note": "Wood ×30, Clay ×2, Fire Quartz",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/02/Dehydrator.png"
       },
       {
        "id": "Furnace",
        "name": "Furnace",
-       "note": "Copper Ore ×20, Stone ×25"
+       "note": "Copper Ore ×20, Stone ×25",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0f/Furnace.png"
       },
       {
        "id": "Heavy Furnace",
        "name": "Heavy Furnace",
-       "note": "(BC)13 ×2, Iron Bar ×3, Stone ×50"
+       "note": "(BC)13 ×2, Iron Bar ×3, Stone ×50",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a9/Heavy_Furnace.png"
       },
       {
        "id": "Anvil",
        "name": "Anvil",
-       "note": "Iron Bar ×50"
+       "note": "Iron Bar ×50",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/dd/Anvil.png"
       },
       {
        "id": "Mini-Forge",
        "name": "Mini-Forge",
-       "note": "Dragon Tooth ×5, Iron Bar ×10, Gold Bar ×10, Iridium Bar ×5"
+       "note": "Dragon Tooth ×5, Iron Bar ×10, Gold Bar ×10, Iridium Bar ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6c/Mini-Forge.png"
       },
       {
        "id": "Garden Pot",
        "name": "Garden Pot",
-       "note": "Clay, Stone ×10, Refined Quartz"
+       "note": "Clay, Stone ×10, Refined Quartz",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2c/Garden_Pot.png"
       },
       {
        "id": "Wood Sign",
        "name": "Wood Sign",
-       "note": "Wood ×25"
+       "note": "Wood ×25",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ce/Wood_Sign.png"
       },
       {
        "id": "Stone Sign",
        "name": "Stone Sign",
-       "note": "Stone ×25"
+       "note": "Stone ×25",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f3/Stone_Sign.png"
       },
       {
        "id": "Dark Sign",
        "name": "Dark Sign",
-       "note": "Bat Wing ×5, Bone Fragment ×5"
+       "note": "Bat Wing ×5, Bone Fragment ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/72/Dark_Sign.png"
       },
       {
        "id": "Text Sign",
        "name": "Text Sign",
-       "note": "Wood ×25"
+       "note": "Wood ×25",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/93/Text_Sign.png"
       },
       {
        "id": "Cheese Press",
        "name": "Cheese Press",
-       "note": "Wood ×45, Stone ×45, Hardwood ×10, Copper Bar"
+       "note": "Wood ×45, Stone ×45, Hardwood ×10, Copper Bar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/79/Cheese_Press.png"
       },
       {
        "id": "Mayonnaise Machine",
        "name": "Mayonnaise Machine",
-       "note": "Wood ×15, Stone ×15, Earth Crystal, Copper Bar"
+       "note": "Wood ×15, Stone ×15, Earth Crystal, Copper Bar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ef/Mayonnaise_Machine.png"
       },
       {
        "id": "Seed Maker",
        "name": "Seed Maker",
-       "note": "Wood ×25, Coal ×10, Gold Bar"
+       "note": "Wood ×25, Coal ×10, Gold Bar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/19/Seed_Maker.png"
       },
       {
        "id": "Loom",
        "name": "Loom",
-       "note": "Wood ×60, Fiber ×30, Pine Tar"
+       "note": "Wood ×60, Fiber ×30, Pine Tar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/Loom.png"
       },
       {
        "id": "Oil Maker",
        "name": "Oil Maker",
-       "note": "Slime ×50, Hardwood ×20, Gold Bar"
+       "note": "Slime ×50, Hardwood ×20, Gold Bar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c5/Oil_Maker.png"
       },
       {
        "id": "Recycling Machine",
        "name": "Recycling Machine",
-       "note": "Wood ×25, Stone ×25, Iron Bar"
+       "note": "Wood ×25, Stone ×25, Iron Bar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/26/Recycling_Machine.png"
       },
       {
        "id": "Worm Bin",
        "name": "Worm Bin",
-       "note": "Hardwood ×15, Gold Bar, Iron Bar, Fiber ×50"
+       "note": "Hardwood ×15, Gold Bar, Iron Bar, Fiber ×50",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/71/Worm_Bin.png"
       },
       {
        "id": "Deluxe Worm Bin",
        "name": "Deluxe Worm Bin",
-       "note": "(BC)154, Moss ×30"
+       "note": "(BC)154, Moss ×30",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ea/Deluxe_Worm_Bin.png"
       },
       {
        "id": "Bait Maker",
        "name": "Bait Maker",
-       "note": "Iron Bar ×3, Coral ×3, Sea Urchin"
+       "note": "Iron Bar ×3, Coral ×3, Sea Urchin",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c0/Bait_Maker.png"
       },
       {
        "id": "Fish Smoker",
        "name": "Fish Smoker",
-       "note": "Hardwood ×10, Sea Jelly, River Jelly, Cave Jelly"
+       "note": "Hardwood ×10, Sea Jelly, River Jelly, Cave Jelly",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/79/Fish_Smoker.png"
       },
       {
        "id": "Preserves Jar",
        "name": "Preserves Jar",
-       "note": "Wood ×50, Stone ×40, Coal ×8"
+       "note": "Wood ×50, Stone ×40, Coal ×8",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1e/Preserves_Jar.png"
       },
       {
        "id": "Charcoal Kiln",
        "name": "Charcoal Kiln",
-       "note": "Wood ×20, Copper Bar ×2"
+       "note": "Wood ×20, Copper Bar ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/76/Charcoal_Kiln.png"
       },
       {
        "id": "Tapper",
        "name": "Tapper",
-       "note": "Wood ×40, Copper Bar ×2"
+       "note": "Wood ×40, Copper Bar ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/da/Tapper.png"
       },
       {
        "id": "Mushroom Log",
        "name": "Mushroom Log",
-       "note": "Hardwood ×10, Moss ×10"
+       "note": "Hardwood ×10, Moss ×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/39/Mushroom_Log.png"
       },
       {
        "id": "Lightning Rod",
        "name": "Lightning Rod",
-       "note": "Iron Bar, Refined Quartz, Bat Wing ×5"
+       "note": "Iron Bar, Refined Quartz, Bat Wing ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/62/Lightning_Rod.png"
       },
       {
        "id": "Slime Incubator",
        "name": "Slime Incubator",
-       "note": "Iridium Bar ×2, Slime ×100"
+       "note": "Iridium Bar ×2, Slime ×100",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c0/Slime_Incubator.png"
       },
       {
        "id": "Slime Egg-Press",
        "name": "Slime Egg-Press",
-       "note": "Coal ×25, Fire Quartz, Battery Pack"
+       "note": "Coal ×25, Fire Quartz, Battery Pack",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/79/Slime_Egg-Press.png"
       },
       {
        "id": "Crystalarium",
        "name": "Crystalarium",
-       "note": "Stone ×99, Gold Bar ×5, Iridium Bar ×2, Battery Pack"
+       "note": "Stone ×99, Gold Bar ×5, Iridium Bar ×2, Battery Pack",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/63/Crystalarium.png"
       },
       {
        "id": "Mini-Jukebox",
        "name": "Mini-Jukebox",
-       "note": "Iron Bar ×2, Battery Pack"
+       "note": "Iron Bar ×2, Battery Pack",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/02/Mini-Jukebox.png"
       },
       {
        "id": "Sprinkler",
        "name": "Sprinkler",
-       "note": "Copper Bar, Iron Bar"
+       "note": "Copper Bar, Iron Bar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/08/Sprinkler.png"
       },
       {
        "id": "Quality Sprinkler",
        "name": "Quality Sprinkler",
-       "note": "Iron Bar, Gold Bar, Refined Quartz"
+       "note": "Iron Bar, Gold Bar, Refined Quartz",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/af/Quality_Sprinkler.png"
       },
       {
        "id": "Iridium Sprinkler",
        "name": "Iridium Sprinkler",
-       "note": "Gold Bar, Iridium Bar, Battery Pack"
+       "note": "Gold Bar, Iridium Bar, Battery Pack",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/90/Iridium_Sprinkler.png"
       },
       {
        "id": "Staircase",
        "name": "Staircase",
-       "note": "Stone ×99"
+       "note": "Stone ×99",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8c/Staircase.png"
       },
       {
        "id": "Flute Block",
        "name": "Flute Block",
-       "note": "Wood ×10, Copper Ore ×2, Fiber ×20"
+       "note": "Wood ×10, Copper Ore ×2, Fiber ×20",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Flute_Block.png"
       },
       {
        "id": "Drum Block",
        "name": "Drum Block",
-       "note": "Stone ×10, Copper Ore ×2, Fiber ×20"
+       "note": "Stone ×10, Copper Ore ×2, Fiber ×20",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/dc/Drum_Block.png"
       },
       {
        "id": "Basic Fertilizer",
        "name": "Basic Fertilizer",
-       "note": "Sap ×2"
+       "note": "Sap ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9b/Basic_Fertilizer.png"
       },
       {
        "id": "Tree Fertilizer",
        "name": "Tree Fertilizer",
-       "note": "Fiber ×5, Stone ×5"
+       "note": "Fiber ×5, Stone ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5d/Tree_Fertilizer.png"
       },
       {
        "id": "Mystic Tree Seed",
        "name": "Mystic Tree Seed",
-       "note": "Acorn ×5, Maple Seed ×5, Pine Cone ×5, Mahogany Seed ×5"
+       "note": "Acorn ×5, Maple Seed ×5, Pine Cone ×5, Mahogany Seed ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/ff/Mystic_Tree_Seed.png"
       },
       {
        "id": "Quality Fertilizer",
        "name": "Quality Fertilizer",
-       "note": "Sap ×4, Any fish"
+       "note": "Sap ×4, Any fish",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a0/Quality_Fertilizer.png"
       },
       {
        "id": "Basic Retaining Soil",
        "name": "Basic Retaining Soil",
-       "note": "Stone ×2"
+       "note": "Stone ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c7/Basic_Retaining_Soil.png"
       },
       {
        "id": "Quality Retaining Soil",
        "name": "Quality Retaining Soil",
-       "note": "Stone ×3, Clay"
+       "note": "Stone ×3, Clay",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0a/Quality_Retaining_Soil.png"
       },
       {
        "id": "Speed-Gro",
        "name": "Speed-Gro",
-       "note": "Pine Tar, Moss ×5"
+       "note": "Pine Tar, Moss ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/94/Speed-Gro.png"
       },
       {
        "id": "Deluxe Speed-Gro",
        "name": "Deluxe Speed-Gro",
-       "note": "Oak Resin, Bone Fragment ×5"
+       "note": "Oak Resin, Bone Fragment ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6d/Deluxe_Speed-Gro.png"
       },
       {
        "id": "Hyper Speed-Gro",
        "name": "Hyper Speed-Gro",
-       "note": "Radioactive Ore, Bone Fragment ×3, Solar Essence"
+       "note": "Radioactive Ore, Bone Fragment ×3, Solar Essence",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/53/Hyper_Speed-Gro.png"
       },
       {
        "id": "Deluxe Fertilizer",
        "name": "Deluxe Fertilizer",
-       "note": "Iridium Bar, Sap ×40"
+       "note": "Iridium Bar, Sap ×40",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1c/Deluxe_Fertilizer.png"
       },
       {
        "id": "Deluxe Retaining Soil",
        "name": "Deluxe Retaining Soil",
-       "note": "Stone ×5, Fiber ×3, Clay"
+       "note": "Stone ×5, Fiber ×3, Clay",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Deluxe_Retaining_Soil.png"
       },
       {
        "id": "Cherry Bomb",
        "name": "Cherry Bomb",
-       "note": "Copper Ore ×4, Coal"
+       "note": "Copper Ore ×4, Coal",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Cherry_Bomb.png"
       },
       {
        "id": "Bomb",
        "name": "Bomb",
-       "note": "Iron Ore ×4, Coal"
+       "note": "Iron Ore ×4, Coal",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/Bomb.png"
       },
       {
        "id": "Mega Bomb",
        "name": "Mega Bomb",
-       "note": "Gold Ore ×4, Solar Essence, Void Essence"
+       "note": "Gold Ore ×4, Solar Essence, Void Essence",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4f/Mega_Bomb.png"
       },
       {
        "id": "Explosive Ammo",
        "name": "Explosive Ammo",
-       "note": "Iron Bar, Coal ×2"
+       "note": "Iron Bar, Coal ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f3/Explosive_Ammo.png"
       },
       {
        "id": "Transmute (Fe)",
        "name": "Iron Bar",
-       "note": "Copper Bar ×3"
+       "note": "Copper Bar ×3",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6c/Iron_Bar.png"
       },
       {
        "id": "Transmute (Au)",
        "name": "Gold Bar",
-       "note": "Iron Bar ×2"
+       "note": "Iron Bar ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Gold_Bar.png"
       },
       {
        "id": "Ancient Seeds",
        "name": "Ancient Seeds",
-       "note": "Ancient Seed"
+       "note": "Ancient Seed",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ec/Ancient_Seeds.png"
       },
       {
        "id": "Wild Seeds (Sp)",
        "name": "Spring Seeds",
-       "note": "Wild Horseradish, Daffodil, Leek, Dandelion"
+       "note": "Wild Horseradish, Daffodil, Leek, Dandelion",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/39/Spring_Seeds.png"
       },
       {
        "id": "Wild Seeds (Su)",
        "name": "Summer Seeds",
-       "note": "Spice Berry, Grape, Sweet Pea"
+       "note": "Spice Berry, Grape, Sweet Pea",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c4/Summer_Seeds.png"
       },
       {
        "id": "Wild Seeds (Fa)",
        "name": "Fall Seeds",
-       "note": "Common Mushroom, Wild Plum, Hazelnut, Blackberry"
+       "note": "Common Mushroom, Wild Plum, Hazelnut, Blackberry",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/55/Fall_Seeds.png"
       },
       {
        "id": "Wild Seeds (Wi)",
        "name": "Winter Seeds",
-       "note": "Winter Root, Crystal Fruit, Snow Yam, Crocus"
+       "note": "Winter Root, Crystal Fruit, Snow Yam, Crocus",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/dd/Winter_Seeds.png"
       },
       {
        "id": "Fiber Seeds",
        "name": "Fiber Seeds",
-       "note": "Mixed Seeds, Sap ×5, Clay"
+       "note": "Mixed Seeds, Sap ×5, Clay",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Fiber_Seeds.png"
       },
       {
        "id": "Tea Sapling",
        "name": "Tea Sapling",
-       "note": "Wild seeds ×2, Fiber ×5, Wood ×5"
+       "note": "Wild seeds ×2, Fiber ×5, Wood ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/12/Tea_Sapling.png"
       },
       {
        "id": "Warp Totem: Farm",
        "name": "Warp Totem: Farm",
-       "note": "Hardwood, Honey, Fiber ×20"
+       "note": "Hardwood, Honey, Fiber ×20",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e4/Warp_Totem_Farm.png"
       },
       {
        "id": "Warp Totem: Mountains",
        "name": "Warp Totem: Mountains",
-       "note": "Hardwood, Iron Bar, Stone ×25"
+       "note": "Hardwood, Iron Bar, Stone ×25",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d8/Warp_Totem_Mountains.png"
       },
       {
        "id": "Warp Totem: Beach",
        "name": "Warp Totem: Beach",
-       "note": "Hardwood, Coral ×2, Fiber ×10"
+       "note": "Hardwood, Coral ×2, Fiber ×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Warp_Totem_Beach.png"
       },
       {
        "id": "Warp Totem: Desert",
        "name": "Warp Totem: Desert",
-       "note": "Hardwood ×2, Coconut, Iridium Ore ×4"
+       "note": "Hardwood ×2, Coconut, Iridium Ore ×4",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/83/Warp_Totem_Desert.png"
       },
       {
        "id": "Warp Totem: Island",
        "name": "Warp Totem: Island",
-       "note": "Hardwood ×5, Dragon Tooth, Ginger"
+       "note": "Hardwood ×5, Dragon Tooth, Ginger",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b9/Warp_Totem_Island.png"
       },
       {
        "id": "Rain Totem",
        "name": "Rain Totem",
-       "note": "Hardwood, Truffle Oil, Pine Tar ×5"
+       "note": "Hardwood, Truffle Oil, Pine Tar ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f7/Rain_Totem.png"
       },
       {
        "id": "Treasure Totem",
        "name": "Treasure Totem",
-       "note": "Hardwood ×5, Mystic Syrup, Moss ×10"
+       "note": "Hardwood ×5, Mystic Syrup, Moss ×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/06/Treasure_Totem.png"
       },
       {
        "id": "Cookout Kit",
        "name": "Cookout Kit",
-       "note": "Wood ×15, Fiber ×10, Coal ×3"
+       "note": "Wood ×15, Fiber ×10, Coal ×3",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/91/Cookout_Kit.png"
       },
       {
        "id": "Tent Kit",
        "name": "Tent Kit",
-       "note": "Hardwood ×10, Fiber ×25, Cloth"
+       "note": "Hardwood ×10, Fiber ×25, Cloth",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Tent_Kit.png"
       },
       {
        "id": "Field Snack",
        "name": "Field Snack",
-       "note": "Acorn, Maple Seed, Pine Cone"
+       "note": "Acorn, Maple Seed, Pine Cone",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Field_Snack.png"
       },
       {
        "id": "Statue Of Blessings",
        "name": "Statue Of Blessings",
-       "note": "Stone ×999, Fiber ×999, Sap ×999, Moss ×333"
+       "note": "Stone ×999, Fiber ×999, Sap ×999, Moss ×333",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e9/Statue_Of_Blessings.png"
       },
       {
        "id": "Statue Of The Dwarf King",
        "name": "Statue Of The Dwarf King",
-       "note": "Iridium Bar ×20"
+       "note": "Iridium Bar ×20",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e4/Statue_Of_The_Dwarf_King.png"
       },
       {
        "id": "Jack-O-Lantern",
        "name": "Jack-O-Lantern",
-       "note": "Pumpkin, Torch"
+       "note": "Pumpkin, Torch",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/17/Jack-O-Lantern.png"
       },
       {
        "id": "Wood Floor",
        "name": "Wood Floor",
-       "note": "Wood"
+       "note": "Wood",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/58/Wood_Floor.png"
       },
       {
        "id": "Straw Floor",
        "name": "Straw Floor",
-       "note": "Wood, Fiber"
+       "note": "Wood, Fiber",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/85/Straw_Floor.png"
       },
       {
        "id": "Weathered Floor",
        "name": "Weathered Floor",
-       "note": "Wood"
+       "note": "Wood",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2a/Weathered_Floor.png"
       },
       {
        "id": "Rustic Plank Floor",
        "name": "Rustic Plank Floor",
-       "note": "Wood"
+       "note": "Wood",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9e/Rustic_Plank_Floor.png"
       },
       {
        "id": "Crystal Floor",
        "name": "Crystal Floor",
-       "note": "Refined Quartz"
+       "note": "Refined Quartz",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a4/Crystal_Floor.png"
       },
       {
        "id": "Stone Floor",
        "name": "Stone Floor",
-       "note": "Stone"
+       "note": "Stone",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Stone_Floor.png"
       },
       {
        "id": "Stone Walkway Floor",
        "name": "Stone Walkway Floor",
-       "note": "Stone"
+       "note": "Stone",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/51/Stone_Walkway_Floor.png"
       },
       {
        "id": "Brick Floor",
        "name": "Brick Floor",
-       "note": "Clay ×2, Stone ×5"
+       "note": "Clay ×2, Stone ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/29/Brick_Floor.png"
       },
       {
        "id": "Wood Path",
        "name": "Wood Path",
-       "note": "Wood"
+       "note": "Wood",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e3/Wood_Path.png"
       },
       {
        "id": "Gravel Path",
        "name": "Gravel Path",
-       "note": "Stone"
+       "note": "Stone",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/15/Gravel_Path.png"
       },
       {
        "id": "Cobblestone Path",
        "name": "Cobblestone Path",
-       "note": "Stone"
+       "note": "Stone",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/90/Cobblestone_Path.png"
       },
       {
        "id": "Stepping Stone Path",
        "name": "Stepping Stone Path",
-       "note": "Stone"
+       "note": "Stone",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Stepping_Stone_Path.png"
       },
       {
        "id": "Crystal Path",
        "name": "Crystal Path",
-       "note": "Refined Quartz"
+       "note": "Refined Quartz",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9b/Crystal_Path.png"
       },
       {
        "id": "Bait",
        "name": "Bait",
-       "note": "Bug Meat"
+       "note": "Bug Meat",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/ff/Bait.png"
       },
       {
        "id": "Deluxe Bait",
        "name": "Deluxe Bait",
-       "note": "Bait ×5, Moss ×2"
+       "note": "Bait ×5, Moss ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/43/Deluxe_Bait.png"
       },
       {
        "id": "Wild Bait",
        "name": "Wild Bait",
-       "note": "Fiber ×10, Bug Meat ×5, Slime ×5"
+       "note": "Fiber ×10, Bug Meat ×5, Slime ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/da/Wild_Bait.png"
       },
       {
        "id": "Challenge Bait",
        "name": "Challenge Bait",
-       "note": "Bone Fragment ×5, Moss ×2"
+       "note": "Bone Fragment ×5, Moss ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/96/Challenge_Bait.png"
       },
       {
        "id": "Magnet",
        "name": "Magnet",
-       "note": "Iron Bar"
+       "note": "Iron Bar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8c/Magnet.png"
       },
       {
        "id": "Spinner",
        "name": "Spinner",
-       "note": "Iron Bar ×2"
+       "note": "Iron Bar ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7b/Spinner.png"
       },
       {
        "id": "Dressed Spinner",
        "name": "Dressed Spinner",
-       "note": "Iron Bar ×2, Cloth"
+       "note": "Iron Bar ×2, Cloth",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e8/Dressed_Spinner.png"
       },
       {
        "id": "Trap Bobber",
        "name": "Trap Bobber",
-       "note": "Copper Bar, Sap ×10"
+       "note": "Copper Bar, Sap ×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/da/Trap_Bobber.png"
       },
       {
        "id": "Sonar Bobber",
        "name": "Sonar Bobber",
-       "note": "Iron Bar, Refined Quartz ×2"
+       "note": "Iron Bar, Refined Quartz ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/33/Sonar_Bobber.png"
       },
       {
        "id": "Cork Bobber",
        "name": "Cork Bobber",
-       "note": "Wood ×10, Hardwood ×5, Slime ×10"
+       "note": "Wood ×10, Hardwood ×5, Slime ×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0b/Cork_Bobber.png"
       },
       {
        "id": "Treasure Hunter",
        "name": "Treasure Hunter",
-       "note": "Gold Bar ×2"
+       "note": "Gold Bar ×2",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/79/Treasure_Hunter.png"
       },
       {
        "id": "Barbed Hook",
        "name": "Barbed Hook",
-       "note": "Copper Bar, Iron Bar, Gold Bar"
+       "note": "Copper Bar, Iron Bar, Gold Bar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4f/Barbed_Hook.png"
       },
       {
        "id": "Oil Of Garlic",
        "name": "Oil of Garlic",
-       "note": "Garlic ×10, Oil"
+       "note": "Garlic ×10, Oil",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Oil_of_Garlic.png"
       },
       {
        "id": "Life Elixir",
        "name": "Life Elixir",
-       "note": "Red Mushroom, Purple Mushroom, Morel, Chanterelle"
+       "note": "Red Mushroom, Purple Mushroom, Morel, Chanterelle",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Life_Elixir.png"
       },
       {
        "id": "Crab Pot",
        "name": "Crab Pot",
-       "note": "Wood ×40, Iron Bar ×3"
+       "note": "Wood ×40, Iron Bar ×3",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/92/Crab_Pot.png"
       },
       {
        "id": "Iridium Band",
        "name": "Iridium Band",
-       "note": "Iridium Bar ×5, Solar Essence ×50, Void Essence ×50"
+       "note": "Iridium Bar ×5, Solar Essence ×50, Void Essence ×50",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/77/Iridium_Band.png"
       },
       {
        "id": "Ring of Yoba",
        "name": "Ring of Yoba",
-       "note": "Gold Bar ×5, Iron Bar ×5, Diamond"
+       "note": "Gold Bar ×5, Iron Bar ×5, Diamond",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/21/Ring_of_Yoba.png"
       },
       {
        "id": "Sturdy Ring",
        "name": "Sturdy Ring",
-       "note": "Copper Bar ×2, Bug Meat ×25, Slime ×25"
+       "note": "Copper Bar ×2, Bug Meat ×25, Slime ×25",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7e/Sturdy_Ring.png"
       },
       {
        "id": "Warrior Ring",
        "name": "Warrior Ring",
-       "note": "Iron Bar ×10, Coal ×25, Frozen Tear ×10"
+       "note": "Iron Bar ×10, Coal ×25, Frozen Tear ×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/13/Warrior_Ring.png"
       },
       {
        "id": "Tub o' Flowers",
        "name": "Tub o' Flowers",
-       "note": "Wood ×15, Tulip Bulb, Jazz Seeds, Poppy Seeds, Spangle Seeds"
+       "note": "Wood ×15, Tulip Bulb, Jazz Seeds, Poppy Seeds, Spangle Seeds",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d9/Tub_o%27_Flowers.png"
       },
       {
        "id": "Wooden Brazier",
        "name": "Wooden Brazier",
-       "note": "Wood ×10, Coal, Fiber ×5"
+       "note": "Wood ×10, Coal, Fiber ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/34/Wooden_Brazier.png"
       },
       {
        "id": "Wicked Statue",
        "name": "Wicked Statue",
-       "note": "Coal ×5, Stone ×25"
+       "note": "Coal ×5, Stone ×25",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4a/Wicked_Statue.png"
       },
       {
        "id": "Stone Brazier",
        "name": "Stone Brazier",
-       "note": "Stone ×10, Coal, Fiber ×5"
+       "note": "Stone ×10, Coal, Fiber ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1a/Stone_Brazier.png"
       },
       {
        "id": "Gold Brazier",
        "name": "Gold Brazier",
-       "note": "Gold Bar, Coal, Fiber ×5"
+       "note": "Gold Bar, Coal, Fiber ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b7/Gold_Brazier.png"
       },
       {
        "id": "Campfire",
        "name": "Campfire",
-       "note": "Stone ×10, Wood ×10, Fiber ×10"
+       "note": "Stone ×10, Wood ×10, Fiber ×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Campfire.png"
       },
       {
        "id": "Stump Brazier",
        "name": "Stump Brazier",
-       "note": "Hardwood ×5, Coal"
+       "note": "Hardwood ×5, Coal",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Stump_Brazier.png"
       },
       {
        "id": "Carved Brazier",
        "name": "Carved Brazier",
-       "note": "Hardwood ×10, Coal"
+       "note": "Hardwood ×10, Coal",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3c/Carved_Brazier.png"
       },
       {
        "id": "Skull Brazier",
        "name": "Skull Brazier",
-       "note": "Bone Fragment ×10"
+       "note": "Bone Fragment ×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e6/Skull_Brazier.png"
       },
       {
        "id": "Barrel Brazier",
        "name": "Barrel Brazier",
-       "note": "Wood ×50, Solar Essence, Coal"
+       "note": "Wood ×50, Solar Essence, Coal",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/78/Barrel_Brazier.png"
       },
       {
        "id": "Marble Brazier",
        "name": "Marble Brazier",
-       "note": "Marble, Aquamarine, Stone ×100"
+       "note": "Marble, Aquamarine, Stone ×100",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e0/Marble_Brazier.png"
       },
       {
        "id": "Wood Lamp-post",
        "name": "Wood Lamp-post",
-       "note": "Wood ×50, Battery Pack"
+       "note": "Wood ×50, Battery Pack",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c8/Wood_Lamp-post.png"
       },
       {
        "id": "Iron Lamp-post",
        "name": "Iron Lamp-post",
-       "note": "Iron Bar, Battery Pack"
+       "note": "Iron Bar, Battery Pack",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b0/Iron_Lamp-post.png"
       },
       {
        "id": "Fairy Dust",
        "name": "Fairy Dust",
-       "note": "Diamond, Fairy Rose"
+       "note": "Diamond, Fairy Rose",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fc/Fairy_Dust.png"
       },
       {
        "id": "Bug Steak",
        "name": "Bug Steak",
-       "note": "Bug Meat ×10"
+       "note": "Bug Meat ×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b7/Bug_Steak.png"
       },
       {
        "id": "Quality Bobber",
        "name": "Quality Bobber",
-       "note": "Copper Bar, Sap ×20, Solar Essence ×5"
+       "note": "Copper Bar, Sap ×20, Solar Essence ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Quality_Bobber.png"
       },
       {
        "id": "Monster Musk",
        "name": "Monster Musk",
-       "note": "Bat Wing ×30, Slime ×30"
+       "note": "Bat Wing ×30, Slime ×30",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/af/Monster_Musk.png"
       },
       {
        "id": "Mini-Obelisk",
        "name": "Mini-Obelisk",
-       "note": "Hardwood ×30, Solar Essence ×20, Gold Bar ×3"
+       "note": "Hardwood ×30, Solar Essence ×20, Gold Bar ×3",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c9/Mini-Obelisk.png"
       },
       {
        "id": "Farm Computer",
        "name": "Farm Computer",
-       "note": "Dwarf Gadget, Battery Pack, Refined Quartz ×10"
+       "note": "Dwarf Gadget, Battery Pack, Refined Quartz ×10",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f8/Farm_Computer.png"
       },
       {
        "id": "Ostrich Incubator",
        "name": "Ostrich Incubator",
-       "note": "Bone Fragment ×50, Hardwood ×50, Cinder Shard ×20"
+       "note": "Bone Fragment ×50, Hardwood ×50, Cinder Shard ×20",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/51/Ostrich_Incubator.png"
       },
       {
        "id": "Geode Crusher",
        "name": "Geode Crusher",
-       "note": "Gold Bar ×2, Stone ×50, Diamond"
+       "note": "Gold Bar ×2, Stone ×50, Diamond",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/02/Geode_Crusher.png"
       },
       {
        "id": "Solar Panel",
        "name": "Solar Panel",
-       "note": "Refined Quartz ×10, Iron Bar ×5, Gold Bar ×5"
+       "note": "Refined Quartz ×10, Iron Bar ×5, Gold Bar ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5d/Solar_Panel.png"
       },
       {
        "id": "Bone Mill",
        "name": "Bone Mill",
-       "note": "Bone Fragment ×10, Clay ×3, Stone ×20"
+       "note": "Bone Fragment ×10, Clay ×3, Stone ×20",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cc/Bone_Mill.png"
       },
       {
        "id": "Thorns Ring",
        "name": "Thorns Ring",
-       "note": "Bone Fragment ×50, Stone ×50, Gold Bar"
+       "note": "Bone Fragment ×50, Stone ×50, Gold Bar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5b/Thorns_Ring.png"
       },
       {
        "id": "Glowstone Ring",
        "name": "Glowstone Ring",
-       "note": "Solar Essence ×5, Iron Bar ×5"
+       "note": "Solar Essence ×5, Iron Bar ×5",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/65/Glowstone_Ring.png"
       },
       {
        "id": "Heavy Tapper",
        "name": "Heavy Tapper",
-       "note": "Hardwood ×30, Radioactive Bar"
+       "note": "Hardwood ×30, Radioactive Bar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0c/Heavy_Tapper.png"
       },
       {
        "id": "Hopper",
        "name": "Hopper",
-       "note": "Hardwood ×10, Iridium Bar, Radioactive Bar"
+       "note": "Hardwood ×10, Iridium Bar, Radioactive Bar",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/81/Hopper.png"
       },
       {
        "id": "Magic Bait",
        "name": "Magic Bait",
-       "note": "Radioactive Ore, Bug Meat ×3"
+       "note": "Radioactive Ore, Bug Meat ×3",
+       "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/58/Magic_Bait.png"
       }
      ]
     }

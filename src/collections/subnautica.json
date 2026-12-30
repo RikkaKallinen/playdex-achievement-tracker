@@ -13,27 +13,32 @@
       {
        "id": "brain-coral",
        "name": "Brain Coral",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/2/21/Brain_Coral.png/revision/latest/scale-to-width-down/64?cb=20190422223843"
       },
       {
        "id": "coral-shell-plate",
        "name": "Coral Shell Plate",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/55/Coral_Shell_Plate_Coral.png/revision/latest/scale-to-width-down/64?cb=20190129045959"
       },
       {
        "id": "earthen-coral-tubes",
        "name": "Earthen Coral Tubes",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/55/Earthen_Coral_Tubes.png/revision/latest/scale-to-width-down/64?cb=20170628151158"
       },
       {
        "id": "giant-coral-tubes",
        "name": "Giant Coral Tubes",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/0/03/Coral_Tube_Fauna.png/revision/latest/scale-to-width-down/64?cb=20170625212812"
       },
       {
        "id": "pyrocoral",
        "name": "Pyrocoral",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/ae/Pyrocoral_Fauna.png/revision/latest/scale-to-width-down/64?cb=20170914003833"
       },
       {
        "id": "table-coral",
@@ -43,7 +48,8 @@
       {
        "id": "tree-mushroom",
        "name": "Tree Mushroom",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/6b/Coral_Tree_Fauna.png/revision/latest/scale-to-width-down/53?cb=20170611192733"
       }
      ]
     },
@@ -53,72 +59,86 @@
       {
        "id": "ampeel",
        "name": "Ampeel",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/4b/Ampeel.png/revision/latest/scale-to-width-down/64?cb=20260501093204"
       },
       {
        "id": "biter",
        "name": "Biter",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/0/00/Biter.png/revision/latest/scale-to-width-down/64?cb=20210806164026"
       },
       {
        "id": "blighter",
        "name": "Blighter",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/1d/Blighter_Fauna.png/revision/latest/scale-to-width-down/64?cb=20170911163742"
       },
       {
        "id": "boneshark",
        "name": "Boneshark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/ba/Boneshark.png/revision/latest/scale-to-width-down/64?cb=20260501093551"
       },
       {
        "id": "crabsnake",
        "name": "Crabsnake",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/e9/Crabsnake.png/revision/latest/scale-to-width-down/64?cb=20260501094716"
       },
       {
        "id": "crabsquid",
        "name": "Crabsquid",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/8b/Crabsquid.png/revision/latest/scale-to-width-down/64?cb=20260501105531"
       },
       {
        "id": "crashfish",
        "name": "Crashfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ef/Crashfish.png/revision/latest/scale-to-width-down/64?cb=20260501094859"
       },
       {
        "id": "lava-lizard",
        "name": "Lava Lizard",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/d/d0/Lava_Lizard.png/revision/latest/scale-to-width-down/64?cb=20190424232847"
       },
       {
        "id": "mesmer",
        "name": "Mesmer",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/b8/Mesmer.png/revision/latest/scale-to-width-down/64?cb=20260501103407"
       },
       {
        "id": "river-prowler",
        "name": "River Prowler",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/b3/River_Prowler_Fauna.png/revision/latest/scale-to-width-down/64?cb=20170617165437"
       },
       {
        "id": "sand-shark",
        "name": "Sand Shark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/95/Sand_Shark.png/revision/latest/scale-to-width-down/64?cb=20190424232841"
       },
       {
        "id": "stalker",
        "name": "Stalker",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/4b/Stalker.png/revision/latest/scale-to-width-down/64?cb=20260501104446"
       },
       {
        "id": "stalker-teeth",
        "name": "Stalker Teeth",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/94/Stalker_Tooth.png/revision/latest/scale-to-width-down/64?cb=20190425035125"
       },
       {
        "id": "warper",
        "name": "Warper",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ed/Warper_Fauna.png/revision/latest/scale-to-width-down/58?cb=20170616171307"
       }
      ]
     },
@@ -133,7 +153,8 @@
       {
        "id": "gargantuan-fossil",
        "name": "Gargantuan Fossil",
-       "note": "Scan Skeletal Remains"
+       "note": "Scan Skeletal Remains",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/6b/Gargantuan_Fossil_Fauna.png/revision/latest/scale-to-width-down/64?cb=20170223033604"
       },
       {
        "id": "mixed-leviathan-fossils",
@@ -143,7 +164,8 @@
       {
        "id": "reaper-leviathan-skeleton",
        "name": "Reaper Leviathan Skeleton",
-       "note": "Scan Reaper Leviathan Skeletal Remains"
+       "note": "Scan Reaper Leviathan Skeletal Remains",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/9c/Reaper_Leviathan_Skeleton.png/revision/latest/scale-to-width-down/64?cb=20170223033615"
       },
       {
        "id": "remains-of-research-specimen",
@@ -158,7 +180,8 @@
       {
        "id": "sea-dragon-leviathan-skeleton",
        "name": "Sea Dragon Leviathan Skeleton",
-       "note": "Scan Sea Dragon Leviathan Skeletal Remains"
+       "note": "Scan Sea Dragon Leviathan Skeletal Remains",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/4c/Sea_Dragon_Leviathan_Skeleton.png/revision/latest/scale-to-width-down/64?cb=20170223033522"
       }
      ]
     },
@@ -168,32 +191,38 @@
       {
        "id": "crimson-ray",
        "name": "Crimson Ray",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/8f/Crimson_Ray.png/revision/latest/scale-to-width-down/64?cb=20210806181726"
       },
       {
        "id": "cuddlefish",
        "name": "Cuddlefish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/c6/Cuddlefish.png/revision/latest/scale-to-width-down/64?cb=20260501105536"
       },
       {
        "id": "gasopod",
        "name": "Gasopod",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/0/06/Gasopod.png/revision/latest/scale-to-width-down/64?cb=20260501105958"
       },
       {
        "id": "ghostray",
        "name": "Ghostray",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/bc/Ghostray.png/revision/latest/scale-to-width-down/64?cb=20210806211929"
       },
       {
        "id": "jellyray",
        "name": "Jellyray",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/ff/Jellyray.png/revision/latest/scale-to-width-down/64?cb=20260501110216"
       },
       {
        "id": "rabbit-ray",
        "name": "Rabbit Ray",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/1e/Rabbit_Ray.png/revision/latest/scale-to-width-down/64?cb=20190424232553"
       },
       {
        "id": "skyray",
@@ -208,72 +237,86 @@
       {
        "id": "bladderfish",
        "name": "Bladderfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/a5/Bladderfish.png/revision/latest/scale-to-width-down/64?cb=20260501093329"
       },
       {
        "id": "boomerang",
        "name": "Boomerang",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/7c/Boomerang.png/revision/latest/scale-to-width-down/64?cb=20260501093602"
       },
       {
        "id": "eyeye",
        "name": "Eyeye",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/2/2f/Eyeye.png/revision/latest/scale-to-width-down/64?cb=20260501102224"
       },
       {
        "id": "garryfish",
        "name": "Garryfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/b3/Garryfish.png/revision/latest/scale-to-width-down/64?cb=20260501102507"
       },
       {
        "id": "holefish",
        "name": "Holefish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/61/Holefish.png/revision/latest/scale-to-width-down/64?cb=20260501102642"
       },
       {
        "id": "hoopfish",
        "name": "Hoopfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/8c/Hoopfish.png/revision/latest/scale-to-width-down/64?cb=20260501110125"
       },
       {
        "id": "hoverfish",
        "name": "Hoverfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/95/Hoverfish.png/revision/latest/scale-to-width-down/64?cb=20260501102655"
       },
       {
        "id": "magmarang",
        "name": "Magmarang",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/68/Magmarang.png/revision/latest/scale-to-width-down/64?cb=20260501103229"
       },
       {
        "id": "oculus",
        "name": "Oculus",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/50/Oculus.png/revision/latest/scale-to-width-down/64?cb=20260501110351"
       },
       {
        "id": "peeper",
        "name": "Peeper",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/f4/Peeper.png/revision/latest/scale-to-width-down/64?cb=20260501103612"
       },
       {
        "id": "red-eyeye",
        "name": "Red Eyeye",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/d/d9/Red_Eyeye.png/revision/latest/scale-to-width-down/64?cb=20190425031214"
       },
       {
        "id": "reginald",
        "name": "Reginald",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/d/d0/Reginald.png/revision/latest/scale-to-width-down/64?cb=20260501103937"
       },
       {
        "id": "spadefish",
        "name": "Spadefish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/f1/Spadefish.png/revision/latest/scale-to-width-down/64?cb=20260501104323"
       },
       {
        "id": "spinefish",
        "name": "Spinefish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/36/Spinefish.png/revision/latest/scale-to-width-down/64?cb=20260501110941"
       }
      ]
     },
@@ -283,37 +326,44 @@
       {
        "id": "ghost-leviathan",
        "name": "Ghost Leviathan",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/e5/Ghost_Leviathan.png/revision/latest/scale-to-width-down/64?cb=20170216032939"
       },
       {
        "id": "ghost-leviathan-juvenile",
        "name": "Ghost Leviathan Juvenile",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/f3/Ghost_Leviathan_Juvenile_Fauna.png/revision/latest/scale-to-width-down/64?cb=20210722010525"
       },
       {
        "id": "reaper-leviathan",
        "name": "Reaper Leviathan",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/eb/Reaper_Leviathan_Fauna.png/revision/latest/scale-to-width-down/64?cb=20191026175551"
       },
       {
        "id": "reefback-leviathan",
        "name": "Reefback Leviathan",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/72/Reefback_Leviathan_Fauna.png/revision/latest/scale-to-width-down/64?cb=20170715180947"
       },
       {
        "id": "sea-dragon-leviathan",
        "name": "Sea Dragon Leviathan",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/a3/Sea_Dragon_Leviathan_Fauna.png/revision/latest/scale-to-width-down/64?cb=20170616174710"
       },
       {
        "id": "sea-emperor-juvenile",
        "name": "Sea Emperor Juvenile",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/86/Sea_Emperor_Leviathan_Juvenile_Fauna.png/revision/latest/scale-to-width-down/64?cb=20170822232017"
       },
       {
        "id": "sea-treader-leviathan",
        "name": "Sea Treader Leviathan",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/d/da/Sea_Treader_Leviathan_Fauna.png/revision/latest/scale-to-width-down/64?cb=20170801235324"
       }
      ]
     },
@@ -323,37 +373,44 @@
       {
        "id": "amoeboid",
        "name": "Amoeboid",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/e0/Amoeboid_Fauna.png/revision/latest/scale-to-width-down/64?cb=20170912205819"
       },
       {
        "id": "ancient-floater",
        "name": "Ancient Floater",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/fd/Ancient_Floater.png/revision/latest/scale-to-width-down/64?cb=20190310203626"
       },
       {
        "id": "bleeder",
        "name": "Bleeder",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/4e/Bleeder.png/revision/latest/scale-to-width-down/64?cb=20210806164333"
       },
       {
        "id": "blood-crawler",
        "name": "Blood Crawler",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/7e/Blood_Crawler.png/revision/latest/scale-to-width-down/64?cb=20210806164459"
       },
       {
        "id": "cave-crawler",
        "name": "Cave Crawler",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/8f/Cave_Crawler.png/revision/latest/scale-to-width-down/64?cb=20210806172306"
       },
       {
        "id": "floater",
        "name": "Floater",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/fa/Floater.png/revision/latest/scale-to-width-down/64?cb=20260501105850"
       },
       {
        "id": "lava-larva",
        "name": "Lava Larva",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/53/Lava_Larva.png/revision/latest/scale-to-width-down/64?cb=20210806230657"
       },
       {
        "id": "rockgrub",
@@ -363,7 +420,8 @@
       {
        "id": "shuttlebug",
        "name": "Shuttlebug",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/7a/Shuttlebug.png/revision/latest/scale-to-width-down/64?cb=20260501110837"
       }
      ]
     },
@@ -373,32 +431,38 @@
       {
        "id": "acid-mushroom",
        "name": "Acid Mushroom",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/ff/Acid_Mushroom.png/revision/latest/scale-to-width-down/64?cb=20190422223319"
       },
       {
        "id": "bloodroot",
        "name": "Bloodroot",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/3a/Bloodroot_Flora.png/revision/latest/scale-to-width-down/44?cb=20170614171221"
       },
       {
        "id": "bloodvine",
        "name": "Bloodvine",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/6c/Bloodvine.png/revision/latest/scale-to-width-down/64?cb=20190422223234"
       },
       {
        "id": "bulbo-tree",
        "name": "Bulbo Tree",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/c3/Bulbo_Tree.png/revision/latest/scale-to-width-down/64?cb=20190424184650"
       },
       {
        "id": "chinese-potato-plant",
        "name": "Chinese Potato Plant",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/cf/Chinese_Potato_Plant.png/revision/latest/scale-to-width-down/64?cb=20190424200310"
       },
       {
        "id": "creepvine",
        "name": "Creepvine",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/cd/Creepvine.png/revision/latest/scale-to-width-down/64?cb=20260501094948"
       },
       {
        "id": "creepvine-seeds",
@@ -408,22 +472,26 @@
       {
        "id": "deep-shroom",
        "name": "Deep Shroom",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/e5/Deep_Shroom.png/revision/latest/scale-to-width-down/64?cb=20190424182819"
       },
       {
        "id": "gel-sack",
        "name": "Gel Sack",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/3f/Gel_Sack.png/revision/latest/scale-to-width-down/64?cb=20190425033504"
       },
       {
        "id": "lantern-tree",
        "name": "Lantern Tree",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/81/Lantern_Tree.png/revision/latest/scale-to-width-down/64?cb=20190424201149"
       },
       {
        "id": "marblemelon-plant",
        "name": "Marblemelon Plant",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/99/Marblemelon_Plant.png/revision/latest/scale-to-width-down/64?cb=20160220174944"
       },
       {
        "id": "sulfur-plant",
@@ -438,37 +506,44 @@
       {
        "id": "fern-palm",
        "name": "Fern Palm",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/fc/Fern_Palm.png/revision/latest/scale-to-width-down/64?cb=20190424200652"
       },
       {
        "id": "grub-basket",
        "name": "Grub Basket",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/73/Grub_Basket.png/revision/latest/scale-to-width-down/64?cb=20190424200803"
       },
       {
        "id": "jaffa-cup",
        "name": "Jaffa Cup",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/a0/Jaffa_Cup.png/revision/latest/scale-to-width-down/64?cb=20190424201101"
       },
       {
        "id": "ming-plant",
        "name": "Ming Plant",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/94/Ming_Plant.png/revision/latest/scale-to-width-down/64?cb=20190424201354"
       },
       {
        "id": "pink-cap",
        "name": "Pink Cap",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/f5/Pink_Cap.png/revision/latest/scale-to-width-down/64?cb=20190424185140"
       },
       {
        "id": "speckled-rattler",
        "name": "Speckled Rattler",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/82/Speckled_Rattler.png/revision/latest/scale-to-width-down/64?cb=20190424184931"
       },
       {
        "id": "voxel-shrub",
        "name": "Voxel Shrub",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/99/Voxel_Shrub.png/revision/latest/scale-to-width-down/64?cb=20190424185204"
       }
      ]
     },
@@ -478,137 +553,164 @@
       {
        "id": "anchor-pods",
        "name": "Anchor Pods",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/4d/Anchor_Pods_Flora.png/revision/latest/scale-to-width-down/64?cb=20170709214032"
       },
       {
        "id": "blue-palm",
        "name": "Blue Palm",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/f4/Blue_Palm.png/revision/latest/scale-to-width-down/64?cb=20190422223826"
       },
       {
        "id": "brine-lily",
        "name": "Brine Lily",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/40/Brine_Lily_Flora.png/revision/latest/scale-to-width-down/64?cb=20170913205511"
       },
       {
        "id": "bulb-bush",
        "name": "Bulb Bush",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/d/d9/Bulb_Bush_Flora.png/revision/latest/scale-to-width-down/64?cb=20170913193320"
       },
       {
        "id": "cave-bush",
        "name": "Cave Bush",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/15/Cave_Bush.png/revision/latest/scale-to-width-down/64?cb=20190422223933"
       },
       {
        "id": "crab-claw-kelp",
        "name": "Crab Claw Kelp",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/94/Crab_Claw_Kelp_Flora.png/revision/latest/scale-to-width-down/64?cb=20170912210049"
       },
       {
        "id": "drooping-stingers",
        "name": "Drooping Stingers",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/6f/Drooping_Stingers_Flora.png/revision/latest/scale-to-width-down/64?cb=20170911160615"
       },
       {
        "id": "eye-stalk",
        "name": "Eye Stalk",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/48/Eye_Stalk.png/revision/latest/scale-to-width-down/64?cb=20190424183117"
       },
       {
        "id": "furled-papyrus",
        "name": "Furled Papyrus",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/a8/Furled_Papyrus.png/revision/latest/scale-to-width-down/64?cb=20190424183142"
       },
       {
        "id": "gabe-s-feather",
        "name": "Gabe's Feather",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/4c/Gabe%27s_Feather.png/revision/latest/scale-to-width-down/64?cb=20190424183201"
       },
       {
        "id": "ghost-weed",
        "name": "Ghost Weed",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/6a/Ghost_Weed.png/revision/latest/scale-to-width-down/64?cb=20190424183551"
       },
       {
        "id": "giant-bulb-bush",
        "name": "Giant Bulb Bush",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/1d/Giant_Bulb_Bush.png/revision/latest/scale-to-width-down/64?cb=20171002000613"
       },
       {
        "id": "giant-cove-tree",
        "name": "Giant Cove Tree",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/0/07/Giant_Cove_Tree_Flora.png/revision/latest/scale-to-width-down/64?cb=20170709212849"
       },
       {
        "id": "jellyshroom",
        "name": "Jellyshroom",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/d/d7/Jellyshroom.png/revision/latest/scale-to-width-down/64?cb=20260501102926"
       },
       {
        "id": "membrain-tree",
        "name": "Membrain Tree",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/af/Membrain_Tree.png/revision/latest/scale-to-width-down/64?cb=20190424183706"
       },
       {
        "id": "pygmy-fan",
        "name": "Pygmy Fan",
-       "note": "Scan Pygmy Fan or Pygmy Fan Cluster"
+       "note": "Scan Pygmy Fan or Pygmy Fan Cluster",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/a6/Pygmy_Fan.png/revision/latest/scale-to-width-down/64?cb=20190424182907"
       },
       {
        "id": "redwort",
        "name": "Redwort",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ef/Redwort.png/revision/latest/scale-to-width-down/64?cb=20260501103932"
       },
       {
        "id": "regress-shell",
        "name": "Regress Shell",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/61/Regress_Shell.png/revision/latest/scale-to-width-down/64?cb=20190424183952"
       },
       {
        "id": "rouge-cradle",
        "name": "Rouge Cradle",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/58/Rouge_Cradle.png/revision/latest/scale-to-width-down/64?cb=20190424184103"
       },
       {
        "id": "sea-crown",
        "name": "Sea Crown",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/ba/Sea_Crown.png/revision/latest/scale-to-width-down/64?cb=20190424184319"
       },
       {
        "id": "spiked-horn-grass",
        "name": "Spiked Horn Grass",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/9c/Spiked_Horn_Grass.png/revision/latest/scale-to-width-down/64?cb=20190424184357"
       },
       {
        "id": "spotted-dockleaf",
        "name": "Spotted Dockleaf",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/8/8e/Spotted_Dockleaf.png/revision/latest/scale-to-width-down/64?cb=20190424184418"
       },
       {
        "id": "tiger-plant",
        "name": "Tiger Plant",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ed/Tiger_Plant.png/revision/latest/scale-to-width-down/64?cb=20190424184211"
       },
       {
        "id": "tree-leech",
        "name": "Tree Leech",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/98/Tree_Leech_Flora.png/revision/latest/scale-to-width-down/64?cb=20150920181722"
       },
       {
        "id": "veined-nettle",
        "name": "Veined Nettle",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/33/Veined_Nettle.png/revision/latest/scale-to-width-down/64?cb=20190424183328"
       },
       {
        "id": "violet-beau",
        "name": "Violet Beau",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/b8/Violet_Beau.png/revision/latest/scale-to-width-down/64?cb=20190424184228"
       },
       {
        "id": "writhing-weed",
        "name": "Writhing Weed",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/c5/Writhing_Weed.png/revision/latest/scale-to-width-down/64?cb=20260501105132"
       }
      ]
     }
@@ -630,62 +732,74 @@
       {
        "id": "creature-decoy",
        "name": "Creature Decoy",
-       "note": "Unlock Creature Decoy Blueprint"
+       "note": "Unlock Creature Decoy Blueprint",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/0/08/Creature_Decoy.png/revision/latest/scale-to-width-down/64?cb=20190425010239"
       },
       {
        "id": "handheld-scanner",
        "name": "Handheld Scanner",
-       "note": "Unlocked by default"
+       "note": "Unlocked by default",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/40/Scanner_%28BZ%29.png/revision/latest/scale-to-width-down/64?cb=20210807025016"
       },
       {
        "id": "laser-cutter",
        "name": "Laser Cutter",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/33/Laser_Cutter.png/revision/latest/scale-to-width-down/64?cb=20190425040317"
       },
       {
        "id": "light-stick",
        "name": "Light Stick",
-       "note": "Scan Light Stick Fragments"
+       "note": "Scan Light Stick Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/ad/LED_Light.png/revision/latest/scale-to-width-down/64?cb=20190425040323"
       },
       {
        "id": "propulsion-cannon",
        "name": "Propulsion Cannon",
-       "note": "Scan Propulsion Cannon Fragments"
+       "note": "Scan Propulsion Cannon Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/63/Propulsion_Cannon.png/revision/latest/scale-to-width-down/64?cb=20190425040434"
       },
       {
        "id": "radiation-suit",
        "name": "Radiation Suit",
-       "note": "Unlock Radiation Suit Blueprint"
+       "note": "Unlock Radiation Suit Blueprint",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/3f/Radiation_Suit.png/revision/latest/scale-to-width-down/64?cb=20190425024333"
       },
       {
        "id": "reinforced-dive-suit",
        "name": "Reinforced Dive Suit",
-       "note": "Unlock Reinforced Dive Suit Blueprint"
+       "note": "Unlock Reinforced Dive Suit Blueprint",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/2/29/Reinforced_Dive_Suit.png/revision/latest/scale-to-width-down/64?cb=20190425024420"
       },
       {
        "id": "repair-tool",
        "name": "Repair Tool",
-       "note": "Unlocked by default"
+       "note": "Unlocked by default",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ea/Repair_Tool.png/revision/latest/scale-to-width-down/64?cb=20190425040419"
       },
       {
        "id": "repulsion-cannon",
        "name": "Repulsion Cannon",
-       "note": "Unlock Repulsion Cannon Blueprint"
+       "note": "Unlock Repulsion Cannon Blueprint",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/7/7a/Repulsion_Cannon.png/revision/latest/scale-to-width-down/64?cb=20190425040504"
       },
       {
        "id": "stasis-rifle",
        "name": "Stasis Rifle",
-       "note": "Scan Stasis Rifle Fragments"
+       "note": "Scan Stasis Rifle Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/c/c1/Stasis_Rifle.png/revision/latest/scale-to-width-down/64?cb=20190425040618"
       },
       {
        "id": "water-filtration-suit",
        "name": "Water Filtration Suit",
-       "note": "Unlock Water Filtration Suit Blueprint"
+       "note": "Unlock Water Filtration Suit Blueprint",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/4/42/Water_Filtration_Suit.png/revision/latest/scale-to-width-down/64?cb=20190425030351"
       },
       {
        "id": "time-capsule",
        "name": "Time Capsule",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/11/Time_Capsule.png/revision/latest/scale-to-width-down/64?cb=20190107182906"
       }
      ]
     },
@@ -695,12 +809,14 @@
       {
        "id": "alien-containment",
        "name": "Alien Containment",
-       "note": "Unlock Blueprint or Scan Alien Containment"
+       "note": "Unlock Blueprint or Scan Alien Containment",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/63/Alien_Containment.png/revision/latest/scale-to-width-down/64?cb=20190425043809"
       },
       {
        "id": "aquarium",
        "name": "Aquarium",
-       "note": "Unlocked by default"
+       "note": "Unlocked by default",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/e1/Aquarium.png/revision/latest/scale-to-width-down/64?cb=20260501105354"
       },
       {
        "id": "bulkhead-door",
@@ -710,37 +826,44 @@
       {
        "id": "exterior-growbed",
        "name": "Exterior Growbed",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/e/ed/Exterior_Growbed.png/revision/latest/scale-to-width-down/64?cb=20190425043519"
       },
       {
        "id": "fabricator",
        "name": "Fabricator",
-       "note": "Unlocked by default"
+       "note": "Unlocked by default",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/66/Fabricator.png/revision/latest/scale-to-width-down/64?cb=20260501102309"
       },
       {
        "id": "floodlight",
        "name": "Floodlight",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/1b/Floodlight.png/revision/latest/scale-to-width-down/64?cb=20260501102410"
       },
       {
        "id": "habitat-builder",
        "name": "Habitat Builder",
-       "note": "Unlocked by default"
+       "note": "Unlocked by default",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/5c/Habitat_Builder.png/revision/latest/scale-to-width-down/64?cb=20190425040309"
       },
       {
        "id": "interior-growbed",
        "name": "Interior Growbed",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/5b/Indoor_Growbed.png/revision/latest/scale-to-width-down/64?cb=20190425044234"
       },
       {
        "id": "modification-station",
        "name": "Modification Station",
-       "note": "Scan Modification Station Fragments"
+       "note": "Scan Modification Station Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/6d/Modification_Station.png/revision/latest/scale-to-width-down/64?cb=20190425044252"
       },
       {
        "id": "moonpool",
        "name": "Moonpool",
-       "note": "Scan Moonpool Fragments"
+       "note": "Scan Moonpool Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/39/Moon_Pool.png/revision/latest/scale-to-width-down/64?cb=20190425043245"
       },
       {
        "id": "planter-pots",
@@ -750,17 +873,20 @@
       {
        "id": "scanner-room",
        "name": "Scanner Room",
-       "note": "Scan Scanner Room Fragments"
+       "note": "Scan Scanner Room Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/b/bf/Scanner_Room.png/revision/latest/scale-to-width-down/64?cb=20190425043304"
       },
       {
        "id": "spotlight",
        "name": "Spotlight",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/32/Spotlight.png/revision/latest/scale-to-width-down/64?cb=20260501104407"
       },
       {
        "id": "water-filtration-machine",
        "name": "Water Filtration Machine",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/f3/Water_Filtration_Machine.png/revision/latest/scale-to-width-down/64?cb=20190425043850"
       }
      ]
     },
@@ -770,22 +896,26 @@
       {
        "id": "bioreactor",
        "name": "Bioreactor",
-       "note": "Scan Bioreactor Fragments"
+       "note": "Scan Bioreactor Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/1/1e/Bioreactor.png/revision/latest/scale-to-width-down/64?cb=20260501105432"
       },
       {
        "id": "nuclear-reactor",
        "name": "Nuclear Reactor",
-       "note": "Scan Nuclear Reactor Fragments"
+       "note": "Scan Nuclear Reactor Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/9/99/Nuclear_Reactor.png/revision/latest/scale-to-width-down/64?cb=20190425043844"
       },
       {
        "id": "solar-panel",
        "name": "Solar Panel",
-       "note": "Unlocked by default"
+       "note": "Unlocked by default",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/5/5d/Solar_Panel.png/revision/latest/scale-to-width-down/64?cb=20190425043550"
       },
       {
        "id": "thermal-plant",
        "name": "Thermal Plant",
-       "note": "Scan Thermal Plant Fragments"
+       "note": "Scan Thermal Plant Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/a2/Thermal_Plant.png/revision/latest/scale-to-width-down/64?cb=20190425043605"
       }
      ]
     },
@@ -795,37 +925,44 @@
       {
        "id": "cyclops",
        "name": "Cyclops",
-       "note": "Scan Cyclops Fragments"
+       "note": "Scan Cyclops Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/a/a9/Cyclops.png/revision/latest/scale-to-width-down/64?cb=20260501101900"
       },
       {
        "id": "mobile-vehicle-bay",
        "name": "Mobile Vehicle Bay",
-       "note": "Scan Mobile Vehicle Bay Fragments"
+       "note": "Scan Mobile Vehicle Bay Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/30/Mobile_Vehicle_Bay.png/revision/latest/scale-to-width-down/64?cb=20190425010636"
       },
       {
        "id": "neptune-escape-rocket",
        "name": "Neptune Escape Rocket",
-       "note": "Unlock Neptune Escape Rocket Blueprint"
+       "note": "Unlock Neptune Escape Rocket Blueprint",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/2/27/NeptuneEscapePlatform.png/revision/latest/scale-to-width-down/64?cb=20190806083322"
       },
       {
        "id": "prawn-suit-mk-iii",
        "name": "Prawn Suit (Mk.III)",
-       "note": "Scan Prawn Suit Fragments"
+       "note": "Scan Prawn Suit Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/f/f1/Prawn_Suit_%28BZ%29.png/revision/latest/scale-to-width-down/64?cb=20210807012442"
       },
       {
        "id": "seaglide",
        "name": "Seaglide",
-       "note": "Scan Seaglide Fragments"
+       "note": "Scan Seaglide Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/6/6a/Seaglide.png/revision/latest/scale-to-width-down/64?cb=20260501104143"
       },
       {
        "id": "seamoth",
        "name": "Seamoth",
-       "note": "Scan Seamoth Fragments"
+       "note": "Scan Seamoth Fragments",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/d/d6/Seamoth.png/revision/latest/scale-to-width-down/64?cb=20260501110814"
       },
       {
        "id": "vehicle-upgrade-console",
        "name": "Vehicle Upgrade Console",
-       "note": "Unlock Vehicle Upgrade Console Blueprint"
+       "note": "Unlock Vehicle Upgrade Console Blueprint",
+       "image": "https://static.wikia.nocookie.net/subnautica/images/3/39/Vehicle_Upgrade_Console.png/revision/latest/scale-to-width-down/64?cb=20170626154816"
       }
      ]
     }

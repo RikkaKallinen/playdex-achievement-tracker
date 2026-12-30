@@ -15,402 +15,482 @@
       {
        "id": "bitterling",
        "name": "Bitterling",
-       "note": "River · Tiny shadow"
+       "note": "River · Tiny shadow",
+       "image": "https://dodo.ac/np/images/4/4d/Bitterling_NH_Icon.png"
       },
       {
        "id": "pale-chub",
        "name": "Pale chub",
-       "note": "River · Tiny shadow"
+       "note": "River · Tiny shadow",
+       "image": "https://dodo.ac/np/images/e/e2/Pale_Chub_NH_Icon.png"
       },
       {
        "id": "crucian-carp",
        "name": "Crucian carp",
-       "note": "River · Small shadow"
+       "note": "River · Small shadow",
+       "image": "https://dodo.ac/np/images/f/f2/Crucian_Carp_NH_Icon.png"
       },
       {
        "id": "dace",
        "name": "Dace",
-       "note": "River · Medium shadow"
+       "note": "River · Medium shadow",
+       "image": "https://dodo.ac/np/images/d/db/Dace_NH_Icon.png"
       },
       {
        "id": "carp",
        "name": "Carp",
-       "note": "Pond · Large shadow"
+       "note": "Pond · Large shadow",
+       "image": "https://dodo.ac/np/images/5/5d/Carp_NH_Icon.png"
       },
       {
        "id": "koi",
        "name": "Koi",
-       "note": "Pond · Large shadow"
+       "note": "Pond · Large shadow",
+       "image": "https://dodo.ac/np/images/2/2d/Koi_NH_Icon.png"
       },
       {
        "id": "goldfish",
        "name": "Goldfish",
-       "note": "Pond · Tiny shadow"
+       "note": "Pond · Tiny shadow",
+       "image": "https://dodo.ac/np/images/7/71/Goldfish_NH_Icon.png"
       },
       {
        "id": "pop-eyed-goldfish",
        "name": "Pop-eyed goldfish",
-       "note": "Pond · Tiny shadow"
+       "note": "Pond · Tiny shadow",
+       "image": "https://dodo.ac/np/images/8/8a/Pop-Eyed_Goldfish_NH.png"
       },
       {
        "id": "ranchu-goldfish",
        "name": "Ranchu goldfish",
-       "note": "Pond · Small shadow"
+       "note": "Pond · Small shadow",
+       "image": "https://dodo.ac/np/images/3/35/Ranchu_Goldfish_NH_Icon.png"
       },
       {
        "id": "killifish",
        "name": "Killifish",
-       "note": "Pond · Tiny shadow"
+       "note": "Pond · Tiny shadow",
+       "image": "https://dodo.ac/np/images/e/ea/Killifish_NH_Icon.png"
       },
       {
        "id": "crawfish",
        "name": "Crawfish",
-       "note": "Pond · Small shadow"
+       "note": "Pond · Small shadow",
+       "image": "https://dodo.ac/np/images/9/96/Crawfish_NH_Icon.png"
       },
       {
        "id": "soft-shelled-turtle",
        "name": "Soft-shelled turtle",
-       "note": "River · Large shadow"
+       "note": "River · Large shadow",
+       "image": "https://dodo.ac/np/images/9/98/Soft-Shelled_Turtle_NH.png"
       },
       {
        "id": "snapping-turtle",
        "name": "Snapping turtle",
-       "note": "River · Large shadow"
+       "note": "River · Large shadow",
+       "image": "https://dodo.ac/np/images/b/b1/Snapping_Turtle_NH_Icon.png"
       },
       {
        "id": "tadpole",
        "name": "Tadpole",
-       "note": "Pond · Tiny shadow"
+       "note": "Pond · Tiny shadow",
+       "image": "https://dodo.ac/np/images/b/bb/Tadpole_NH_Icon.png"
       },
       {
        "id": "frog",
        "name": "Frog",
-       "note": "Pond · Small shadow"
+       "note": "Pond · Small shadow",
+       "image": "https://dodo.ac/np/images/2/2f/Frog_NH_Icon.png"
       },
       {
        "id": "freshwater-goby",
        "name": "Freshwater goby",
-       "note": "River · Small shadow"
+       "note": "River · Small shadow",
+       "image": "https://dodo.ac/np/images/e/ec/Freshwater_Goby_NH_Icon.png"
       },
       {
        "id": "loach",
        "name": "Loach",
-       "note": "River · Small shadow"
+       "note": "River · Small shadow",
+       "image": "https://dodo.ac/np/images/a/a5/Loach_NH_Icon.png"
       },
       {
        "id": "catfish",
        "name": "Catfish",
-       "note": "Pond · Large shadow"
+       "note": "Pond · Large shadow",
+       "image": "https://dodo.ac/np/images/0/0d/Catfish_NH_Icon.png"
       },
       {
        "id": "giant-snakehead",
        "name": "Giant snakehead",
-       "note": "Pond · Large shadow"
+       "note": "Pond · Large shadow",
+       "image": "https://dodo.ac/np/images/5/50/Giant_Snakehead_NH_Icon.png"
       },
       {
        "id": "bluegill",
        "name": "Bluegill",
-       "note": "River · Small shadow"
+       "note": "River · Small shadow",
+       "image": "https://dodo.ac/np/images/0/0c/Bluegill_NH_Icon.png"
       },
       {
        "id": "yellow-perch",
        "name": "Yellow perch",
-       "note": "River · Medium shadow"
+       "note": "River · Medium shadow",
+       "image": "https://dodo.ac/np/images/6/67/Yellow_Perch_NH_Icon.png"
       },
       {
        "id": "black-bass",
        "name": "Black bass",
-       "note": "River · Large shadow"
+       "note": "River · Large shadow",
+       "image": "https://dodo.ac/np/images/0/00/Black_Bass_NH_Icon.png"
       },
       {
        "id": "tilapia",
        "name": "Tilapia",
-       "note": "River · Medium shadow"
+       "note": "River · Medium shadow",
+       "image": "https://dodo.ac/np/images/e/ef/Tilapia_NH_Icon.png"
       },
       {
        "id": "pike",
        "name": "Pike",
-       "note": "River · Very large shadow"
+       "note": "River · Very large shadow",
+       "image": "https://dodo.ac/np/images/9/9f/Pike_NH_Icon.png"
       },
       {
        "id": "pond-smelt",
        "name": "Pond smelt",
-       "note": "River · Small shadow"
+       "note": "River · Small shadow",
+       "image": "https://dodo.ac/np/images/0/0f/Pond_Smelt_NH_Icon.png"
       },
       {
        "id": "sweetfish",
        "name": "Sweetfish",
-       "note": "River · Medium shadow"
+       "note": "River · Medium shadow",
+       "image": "https://dodo.ac/np/images/6/6a/Sweetfish_NH_Icon.png"
       },
       {
        "id": "cherry-salmon",
        "name": "Cherry salmon",
-       "note": "River (clifftop) · Medium shadow"
+       "note": "River (clifftop) · Medium shadow",
+       "image": "https://dodo.ac/np/images/d/db/Cherry_Salmon_NH_Icon.png"
       },
       {
        "id": "char",
        "name": "Char",
-       "note": "River (clifftop) · Medium shadow"
+       "note": "River (clifftop) · Medium shadow",
+       "image": "https://dodo.ac/np/images/8/80/Char_NH_Icon.png"
       },
       {
        "id": "golden-trout",
        "name": "Golden trout",
-       "note": "River (clifftop) · Medium shadow"
+       "note": "River (clifftop) · Medium shadow",
+       "image": "https://dodo.ac/np/images/f/fc/Golden_Trout_NH_Icon.png"
       },
       {
        "id": "stringfish",
        "name": "Stringfish",
-       "note": "River (clifftop) · Very large shadow"
+       "note": "River (clifftop) · Very large shadow",
+       "image": "https://dodo.ac/np/images/e/eb/Stringfish_NH_Icon.png"
       },
       {
        "id": "salmon",
        "name": "Salmon",
-       "note": "River (mouth) · Large shadow"
+       "note": "River (mouth) · Large shadow",
+       "image": "https://dodo.ac/np/images/c/ca/Salmon_NH_Icon.png"
       },
       {
        "id": "king-salmon",
        "name": "King salmon",
-       "note": "River (mouth) · Very large shadow"
+       "note": "River (mouth) · Very large shadow",
+       "image": "https://dodo.ac/np/images/e/e1/King_Salmon_NH_Icon.png"
       },
       {
        "id": "mitten-crab",
        "name": "Mitten crab",
-       "note": "River · Small shadow"
+       "note": "River · Small shadow",
+       "image": "https://dodo.ac/np/images/9/9d/Mitten_Crab_NH_Icon.png"
       },
       {
        "id": "guppy",
        "name": "Guppy",
-       "note": "River · Tiny shadow"
+       "note": "River · Tiny shadow",
+       "image": "https://dodo.ac/np/images/3/38/Guppy_NH_Icon.png"
       },
       {
        "id": "nibble-fish",
        "name": "Nibble fish",
-       "note": "River · Tiny shadow"
+       "note": "River · Tiny shadow",
+       "image": "https://dodo.ac/np/images/0/0b/Nibble_Fish_NH_Icon.png"
       },
       {
        "id": "angelfish",
        "name": "Angelfish",
-       "note": "River · Small shadow"
+       "note": "River · Small shadow",
+       "image": "https://dodo.ac/np/images/c/cd/Angelfish_NH_Icon.png"
       },
       {
        "id": "betta",
        "name": "Betta",
-       "note": "River · Small shadow"
+       "note": "River · Small shadow",
+       "image": "https://dodo.ac/np/images/0/0b/Betta_NH_Icon.png"
       },
       {
        "id": "neon-tetra",
        "name": "Neon tetra",
-       "note": "River · Tiny shadow"
+       "note": "River · Tiny shadow",
+       "image": "https://dodo.ac/np/images/4/42/Neon_Tetra_NH_Icon.png"
       },
       {
        "id": "rainbowfish",
        "name": "Rainbowfish",
-       "note": "River · Tiny shadow"
+       "note": "River · Tiny shadow",
+       "image": "https://dodo.ac/np/images/e/e7/Rainbowfish_NH_Icon.png"
       },
       {
        "id": "piranha",
        "name": "Piranha",
-       "note": "River · Small shadow"
+       "note": "River · Small shadow",
+       "image": "https://dodo.ac/np/images/c/c6/Piranha_NH_Icon.png"
       },
       {
        "id": "arowana",
        "name": "Arowana",
-       "note": "River · Large shadow"
+       "note": "River · Large shadow",
+       "image": "https://dodo.ac/np/images/6/67/Arowana_NH_Icon.png"
       },
       {
        "id": "dorado",
        "name": "Dorado",
-       "note": "River · Very large shadow"
+       "note": "River · Very large shadow",
+       "image": "https://dodo.ac/np/images/f/fe/Dorado_NH_Icon.png"
       },
       {
        "id": "gar",
        "name": "Gar",
-       "note": "Pond · Very large shadow"
+       "note": "Pond · Very large shadow",
+       "image": "https://dodo.ac/np/images/a/a2/Gar_NH_Icon.png"
       },
       {
        "id": "arapaima",
        "name": "Arapaima",
-       "note": "River · Huge shadow"
+       "note": "River · Huge shadow",
+       "image": "https://dodo.ac/np/images/b/b1/Arapaima_NH_Icon.png"
       },
       {
        "id": "saddled-bichir",
        "name": "Saddled bichir",
-       "note": "River · Large shadow"
+       "note": "River · Large shadow",
+       "image": "https://dodo.ac/np/images/4/46/Saddled_Bichir_NH_Icon.png"
       },
       {
        "id": "sturgeon",
        "name": "Sturgeon",
-       "note": "River (mouth) · Huge shadow"
+       "note": "River (mouth) · Huge shadow",
+       "image": "https://dodo.ac/np/images/9/91/Sturgeon_NH_Icon.png"
       },
       {
        "id": "sea-butterfly",
        "name": "Sea butterfly",
-       "note": "Sea · Tiny shadow"
+       "note": "Sea · Tiny shadow",
+       "image": "https://dodo.ac/np/images/f/f7/Sea_Butterfly_NH_Icon.png"
       },
       {
        "id": "sea-horse",
        "name": "Sea horse",
-       "note": "Sea · Tiny shadow"
+       "note": "Sea · Tiny shadow",
+       "image": "https://dodo.ac/np/images/d/dc/Sea_Horse_NH_Icon.png"
       },
       {
        "id": "clown-fish",
        "name": "Clown fish",
-       "note": "Sea · Tiny shadow"
+       "note": "Sea · Tiny shadow",
+       "image": "https://dodo.ac/np/images/4/4f/Clown_Fish_NH_Icon.png"
       },
       {
        "id": "surgeonfish",
        "name": "Surgeonfish",
-       "note": "Sea · Small shadow"
+       "note": "Sea · Small shadow",
+       "image": "https://dodo.ac/np/images/c/cb/Surgeonfish_NH_Icon.png"
       },
       {
        "id": "butterfly-fish",
        "name": "Butterfly fish",
-       "note": "Sea · Small shadow"
+       "note": "Sea · Small shadow",
+       "image": "https://dodo.ac/np/images/4/47/Butterfly_Fish_NH_Icon.png"
       },
       {
        "id": "napoleonfish",
        "name": "Napoleonfish",
-       "note": "Sea · Huge shadow"
+       "note": "Sea · Huge shadow",
+       "image": "https://dodo.ac/np/images/3/30/Napoleonfish_NH_Icon.png"
       },
       {
        "id": "zebra-turkeyfish",
        "name": "Zebra turkeyfish",
-       "note": "Sea · Medium shadow"
+       "note": "Sea · Medium shadow",
+       "image": "https://dodo.ac/np/images/8/85/Zebra_Turkeyfish_NH_Icon.png"
       },
       {
        "id": "blowfish",
        "name": "Blowfish",
-       "note": "Sea · Medium shadow"
+       "note": "Sea · Medium shadow",
+       "image": "https://dodo.ac/np/images/9/95/Blowfish_NH_Icon.png"
       },
       {
        "id": "puffer-fish",
        "name": "Puffer fish",
-       "note": "Sea · Medium shadow"
+       "note": "Sea · Medium shadow",
+       "image": "https://dodo.ac/np/images/e/ee/Puffer_Fish_NH_Icon.png"
       },
       {
        "id": "anchovy",
        "name": "Anchovy",
-       "note": "Sea · Small shadow"
+       "note": "Sea · Small shadow",
+       "image": "https://dodo.ac/np/images/8/81/Anchovy_NH_Villager_Icon.png"
       },
       {
        "id": "horse-mackerel",
        "name": "Horse mackerel",
-       "note": "Sea · Small shadow"
+       "note": "Sea · Small shadow",
+       "image": "https://dodo.ac/np/images/a/a3/Horse_Mackerel_NH_Icon.png"
       },
       {
        "id": "barred-knifejaw",
        "name": "Barred knifejaw",
-       "note": "Sea · Medium shadow"
+       "note": "Sea · Medium shadow",
+       "image": "https://dodo.ac/np/images/d/d5/Barred_Knifejaw_NH_Icon.png"
       },
       {
        "id": "sea-bass",
        "name": "Sea bass",
-       "note": "Sea · Very large shadow"
+       "note": "Sea · Very large shadow",
+       "image": "https://dodo.ac/np/images/7/7f/Sea_Bass_NH_Icon.png"
       },
       {
        "id": "red-snapper",
        "name": "Red snapper",
-       "note": "Sea · Large shadow"
+       "note": "Sea · Large shadow",
+       "image": "https://dodo.ac/np/images/c/c1/Red_Snapper_NH_Icon.png"
       },
       {
        "id": "dab",
        "name": "Dab",
-       "note": "Sea · Medium shadow"
+       "note": "Sea · Medium shadow",
+       "image": "https://dodo.ac/np/images/1/1f/Dab_NH_Icon.png"
       },
       {
        "id": "olive-flounder",
        "name": "Olive flounder",
-       "note": "Sea · Very large shadow"
+       "note": "Sea · Very large shadow",
+       "image": "https://dodo.ac/np/images/b/b3/Olive_Flounder_NH_Icon.png"
       },
       {
        "id": "squid",
        "name": "Squid",
-       "note": "Sea · Medium shadow"
+       "note": "Sea · Medium shadow",
+       "image": "https://dodo.ac/np/images/b/bf/Squid_NH_Icon.png"
       },
       {
        "id": "moray-eel",
        "name": "Moray eel",
-       "note": "Sea · Long shadow"
+       "note": "Sea · Long shadow",
+       "image": "https://dodo.ac/np/images/3/3e/Moray_Eel_NH_Icon.png"
       },
       {
        "id": "ribbon-eel",
        "name": "Ribbon eel",
-       "note": "Sea · Long shadow"
+       "note": "Sea · Long shadow",
+       "image": "https://dodo.ac/np/images/2/26/Ribbon_Eel_NH_Icon.png"
       },
       {
        "id": "tuna",
        "name": "Tuna",
-       "note": "Pier · Huge shadow"
+       "note": "Pier · Huge shadow",
+       "image": "https://dodo.ac/np/images/4/4b/Tuna_NH_Icon.png"
       },
       {
        "id": "blue-marlin",
        "name": "Blue marlin",
-       "note": "Pier · Huge shadow"
+       "note": "Pier · Huge shadow",
+       "image": "https://dodo.ac/np/images/2/2a/Blue_Marlin_NH_Icon.png"
       },
       {
        "id": "giant-trevally",
        "name": "Giant trevally",
-       "note": "Pier · Very large shadow"
+       "note": "Pier · Very large shadow",
+       "image": "https://dodo.ac/np/images/1/17/Giant_Trevally_NH_Icon.png"
       },
       {
        "id": "mahi-mahi",
        "name": "Mahi-mahi",
-       "note": "Pier · Very large shadow"
+       "note": "Pier · Very large shadow",
+       "image": "https://dodo.ac/np/images/c/ce/Mahi-Mahi_NH.png"
       },
       {
        "id": "ocean-sunfish",
        "name": "Ocean sunfish",
-       "note": "Sea · Very large (finned) shadow"
+       "note": "Sea · Very large (finned) shadow",
+       "image": "https://dodo.ac/np/images/e/eb/Ocean_Sunfish_NH_Icon.png"
       },
       {
        "id": "ray",
        "name": "Ray",
-       "note": "Sea · Very large shadow"
+       "note": "Sea · Very large shadow",
+       "image": "https://dodo.ac/np/images/9/9b/Ray_NH_Icon.png"
       },
       {
        "id": "saw-shark",
        "name": "Saw shark",
-       "note": "Sea · Very large (finned) shadow"
+       "note": "Sea · Very large (finned) shadow",
+       "image": "https://dodo.ac/np/images/4/45/Saw_Shark_NH_Icon.png"
       },
       {
        "id": "hammerhead-shark",
        "name": "Hammerhead shark",
-       "note": "Sea · Very large (finned) shadow"
+       "note": "Sea · Very large (finned) shadow",
+       "image": "https://dodo.ac/np/images/e/ec/Hammerhead_Shark_NH_Icon.png"
       },
       {
        "id": "great-white-shark",
        "name": "Great white shark",
-       "note": "Sea · Very large (finned) shadow"
+       "note": "Sea · Very large (finned) shadow",
+       "image": "https://dodo.ac/np/images/2/20/Great_White_Shark_NH_Icon.png"
       },
       {
        "id": "whale-shark",
        "name": "Whale shark",
-       "note": "Sea · Very large (finned) shadow"
+       "note": "Sea · Very large (finned) shadow",
+       "image": "https://dodo.ac/np/images/4/4f/Whale_Shark_NH_Icon.png"
       },
       {
        "id": "suckerfish",
        "name": "Suckerfish",
-       "note": "Sea · Very large (finned) shadow"
+       "note": "Sea · Very large (finned) shadow",
+       "image": "https://dodo.ac/np/images/d/de/Suckerfish_NH_Icon.png"
       },
       {
        "id": "football-fish",
        "name": "Football fish",
-       "note": "Sea · Large shadow"
+       "note": "Sea · Large shadow",
+       "image": "https://dodo.ac/np/images/3/34/Football_Fish_NH_Icon.png"
       },
       {
        "id": "oarfish",
        "name": "Oarfish",
-       "note": "Sea · Huge shadow"
+       "note": "Sea · Huge shadow",
+       "image": "https://dodo.ac/np/images/5/50/Oarfish_NH_Icon.png"
       },
       {
        "id": "barreleye",
        "name": "Barreleye",
-       "note": "Sea · Small shadow"
+       "note": "Sea · Small shadow",
+       "image": "https://dodo.ac/np/images/e/e0/Barreleye_NH_Icon.png"
       },
       {
        "id": "coelacanth",
        "name": "Coelacanth",
-       "note": "Sea (raining) · Huge shadow"
+       "note": "Sea (raining) · Huge shadow",
+       "image": "https://dodo.ac/np/images/4/45/Coelacanth_NH_Icon.png"
       }
      ]
     }
@@ -429,402 +509,482 @@
       {
        "id": "common-butterfly",
        "name": "Common butterfly",
-       "note": "Flying · Any except rain"
+       "note": "Flying · Any except rain",
+       "image": "https://dodo.ac/np/images/f/f8/Common_Butterfly_NH_Icon.png"
       },
       {
        "id": "yellow-butterfly",
        "name": "Yellow butterfly",
-       "note": "Flying · Any except rain"
+       "note": "Flying · Any except rain",
+       "image": "https://dodo.ac/np/images/4/43/Yellow_Butterfly_NH_Icon.png"
       },
       {
        "id": "tiger-butterfly",
        "name": "Tiger butterfly",
-       "note": "Flying · Any except rain"
+       "note": "Flying · Any except rain",
+       "image": "https://dodo.ac/np/images/b/b6/Tiger_Butterfly_NH_Icon.png"
       },
       {
        "id": "peacock-butterfly",
        "name": "Peacock butterfly",
-       "note": "Flying near blue, purple, and black flowers · Any except rain"
+       "note": "Flying near blue, purple, and black flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/7/77/Peacock_Butterfly_NH_Icon.png"
       },
       {
        "id": "common-bluebottle",
        "name": "Common bluebottle",
-       "note": "Flying · Any except rain"
+       "note": "Flying · Any except rain",
+       "image": "https://dodo.ac/np/images/2/21/Common_Bluebottle_NH_Icon.png"
       },
       {
        "id": "paper-kite-butterfly",
        "name": "Paper kite butterfly",
-       "note": "Flying near flowers · Any except rain"
+       "note": "Flying near flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/9/9e/Paper_Kite_Butterfly_NH_Icon.png"
       },
       {
        "id": "great-purple-emperor",
        "name": "Great purple emperor",
-       "note": "Flying near flowers · Any except rain"
+       "note": "Flying near flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/8/81/Great_Purple_Emperor_NH_Icon.png"
       },
       {
        "id": "monarch-butterfly",
        "name": "Monarch butterfly",
-       "note": "Flying near flowers · Any except rain"
+       "note": "Flying near flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/3/38/Monarch_Butterfly_NH_Icon.png"
       },
       {
        "id": "emperor-butterfly",
        "name": "Emperor butterfly",
-       "note": "Flying near flowers · Any except rain"
+       "note": "Flying near flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/c/cf/Emperor_Butterfly_NH_Icon.png"
       },
       {
        "id": "agrias-butterfly",
        "name": "Agrias butterfly",
-       "note": "Flying near flowers · Any except rain"
+       "note": "Flying near flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/6/60/Agrias_Butterfly_NH_Icon.png"
       },
       {
        "id": "rajah-brooke-s-birdwing",
        "name": "Rajah Brooke's birdwing",
-       "note": "Flying near flowers · Any except rain"
+       "note": "Flying near flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/8/81/Rajah_Brooke%27s_Birdwing_NH_Icon.png"
       },
       {
        "id": "queen-alexandra-s-birdwing",
        "name": "Queen Alexandra's birdwing",
-       "note": "Flying near flowers · Any except rain"
+       "note": "Flying near flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/b/bb/Queen_Alexandra%27s_Birdwing_NH_Icon.png"
       },
       {
        "id": "moth",
        "name": "Moth",
-       "note": "Flying near light sources · Any except rain"
+       "note": "Flying near light sources · Any except rain",
+       "image": "https://dodo.ac/np/images/a/a0/Moth_NH_Icon.png"
       },
       {
        "id": "atlas-moth",
        "name": "Atlas moth",
-       "note": "On trees (any kind) · Any weather"
+       "note": "On trees (any kind) · Any weather",
+       "image": "https://dodo.ac/np/images/7/7f/Atlas_Moth_NH_Icon.png"
       },
       {
        "id": "madagascan-sunset-moth",
        "name": "Madagascan sunset moth",
-       "note": "Flying near flowers · Any except rain"
+       "note": "Flying near flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/6/69/Madagascan_Sunset_Moth_NH_Icon.png"
       },
       {
        "id": "long-locust",
        "name": "Long locust",
-       "note": "On the ground · Any weather"
+       "note": "On the ground · Any weather",
+       "image": "https://dodo.ac/np/images/9/9d/Long_Locust_NH_Icon.png"
       },
       {
        "id": "migratory-locust",
        "name": "Migratory locust",
-       "note": "On the ground · Any weather"
+       "note": "On the ground · Any weather",
+       "image": "https://dodo.ac/np/images/d/d0/Migratory_Locust_NH_Icon.png"
       },
       {
        "id": "rice-grasshopper",
        "name": "Rice grasshopper",
-       "note": "On the ground · Any weather"
+       "note": "On the ground · Any weather",
+       "image": "https://dodo.ac/np/images/7/78/Rice_Grasshopper_NH_Icon.png"
       },
       {
        "id": "grasshopper",
        "name": "Grasshopper",
-       "note": "On the ground · Any except rain"
+       "note": "On the ground · Any except rain",
+       "image": "https://dodo.ac/np/images/3/37/Grasshopper_NH_Icon.png"
       },
       {
        "id": "cricket",
        "name": "Cricket",
-       "note": "On the ground · Any except rain"
+       "note": "On the ground · Any except rain",
+       "image": "https://dodo.ac/np/images/8/8f/Cricket_NH_Icon.png"
       },
       {
        "id": "bell-cricket",
        "name": "Bell cricket",
-       "note": "On the ground · Any except rain"
+       "note": "On the ground · Any except rain",
+       "image": "https://dodo.ac/np/images/4/4a/Bell_Cricket_NH_Icon.png"
       },
       {
        "id": "mantis",
        "name": "Mantis",
-       "note": "On flowers · Any except rain"
+       "note": "On flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/4/4e/Mantis_NH_Icon.png"
       },
       {
        "id": "orchid-mantis",
        "name": "Orchid mantis",
-       "note": "On white flowers · Any except rain"
+       "note": "On white flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/a/a7/Orchid_Mantis_NH_Icon.png"
       },
       {
        "id": "honeybee",
        "name": "Honeybee",
-       "note": "Flying near flowers · Any except rain"
+       "note": "Flying near flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/5/51/Honeybee_NH_Icon.png"
       },
       {
        "id": "wasp",
        "name": "Wasp",
-       "note": "Shaking non-fruit hardwood trees or cedar trees · Any weather"
+       "note": "Shaking non-fruit hardwood trees or cedar trees · Any weather",
+       "image": "https://dodo.ac/np/images/a/a5/Wasp_NH_Icon.png"
       },
       {
        "id": "brown-cicada",
        "name": "Brown cicada",
-       "note": "On trees (hardwood and cedar) · Any weather"
+       "note": "On trees (hardwood and cedar) · Any weather",
+       "image": "https://dodo.ac/np/images/4/44/Brown_Cicada_NH_Icon.png"
       },
       {
        "id": "robust-cicada",
        "name": "Robust cicada",
-       "note": "On trees (hardwood and cedar) · Any weather"
+       "note": "On trees (hardwood and cedar) · Any weather",
+       "image": "https://dodo.ac/np/images/a/a2/Robust_Cicada_NH_Icon.png"
       },
       {
        "id": "giant-cicada",
        "name": "Giant cicada",
-       "note": "On trees (hardwood and cedar) · Any weather"
+       "note": "On trees (hardwood and cedar) · Any weather",
+       "image": "https://dodo.ac/np/images/e/e3/Giant_Cicada_NH_Icon.png"
       },
       {
        "id": "walker-cicada",
        "name": "Walker cicada",
-       "note": "On trees (hardwood and cedar) · Any weather"
+       "note": "On trees (hardwood and cedar) · Any weather",
+       "image": "https://dodo.ac/np/images/f/f8/Walker_Cicada_NH_Icon.png"
       },
       {
        "id": "evening-cicada",
        "name": "Evening cicada",
-       "note": "On trees (hardwood and cedar) · Any weather"
+       "note": "On trees (hardwood and cedar) · Any weather",
+       "image": "https://dodo.ac/np/images/b/ba/Evening_Cicada_NH_Icon.png"
       },
       {
        "id": "cicada-shell",
        "name": "Cicada shell",
-       "note": "On trees (hardwood and cedar) · Any weather"
+       "note": "On trees (hardwood and cedar) · Any weather",
+       "image": "https://dodo.ac/np/images/d/d1/Cicada_Shell_NH_Icon.png"
       },
       {
        "id": "red-dragonfly",
        "name": "Red dragonfly",
-       "note": "Flying near water · Any except rain"
+       "note": "Flying near water · Any except rain",
+       "image": "https://dodo.ac/np/images/0/09/Red_Dragonfly_NH_Icon.png"
       },
       {
        "id": "darner-dragonfly",
        "name": "Darner dragonfly",
-       "note": "Flying near water · Any except rain"
+       "note": "Flying near water · Any except rain",
+       "image": "https://dodo.ac/np/images/5/5c/Darner_Dragonfly_NH_Icon.png"
       },
       {
        "id": "banded-dragonfly",
        "name": "Banded dragonfly",
-       "note": "Flying near water · Any except rain"
+       "note": "Flying near water · Any except rain",
+       "image": "https://dodo.ac/np/images/3/35/Banded_Dragonfly_NH_Icon.png"
       },
       {
        "id": "damselfly",
        "name": "Damselfly",
-       "note": "Flying near water · Any except rain"
+       "note": "Flying near water · Any except rain",
+       "image": "https://dodo.ac/np/images/c/c8/Damselfly_NH_Icon.png"
       },
       {
        "id": "firefly",
        "name": "Firefly",
-       "note": "Flying near water · Any except rain"
+       "note": "Flying near water · Any except rain",
+       "image": "https://dodo.ac/np/images/d/d6/Firefly_NH_Icon.png"
       },
       {
        "id": "mole-cricket",
        "name": "Mole cricket",
-       "note": "Underground · Any weather"
+       "note": "Underground · Any weather",
+       "image": "https://dodo.ac/np/images/4/4f/Mole_Cricket_NH_Icon.png"
       },
       {
        "id": "pondskater",
        "name": "Pondskater",
-       "note": "On rivers and ponds · Any weather"
+       "note": "On rivers and ponds · Any weather",
+       "image": "https://dodo.ac/np/images/1/1f/Pondskater_NH_Icon.png"
       },
       {
        "id": "diving-beetle",
        "name": "Diving beetle",
-       "note": "On rivers and ponds · Any weather"
+       "note": "On rivers and ponds · Any weather",
+       "image": "https://dodo.ac/np/images/7/78/Diving_Beetle_NH_Icon.png"
       },
       {
        "id": "giant-water-bug",
        "name": "Giant water bug",
-       "note": "On rivers and ponds · Any weather"
+       "note": "On rivers and ponds · Any weather",
+       "image": "https://dodo.ac/np/images/8/86/Giant_Water_Bug_NH_Icon.png"
       },
       {
        "id": "stinkbug",
        "name": "Stinkbug",
-       "note": "On flowers · Any except rain"
+       "note": "On flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/4/42/Stinkbug_NH_Icon.png"
       },
       {
        "id": "man-faced-stink-bug",
        "name": "Man-faced stink bug",
-       "note": "On flowers · Any except rain"
+       "note": "On flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/1/1e/Man-Faced_Stink_Bug_NH.png"
       },
       {
        "id": "ladybug",
        "name": "Ladybug",
-       "note": "On flowers · Any except rain"
+       "note": "On flowers · Any except rain",
+       "image": "https://dodo.ac/np/images/0/08/Ladybug_NH_Icon.png"
       },
       {
        "id": "tiger-beetle",
        "name": "Tiger beetle",
-       "note": "On the ground · Any except rain"
+       "note": "On the ground · Any except rain",
+       "image": "https://dodo.ac/np/images/5/58/Tiger_Beetle_NH_Icon.png"
       },
       {
        "id": "jewel-beetle",
        "name": "Jewel beetle",
-       "note": "On tree stumps · Any except rain"
+       "note": "On tree stumps · Any except rain",
+       "image": "https://dodo.ac/np/images/4/43/Jewel_Beetle_NH_Icon.png"
       },
       {
        "id": "violin-beetle",
        "name": "Violin beetle",
-       "note": "On tree stumps · Any except rain"
+       "note": "On tree stumps · Any except rain",
+       "image": "https://dodo.ac/np/images/8/86/Violin_Beetle_NH_Icon.png"
       },
       {
        "id": "citrus-long-horned-beetle",
        "name": "Citrus long-horned beetle",
-       "note": "On tree stumps · Any except rain"
+       "note": "On tree stumps · Any except rain",
+       "image": "https://dodo.ac/np/images/2/24/Citrus_Long-Horned_Beetle_NH.png"
       },
       {
        "id": "rosalia-batesi-beetle",
        "name": "Rosalia batesi beetle",
-       "note": "On tree stumps · Any except rain"
+       "note": "On tree stumps · Any except rain",
+       "image": "https://dodo.ac/np/images/7/7c/Rosalia_Batesi_Beetle_NH_Icon.png"
       },
       {
        "id": "blue-weevil-beetle",
        "name": "Blue weevil beetle",
-       "note": "On palm trees · Any weather"
+       "note": "On palm trees · Any weather",
+       "image": "https://dodo.ac/np/images/2/20/Blue_Weevil_Beetle_NH_Icon.png"
       },
       {
        "id": "dung-beetle",
        "name": "Dung beetle",
-       "note": "Pushing snowballs · Any weather"
+       "note": "Pushing snowballs · Any weather",
+       "image": "https://dodo.ac/np/images/c/c4/Dung_Beetle_NH_Icon.png"
       },
       {
        "id": "earth-boring-dung-beetle",
        "name": "Earth-boring dung beetle",
-       "note": "On the ground · Any weather"
+       "note": "On the ground · Any weather",
+       "image": "https://dodo.ac/np/images/1/12/Earth-Boring_Dung_Beetle_NH.png"
       },
       {
        "id": "scarab-beetle",
        "name": "Scarab beetle",
-       "note": "On trees (any kind) · Any weather"
+       "note": "On trees (any kind) · Any weather",
+       "image": "https://dodo.ac/np/images/e/ee/Scarab_Beetle_NH_Icon.png"
       },
       {
        "id": "drone-beetle",
        "name": "Drone beetle",
-       "note": "On trees (any kind) · Any weather"
+       "note": "On trees (any kind) · Any weather",
+       "image": "https://dodo.ac/np/images/4/48/Drone_Beetle_NH_Icon.png"
       },
       {
        "id": "goliath-beetle",
        "name": "Goliath beetle",
-       "note": "On palm trees · Any weather"
+       "note": "On palm trees · Any weather",
+       "image": "https://dodo.ac/np/images/3/3e/Goliath_Beetle_NH_Icon.png"
       },
       {
        "id": "saw-stag",
        "name": "Saw stag",
-       "note": "On trees (any kind) · Any weather"
+       "note": "On trees (any kind) · Any weather",
+       "image": "https://dodo.ac/np/images/0/03/Saw_Stag_NH_Icon.png"
       },
       {
        "id": "miyama-stag",
        "name": "Miyama stag",
-       "note": "On trees (any kind) · Any weather"
+       "note": "On trees (any kind) · Any weather",
+       "image": "https://dodo.ac/np/images/0/0a/Miyama_Stag_NH_Icon.png"
       },
       {
        "id": "giant-stag",
        "name": "Giant stag",
-       "note": "On trees (any kind) · Any weather"
+       "note": "On trees (any kind) · Any weather",
+       "image": "https://dodo.ac/np/images/0/08/Giant_Stag_NH_Icon.png"
       },
       {
        "id": "rainbow-stag",
        "name": "Rainbow stag",
-       "note": "On trees (any kind) · Any weather"
+       "note": "On trees (any kind) · Any weather",
+       "image": "https://dodo.ac/np/images/f/f7/Rainbow_Stag_NH_Icon.png"
       },
       {
        "id": "cyclommatus-stag",
        "name": "Cyclommatus stag",
-       "note": "On palm trees · Any weather"
+       "note": "On palm trees · Any weather",
+       "image": "https://dodo.ac/np/images/a/a0/Cyclommatus_Stag_NH_Icon.png"
       },
       {
        "id": "golden-stag",
        "name": "Golden stag",
-       "note": "On palm trees · Any weather"
+       "note": "On palm trees · Any weather",
+       "image": "https://dodo.ac/np/images/b/ba/Golden_Stag_NH_Icon.png"
       },
       {
        "id": "giraffe-stag",
        "name": "Giraffe stag",
-       "note": "On palm trees · Any weather"
+       "note": "On palm trees · Any weather",
+       "image": "https://dodo.ac/np/images/c/c7/Giraffe_Stag_NH_Icon.png"
       },
       {
        "id": "horned-dynastid",
        "name": "Horned dynastid",
-       "note": "On trees (any kind) · Any weather"
+       "note": "On trees (any kind) · Any weather",
+       "image": "https://dodo.ac/np/images/1/10/Horned_Dynastid_NH_Icon.png"
       },
       {
        "id": "horned-atlas",
        "name": "Horned atlas",
-       "note": "On palm trees · Any weather"
+       "note": "On palm trees · Any weather",
+       "image": "https://dodo.ac/np/images/2/2a/Horned_Atlas_NH_Icon.png"
       },
       {
        "id": "horned-elephant",
        "name": "Horned elephant",
-       "note": "On palm trees · Any weather"
+       "note": "On palm trees · Any weather",
+       "image": "https://dodo.ac/np/images/e/ea/Horned_Elephant_NH_Icon.png"
       },
       {
        "id": "horned-hercules",
        "name": "Horned hercules",
-       "note": "On palm trees · Any weather"
+       "note": "On palm trees · Any weather",
+       "image": "https://dodo.ac/np/images/2/21/Horned_Hercules_NH_Icon.png"
       },
       {
        "id": "walking-stick",
        "name": "Walking stick",
-       "note": "On trees (any kind) · Any weather"
+       "note": "On trees (any kind) · Any weather",
+       "image": "https://dodo.ac/np/images/5/58/Walking_Stick_NH_Icon.png"
       },
       {
        "id": "walking-leaf",
        "name": "Walking leaf",
-       "note": "Disguised under trees · Any weather"
+       "note": "Disguised under trees · Any weather",
+       "image": "https://dodo.ac/np/images/b/b9/Walking_Leaf_NH_Icon.png"
       },
       {
        "id": "bagworm",
        "name": "Bagworm",
-       "note": "Shaking trees (hardwood and cedar) · Any weather"
+       "note": "Shaking trees (hardwood and cedar) · Any weather",
+       "image": "https://dodo.ac/np/images/1/17/Bagworm_NH_Icon.png"
       },
       {
        "id": "ant",
        "name": "Ant",
-       "note": "On/near spoiled turnips/candy/lollipops · Any weather"
+       "note": "On/near spoiled turnips/candy/lollipops · Any weather",
+       "image": "https://dodo.ac/np/images/5/5d/Ant_NH_Icon.png"
       },
       {
        "id": "hermit-crab",
        "name": "Hermit crab",
-       "note": "Disguised on shoreline · Any weather"
+       "note": "Disguised on shoreline · Any weather",
+       "image": "https://dodo.ac/np/images/6/6b/Hermit_Crab_NH_Icon.png"
       },
       {
        "id": "wharf-roach",
        "name": "Wharf roach",
-       "note": "On beach rocks · Any weather"
+       "note": "On beach rocks · Any weather",
+       "image": "https://dodo.ac/np/images/1/1f/Wharf_Roach_NH_Icon.png"
       },
       {
        "id": "fly",
        "name": "Fly",
-       "note": "Flying near trash or rotten turnips · Any weather"
+       "note": "Flying near trash or rotten turnips · Any weather",
+       "image": "https://dodo.ac/np/images/1/15/Fly_NH_Icon.png"
       },
       {
        "id": "mosquito",
        "name": "Mosquito",
-       "note": "Flying · Any except rain"
+       "note": "Flying · Any except rain",
+       "image": "https://dodo.ac/np/images/8/84/Mosquito_NH_Icon.png"
       },
       {
        "id": "flea",
        "name": "Flea",
-       "note": "On villagers · Any weather"
+       "note": "On villagers · Any weather",
+       "image": "https://dodo.ac/np/images/8/89/Flea_NH_Icon.png"
       },
       {
        "id": "snail",
        "name": "Snail",
-       "note": "On rocks and bushes · Rain only"
+       "note": "On rocks and bushes · Rain only",
+       "image": "https://dodo.ac/np/images/e/e9/Snail_NH_Icon.png"
       },
       {
        "id": "pill-bug",
        "name": "Pill bug",
-       "note": "From hitting rocks · Any weather"
+       "note": "From hitting rocks · Any weather",
+       "image": "https://dodo.ac/np/images/b/b9/Pill_Bug_NH_Icon.png"
       },
       {
        "id": "centipede",
        "name": "Centipede",
-       "note": "From hitting rocks · Any weather"
+       "note": "From hitting rocks · Any weather",
+       "image": "https://dodo.ac/np/images/d/d2/Centipede_NH_Icon.png"
       },
       {
        "id": "spider",
        "name": "Spider",
-       "note": "Shaking trees · Any weather"
+       "note": "Shaking trees · Any weather",
+       "image": "https://dodo.ac/np/images/e/e0/Spider_NH_Icon.png"
       },
       {
        "id": "tarantula",
        "name": "Tarantula",
-       "note": "On the ground · Any weather"
+       "note": "On the ground · Any weather",
+       "image": "https://dodo.ac/np/images/b/b5/Tarantula_NH_Icon.png"
       },
       {
        "id": "scorpion",
        "name": "Scorpion",
-       "note": "On the ground · Any weather"
+       "note": "On the ground · Any weather",
+       "image": "https://dodo.ac/np/images/9/95/Scorpion_NH_Icon.png"
       }
      ]
     }
@@ -843,202 +1003,242 @@
       {
        "id": "seaweed",
        "name": "Seaweed",
-       "note": "Large shadow · Stationary"
+       "note": "Large shadow · Stationary",
+       "image": "https://dodo.ac/np/images/8/8c/Seaweed_NH_Icon.png"
       },
       {
        "id": "sea-grapes",
        "name": "Sea grapes",
-       "note": "Small shadow · Stationary"
+       "note": "Small shadow · Stationary",
+       "image": "https://dodo.ac/np/images/e/e7/Sea_Grapes_NH_Icon.png"
       },
       {
        "id": "sea-cucumber",
        "name": "Sea cucumber",
-       "note": "Medium shadow · Very slow"
+       "note": "Medium shadow · Very slow",
+       "image": "https://dodo.ac/np/images/9/9b/Sea_Cucumber_NH_Icon.png"
       },
       {
        "id": "sea-pig",
        "name": "Sea pig",
-       "note": "Small shadow · Very fast"
+       "note": "Small shadow · Very fast",
+       "image": "https://dodo.ac/np/images/a/a9/Sea_Pig_NH_Icon.png"
       },
       {
        "id": "sea-star",
        "name": "Sea star",
-       "note": "Small shadow · Very slow"
+       "note": "Small shadow · Very slow",
+       "image": "https://dodo.ac/np/images/6/6c/Sea_Star_NH_Icon.png"
       },
       {
        "id": "sea-urchin",
        "name": "Sea urchin",
-       "note": "Small shadow · Slow"
+       "note": "Small shadow · Slow",
+       "image": "https://dodo.ac/np/images/9/9c/Sea_Urchin_NH_Icon.png"
       },
       {
        "id": "slate-pencil-urchin",
        "name": "Slate pencil urchin",
-       "note": "Medium shadow · Medium"
+       "note": "Medium shadow · Medium",
+       "image": "https://dodo.ac/np/images/0/05/Slate_Pencil_Urchin_NH_Icon.png"
       },
       {
        "id": "sea-anemone",
        "name": "Sea anemone",
-       "note": "Large shadow · Stationary"
+       "note": "Large shadow · Stationary",
+       "image": "https://dodo.ac/np/images/e/e9/Sea_Anemone_NH_Icon.png"
       },
       {
        "id": "moon-jellyfish",
        "name": "Moon jellyfish",
-       "note": "Small shadow · Very slow"
+       "note": "Small shadow · Very slow",
+       "image": "https://dodo.ac/np/images/f/f9/Moon_Jellyfish_NH_Icon.png"
       },
       {
        "id": "sea-slug",
        "name": "Sea slug",
-       "note": "Tiny shadow · Very slow"
+       "note": "Tiny shadow · Very slow",
+       "image": "https://dodo.ac/np/images/5/54/Sea_Slug_NH_Icon.png"
       },
       {
        "id": "pearl-oyster",
        "name": "Pearl oyster",
-       "note": "Small shadow · Medium"
+       "note": "Small shadow · Medium",
+       "image": "https://dodo.ac/np/images/0/0a/Pearl_Oyster_NH_Icon.png"
       },
       {
        "id": "mussel",
        "name": "Mussel",
-       "note": "Small shadow · Slow"
+       "note": "Small shadow · Slow",
+       "image": "https://dodo.ac/np/images/6/6c/Mussel_NH_Icon.png"
       },
       {
        "id": "oyster",
        "name": "Oyster",
-       "note": "Small shadow · Slow"
+       "note": "Small shadow · Slow",
+       "image": "https://dodo.ac/np/images/4/4d/Oyster_NH_Icon.png"
       },
       {
        "id": "scallop",
        "name": "Scallop",
-       "note": "Medium shadow · Slow"
+       "note": "Medium shadow · Slow",
+       "image": "https://dodo.ac/np/images/5/55/Scallop_NH_Icon.png"
       },
       {
        "id": "whelk",
        "name": "Whelk",
-       "note": "Small shadow · Slow"
+       "note": "Small shadow · Slow",
+       "image": "https://dodo.ac/np/images/5/5e/Whelk_NH_Icon.png"
       },
       {
        "id": "turban-shell",
        "name": "Turban shell",
-       "note": "Small shadow · Slow"
+       "note": "Small shadow · Slow",
+       "image": "https://dodo.ac/np/images/9/93/Turban_Shell_NH_Icon.png"
       },
       {
        "id": "abalone",
        "name": "Abalone",
-       "note": "Medium shadow · Medium"
+       "note": "Medium shadow · Medium",
+       "image": "https://dodo.ac/np/images/0/04/Abalone_NH_Icon.png"
       },
       {
        "id": "gigas-giant-clam",
        "name": "Gigas giant clam",
-       "note": "Very large shadow · Very fast"
+       "note": "Very large shadow · Very fast",
+       "image": "https://dodo.ac/np/images/c/ca/Gigas_Giant_Clam_NH_Icon.png"
       },
       {
        "id": "chambered-nautilus",
        "name": "Chambered nautilus",
-       "note": "Medium shadow · Medium"
+       "note": "Medium shadow · Medium",
+       "image": "https://dodo.ac/np/images/9/98/Chambered_Nautilus_NH_Icon.png"
       },
       {
        "id": "octopus",
        "name": "Octopus",
-       "note": "Medium shadow · Slow"
+       "note": "Medium shadow · Slow",
+       "image": "https://dodo.ac/np/images/5/58/Octopus_NH_Icon.png"
       },
       {
        "id": "umbrella-octopus",
        "name": "Umbrella octopus",
-       "note": "Small shadow · Fast"
+       "note": "Small shadow · Fast",
+       "image": "https://dodo.ac/np/images/a/ac/Umbrella_Octopus_NH_Icon.png"
       },
       {
        "id": "vampire-squid",
        "name": "Vampire squid",
-       "note": "Medium shadow · Very fast"
+       "note": "Medium shadow · Very fast",
+       "image": "https://dodo.ac/np/images/a/ac/Vampire_Squid_NH_Icon.png"
       },
       {
        "id": "firefly-squid",
        "name": "Firefly squid",
-       "note": "Tiny shadow · Slow"
+       "note": "Tiny shadow · Slow",
+       "image": "https://dodo.ac/np/images/d/d0/Firefly_Squid_NH_Icon.png"
       },
       {
        "id": "gazami-crab",
        "name": "Gazami crab",
-       "note": "Medium shadow · Medium"
+       "note": "Medium shadow · Medium",
+       "image": "https://dodo.ac/np/images/6/60/Gazami_Crab_NH_Icon.png"
       },
       {
        "id": "dungeness-crab",
        "name": "Dungeness crab",
-       "note": "Medium shadow · Medium"
+       "note": "Medium shadow · Medium",
+       "image": "https://dodo.ac/np/images/6/65/Dungeness_Crab_NH_Icon.png"
       },
       {
        "id": "snow-crab",
        "name": "Snow crab",
-       "note": "Large shadow · Fast"
+       "note": "Large shadow · Fast",
+       "image": "https://dodo.ac/np/images/7/78/Snow_Crab_NH_Icon.png"
       },
       {
        "id": "red-king-crab",
        "name": "Red king crab",
-       "note": "Large shadow · Very fast"
+       "note": "Large shadow · Very fast",
+       "image": "https://dodo.ac/np/images/9/9d/Red_King_Crab_NH_Icon.png"
       },
       {
        "id": "acorn-barnacle",
        "name": "Acorn barnacle",
-       "note": "Tiny shadow · Stationary"
+       "note": "Tiny shadow · Stationary",
+       "image": "https://dodo.ac/np/images/a/a4/Acorn_Barnacle_NH_Icon.png"
       },
       {
        "id": "spider-crab",
        "name": "Spider crab",
-       "note": "Very large shadow · Very fast"
+       "note": "Very large shadow · Very fast",
+       "image": "https://dodo.ac/np/images/f/f3/Spider_Crab_NH_Icon.png"
       },
       {
        "id": "tiger-prawn",
        "name": "Tiger prawn",
-       "note": "Small shadow · Medium"
+       "note": "Small shadow · Medium",
+       "image": "https://dodo.ac/np/images/6/65/Tiger_Prawn_NH_Icon.png"
       },
       {
        "id": "sweet-shrimp",
        "name": "Sweet shrimp",
-       "note": "Small shadow · Slow"
+       "note": "Small shadow · Slow",
+       "image": "https://dodo.ac/np/images/d/d3/Sweet_Shrimp_NH_Icon.png"
       },
       {
        "id": "mantis-shrimp",
        "name": "Mantis shrimp",
-       "note": "Small shadow · Medium"
+       "note": "Small shadow · Medium",
+       "image": "https://dodo.ac/np/images/7/7d/Mantis_Shrimp_NH_Icon.png"
       },
       {
        "id": "spiny-lobster",
        "name": "Spiny lobster",
-       "note": "Large shadow · Fast"
+       "note": "Large shadow · Fast",
+       "image": "https://dodo.ac/np/images/8/8c/Spiny_Lobster_NH_Icon.png"
       },
       {
        "id": "lobster",
        "name": "Lobster",
-       "note": "Large shadow · Fast"
+       "note": "Large shadow · Fast",
+       "image": "https://dodo.ac/np/images/a/a9/Lobster_NH_Icon.png"
       },
       {
        "id": "giant-isopod",
        "name": "Giant isopod",
-       "note": "Medium shadow · Very fast"
+       "note": "Medium shadow · Very fast",
+       "image": "https://dodo.ac/np/images/0/00/Giant_Isopod_NH_Icon.png"
       },
       {
        "id": "horseshoe-crab",
        "name": "Horseshoe crab",
-       "note": "Medium shadow · Medium"
+       "note": "Medium shadow · Medium",
+       "image": "https://dodo.ac/np/images/5/5b/Horseshoe_Crab_NH_Icon.png"
       },
       {
        "id": "sea-pineapple",
        "name": "Sea pineapple",
-       "note": "Small shadow · Slow"
+       "note": "Small shadow · Slow",
+       "image": "https://dodo.ac/np/images/6/61/Sea_Pineapple_NH_Icon.png"
       },
       {
        "id": "spotted-garden-eel",
        "name": "Spotted garden eel",
-       "note": "Small shadow · Slow"
+       "note": "Small shadow · Slow",
+       "image": "https://dodo.ac/np/images/a/aa/Spotted_Garden_Eel_NH_Icon.png"
       },
       {
        "id": "flatworm",
        "name": "Flatworm",
-       "note": "Tiny shadow · Very slow"
+       "note": "Tiny shadow · Very slow",
+       "image": "https://dodo.ac/np/images/0/07/Flatworm_NH_Icon.png"
       },
       {
        "id": "venus-flower-basket",
        "name": "Venus' flower basket",
-       "note": "Medium shadow · Fast"
+       "note": "Medium shadow · Fast",
+       "image": "https://dodo.ac/np/images/6/6a/Venus%27_Flower_Basket_NH_Icon.png"
       }
      ]
     }
@@ -1056,72 +1256,86 @@
       {
        "id": "acanthostega",
        "name": "Acanthostega",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/e/e0/Acanthostega_NH_Icon.png"
       },
       {
        "id": "amber",
        "name": "Amber",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/7/7f/Amber_NH_Icon.png"
       },
       {
        "id": "ammonite",
        "name": "Ammonite",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/7/7f/Ammonite_NH_Icon.png"
       },
       {
        "id": "anomalocaris",
        "name": "Anomalocaris",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/d/d8/Anomalocaris_NH_Icon.png"
       },
       {
        "id": "archaeopteryx",
        "name": "Archaeopteryx",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/4/49/Archaeopteryx_NH_Icon.png"
       },
       {
        "id": "australopith",
        "name": "Australopith",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/a/a8/Australopith_NH_Icon.png"
       },
       {
        "id": "coprolite",
        "name": "Coprolite",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/2/24/Coprolite_NH_Icon.png"
       },
       {
        "id": "dinosaur-track",
        "name": "Dinosaur track",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/d/d6/Dinosaur_Track_NH_Icon.png"
       },
       {
        "id": "dunkleosteus",
        "name": "Dunkleosteus",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/3/36/Dunkleosteus_NH_Icon.png"
       },
       {
        "id": "eusthenopteron",
        "name": "Eusthenopteron",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/c/cc/Eusthenopteron_NH_Icon.png"
       },
       {
        "id": "juramaia",
        "name": "Juramaia",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/5/5d/Juramaia_NH_Icon.png"
       },
       {
        "id": "myllokunmingia",
        "name": "Myllokunmingia",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/d/d4/Myllokunmingia_NH_Icon.png"
       },
       {
        "id": "shark-tooth-pattern",
        "name": "Shark-tooth pattern",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/4/47/NH_Shark-Tooth_Pattern_Museum.jpg"
       },
       {
        "id": "trilobite",
        "name": "Trilobite",
-       "note": ""
+       "note": "",
+       "image": "https://dodo.ac/np/images/a/ac/Trilobite_NH_Icon.png"
       }
      ]
     },
@@ -1131,297 +1345,356 @@
       {
        "id": "t-rex-skull",
        "name": "T. rex skull",
-       "note": "T. Rex"
+       "note": "T. Rex",
+       "image": "https://dodo.ac/np/images/9/96/T._Rex_Skull_NH_Icon.png"
       },
       {
        "id": "t-rex-tail",
        "name": "T. rex tail",
-       "note": "T. Rex"
+       "note": "T. Rex",
+       "image": "https://dodo.ac/np/images/d/d5/T._Rex_Tail_NH_Icon.png"
       },
       {
        "id": "t-rex-torso",
        "name": "T. rex torso",
-       "note": "T. Rex"
+       "note": "T. Rex",
+       "image": "https://dodo.ac/np/images/e/ee/T._Rex_Torso_NH_Icon.png"
       },
       {
        "id": "ankylo-skull",
        "name": "Ankylo skull",
-       "note": "Ankylosaurus"
+       "note": "Ankylosaurus",
+       "image": "https://dodo.ac/np/images/4/45/Ankylo_Skull_NH_Icon.png"
       },
       {
        "id": "ankylo-tail",
        "name": "Ankylo tail",
-       "note": "Ankylosaurus"
+       "note": "Ankylosaurus",
+       "image": "https://dodo.ac/np/images/b/bf/Ankylo_Tail_NH_Icon.png"
       },
       {
        "id": "ankylo-torso",
        "name": "Ankylo torso",
-       "note": "Ankylosaurus"
+       "note": "Ankylosaurus",
+       "image": "https://dodo.ac/np/images/c/c4/Ankylo_Torso_NH_Icon.png"
       },
       {
        "id": "archelon-skull",
        "name": "Archelon skull",
-       "note": "Archelon"
+       "note": "Archelon",
+       "image": "https://dodo.ac/np/images/b/be/Archelon_Skull_NH_Icon.png"
       },
       {
        "id": "archelon-tail",
        "name": "Archelon tail",
-       "note": "Archelon"
+       "note": "Archelon",
+       "image": "https://dodo.ac/np/images/f/fc/Archelon_Tail_NH_Icon.png"
       },
       {
        "id": "brachio-chest",
        "name": "Brachio chest",
-       "note": "Brachiosaurus"
+       "note": "Brachiosaurus",
+       "image": "https://dodo.ac/np/images/d/d0/Brachio_Chest_NH_Icon.png"
       },
       {
        "id": "brachio-pelvis",
        "name": "Brachio pelvis",
-       "note": "Brachiosaurus"
+       "note": "Brachiosaurus",
+       "image": "https://dodo.ac/np/images/9/93/Brachio_Pelvis_NH_Icon.png"
       },
       {
        "id": "brachio-skull",
        "name": "Brachio skull",
-       "note": "Brachiosaurus"
+       "note": "Brachiosaurus",
+       "image": "https://dodo.ac/np/images/8/8f/Brachio_Skull_NH_Icon.png"
       },
       {
        "id": "brachio-tail",
        "name": "Brachio tail",
-       "note": "Brachiosaurus"
+       "note": "Brachiosaurus",
+       "image": "https://dodo.ac/np/images/0/0c/Brachio_Tail_NH_Icon.png"
       },
       {
        "id": "deinony-tail",
        "name": "Deinony tail",
-       "note": "Deinonychus"
+       "note": "Deinonychus",
+       "image": "https://dodo.ac/np/images/9/95/Deinony_Tail_NH_Icon.png"
       },
       {
        "id": "deinony-torso",
        "name": "Deinony torso",
-       "note": "Deinonychus"
+       "note": "Deinonychus",
+       "image": "https://dodo.ac/np/images/a/a7/Deinony_Torso_NH_Icon.png"
       },
       {
        "id": "dimetrodon-skull",
        "name": "Dimetrodon skull",
-       "note": "Dimetrodon"
+       "note": "Dimetrodon",
+       "image": "https://dodo.ac/np/images/b/b8/Dimetrodon_Skull_NH_Icon.png"
       },
       {
        "id": "dimetrodon-torso",
        "name": "Dimetrodon torso",
-       "note": "Dimetrodon"
+       "note": "Dimetrodon",
+       "image": "https://dodo.ac/np/images/2/26/Dimetrodon_Torso_NH_Icon.png"
       },
       {
        "id": "diplo-chest",
        "name": "Diplo chest",
-       "note": "Diplodocus"
+       "note": "Diplodocus",
+       "image": "https://dodo.ac/np/images/9/94/Diplo_Chest_NH_Icon.png"
       },
       {
        "id": "diplo-neck",
        "name": "Diplo neck",
-       "note": "Diplodocus"
+       "note": "Diplodocus",
+       "image": "https://dodo.ac/np/images/4/4f/Diplo_Neck_NH_Icon.png"
       },
       {
        "id": "diplo-pelvis",
        "name": "Diplo pelvis",
-       "note": "Diplodocus"
+       "note": "Diplodocus",
+       "image": "https://dodo.ac/np/images/7/77/Diplo_Pelvis_NH_Icon.png"
       },
       {
        "id": "diplo-skull",
        "name": "Diplo skull",
-       "note": "Diplodocus"
+       "note": "Diplodocus",
+       "image": "https://dodo.ac/np/images/4/46/Diplo_Skull_NH_Icon.png"
       },
       {
        "id": "diplo-tail",
        "name": "Diplo tail",
-       "note": "Diplodocus"
+       "note": "Diplodocus",
+       "image": "https://dodo.ac/np/images/2/2d/Diplo_Tail_NH_Icon.png"
       },
       {
        "id": "diplo-tail-tip",
        "name": "Diplo tail tip",
-       "note": "Diplodocus"
+       "note": "Diplodocus",
+       "image": "https://dodo.ac/np/images/4/41/Diplo_Tail_Tip_NH_Icon.png"
       },
       {
        "id": "iguanodon-skull",
        "name": "Iguanodon skull",
-       "note": "Iguanodon"
+       "note": "Iguanodon",
+       "image": "https://dodo.ac/np/images/1/14/Iguanodon_Skull_NH_Icon.png"
       },
       {
        "id": "iguanodon-tail",
        "name": "Iguanodon tail",
-       "note": "Iguanodon"
+       "note": "Iguanodon",
+       "image": "https://dodo.ac/np/images/0/07/Iguanodon_Tail_NH_Icon.png"
       },
       {
        "id": "iguanodon-torso",
        "name": "Iguanodon torso",
-       "note": "Iguanodon"
+       "note": "Iguanodon",
+       "image": "https://dodo.ac/np/images/c/c6/Iguanodon_Torso_NH_Icon.png"
       },
       {
        "id": "left-megalo-side",
        "name": "Left megalo side",
-       "note": "Megaloceros"
+       "note": "Megaloceros",
+       "image": "https://dodo.ac/np/images/e/e1/Left_Megalo_Side_NH_Icon.png"
       },
       {
        "id": "left-ptera-wing",
        "name": "Left ptera wing",
-       "note": "Pteranodon"
+       "note": "Pteranodon",
+       "image": "https://dodo.ac/np/images/1/11/Left_Ptera_Wing_NH_Icon.png"
       },
       {
        "id": "left-quetzal-wing",
        "name": "Left quetzal wing",
-       "note": "Quetzalcoatlus"
+       "note": "Quetzalcoatlus",
+       "image": "https://dodo.ac/np/images/1/1a/Left_Quetzal_Wing_NH_Icon.png"
       },
       {
        "id": "mammoth-skull",
        "name": "Mammoth skull",
-       "note": "Mammoth"
+       "note": "Mammoth",
+       "image": "https://dodo.ac/np/images/8/84/Mammoth_Skull_NH_Icon.png"
       },
       {
        "id": "mammoth-torso",
        "name": "Mammoth torso",
-       "note": "Mammoth"
+       "note": "Mammoth",
+       "image": "https://dodo.ac/np/images/6/66/Mammoth_Torso_NH_Icon.png"
       },
       {
        "id": "megacero-skull",
        "name": "Megacero skull",
-       "note": "Megacerops"
+       "note": "Megacerops",
+       "image": "https://dodo.ac/np/images/f/fb/Megacero_Skull_NH_Icon.png"
       },
       {
        "id": "megacero-tail",
        "name": "Megacero tail",
-       "note": "Megacerops"
+       "note": "Megacerops",
+       "image": "https://dodo.ac/np/images/e/ee/Megacero_Tail_NH_Icon.png"
       },
       {
        "id": "megacero-torso",
        "name": "Megacero torso",
-       "note": "Megacerops"
+       "note": "Megacerops",
+       "image": "https://dodo.ac/np/images/e/ec/Megacero_Torso_NH_Icon.png"
       },
       {
        "id": "ophthalmo-skull",
        "name": "Ophthalmo skull",
-       "note": "Ophthalmosaurus"
+       "note": "Ophthalmosaurus",
+       "image": "https://dodo.ac/np/images/e/e0/Ophthalmo_Skull_NH_Icon.png"
       },
       {
        "id": "ophthalmo-torso",
        "name": "Ophthalmo torso",
-       "note": "Ophthalmosaurus"
+       "note": "Ophthalmosaurus",
+       "image": "https://dodo.ac/np/images/5/5f/Ophthalmo_Torso_NH_Icon.png"
       },
       {
        "id": "pachy-skull",
        "name": "Pachy skull",
-       "note": "Pachycephalosaurus"
+       "note": "Pachycephalosaurus",
+       "image": "https://dodo.ac/np/images/a/ab/Pachy_Skull_NH_Icon.png"
       },
       {
        "id": "pachy-tail",
        "name": "Pachy tail",
-       "note": "Pachycephalosaurus"
+       "note": "Pachycephalosaurus",
+       "image": "https://dodo.ac/np/images/2/27/Pachy_Tail_NH_Icon.png"
       },
       {
        "id": "parasaur-skull",
        "name": "Parasaur skull",
-       "note": "Parasaurolophus"
+       "note": "Parasaurolophus",
+       "image": "https://dodo.ac/np/images/d/d5/Parasaur_Skull_NH_Icon.png"
       },
       {
        "id": "parasaur-tail",
        "name": "Parasaur tail",
-       "note": "Parasaurolophus"
+       "note": "Parasaurolophus",
+       "image": "https://dodo.ac/np/images/7/76/Parasaur_Tail_NH_Icon.png"
       },
       {
        "id": "parasaur-torso",
        "name": "Parasaur torso",
-       "note": "Parasaurolophus"
+       "note": "Parasaurolophus",
+       "image": "https://dodo.ac/np/images/6/68/Parasaur_Torso_NH_Icon.png"
       },
       {
        "id": "plesio-skull",
        "name": "Plesio skull",
-       "note": "Plesiosaurus"
+       "note": "Plesiosaurus",
+       "image": "https://dodo.ac/np/images/d/d8/Plesio_Skull_NH_Icon.png"
       },
       {
        "id": "plesio-tail",
        "name": "Plesio tail",
-       "note": "Plesiosaurus"
+       "note": "Plesiosaurus",
+       "image": "https://dodo.ac/np/images/e/ed/Plesio_Tail_NH_Icon.png"
       },
       {
        "id": "plesio-torso",
        "name": "Plesio torso",
-       "note": "Plesiosaurus"
+       "note": "Plesiosaurus",
+       "image": "https://dodo.ac/np/images/7/7b/Plesio_Torso_NH_Icon.png"
       },
       {
        "id": "ptera-body",
        "name": "Ptera body",
-       "note": "Pteranodon"
+       "note": "Pteranodon",
+       "image": "https://dodo.ac/np/images/f/f6/Ptera_Body_NH_Icon.png"
       },
       {
        "id": "quetzal-torso",
        "name": "Quetzal torso",
-       "note": "Quetzalcoatlus"
+       "note": "Quetzalcoatlus",
+       "image": "https://dodo.ac/np/images/3/3a/Quetzal_Torso_NH_Icon.png"
       },
       {
        "id": "right-megalo-side",
        "name": "Right megalo side",
-       "note": "Megaloceros"
+       "note": "Megaloceros",
+       "image": "https://dodo.ac/np/images/e/e4/Right_Megalo_Side_NH_Icon.png"
       },
       {
        "id": "right-ptera-wing",
        "name": "Right ptera wing",
-       "note": "Pteranodon"
+       "note": "Pteranodon",
+       "image": "https://dodo.ac/np/images/0/0c/Right_Ptera_Wing_NH_Icon.png"
       },
       {
        "id": "right-quetzal-wing",
        "name": "Right quetzal wing",
-       "note": "Quetzalcoatlus"
+       "note": "Quetzalcoatlus",
+       "image": "https://dodo.ac/np/images/b/b3/Right_Quetzal_Wing_NH_Icon.png"
       },
       {
        "id": "sabertooth-skull",
        "name": "Sabertooth skull",
-       "note": "Sabertooth Tiger"
+       "note": "Sabertooth Tiger",
+       "image": "https://dodo.ac/np/images/6/6c/Sabertooth_Skull_NH_Icon.png"
       },
       {
        "id": "sabertooth-tail",
        "name": "Sabertooth tail",
-       "note": "Sabertooth Tiger"
+       "note": "Sabertooth Tiger",
+       "image": "https://dodo.ac/np/images/1/13/Sabertooth_Tail_NH_Icon.png"
       },
       {
        "id": "spino-skull",
        "name": "Spino skull",
-       "note": "Spinosaurus"
+       "note": "Spinosaurus",
+       "image": "https://dodo.ac/np/images/7/7b/Spino_Skull_NH_Icon.png"
       },
       {
        "id": "spino-tail",
        "name": "Spino tail",
-       "note": "Spinosaurus"
+       "note": "Spinosaurus",
+       "image": "https://dodo.ac/np/images/4/40/Spino_Tail_NH_Icon.png"
       },
       {
        "id": "spino-torso",
        "name": "Spino torso",
-       "note": "Spinosaurus"
+       "note": "Spinosaurus",
+       "image": "https://dodo.ac/np/images/9/92/Spino_Torso_NH_Icon.png"
       },
       {
        "id": "stego-skull",
        "name": "Stego skull",
-       "note": "Stegosaurus"
+       "note": "Stegosaurus",
+       "image": "https://dodo.ac/np/images/c/c0/Stego_Skull_NH_Icon.png"
       },
       {
        "id": "stego-tail",
        "name": "Stego tail",
-       "note": "Stegosaurus"
+       "note": "Stegosaurus",
+       "image": "https://dodo.ac/np/images/d/df/Stego_Tail_NH_Icon.png"
       },
       {
        "id": "stego-torso",
        "name": "Stego torso",
-       "note": "Stegosaurus"
+       "note": "Stegosaurus",
+       "image": "https://dodo.ac/np/images/7/7f/Stego_Torso_NH_Icon.png"
       },
       {
        "id": "tricera-skull",
        "name": "Tricera skull",
-       "note": "Triceratops"
+       "note": "Triceratops",
+       "image": "https://dodo.ac/np/images/9/9f/Tricera_Skull_NH_Icon.png"
       },
       {
        "id": "tricera-tail",
        "name": "Tricera tail",
-       "note": "Triceratops"
+       "note": "Triceratops",
+       "image": "https://dodo.ac/np/images/8/8b/Tricera_Tail_NH_Icon.png"
       },
       {
        "id": "tricera-torso",
        "name": "Tricera torso",
-       "note": "Triceratops"
+       "note": "Triceratops",
+       "image": "https://dodo.ac/np/images/7/7b/Tricera_Torso_NH_Icon.png"
       }
      ]
     }
@@ -1439,152 +1712,182 @@
       {
        "id": "academic-painting",
        "name": "Academic painting",
-       "note": "Vitruvian Man · Leonardo da Vinci · has a forgery"
+       "note": "Vitruvian Man · Leonardo da Vinci · has a forgery",
+       "image": "https://dodo.ac/np/images/e/e8/Academic_Painting_NH_Icon.png"
       },
       {
        "id": "amazing-painting",
        "name": "Amazing painting",
-       "note": "The Night Watch · Rembrandt van Rijn · has a forgery"
+       "note": "The Night Watch · Rembrandt van Rijn · has a forgery",
+       "image": "https://dodo.ac/np/images/a/a5/Amazing_Painting_NH_Icon.png"
       },
       {
        "id": "basic-painting",
        "name": "Basic painting",
-       "note": "The Blue Boy · Thomas Gainsborough · has a forgery"
+       "note": "The Blue Boy · Thomas Gainsborough · has a forgery",
+       "image": "https://dodo.ac/np/images/a/ab/Basic_Painting_NH_Icon.png"
       },
       {
        "id": "calm-painting",
        "name": "Calm painting",
-       "note": "A Sunday Afternoon on the Island of La Grande Jatte · Georges Seurat"
+       "note": "A Sunday Afternoon on the Island of La Grande Jatte · Georges Seurat",
+       "image": "https://dodo.ac/np/images/c/c2/Calm_Painting_NH_Icon.png"
       },
       {
        "id": "common-painting",
        "name": "Common painting",
-       "note": "The Gleaners · Jean-François Millet"
+       "note": "The Gleaners · Jean-François Millet",
+       "image": "https://dodo.ac/np/images/3/34/Common_Painting_NH_Icon.png"
       },
       {
        "id": "detailed-painting",
        "name": "Detailed painting",
-       "note": "Ajisai Sōkeizu · Itō Jakuchū · has a forgery"
+       "note": "Ajisai Sōkeizu · Itō Jakuchū · has a forgery",
+       "image": "https://dodo.ac/np/images/a/aa/Detailed_Painting_NH_Icon.png"
       },
       {
        "id": "dynamic-painting",
        "name": "Dynamic painting",
-       "note": "Thirty-Six Views of Mount Fuji The Great Wave off Kanagawa · Katsushika Hokusai"
+       "note": "Thirty-Six Views of Mount Fuji The Great Wave off Kanagawa · Katsushika Hokusai",
+       "image": "https://dodo.ac/np/images/d/d3/Dynamic_Painting_NH_Icon.png"
       },
       {
        "id": "famous-painting",
        "name": "Famous painting",
-       "note": "Mona Lisa · Leonardo da Vinci · has a forgery"
+       "note": "Mona Lisa · Leonardo da Vinci · has a forgery",
+       "image": "https://dodo.ac/np/images/1/1c/Famous_Painting_NH_Icon.png"
       },
       {
        "id": "flowery-painting",
        "name": "Flowery painting",
-       "note": "Sunflowers · Vincent van Gogh"
+       "note": "Sunflowers · Vincent van Gogh",
+       "image": "https://dodo.ac/np/images/6/6e/Flowery_Painting_NH_Icon.png"
       },
       {
        "id": "glowing-painting",
        "name": "Glowing painting",
-       "note": "The Fighting Temeraire · Joseph Mallord William Turner"
+       "note": "The Fighting Temeraire · Joseph Mallord William Turner",
+       "image": "https://dodo.ac/np/images/2/29/Glowing_Painting_NH_Icon.png"
       },
       {
        "id": "graceful-painting",
        "name": "Graceful painting",
-       "note": "Beauty Looking Back · Hishikawa Moronobu · has a forgery"
+       "note": "Beauty Looking Back · Hishikawa Moronobu · has a forgery",
+       "image": "https://dodo.ac/np/images/5/59/Graceful_Painting_NH_Icon.png"
       },
       {
        "id": "jolly-painting",
        "name": "Jolly painting",
-       "note": "Summer · Giuseppe Arcimboldo · has a forgery"
+       "note": "Summer · Giuseppe Arcimboldo · has a forgery",
+       "image": "https://dodo.ac/np/images/d/d8/Jolly_Painting_NH_Icon.png"
       },
       {
        "id": "moody-painting",
        "name": "Moody painting",
-       "note": "The Sower · Jean-François Millet"
+       "note": "The Sower · Jean-François Millet",
+       "image": "https://dodo.ac/np/images/2/22/Moody_Painting_NH_Icon.png"
       },
       {
        "id": "moving-painting",
        "name": "Moving painting",
-       "note": "The Birth of Venus · Sandro Botticelli · has a forgery"
+       "note": "The Birth of Venus · Sandro Botticelli · has a forgery",
+       "image": "https://dodo.ac/np/images/e/e4/Moving_Painting_NH_Icon.png"
       },
       {
        "id": "mysterious-painting",
        "name": "Mysterious painting",
-       "note": "Isle of The Dead · Arnold Böcklin"
+       "note": "Isle of The Dead · Arnold Böcklin",
+       "image": "https://dodo.ac/np/images/5/55/Mysterious_Painting_NH_Icon.png"
       },
       {
        "id": "nice-painting",
        "name": "Nice painting",
-       "note": "The Fifer · Édouard Manet"
+       "note": "The Fifer · Édouard Manet",
+       "image": "https://dodo.ac/np/images/3/32/Nice_Painting_NH_Icon.png"
       },
       {
        "id": "perfect-painting",
        "name": "Perfect painting",
-       "note": "Apples and Oranges · Paul Cézanne"
+       "note": "Apples and Oranges · Paul Cézanne",
+       "image": "https://dodo.ac/np/images/5/54/Perfect_Painting_NH_Icon.png"
       },
       {
        "id": "proper-painting",
        "name": "Proper painting",
-       "note": "A Bar at The Folies-Bergère · Édouard Manet"
+       "note": "A Bar at The Folies-Bergère · Édouard Manet",
+       "image": "https://dodo.ac/np/images/f/f0/Proper_Painting_NH_Icon.png"
       },
       {
        "id": "quaint-painting",
        "name": "Quaint painting",
-       "note": "The Milkmaid · Johannes Vermeer · has a forgery"
+       "note": "The Milkmaid · Johannes Vermeer · has a forgery",
+       "image": "https://dodo.ac/np/images/3/32/Quaint_Painting_NH_Icon.png"
       },
       {
        "id": "scary-painting",
        "name": "Scary painting",
-       "note": "Ōtani Oniji the 3rd as Yakko Edobei · Tōshūsai Sharaku · has a forgery"
+       "note": "Ōtani Oniji the 3rd as Yakko Edobei · Tōshūsai Sharaku · has a forgery",
+       "image": "https://dodo.ac/np/images/5/5d/Scary_Painting_NH_Icon.png"
       },
       {
        "id": "scenic-painting",
        "name": "Scenic painting",
-       "note": "The Hunters in The Snow · Pieter Brueghel the Elder · has a forgery"
+       "note": "The Hunters in The Snow · Pieter Brueghel the Elder · has a forgery",
+       "image": "https://dodo.ac/np/images/c/c9/Scenic_Painting_NH_Icon.png"
       },
       {
        "id": "serene-painting",
        "name": "Serene painting",
-       "note": "Lady with an Ermine · Leonardo da Vinci · has a forgery"
+       "note": "Lady with an Ermine · Leonardo da Vinci · has a forgery",
+       "image": "https://dodo.ac/np/images/f/f7/Serene_Painting_NH_Icon.png"
       },
       {
        "id": "sinking-painting",
        "name": "Sinking painting",
-       "note": "Ophelia · John Everett Millais"
+       "note": "Ophelia · John Everett Millais",
+       "image": "https://dodo.ac/np/images/a/a5/Sinking_Painting_NH_Icon.png"
       },
       {
        "id": "solemn-painting",
        "name": "Solemn painting",
-       "note": "Las Meninas · Diego Velázquez · has a forgery"
+       "note": "Las Meninas · Diego Velázquez · has a forgery",
+       "image": "https://dodo.ac/np/images/0/0d/Solemn_Painting_NH_Icon.png"
       },
       {
        "id": "twinkling-painting",
        "name": "Twinkling painting",
-       "note": "The Starry Night · Vincent van Gogh"
+       "note": "The Starry Night · Vincent van Gogh",
+       "image": "https://dodo.ac/np/images/7/77/Twinkling_Painting_NH_Icon.png"
       },
       {
        "id": "warm-painting",
        "name": "Warm painting",
-       "note": "The Clothed Maja · Francisco de Goya"
+       "note": "The Clothed Maja · Francisco de Goya",
+       "image": "https://dodo.ac/np/images/3/38/Warm_Painting_NH_Icon.png"
       },
       {
        "id": "wistful-painting",
        "name": "Wistful painting",
-       "note": "Girl with a Pearl Earring · Johannes Vermeer · has a forgery"
+       "note": "Girl with a Pearl Earring · Johannes Vermeer · has a forgery",
+       "image": "https://dodo.ac/np/images/a/ab/Wistful_Painting_NH_Icon.png"
       },
       {
        "id": "worthy-painting",
        "name": "Worthy painting",
-       "note": "Liberty Leading the People · Eugène Delacroix"
+       "note": "Liberty Leading the People · Eugène Delacroix",
+       "image": "https://dodo.ac/np/images/1/11/Worthy_Painting_NH_Icon.png"
       },
       {
        "id": "wild-painting-left-half",
        "name": "Wild painting left half",
-       "note": "Folding Screen of Fūjin and Raijin · Tawaraya Sōtatsu · has a forgery"
+       "note": "Folding Screen of Fūjin and Raijin · Tawaraya Sōtatsu · has a forgery",
+       "image": "https://dodo.ac/np/images/1/1b/Wild_Painting_Left_Half_NH_Icon.png"
       },
       {
        "id": "wild-painting-right-half",
        "name": "Wild painting right half",
-       "note": "Folding Screen of Fūjin and Raijin · Tawaraya Sōtatsu · has a forgery"
+       "note": "Folding Screen of Fūjin and Raijin · Tawaraya Sōtatsu · has a forgery",
+       "image": "https://dodo.ac/np/images/9/9f/Wild_Painting_Right_Half_NH_Icon.png"
       }
      ]
     },
@@ -1594,67 +1897,80 @@
       {
        "id": "ancient-statue",
        "name": "Ancient statue",
-       "note": "Jōmon Period \"Dogū\" Figurine Shakōki-dogū · Artist Unknown · has a forgery"
+       "note": "Jōmon Period \"Dogū\" Figurine Shakōki-dogū · Artist Unknown · has a forgery",
+       "image": "https://dodo.ac/np/images/0/03/Ancient_Statue_NH_Icon.png"
       },
       {
        "id": "beautiful-statue",
        "name": "Beautiful statue",
-       "note": "Venus de Milo · Artist Unknown · has a forgery"
+       "note": "Venus de Milo · Artist Unknown · has a forgery",
+       "image": "https://dodo.ac/np/images/9/9f/Beautiful_Statue_NH_Icon.png"
       },
       {
        "id": "familiar-statue",
        "name": "Familiar statue",
-       "note": "The Thinker · Auguste Rodin"
+       "note": "The Thinker · Auguste Rodin",
+       "image": "https://dodo.ac/np/images/c/cf/Familiar_Statue_NH_Icon.png"
       },
       {
        "id": "gallant-statue",
        "name": "Gallant statue",
-       "note": "David · Michelangelo · has a forgery"
+       "note": "David · Michelangelo · has a forgery",
+       "image": "https://dodo.ac/np/images/b/b0/Gallant_Statue_NH_Icon.png"
       },
       {
        "id": "great-statue",
        "name": "Great statue",
-       "note": "King Kamehameha I · Thomas Ridgeway Gould"
+       "note": "King Kamehameha I · Thomas Ridgeway Gould",
+       "image": "https://dodo.ac/np/images/7/71/Great_Statue_NH_Icon.png"
       },
       {
        "id": "informative-statue",
        "name": "Informative statue",
-       "note": "Rosetta Stone · Artist Unknown · has a forgery"
+       "note": "Rosetta Stone · Artist Unknown · has a forgery",
+       "image": "https://dodo.ac/np/images/1/14/Informative_Statue_NH_Icon.png"
       },
       {
        "id": "motherly-statue",
        "name": "Motherly statue",
-       "note": "Capitoline Wolf · Artist Unknown · has a forgery"
+       "note": "Capitoline Wolf · Artist Unknown · has a forgery",
+       "image": "https://dodo.ac/np/images/5/5d/Motherly_Statue_NH_Icon.png"
       },
       {
        "id": "mystic-statue",
        "name": "Mystic statue",
-       "note": "Bust of Nefertiti · Thutmose · has a forgery"
+       "note": "Bust of Nefertiti · Thutmose · has a forgery",
+       "image": "https://dodo.ac/np/images/e/e8/Mystic_Statue_NH_Icon.png"
       },
       {
        "id": "robust-statue",
        "name": "Robust statue",
-       "note": "Discobolus · Artist Unknown · has a forgery"
+       "note": "Discobolus · Artist Unknown · has a forgery",
+       "image": "https://dodo.ac/np/images/6/6e/Robust_Statue_NH_Icon.png"
       },
       {
        "id": "rock-head-statue",
        "name": "Rock-head statue",
-       "note": "Olmec Colossal Head · Artist Unknown · has a forgery"
+       "note": "Olmec Colossal Head · Artist Unknown · has a forgery",
+       "image": "https://dodo.ac/np/images/1/1f/Rock-Head_Statue_NH_Icon.png"
       },
       {
        "id": "tremendous-statue",
        "name": "Tremendous statue",
-       "note": "Houmuwu Ding · Artist Unknown · has a forgery"
+       "note": "Houmuwu Ding · Artist Unknown · has a forgery",
+       "image": "https://dodo.ac/np/images/6/62/Tremendous_Statue_NH_Icon.png"
       },
       {
        "id": "valiant-statue",
        "name": "Valiant statue",
-       "note": "Nike of Samothrace · Artist Unknown · has a forgery"
+       "note": "Nike of Samothrace · Artist Unknown · has a forgery",
+       "image": "https://dodo.ac/np/images/1/1e/Valiant_Statue_NH_Icon.png"
       },
       {
        "id": "warrior-statue",
        "name": "Warrior statue",
-       "note": "Terracotta Army · Artist Unknown · has a forgery"
+       "note": "Terracotta Army · Artist Unknown · has a forgery",
+       "image": "https://dodo.ac/np/images/5/5c/Warrior_Statue_NH_Icon.png"
       }
      ]
     }

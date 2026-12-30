@@ -3,6 +3,15 @@
 // Notes are written for players: one short sentence per change.
 export const changelog = [
     {
+        version: "1.3",
+        date: "2026-12-29",
+        notes: [
+            "Collection items show their picture from the game's wiki, so lists are quicker to scan.",
+            "Long item names wrap onto a second line instead of being cut off.",
+            "Hollow Knight's journal shows Husk Hornhead's name properly."
+        ]
+    },
+    {
         version: "1.2",
         date: "2026-12-29",
         notes: [

@@ -13,227 +13,272 @@
       {
        "id": "baldur-shell",
        "name": "Baldur Shell",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/2/21/Baldur_Shell.png/revision/latest/scale-to-width-down/64?cb=20180909165838"
       },
       {
        "id": "carefree-melody",
        "name": "Carefree Melody",
-       "note": "3 notches · replaces Grimmchild"
+       "note": "3 notches · replaces Grimmchild",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/c4/Carefree_Melody.png/revision/latest/scale-to-width-down/64?cb=20180909171307"
       },
       {
        "id": "dashmaster",
        "name": "Dashmaster",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/70/Dashmaster.png/revision/latest/scale-to-width-down/64?cb=20180810194020"
       },
       {
        "id": "deep-focus",
        "name": "Deep Focus",
-       "note": "4 notches"
+       "note": "4 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/e/ea/Deep_Focus.png/revision/latest/scale-to-width-down/64?cb=20180909170038"
       },
       {
        "id": "defender-s-crest",
        "name": "Defender's Crest",
-       "note": "1 notch"
+       "note": "1 notch",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/56/Defender%27s_Crest.png/revision/latest/scale-to-width-down/64?cb=20180909165929"
       },
       {
        "id": "dream-wielder",
        "name": "Dream Wielder",
-       "note": "1 notch"
+       "note": "1 notch",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/94/Dream_Wielder.png/revision/latest/scale-to-width-down/64?cb=20180909170602"
       },
       {
        "id": "dreamshield",
        "name": "Dreamshield",
-       "note": "3 notches"
+       "note": "3 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/4/47/Dreamshield.png/revision/latest/scale-to-width-down/64?cb=20180909171219"
       },
       {
        "id": "flukenest",
        "name": "Flukenest",
-       "note": "3 notches"
+       "note": "3 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/79/Flukenest.png/revision/latest/scale-to-width-down/64?cb=20180909165913"
       },
       {
        "id": "fragile-greed",
        "name": "Fragile Greed",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/b6/Fragile_Greed.png/revision/latest/scale-to-width-down/64?cb=20180923025659"
       },
       {
        "id": "fragile-heart",
        "name": "Fragile Heart",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/13/Fragile_Heart.png/revision/latest/scale-to-width-down/64?cb=20180923025627"
       },
       {
        "id": "fragile-strength",
        "name": "Fragile Strength",
-       "note": "3 notches"
+       "note": "3 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/7b/Fragile_Strength.png/revision/latest/scale-to-width-down/64?cb=20180923025436"
       },
       {
        "id": "fury-of-the-fallen",
        "name": "Fury of the Fallen",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/4/4f/Fury_of_the_Fallen.png/revision/latest/scale-to-width-down/64?cb=20180909171045"
       },
       {
        "id": "gathering-swarm",
        "name": "Gathering Swarm",
-       "note": "1 notch"
+       "note": "1 notch",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/8/8a/Gathering_Swarm.png/revision/latest/scale-to-width-down/64?cb=20180909165419"
       },
       {
        "id": "glowing-womb",
        "name": "Glowing Womb",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/c6/Glowing_Womb.png/revision/latest/scale-to-width-down/64?cb=20180909165949"
       },
       {
        "id": "grimmchild",
        "name": "Grimmchild",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/91/Grimmchild.png/revision/latest/scale-to-width-down/64?cb=20171028131618"
       },
       {
        "id": "grubberfly-s-elegy",
        "name": "Grubberfly's Elegy",
-       "note": "3 notches"
+       "note": "3 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/bd/Grubberfly%27s_Elegy.png/revision/latest/scale-to-width-down/64?cb=20180909170214"
       },
       {
        "id": "grubsong",
        "name": "Grubsong",
-       "note": "1 notch"
+       "note": "1 notch",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/78/Grubsong.png/revision/latest/scale-to-width-down/64?cb=20180909170155"
       },
       {
        "id": "heavy-blow",
        "name": "Heavy Blow",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/f/f6/Heavy_Blow.png/revision/latest/scale-to-width-down/64?cb=20180909165720"
       },
       {
        "id": "hiveblood",
        "name": "Hiveblood",
-       "note": "4 notches"
+       "note": "4 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/e/eb/Hiveblood.png/revision/latest/scale-to-width-down/64?cb=20170508194807"
       },
       {
        "id": "joni-s-blessing",
        "name": "Joni's Blessing",
-       "note": "4 notches"
+       "note": "4 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/67/Joni%27s_Blessing.png/revision/latest/scale-to-width-down/64?cb=20180909170135"
       },
       {
        "id": "kingsoul",
        "name": "Kingsoul",
-       "note": "5 notches"
+       "note": "5 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/3/34/Kingsoul.png/revision/latest/scale-to-width-down/64?cb=20180909170505"
       },
       {
        "id": "lifeblood-core",
        "name": "Lifeblood Core",
-       "note": "3 notches"
+       "note": "3 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/8/81/Lifeblood_Core.png/revision/latest/scale-to-width-down/64?cb=20180909170116"
       },
       {
        "id": "lifeblood-heart",
        "name": "Lifeblood Heart",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/7c/Lifeblood_Heart.png/revision/latest/scale-to-width-down/64?cb=20180909170057"
       },
       {
        "id": "longnail",
        "name": "Longnail",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/d/d1/Longnail.png/revision/latest/scale-to-width-down/64?cb=20180909165814"
       },
       {
        "id": "mark-of-pride",
        "name": "Mark of Pride",
-       "note": "3 notches"
+       "note": "3 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/69/Mark_of_Pride.png/revision/latest/scale-to-width-down/64?cb=20170508202722"
       },
       {
        "id": "nailmaster-s-glory",
        "name": "Nailmaster's Glory",
-       "note": "1 notch"
+       "note": "1 notch",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/0/0f/Nailmaster%27s_Glory.png/revision/latest/scale-to-width-down/64?cb=20170508194621"
       },
       {
        "id": "quick-focus",
        "name": "Quick Focus",
-       "note": "3 notches"
+       "note": "3 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/6a/Quick_Focus.png/revision/latest/scale-to-width-down/64?cb=20180909170014"
       },
       {
        "id": "quick-slash",
        "name": "Quick Slash",
-       "note": "3 notches"
+       "note": "3 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/5f/Quick_Slash.png/revision/latest/scale-to-width-down/64?cb=20180909165747"
       },
       {
        "id": "shaman-stone",
        "name": "Shaman Stone",
-       "note": "3 notches"
+       "note": "3 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/5e/Shaman_Stone.png/revision/latest/scale-to-width-down/64?cb=20180909165308"
       },
       {
        "id": "shape-of-unn",
        "name": "Shape of Unn",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/b4/Shape_of_Unn.png/revision/latest/scale-to-width-down/64?cb=20180909170919"
       },
       {
        "id": "sharp-shadow",
        "name": "Sharp Shadow",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/13/Sharp_Shadow.png/revision/latest/scale-to-width-down/64?cb=20170508194735"
       },
       {
        "id": "soul-catcher",
        "name": "Soul Catcher",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/ca/Soul_Catcher.png/revision/latest/scale-to-width-down/64?cb=20180909165119"
       },
       {
        "id": "soul-eater",
        "name": "Soul Eater",
-       "note": "4 notches"
+       "note": "4 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/6c/Soul_Eater.png/revision/latest/scale-to-width-down/64?cb=20180909165007"
       },
       {
        "id": "spell-twister",
        "name": "Spell Twister",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/3/33/Spell_Twister.png/revision/latest/scale-to-width-down/64?cb=20180909165049"
       },
       {
        "id": "spore-shroom",
        "name": "Spore Shroom",
-       "note": "1 notch"
+       "note": "1 notch",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/78/Spore_Shroom.png/revision/latest/scale-to-width-down/64?cb=20170508194757"
       },
       {
        "id": "sprintmaster",
        "name": "Sprintmaster",
-       "note": "1 notch"
+       "note": "1 notch",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/e/e9/Sprintmaster.png/revision/latest/scale-to-width-down/64?cb=20171028131625"
       },
       {
        "id": "stalwart-shell",
        "name": "Stalwart Shell",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/f/f2/Stalwart_Shell.png/revision/latest/scale-to-width-down/64?cb=20170330141533"
       },
       {
        "id": "steady-body",
        "name": "Steady Body",
-       "note": "1 notch"
+       "note": "1 notch",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/f/f5/Steady_Body.png/revision/latest/scale-to-width-down/64?cb=20180909165654"
       },
       {
        "id": "thorns-of-agony",
        "name": "Thorns of Agony",
-       "note": "1 notch"
+       "note": "1 notch",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/8/8f/Thorns_of_Agony.png/revision/latest/scale-to-width-down/64?cb=20180909165348"
       },
       {
        "id": "unbreakable-greed",
        "name": "Unbreakable Greed",
-       "note": "2 notches · replaces Fragile Greed"
+       "note": "2 notches · replaces Fragile Greed",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/2/2a/Unbreakable_Greed.png/revision/latest/scale-to-width-down/64?cb=20171028004801"
       },
       {
        "id": "unbreakable-heart",
        "name": "Unbreakable Heart",
-       "note": "2 notches · replaces Fragile Heart"
+       "note": "2 notches · replaces Fragile Heart",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/15/Unbreakable_Heart.png/revision/latest/scale-to-width-down/64?cb=20171028004956"
       },
       {
        "id": "unbreakable-strength",
        "name": "Unbreakable Strength",
-       "note": "3 notches · replaces Fragile Strength"
+       "note": "3 notches · replaces Fragile Strength",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/a/ac/Unbreakable_Strength.png/revision/latest/scale-to-width-down/64?cb=20171028004739"
       },
       {
        "id": "void-heart",
        "name": "Void Heart",
-       "note": "0 notches · replaces Kingsoul"
+       "note": "0 notches · replaces Kingsoul",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/bb/Void_Heart.png/revision/latest/scale-to-width-down/64?cb=20180909170526"
       },
       {
        "id": "wayward-compass",
        "name": "Wayward Compass",
-       "note": "1 notch"
+       "note": "1 notch",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/7d/Wayward_Compass.png/revision/latest/scale-to-width-down/64?cb=20180909165457"
       },
       {
        "id": "weaversong",
        "name": "Weaversong",
-       "note": "2 notches"
+       "note": "2 notches",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/2/26/Weaversong.png/revision/latest/scale-to-width-down/64?cb=20171028131632"
       }
      ]
     }
@@ -781,262 +826,314 @@
       {
        "id": "crawlid",
        "name": "Crawlid",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/5b/B_Crawlid.png/revision/latest/scale-to-width-down/64?cb=20180528162013"
       },
       {
        "id": "vengefly",
        "name": "Vengefly",
-       "note": "Defeat 45 for the full entry"
+       "note": "Defeat 45 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/e/e2/B_Vengefly.png/revision/latest/scale-to-width-down/64?cb=20180528160221"
       },
       {
        "id": "vengefly-king",
        "name": "Vengefly King",
-       "note": "Defeat 2 for the full entry"
+       "note": "Defeat 2 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/4/41/B_Vengefly_King.png/revision/latest/scale-to-width-down/64?cb=20170410164428"
       },
       {
        "id": "gruzzer",
        "name": "Gruzzer",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/63/B_Gruzzer.png/revision/latest/scale-to-width-down/64?cb=20180528155908"
       },
       {
        "id": "gruz-mother",
        "name": "Gruz Mother",
-       "note": "Defeat 3 for the full entry"
+       "note": "Defeat 3 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/9f/B_Gruz_Mother.png/revision/latest/scale-to-width-down/64?cb=20170410171339"
       },
       {
        "id": "tiktik",
        "name": "Tiktik",
-       "note": "Defeat 30 for the full entry"
+       "note": "Defeat 30 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/91/B_Tiktik.png/revision/latest/scale-to-width-down/64?cb=20181127213647"
       },
       {
        "id": "aspid-hunter",
        "name": "Aspid Hunter",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/71/B_Aspid_Hunter.png/revision/latest/scale-to-width-down/64?cb=20180528160503"
       },
       {
        "id": "aspid-mother",
        "name": "Aspid Mother",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/c9/B_Aspid_Mother.png/revision/latest/scale-to-width-down/64?cb=20180528155535"
       },
       {
        "id": "aspid-hatchling",
        "name": "Aspid Hatchling",
-       "note": "Defeat 30 for the full entry"
+       "note": "Defeat 30 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/4/41/B_Aspid_Hatchling.png/revision/latest/scale-to-width-down/64?cb=20170410181325"
       },
       {
        "id": "goam",
        "name": "Goam",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/cd/Goam.png/revision/latest/scale-to-width-down/64?cb=20181117040649"
       },
       {
        "id": "wandering-husk",
        "name": "Wandering Husk",
-       "note": "Defeat 35 for the full entry"
+       "note": "Defeat 35 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/e/ec/B_Wandering_Husk.png/revision/latest/scale-to-width-down/64?cb=20170518190035"
       },
       {
        "id": "husk-hornhead",
-       "name": "| Husk Hornhead",
-       "note": "Defeat 35 for the full entry"
+       "name": "Husk Hornhead",
+       "note": "Defeat 35 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/cf/B_Husk_Hornhead.png/revision/latest/scale-to-width-down/64?cb=20181127214028"
       },
       {
        "id": "leaping-husk",
        "name": "Leaping Husk",
-       "note": "Defeat 35 for the full entry"
+       "note": "Defeat 35 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/4/4d/B_Leaping_Husk.png/revision/latest/scale-to-width-down/64?cb=20180528162203"
       },
       {
        "id": "husk-bully",
        "name": "Husk Bully",
-       "note": "Defeat 35 for the full entry"
+       "note": "Defeat 35 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/6a/B_Husk_Bully.png/revision/latest/scale-to-width-down/64?cb=20180528162536"
       },
       {
        "id": "husk-warrior",
        "name": "Husk Warrior",
-       "note": "Defeat 10 for the full entry"
+       "note": "Defeat 10 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/69/B_Husk_Warrior.png/revision/latest/scale-to-width-down/64?cb=20180528162308"
       },
       {
        "id": "husk-guard",
        "name": "Husk Guard",
-       "note": "Defeat 6 for the full entry"
+       "note": "Defeat 6 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/1b/B_Husk_Guard.png/revision/latest/scale-to-width-down/64?cb=20170411171316"
       },
       {
        "id": "entombed-husk",
        "name": "Entombed Husk",
-       "note": "Defeat 10 for the full entry"
+       "note": "Defeat 10 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/65/B_Entombed_Husk.png/revision/latest/scale-to-width-down/64?cb=20170411223249"
       },
       {
        "id": "false-knight",
        "name": "False Knight",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/98/B_False_Knight.png/revision/latest/scale-to-width-down/64?cb=20181129012523"
       },
       {
        "id": "maggot",
        "name": "Maggot",
-       "note": "Defeat 2 for the full entry"
+       "note": "Defeat 2 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/53/B_Maggot.png/revision/latest/scale-to-width-down/64?cb=20170413134802"
       },
       {
        "id": "menderbug",
        "name": "Menderbug",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/6d/B_Menderbug.png/revision/latest/scale-to-width-down/64?cb=20180912223924"
       },
       {
        "id": "lifeseed",
        "name": "Lifeseed",
-       "note": "Defeat 10 for the full entry"
+       "note": "Defeat 10 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/14/B_Lifeseed.png/revision/latest/scale-to-width-down/64?cb=20170411172140"
       },
       {
        "id": "baldur",
        "name": "Baldur",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/4/4c/B_Baldur.png/revision/latest/scale-to-width-down/64?cb=20180926173709"
       },
       {
        "id": "elder-baldur",
        "name": "Elder Baldur",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/52/B_Elder_Baldur.png/revision/latest/scale-to-width-down/64?cb=20180926173142"
       },
       {
        "id": "mosscreep",
        "name": "Mosscreep",
-       "note": "Defeat 30 for the full entry"
+       "note": "Defeat 30 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/c1/B_Mosscreep.png/revision/latest/scale-to-width-down/64?cb=20170411172705"
       },
       {
        "id": "mossfly",
        "name": "Mossfly",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/a/af/B_Mossfly.png/revision/latest/scale-to-width-down/64?cb=20170411172739"
       },
       {
        "id": "mosskin",
        "name": "Mosskin",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/4/47/B_Mosskin.png/revision/latest/scale-to-width-down/64?cb=20170411172938"
       },
       {
        "id": "volatile-mosskin",
        "name": "Volatile Mosskin",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/1b/B_Volatile_Mosskin.png/revision/latest/scale-to-width-down/64?cb=20170411173020"
       },
       {
        "id": "fool-eater",
        "name": "Fool Eater",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/ce/B_Fool_Eater.png/revision/latest/scale-to-width-down/64?cb=20170411173102"
       },
       {
        "id": "squit",
        "name": "Squit",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/0/05/B_Squit.png/revision/latest/scale-to-width-down/64?cb=20170411221249"
       },
       {
        "id": "obble",
        "name": "Obble",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/13/B_Obble.png/revision/latest/scale-to-width-down/64?cb=20170411221405"
       },
       {
        "id": "gulka",
        "name": "Gulka",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/4/4d/B_Gulka.png/revision/latest/scale-to-width-down/64?cb=20170411221517"
       },
       {
        "id": "maskfly",
        "name": "Maskfly",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/2/2a/B_Maskfly.png/revision/latest/scale-to-width-down/64?cb=20170411221656"
       },
       {
        "id": "moss-charger",
        "name": "Moss Charger",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/56/B_Moss_Charger.png/revision/latest/scale-to-width-down/64?cb=20170411222705"
       },
       {
        "id": "massive-moss-charger",
        "name": "Massive Moss Charger",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/63/B_Massive_Moss_Charger.png/revision/latest/scale-to-width-down/64?cb=20170411222702"
       },
       {
        "id": "moss-knight",
        "name": "Moss Knight",
-       "note": "Defeat 8 for the full entry"
+       "note": "Defeat 8 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/19/B_Moss_Knight.png/revision/latest/scale-to-width-down/64?cb=20170411222831"
       },
       {
        "id": "mossy-vagabond",
        "name": "Mossy Vagabond",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/8/86/B_Mossy_Vagabond.png/revision/latest/scale-to-width-down/64?cb=20170411222838"
       },
       {
        "id": "durandoo",
        "name": "Durandoo",
-       "note": "Defeat 8 for the full entry"
+       "note": "Defeat 8 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/68/B_Durandoo.png/revision/latest/scale-to-width-down/64?cb=20170411223601"
       },
       {
        "id": "duranda",
        "name": "Duranda",
-       "note": "Defeat 8 for the full entry"
+       "note": "Defeat 8 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/95/B_Duranda.png/revision/latest/scale-to-width-down/64?cb=20170411223632"
       },
       {
        "id": "aluba",
        "name": "Aluba",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/ce/B_Aluba.png/revision/latest/scale-to-width-down/64?cb=20170411223729"
       },
       {
        "id": "charged-lumafly",
        "name": "Charged Lumafly",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/71/B_Charged_Lumafly.png/revision/latest/scale-to-width-down/64?cb=20170412091755"
       },
       {
        "id": "uoma",
        "name": "Uoma",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/8/88/B_Uoma.png/revision/latest/scale-to-width-down/64?cb=20170412091927"
       },
       {
        "id": "ooma",
        "name": "Ooma",
-       "note": "Defeat 12 for the full entry"
+       "note": "Defeat 12 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/7e/B_Ooma.png/revision/latest/scale-to-width-down/64?cb=20170412092225"
       },
       {
        "id": "uumuu",
        "name": "Uumuu",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/4/49/B_Uumuu.png/revision/latest/scale-to-width-down/64?cb=20170412092250"
       },
       {
        "id": "ambloom",
        "name": "Ambloom",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/c3/B_Ambloom.png/revision/latest/scale-to-width-down/64?cb=20170412092409"
       },
       {
        "id": "fungling",
        "name": "Fungling",
-       "note": "Defeat 30 for the full entry"
+       "note": "Defeat 30 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/b9/B_Fungling.png/revision/latest/scale-to-width-down/64?cb=20170412092505"
       },
       {
        "id": "fungoon",
        "name": "Fungoon",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/1c/B_Fungoon.png/revision/latest/scale-to-width-down/64?cb=20170412093207"
       },
       {
        "id": "sporg",
        "name": "Sporg",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/72/B_Sporg.png/revision/latest/scale-to-width-down/64?cb=20170412093256"
       },
       {
        "id": "fungified-husk",
        "name": "Fungified Husk",
-       "note": "Defeat 10 for the full entry"
+       "note": "Defeat 10 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/1a/B_Fungified_Husk.png/revision/latest/scale-to-width-down/64?cb=20170412093653"
       },
       {
        "id": "shrumeling",
        "name": "Shrumeling",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/9a/B_Shrumeling.png/revision/latest/scale-to-width-down/64?cb=20181123025117"
       },
       {
        "id": "shrumal-warrior",
        "name": "Shrumal Warrior",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/ce/B_Shrumal_Warrior.png/revision/latest/scale-to-width-down/64?cb=20170412093843"
       },
       {
        "id": "shrumal-ogre",
        "name": "Shrumal Ogre",
-       "note": "Defeat 8 for the full entry"
+       "note": "Defeat 8 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/c8/B_Shrumal_Ogre.png/revision/latest/scale-to-width-down/64?cb=20170412093926"
       },
       {
        "id": "mantis-youth",
        "name": "Mantis Youth",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/6f/B_Mantis_Youth.png/revision/latest/scale-to-width-down/64?cb=20170412094037"
       },
       {
        "id": "mantis-warrior",
@@ -1051,42 +1148,50 @@
       {
        "id": "husk-sentry",
        "name": "Husk Sentry",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/2/26/B_Husk_Sentry.png/revision/latest/scale-to-width-down/64?cb=20170412094408"
       },
       {
        "id": "heavy-sentry",
        "name": "Heavy Sentry",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/12/B_Heavy_Sentry.png/revision/latest/scale-to-width-down/64?cb=20170412095042"
       },
       {
        "id": "winged-sentry",
        "name": "Winged Sentry",
-       "note": "Defeat 30 for the full entry"
+       "note": "Defeat 30 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/e/ec/B_Winged_Sentry.png/revision/latest/scale-to-width-down/64?cb=20170412095135"
       },
       {
        "id": "lance-sentry",
        "name": "Lance Sentry",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/b0/B_Lance_Sentry.png/revision/latest/scale-to-width-down/64?cb=20170412095214"
       },
       {
        "id": "mistake",
        "name": "Mistake",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/9d/B_Mistake.png/revision/latest/scale-to-width-down/64?cb=20170412095343"
       },
       {
        "id": "folly",
        "name": "Folly",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/2/25/B_Folly.png/revision/latest/scale-to-width-down/64?cb=20170412095626"
       },
       {
        "id": "soul-twister",
        "name": "Soul Twister",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/b6/B_Soul_Twister.png/revision/latest/scale-to-width-down/64?cb=20170412095734"
       },
       {
        "id": "soul-warrior",
        "name": "Soul Warrior",
-       "note": "Defeat 2 for the full entry"
+       "note": "Defeat 2 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/0/0c/B_Soul_Warrior.png/revision/latest/scale-to-width-down/64?cb=20170412095854"
       },
       {
        "id": "soul-master",
@@ -1096,32 +1201,38 @@
       {
        "id": "husk-dandy",
        "name": "Husk Dandy",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/1b/B_Husk_Dandy.png/revision/latest/scale-to-width-down/64?cb=20170412100219"
       },
       {
        "id": "cowardly-husk",
        "name": "Cowardly Husk",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/5b/B_Cowardly_Husk.png/revision/latest/scale-to-width-down/64?cb=20170412100242"
       },
       {
        "id": "gluttonous-husk",
        "name": "Gluttonous Husk",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/d/dd/B_Gluttonous_Husk.png/revision/latest/scale-to-width-down/64?cb=20170412100305"
       },
       {
        "id": "gorgeous-husk",
        "name": "Gorgeous Husk",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/3/30/B_Gorgeous_Husk.png/revision/latest/scale-to-width-down/64?cb=20170412130309"
       },
       {
        "id": "great-husk-sentry",
        "name": "Great Husk Sentry",
-       "note": "Defeat 10 for the full entry"
+       "note": "Defeat 10 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/63/B_Great_Husk_Sentry.png/revision/latest/scale-to-width-down/64?cb=20170412130417"
       },
       {
        "id": "watcher-knight",
        "name": "Watcher Knight",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/8/87/B_Watcher_Knight.png/revision/latest/scale-to-width-down/64?cb=20170413174611"
       },
       {
        "id": "the-collector",
@@ -1131,92 +1242,110 @@
       {
        "id": "belfly",
        "name": "Belfly",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/77/B_Belfly.png/revision/latest/scale-to-width-down/64?cb=20170412130643"
       },
       {
        "id": "pilflip",
        "name": "Pilflip",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/b4/B_Pilflip.png/revision/latest/scale-to-width-down/64?cb=20170412130645"
       },
       {
        "id": "hwurmp",
        "name": "Hwurmp",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/59/B_Hwurmp.png/revision/latest/scale-to-width-down/64?cb=20170412130747"
       },
       {
        "id": "bluggsac",
        "name": "Bluggsac",
-       "note": "Defeat 5 for the full entry"
+       "note": "Defeat 5 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/69/B_Bluggsac.png/revision/latest/scale-to-width-down/64?cb=20170412131350"
       },
       {
        "id": "dung-defender",
        "name": "Dung Defender",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/0/0e/B_Dung_Defender.png/revision/latest/scale-to-width-down/64?cb=20180821144213"
       },
       {
        "id": "white-defender",
        "name": "White Defender",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/a/a7/B_White_Defender.png/revision/latest/scale-to-width-down/64?cb=20170803164634"
       },
       {
        "id": "flukefey",
        "name": "Flukefey",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/92/B_Flukefey.png/revision/latest/scale-to-width-down/64?cb=20170412131502"
       },
       {
        "id": "flukemon",
        "name": "Flukemon",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/f/f3/B_Flukemon.png/revision/latest/scale-to-width-down/64?cb=20170412131623"
       },
       {
        "id": "flukemunga",
        "name": "Flukemunga",
-       "note": "Defeat 8 for the full entry"
+       "note": "Defeat 8 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/61/B_Flukemunga.png/revision/latest/scale-to-width-down/64?cb=20180921221940"
       },
       {
        "id": "flukemarm",
        "name": "Flukemarm",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/1b/B_Flukemarm.png/revision/latest/scale-to-width-down/64?cb=20170412131642"
       },
       {
        "id": "shardmite",
        "name": "Shardmite",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/ba/B_Shardmite.png/revision/latest/scale-to-width-down/64?cb=20170412131654"
       },
       {
        "id": "glimback",
        "name": "Glimback",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/4/42/B_Glimback.png/revision/latest/scale-to-width-down/64?cb=20170412165730"
       },
       {
        "id": "crystal-hunter",
        "name": "Crystal Hunter",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/7b/B_Crystal_Hunter.png/revision/latest/scale-to-width-down/64?cb=20170412170043"
       },
       {
        "id": "crystal-crawler",
        "name": "Crystal Crawler",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/6e/B_Crystal_Crawler.png/revision/latest/scale-to-width-down/64?cb=20170412170111"
       },
       {
        "id": "husk-miner",
        "name": "Husk Miner",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/e/ec/B_Husk_Miner.png/revision/latest/scale-to-width-down/64?cb=20170412170512"
       },
       {
        "id": "crystallised-husk",
        "name": "Crystallised Husk",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/f/f6/B_Crystallised_Husk.png/revision/latest/scale-to-width-down/64?cb=20170412170543"
       },
       {
        "id": "crystal-guardian",
        "name": "Crystal Guardian",
-       "note": "Defeat 2 for the full entry"
+       "note": "Defeat 2 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/0/02/B_Crystal_Guardian.png/revision/latest/scale-to-width-down/64?cb=20170412170806"
       },
       {
        "id": "furious-vengefly",
        "name": "Furious Vengefly",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/69/B_Furious_Vengefly.png/revision/latest/scale-to-width-down/64?cb=20170412172710"
       },
       {
        "id": "volatile-gruzzer",
@@ -1226,67 +1355,80 @@
       {
        "id": "violent-husk",
        "name": "Violent Husk",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/7d/B_Violent_Husk.png/revision/latest/scale-to-width-down/64?cb=20170412171234"
       },
       {
        "id": "slobbering-husk",
        "name": "Slobbering Husk",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/0/03/B_Slobbering_Husk.png/revision/latest/scale-to-width-down/64?cb=20170412171217"
       },
       {
        "id": "dirtcarver",
        "name": "Dirtcarver",
-       "note": "Defeat 35 for the full entry"
+       "note": "Defeat 35 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/0/02/B_Dirtcarver.png/revision/latest/scale-to-width-down/64?cb=20170412171219"
       },
       {
        "id": "carver-hatcher",
        "name": "Carver Hatcher",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/5f/B_Carver_Hatcher.png/revision/latest/scale-to-width-down/64?cb=20170412171157"
       },
       {
        "id": "garpede",
        "name": "Garpede",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/e/e9/B_Garpede.png/revision/latest/scale-to-width-down/64?cb=20170412173314"
       },
       {
        "id": "corpse-creeper",
        "name": "Corpse Creeper",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/71/B_Corpse_Creeper.png/revision/latest/scale-to-width-down/64?cb=20170412182308"
       },
       {
        "id": "deepling",
        "name": "Deepling",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/a/a5/B_Deepling.png/revision/latest/scale-to-width-down/64?cb=20170412182538"
       },
       {
        "id": "deephunter",
        "name": "Deephunter",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/18/B_Deephunter.png/revision/latest/scale-to-width-down/64?cb=20170412182625"
       },
       {
        "id": "little-weaver",
        "name": "Little Weaver",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/5b/B_Little_Weaver.png/revision/latest/scale-to-width-down/64?cb=20170412182721"
       },
       {
        "id": "stalking-devout",
        "name": "Stalking Devout",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/0/09/B_Stalking_Devout.png/revision/latest/scale-to-width-down/64?cb=20170412183402"
       },
       {
        "id": "nosk",
        "name": "Nosk",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/a/a8/B_Nosk.png/revision/latest/scale-to-width-down/64?cb=20170412183621"
       },
       {
        "id": "shadow-creeper",
        "name": "Shadow Creeper",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/bf/B_Shadow_Creeper.png/revision/latest/scale-to-width-down/64?cb=20170412183704"
       },
       {
        "id": "lesser-mawlek",
        "name": "Lesser Mawlek",
-       "note": "Defeat 10 for the full entry"
+       "note": "Defeat 10 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/90/B_Lesser_Mawlek.png/revision/latest/scale-to-width-down/64?cb=20170412183815"
       },
       {
        "id": "mawlurk",
@@ -1296,27 +1438,32 @@
       {
        "id": "brooding-mawlek",
        "name": "Brooding Mawlek",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/e/ed/B_Brooding_Mawlek.png/revision/latest/scale-to-width-down/64?cb=20170413174735"
       },
       {
        "id": "lightseed",
        "name": "Lightseed",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/15/B_Lightseed.png/revision/latest/scale-to-width-down/64?cb=20170412194249"
       },
       {
        "id": "infected-balloon",
        "name": "Infected Balloon",
-       "note": "Defeat 10 for the full entry"
+       "note": "Defeat 10 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/f/fc/B_Infected_Balloon.png/revision/latest/scale-to-width-down/64?cb=20170412194348"
       },
       {
        "id": "broken-vessel",
        "name": "Broken Vessel",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/8/83/B_Broken_Vessel.png/revision/latest/scale-to-width-down/64?cb=20170413174644"
       },
       {
        "id": "boofly",
        "name": "Boofly",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/13/B_Boofly.png/revision/latest/scale-to-width-down/64?cb=20170412194628"
       },
       {
        "id": "primal-aspid",
@@ -1326,37 +1473,44 @@
       {
        "id": "hopper",
        "name": "Hopper",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/2/2d/B_Hopper.png/revision/latest/scale-to-width-down/64?cb=20170412194743"
       },
       {
        "id": "great-hopper",
        "name": "Great Hopper",
-       "note": "Defeat 10 for the full entry"
+       "note": "Defeat 10 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/66/B_Great_Hopper.png/revision/latest/scale-to-width-down/64?cb=20170412195913"
       },
       {
        "id": "grub-mimic",
        "name": "Grub Mimic",
-       "note": "Defeat 5 for the full entry"
+       "note": "Defeat 5 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/54/B_Grub_Mimic.png/revision/latest/scale-to-width-down/64?cb=20190110033224"
       },
       {
        "id": "hiveling",
        "name": "Hiveling",
-       "note": "Defeat 30 for the full entry"
+       "note": "Defeat 30 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/13/B_Hiveling.png/revision/latest?cb=20170412200218"
       },
       {
        "id": "hive-soldier",
        "name": "Hive Soldier",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/6e/B_Hive_Soldier.png/revision/latest/scale-to-width-down/64?cb=20170412200254"
       },
       {
        "id": "hive-guardian",
        "name": "Hive Guardian",
-       "note": "Defeat 12 for the full entry"
+       "note": "Defeat 12 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/f/f1/B_Hive_Guardian.png/revision/latest/scale-to-width-down/64?cb=20170412200356"
       },
       {
        "id": "husk-hive",
        "name": "Husk Hive",
-       "note": "Defeat 10 for the full entry"
+       "note": "Defeat 10 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/7f/B_Husk_Hive.png/revision/latest/scale-to-width-down/64?cb=20170412200539"
       },
       {
        "id": "hive-knight",
@@ -1366,27 +1520,32 @@
       {
        "id": "spiny-husk",
        "name": "Spiny Husk",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/6c/B_Spiny_Husk.png/revision/latest/scale-to-width-down/64?cb=20170412200645"
       },
       {
        "id": "loodle",
        "name": "Loodle",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/f/f0/B_Loodle.png/revision/latest/scale-to-width-down/64?cb=20170412200917"
       },
       {
        "id": "mantis-petra",
        "name": "Mantis Petra",
-       "note": "Defeat 16 for the full entry"
+       "note": "Defeat 16 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/a/ae/B_Mantis_Petra.png/revision/latest/scale-to-width-down/64?cb=20170412201000"
       },
       {
        "id": "mantis-traitor",
        "name": "Mantis Traitor",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/d/da/B_Mantis_Traitor.png/revision/latest/scale-to-width-down/64?cb=20170412201222"
       },
       {
        "id": "traitor-lord",
        "name": "Traitor Lord",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/2/2c/B_Traitor_Lord.png/revision/latest/scale-to-width-down/64?cb=20170412201256"
       },
       {
        "id": "sharp-baldur",
@@ -1396,37 +1555,44 @@
       {
        "id": "armoured-squit",
        "name": "Armoured Squit",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/2/2c/B_Armoured_Squit.png/revision/latest/scale-to-width-down/64?cb=20170412201736"
       },
       {
        "id": "battle-obble",
        "name": "Battle Obble",
-       "note": "Defeat 15 for the full entry"
+       "note": "Defeat 15 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/9a/B_Battle_Obble.png/revision/latest/scale-to-width-down/64?cb=20170412202114"
       },
       {
        "id": "oblobble",
        "name": "Oblobble",
-       "note": "Defeat 3 for the full entry"
+       "note": "Defeat 3 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/0/09/B_Oblobble.png/revision/latest/scale-to-width-down/64?cb=20170412202039"
       },
       {
        "id": "shielded-fool",
        "name": "Shielded Fool",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/3/38/B_Shielded_Fool.png/revision/latest/scale-to-width-down/64?cb=20170412202642"
       },
       {
        "id": "sturdy-fool",
        "name": "Sturdy Fool",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/b9/B_Sturdy_Fool.png/revision/latest/scale-to-width-down/64?cb=20170412203037"
       },
       {
        "id": "winged-fool",
        "name": "Winged Fool",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/a/ad/B_Winged_Fool.png/revision/latest/scale-to-width-down/64?cb=20170412203209"
       },
       {
        "id": "heavy-fool",
        "name": "Heavy Fool",
-       "note": "Defeat 20 for the full entry"
+       "note": "Defeat 20 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/ba/B_Heavy_Fool.png/revision/latest/scale-to-width-down/64?cb=20170412203357"
       },
       {
        "id": "death-loodle",
@@ -1436,42 +1602,50 @@
       {
        "id": "volt-twister",
        "name": "Volt Twister",
-       "note": "Defeat 6 for the full entry"
+       "note": "Defeat 6 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/53/B_Volt_Twister.png/revision/latest/scale-to-width-down/64?cb=20170412203623"
       },
       {
        "id": "god-tamer",
        "name": "God Tamer",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/d/d3/B_God_Tamer.png/revision/latest/scale-to-width-down/64?cb=20170412204109"
       },
       {
        "id": "pale-lurker",
        "name": "Pale Lurker",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/6/6b/B_Pale_Lurker.png/revision/latest/scale-to-width-down/64?cb=20180921224316"
       },
       {
        "id": "zote",
        "name": "Zote",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/5a/B_Zote.png/revision/latest/scale-to-width-down/64?cb=20180830225844"
       },
       {
        "id": "grey-prince-zote",
        "name": "Grey Prince Zote",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/17/B_Grey_Prince_Zote.png/revision/latest/scale-to-width-down/64?cb=20170803164547"
       },
       {
        "id": "winged-zoteling",
        "name": "Winged Zoteling",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/0/0b/Winged_Zoteling.png/revision/latest/scale-to-width-down/64?cb=20170803164127"
       },
       {
        "id": "hopping-zoteling",
        "name": "Hopping Zoteling",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/8/88/Hopping_Zoteling.png/revision/latest/scale-to-width-down/64?cb=20170803164519"
       },
       {
        "id": "volatile-zoteling",
        "name": "Volatile Zoteling",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/90/Volatile_Zoteling.png/revision/latest/scale-to-width-down/64?cb=20170803163303"
       },
       {
        "id": "xero",
@@ -1511,27 +1685,32 @@
       {
        "id": "grimmkin-novice",
        "name": "Grimmkin Novice",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/bf/B_Grimmkin_Novice.png/revision/latest/scale-to-width-down/64?cb=20180830225333"
       },
       {
        "id": "grimmkin-master",
        "name": "Grimmkin Master",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/8/83/B_Grimmkin_Master.png/revision/latest/scale-to-width-down/64?cb=20180830225414"
       },
       {
        "id": "grimmkin-nightmare",
        "name": "Grimmkin Nightmare",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/e/ee/B_Grimmkin_Nightmare.png/revision/latest/scale-to-width-down/64?cb=20180830225433"
       },
       {
        "id": "grimm",
        "name": "Grimm",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/5b/B_Grimm.png/revision/latest/scale-to-width-down/64?cb=20180830225120"
       },
       {
        "id": "nightmare-king",
        "name": "Nightmare King",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/0/09/B_Nightmare_King.png/revision/latest/scale-to-width-down/64?cb=20180830225152"
       },
       {
        "id": "nailmasters-oro-mato",
@@ -1541,62 +1720,74 @@
       {
        "id": "paintmaster-sheo",
        "name": "Paintmaster Sheo",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/9/96/B_Paintmaster_Sheo.png/revision/latest/scale-to-width-down/64?cb=20180921224104"
       },
       {
        "id": "great-nailsage-sly",
        "name": "Great Nailsage Sly",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/e/ea/B_Great_Nailsage_Sly.png/revision/latest/scale-to-width-down/64?cb=20180921224133"
       },
       {
        "id": "wingmould",
        "name": "Wingmould",
-       "note": "Defeat 10 for the full entry"
+       "note": "Defeat 10 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/c/c7/B_Wingmould.png/revision/latest/scale-to-width-down/64?cb=20170415214940"
       },
       {
        "id": "royal-retainer",
        "name": "Royal Retainer",
-       "note": "Defeat 10 for the full entry"
+       "note": "Defeat 10 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/8/87/B_Royal_Retainer.png/revision/latest/scale-to-width-down/64?cb=20170415215337"
       },
       {
        "id": "kingsmould",
        "name": "Kingsmould",
-       "note": "Defeat 2 for the full entry"
+       "note": "Defeat 2 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/50/B_Kingsmould.png/revision/latest/scale-to-width-down/64?cb=20180926173321"
       },
       {
        "id": "sibling",
        "name": "Sibling",
-       "note": "Defeat 25 for the full entry"
+       "note": "Defeat 25 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/b3/B_Sibling.png/revision/latest/scale-to-width-down/64?cb=20170412204424"
       },
       {
        "id": "void-tendrils",
        "name": "Void Tendrils",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/b3/B_Void_Tendrils.png/revision/latest/scale-to-width-down/64?cb=20170412204531"
       },
       {
        "id": "hornet",
        "name": "Hornet",
-       "note": "Defeat 2 for the full entry"
+       "note": "Defeat 2 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/8/89/B_Hornet.png/revision/latest/scale-to-width-down/64?cb=20170413174908"
       },
       {
        "id": "hollow-knight",
        "name": "Hollow Knight",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/1/12/B_Hollow_Knight.png/revision/latest/scale-to-width-down/64?cb=20170412204859"
       },
       {
        "id": "pure-vessel",
        "name": "Pure Vessel",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/e/e4/B_Pure_Vessel.png/revision/latest/scale-to-width-down/64?cb=20180921224236"
       },
       {
        "id": "radiance",
        "name": "Radiance",
-       "note": "Defeat 1 for the full entry"
+       "note": "Defeat 1 for the full entry",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/5/52/B_Radiance.png/revision/latest/scale-to-width-down/64?cb=20170412205005"
       },
       {
        "id": "shade",
        "name": "Shade",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/b/b9/B_Shade.png/revision/latest/scale-to-width-down/64?cb=20181127212933"
       },
       {
        "id": "hunter-s-mark",
@@ -1611,12 +1802,14 @@
       {
        "id": "void-idol",
        "name": "Void Idol",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/7/7d/B_Void_Idol.png/revision/latest/scale-to-width-down/64?cb=20180826230307"
       },
       {
        "id": "weathered-mask",
        "name": "Weathered Mask",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/hollowknight/images/4/4a/B_Weathered_Mask.png/revision/latest/scale-to-width-down/64?cb=20180826024116"
       }
      ]
     }

@@ -16,31 +16,36 @@
        "id": "cooking-set",
        "name": "Cooking Set",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/b/ba/Cooking_Set.png/revision/latest/scale-to-width-down/64?cb=20171030040741"
       },
       {
        "id": "fish-display",
        "name": "Fish Display",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/2a/Fish_Display.png/revision/latest/scale-to-width-down/64?cb=20171207012848"
       },
       {
        "id": "lara-model",
        "name": "Lara Model",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/8/83/Lara_Model.png/revision/latest/scale-to-width-down/64?cb=20180123205814"
       },
       {
        "id": "lift-controls",
        "name": "Lift Controls",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/9/95/Lift_Controls.png/revision/latest/scale-to-width-down/64?cb=20171207012542"
       },
       {
        "id": "removable-battery",
        "name": "Removable Battery",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/d/d7/Removable_Battery.png/revision/latest/scale-to-width-down/64?cb=20171031063123"
       }
      ]
     },
@@ -51,133 +56,155 @@
        "id": "advanced-skiver",
        "name": "Advanced Skiver",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/22/Advanced_Skiver.png/revision/latest/scale-to-width-down/64?cb=20190525210315"
       },
       {
        "id": "basic-skiver",
        "name": "Basic Skiver",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/ed/Basic_Skiver.png/revision/latest/scale-to-width-down/64?cb=20171019051420"
       },
       {
        "id": "blender",
        "name": "Blender",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/39/Blender.png/revision/latest/scale-to-width-down/64?cb=20180216040941"
       },
       {
        "id": "boombox",
        "name": "Boombox",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/1/15/Boombox.png/revision/latest/scale-to-width-down/64?cb=20171030035110"
       },
       {
        "id": "civil-cutter",
        "name": "Civil Cutter",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/d/d5/Civil_Cutter.png/revision/latest/scale-to-width-down/64?cb=20171031062652"
       },
       {
        "id": "civil-furnace",
        "name": "Civil Furnace",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/c/c4/Civil_Furnace.png/revision/latest/scale-to-width-down/64?cb=20171031062936"
       },
       {
        "id": "comprehensive-cutter",
        "name": "Comprehensive Cutter",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/37/Comprehensive_Cutter.png/revision/latest/scale-to-width-down/64?cb=20180514092351"
       },
       {
        "id": "comprehensive-grinder",
        "name": "Comprehensive Grinder",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/8/86/Comprehensive_Grinder.png/revision/latest/scale-to-width-down/64?cb=20180514092337"
       },
       {
        "id": "dee-dee-stop",
        "name": "Dee-Dee Stop",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/c/c7/Dee-Dee_Stop.png/revision/latest/scale-to-width-down/64?cb=20190117194103"
       },
       {
        "id": "electric-furnace",
        "name": "Electric Furnace",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/7/7a/Electric_Furnace.png/revision/latest/scale-to-width-down/64?cb=20180503130933"
       },
       {
        "id": "fire-powered-generator",
        "name": "Fire Powered Generator",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/c/c3/Fire_Powered_Generator.png/revision/latest/scale-to-width-down/64?cb=20171103112058"
       },
       {
        "id": "grill",
        "name": "Grill",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/7/74/Grill.png/revision/latest/scale-to-width-down/64?cb=20171019045438"
       },
       {
        "id": "grinder",
        "name": "Grinder",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/21/Grinder.png/revision/latest/scale-to-width-down/64?cb=20171030020949"
       },
       {
        "id": "industrial-cutter",
        "name": "Industrial Cutter",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/6/6e/Industrial_Cutter.png/revision/latest/scale-to-width-down/64?cb=20171019051420"
       },
       {
        "id": "industrial-furnace",
        "name": "Industrial Furnace",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/2e/Industrial_Furnace.png/revision/latest/scale-to-width-down/64?cb=20171103111658"
       },
       {
        "id": "irrigation-tower",
        "name": "Irrigation Tower",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/6/68/Irrigation_Tower.png/revision/latest/scale-to-width-down/64?cb=20180710001540"
       },
       {
        "id": "large-fish-tank",
        "name": "Large Fish Tank",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/9/94/Large_Fish_Tank.png/revision/latest/scale-to-width-down/64?cb=20171207012849"
       },
       {
        "id": "loudspeaker",
        "name": "Loudspeaker",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/f/f7/Loudspeaker.png/revision/latest/scale-to-width-down/64?cb=20171019051230"
       },
       {
        "id": "recycle-machine",
        "name": "Recycle Machine",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/39/Recycle_Machine.png/revision/latest/scale-to-width-down/64?cb=20190120222541"
       },
       {
        "id": "stone-furnace",
        "name": "Stone Furnace",
        "note": "5 reputation",
-       "points": 5
+       "points": 5,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/5/55/Stone_Furnace.png/revision/latest/scale-to-width-down/64?cb=20171019051419"
       },
       {
        "id": "water-engine",
        "name": "Water Engine",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/9/9f/Water_Engine.png/revision/latest/scale-to-width-down/64?cb=20171031063406"
       },
       {
        "id": "water-storage",
        "name": "Water Storage",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/c/c3/Water_Storage.png/revision/latest/scale-to-width-down/64?cb=20171031063155"
       }
      ]
     },
@@ -188,37 +215,43 @@
        "id": "construction-crane",
        "name": "Construction Crane",
        "note": "30 reputation",
-       "points": 30
+       "points": 30,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/25/Construction_Crane.png/revision/latest/scale-to-width-down/64?cb=20180401014701"
       },
       {
        "id": "exhaust-fan",
        "name": "Exhaust Fan",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/2c/Exhaust_Fan.png/revision/latest/scale-to-width-down/64?cb=20181001112208"
       },
       {
        "id": "harbor-crane",
        "name": "Harbor Crane",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/c/ce/Harbor_Crane.png/revision/latest/scale-to-width-down/64?cb=20180615224325"
       },
       {
        "id": "home-station",
        "name": "Home Station",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/5/55/Home_Station.png/revision/latest/scale-to-width-down/64?cb=20190118045755"
       },
       {
        "id": "lift",
        "name": "Lift",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/e8/Lift.png/revision/latest/scale-to-width-down/64?cb=20180611214757"
       },
       {
        "id": "the-driller",
        "name": "The Driller",
        "note": "30 reputation",
-       "points": 30
+       "points": 30,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/5/54/The_Driller.png/revision/latest/scale-to-width-down/64?cb=20180402234449"
       }
      ]
     },
@@ -229,7 +262,8 @@
        "id": "the-dragonfly",
        "name": "The Dragonfly",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/28/The_Dragonfly.png/revision/latest/scale-to-width-down/64?cb=20190118051313"
       }
      ]
     }
@@ -249,67 +283,78 @@
        "id": "autumn-doll",
        "name": "Autumn Doll",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/b/be/Autumn_Doll.png/revision/latest/scale-to-width-down/64?cb=20180514083831"
       },
       {
        "id": "french-horn",
        "name": "French Horn",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/6/6a/French_Horn.png/revision/latest/scale-to-width-down/64?cb=20181124084924"
       },
       {
        "id": "joystick",
        "name": "Joystick",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/a/ad/Joystick.png/revision/latest/scale-to-width-down/64?cb=20190110143702"
       },
       {
        "id": "keypad",
        "name": "Keypad",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/6/6f/Keypad.png/revision/latest/scale-to-width-down/64?cb=20180514082432"
       },
       {
        "id": "magic-lamp",
        "name": "Magic Lamp",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/3b/Magic_Lamp.png/revision/latest/scale-to-width-down/64?cb=20180223041509"
       },
       {
        "id": "monster-toy",
        "name": "Monster Toy",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/6/62/Monster_Toy.png/revision/latest/scale-to-width-down/64?cb=20180409010321"
       },
       {
        "id": "old-thermos",
        "name": "Old Thermos",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/e0/Old_Thermos.png/revision/latest/scale-to-width-down/64?cb=20180223150319"
       },
       {
        "id": "owl-clock",
        "name": "Owl Clock",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/6/66/Owl_Clock.png/revision/latest/scale-to-width-down/64?cb=20180223041619"
       },
       {
        "id": "spring-doll",
        "name": "Spring Doll",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/1/1a/Spring_Doll.png/revision/latest/scale-to-width-down/64?cb=20180514083720"
       },
       {
        "id": "summer-doll",
        "name": "Summer Doll",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/c/cf/Summer_Doll.png/revision/latest/scale-to-width-down/64?cb=20180514083746"
       },
       {
        "id": "winter-doll",
        "name": "Winter Doll",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/5/55/Winter_Doll.png/revision/latest/scale-to-width-down/64?cb=20180514083857"
       }
      ]
     },
@@ -320,85 +365,99 @@
        "id": "ancient-computer",
        "name": "Ancient Computer",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/39/Ancient_Computer.png/revision/latest/scale-to-width-down/64?cb=20181121230945"
       },
       {
        "id": "bonsai",
        "name": "Bonsai",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/33/Bonsai.png/revision/latest/scale-to-width-down/64?cb=20180514081108"
       },
       {
        "id": "clay-figure-female",
        "name": "Clay Figure: Female",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/b/b0/Clay_Figure_Female.png/revision/latest/scale-to-width-down/64?cb=20180514083053"
       },
       {
        "id": "clay-figure-male",
        "name": "Clay Figure: Male",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/25/Clay_Figure_Male.png/revision/latest/scale-to-width-down/64?cb=20180514082953"
       },
       {
        "id": "clear-sky-doll",
        "name": "Clear Sky Doll",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/0/0a/Clear_Sky_Doll.png/revision/latest/scale-to-width-down/64?cb=20190118001035"
       },
       {
        "id": "damour-roly-poly",
        "name": "Damour Roly-Poly",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/8/80/Damour_Roly-Poly.png/revision/latest/scale-to-width-down/64?cb=20190117191411"
       },
       {
        "id": "old-talker",
        "name": "Old Talker",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/1/13/Old_Talker.png/revision/latest/scale-to-width-down/64?cb=20180223041514"
       },
       {
        "id": "porcelain-waterholder",
        "name": "Porcelain Waterholder",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/2b/Porcelain_Waterholder.png/revision/latest/scale-to-width-down/64?cb=20180223080740"
       },
       {
        "id": "power-lamp",
        "name": "Power Lamp",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/8/8d/Power_Lamp.png/revision/latest/scale-to-width-down/64?cb=20180223041621"
       },
       {
        "id": "sphere-trophy",
        "name": "Sphere Trophy",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/4/40/Sphere_Trophy.png/revision/latest/scale-to-width-down/64?cb=20180514074716"
       },
       {
        "id": "sunny-side",
        "name": "Sunny Side",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/a/ac/Sunny_Side.png/revision/latest/scale-to-width-down/64?cb=20180402222533"
       },
       {
        "id": "typewriter",
        "name": "Typewriter",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/0/04/Typewriter.png/revision/latest/scale-to-width-down/64?cb=20181121231424"
       },
       {
        "id": "vinyl-record-player",
        "name": "Vinyl Record Player",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/f/ff/Vinyl_Record_Player.png/revision/latest/scale-to-width-down/64?cb=20181121231621"
       },
       {
        "id": "weird-glass-jar",
        "name": "Weird Glass Jar",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/ea/Weird_Glass_Jar.png/revision/latest/scale-to-width-down/64?cb=20180223041719"
       }
      ]
     },
@@ -409,91 +468,106 @@
        "id": "cauldron",
        "name": "Cauldron",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/37/Cauldron.png/revision/latest/scale-to-width-down/64?cb=20190117211905"
       },
       {
        "id": "duck-on-a-king",
        "name": "Duck on a King",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/e6/Duck_on_a_King.png/revision/latest/scale-to-width-down/64?cb=20180409010227"
       },
       {
        "id": "fan-model",
        "name": "Fan Model",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/ee/Fan_Model.png/revision/latest/scale-to-width-down/64?cb=20180514083448"
       },
       {
        "id": "fortune-cat",
        "name": "Fortune Cat",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/d/de/Fortune_Cat.png/revision/latest/scale-to-width-down/64?cb=20180514081601"
       },
       {
        "id": "incredible-mandy",
        "name": "Incredible Mandy",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/0/04/Incredible_Mandy.png/revision/latest/scale-to-width-down/64?cb=20190307215548"
       },
       {
        "id": "performance-center-model",
        "name": "Performance Center Model",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/8/89/Performance_Center_Model.png/revision/latest/scale-to-width-down/64?cb=20180409010325"
       },
       {
        "id": "piano",
        "name": "Piano",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/ea/Piano.png/revision/latest/scale-to-width-down/64?cb=20180215035212"
       },
       {
        "id": "printing-press",
        "name": "Printing Press",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/c/c1/Printing_Press.png/revision/latest/scale-to-width-down/64?cb=20180603050440"
       },
       {
        "id": "rocket-model",
        "name": "Rocket Model",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/4/41/Rocket_Model.png/revision/latest/scale-to-width-down/64?cb=20180514083624"
       },
       {
        "id": "sailboat-model",
        "name": "Sailboat Model",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/a/af/Sailboat_Model.png/revision/latest/scale-to-width-down/64?cb=20180513140557"
       },
       {
        "id": "soldier-with-axe",
        "name": "Soldier with Axe",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/b/b2/Soldier_with_Axe.png/revision/latest/scale-to-width-down/64?cb=20180223041623"
       },
       {
        "id": "soldier-with-blade",
        "name": "Soldier with Blade",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/4/43/Soldier_with_Blade.png/revision/latest/scale-to-width-down/64?cb=20180223041627"
       },
       {
        "id": "soldier-with-lance",
        "name": "Soldier with Lance",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/8/86/Soldier_with_Lance.png/revision/latest/scale-to-width-down/64?cb=20180223041715"
       },
       {
        "id": "soldier-with-scepter",
        "name": "Soldier with Scepter",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/a/a1/Soldier_with_Scepter.png/revision/latest/scale-to-width-down/64?cb=20180223041718"
       },
       {
        "id": "washing-machine",
        "name": "Washing Machine",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/8/88/Washing_Machine.png/revision/latest/scale-to-width-down/64?cb=20171019051934"
       }
      ]
     },
@@ -504,43 +578,50 @@
        "id": "ai-model",
        "name": "AI Model",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/c/c9/AI_Model.png/revision/latest/scale-to-width-down/64?cb=20180514083538"
       },
       {
        "id": "catmaid-statue",
        "name": "Catmaid Statue",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/5/59/Catmaid_Statue.png/revision/latest/scale-to-width-down/64?cb=20180409010224"
       },
       {
        "id": "goddess-statue",
        "name": "Goddess Statue",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/a/ab/Goddess_Statue.png/revision/latest/scale-to-width-down/64?cb=20180409010232"
       },
       {
        "id": "monument-model",
        "name": "Monument Model",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/4/47/Monument_Model.png/revision/latest/scale-to-width-down/64?cb=20180223041511"
       },
       {
        "id": "plane-model",
        "name": "Plane Model",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/c/cb/Plane_Model.png/revision/latest/scale-to-width-down/64?cb=20180514082107"
       },
       {
        "id": "sculpted-lion",
        "name": "Sculpted Lion",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/7/74/Sculpted_Lion.png/revision/latest/scale-to-width-down/64?cb=20180617084025"
       },
       {
        "id": "the-thinking-can",
        "name": "The Thinking Can",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/0/0e/The_Thinking_Can.png/revision/latest/scale-to-width-down/64?cb=20180223134106"
       }
      ]
     },
@@ -551,25 +632,29 @@
        "id": "diving-helmet",
        "name": "Diving Helmet",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/c/cb/Diving_Helmet.png/revision/latest/scale-to-width-down/64?cb=20181121231218"
       },
       {
        "id": "fish-sub",
        "name": "Fish Sub",
        "note": "20 reputation",
-       "points": 20
+       "points": 20,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/0/0c/Fish_Sub.png/revision/latest/scale-to-width-down/64?cb=20180409010229"
       },
       {
        "id": "galloping-horse",
        "name": "Galloping Horse",
        "note": "25 reputation",
-       "points": 25
+       "points": 25,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/7/73/Galloping_Horse.png/revision/latest/scale-to-width-down/64?cb=20180223041507"
       },
       {
        "id": "welding-helmet",
        "name": "Welding Helmet",
        "note": "15 reputation",
-       "points": 15
+       "points": 15,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/30/Welding_Helmet.png/revision/latest/scale-to-width-down/64?cb=20181124085050"
       }
      ]
     }
@@ -589,31 +674,36 @@
        "id": "busy-farm",
        "name": "Busy Farm",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/2d/Busy_Farm.png/revision/latest/scale-to-width-down/64?cb=20180216170236"
       },
       {
        "id": "cooking-master",
        "name": "Cooking Master",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/7/7c/Cooking_Master.png/revision/latest/scale-to-width-down/64?cb=20180617151006"
       },
       {
        "id": "heart-knot",
        "name": "Heart Knot",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/3c/Heart_Knot.png/revision/latest/scale-to-width-down/64?cb=20180403061906"
       },
       {
        "id": "journey-to-the-east",
        "name": "Journey to the East",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/ed/Journey_to_the_East.png/revision/latest/scale-to-width-down/64?cb=20190613104051"
       },
       {
        "id": "painting-distant-mountains",
        "name": "Painting: Distant Mountains",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/f/f5/Mountains.png/revision/latest/scale-to-width-down/64?cb=20180621230659"
       },
       {
        "id": "painting-girl",
@@ -625,13 +715,15 @@
        "id": "painting-redstone",
        "name": "Painting: Redstone",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/a/a3/Painting_redstone.jpg/revision/latest/scale-to-width-down/64?cb=20180716055856"
       },
       {
        "id": "painting-street",
        "name": "Painting: Street",
        "note": "10 reputation",
-       "points": 10
+       "points": 10,
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/4/46/20180622005102_1.jpg/revision/latest/scale-to-width-down/64?cb=20180621225155"
       },
       {
        "id": "painting-the-lonely-windmill",
@@ -654,67 +746,80 @@
       {
        "id": "banner-fish-common",
        "name": "Banner Fish",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/38/Banner_Fish.png/revision/latest/scale-to-width-down/64?cb=20171019050134"
       },
       {
        "id": "golden-salmon-common",
        "name": "Golden Salmon",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/d/d0/Golden_Salmon.png/revision/latest/scale-to-width-down/64?cb=20171019050134"
       },
       {
        "id": "catfish-common",
        "name": "Catfish",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/9/99/Catfish.png/revision/latest/scale-to-width-down/64?cb=20171019050134"
       },
       {
        "id": "firefish-common",
        "name": "Firefish",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/1/16/Firefish.png/revision/latest/scale-to-width-down/64?cb=20180404210845"
       },
       {
        "id": "blade-fish-common",
        "name": "Blade Fish",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/d/df/Blade_Fish.png/revision/latest/scale-to-width-down/64?cb=20171105160648"
       },
       {
        "id": "bubblefish-common",
        "name": "Bubblefish",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/e5/Bubblefish.png/revision/latest/scale-to-width-down/64?cb=20190116183908"
       },
       {
        "id": "frog-fish-common",
        "name": "Frog Fish",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/1/14/Frog_Fish.png/revision/latest/scale-to-width-down/64?cb=20171212223718"
       },
       {
        "id": "koi-fish-common",
        "name": "Koi Fish",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/31/Koi_Fish.png/revision/latest/scale-to-width-down/64?cb=20171105160647"
       },
       {
        "id": "gladiator-fish-common",
        "name": "Gladiator Fish",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/a/ad/Gladiator_Fish.png/revision/latest/scale-to-width-down/64?cb=20190116185116"
       },
       {
        "id": "lantern-fish-common",
        "name": "Lantern Fish",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/9/9f/Lantern_Fish.png/revision/latest/scale-to-width-down/64?cb=20171031063442"
       },
       {
        "id": "goliath-common",
        "name": "Goliath",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/e5/Goliath.png/revision/latest/scale-to-width-down/64?cb=20171105160648"
       },
       {
        "id": "wise-fish-common",
        "name": "Wise Fish",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/4/4d/Wise_Fish.png/revision/latest/scale-to-width-down/64?cb=20171105160647"
       },
       {
        "id": "blue-mackerel-common",
        "name": "Blue Mackerel",
-       "note": "All 13: Salted Fish Sword"
+       "note": "All 13: Salted Fish Sword",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/26/Blue_Mackerel.png/revision/latest/scale-to-width-down/64?cb=20171105160645"
       }
      ]
     },
@@ -724,67 +829,80 @@
       {
        "id": "banner-fish-emperor",
        "name": "Banner Fish",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/38/Banner_Fish.png/revision/latest/scale-to-width-down/64?cb=20171019050134"
       },
       {
        "id": "golden-salmon-emperor",
        "name": "Golden Salmon",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/d/d0/Golden_Salmon.png/revision/latest/scale-to-width-down/64?cb=20171019050134"
       },
       {
        "id": "catfish-emperor",
        "name": "Catfish",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/9/99/Catfish.png/revision/latest/scale-to-width-down/64?cb=20171019050134"
       },
       {
        "id": "firefish-emperor",
        "name": "Firefish",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/1/16/Firefish.png/revision/latest/scale-to-width-down/64?cb=20180404210845"
       },
       {
        "id": "blade-fish-emperor",
        "name": "Blade Fish",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/d/df/Blade_Fish.png/revision/latest/scale-to-width-down/64?cb=20171105160648"
       },
       {
        "id": "bubblefish-emperor",
        "name": "Bubblefish",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/e5/Bubblefish.png/revision/latest/scale-to-width-down/64?cb=20190116183908"
       },
       {
        "id": "frog-fish-emperor",
        "name": "Frog Fish",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/1/14/Frog_Fish.png/revision/latest/scale-to-width-down/64?cb=20171212223718"
       },
       {
        "id": "koi-fish-emperor",
        "name": "Koi Fish",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/31/Koi_Fish.png/revision/latest/scale-to-width-down/64?cb=20171105160647"
       },
       {
        "id": "gladiator-fish-emperor",
        "name": "Gladiator Fish",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/a/ad/Gladiator_Fish.png/revision/latest/scale-to-width-down/64?cb=20190116185116"
       },
       {
        "id": "lantern-fish-emperor",
        "name": "Lantern Fish",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/9/9f/Lantern_Fish.png/revision/latest/scale-to-width-down/64?cb=20171031063442"
       },
       {
        "id": "goliath-emperor",
        "name": "Goliath",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/e5/Goliath.png/revision/latest/scale-to-width-down/64?cb=20171105160648"
       },
       {
        "id": "wise-fish-emperor",
        "name": "Wise Fish",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/4/4d/Wise_Fish.png/revision/latest/scale-to-width-down/64?cb=20171105160647"
       },
       {
        "id": "blue-mackerel-emperor",
        "name": "Blue Mackerel",
-       "note": "All 13: Master Fishing Rod"
+       "note": "All 13: Master Fishing Rod",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/26/Blue_Mackerel.png/revision/latest/scale-to-width-down/64?cb=20171105160645"
       }
      ]
     },
@@ -794,67 +912,80 @@
       {
        "id": "banner-fish-king",
        "name": "Banner Fish",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/38/Banner_Fish.png/revision/latest/scale-to-width-down/64?cb=20171019050134"
       },
       {
        "id": "golden-salmon-king",
        "name": "Golden Salmon",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/d/d0/Golden_Salmon.png/revision/latest/scale-to-width-down/64?cb=20171019050134"
       },
       {
        "id": "catfish-king",
        "name": "Catfish",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/9/99/Catfish.png/revision/latest/scale-to-width-down/64?cb=20171019050134"
       },
       {
        "id": "firefish-king",
        "name": "Firefish",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/1/16/Firefish.png/revision/latest/scale-to-width-down/64?cb=20180404210845"
       },
       {
        "id": "blade-fish-king",
        "name": "Blade Fish",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/d/df/Blade_Fish.png/revision/latest/scale-to-width-down/64?cb=20171105160648"
       },
       {
        "id": "bubblefish-king",
        "name": "Bubblefish",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/e5/Bubblefish.png/revision/latest/scale-to-width-down/64?cb=20190116183908"
       },
       {
        "id": "frog-fish-king",
        "name": "Frog Fish",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/1/14/Frog_Fish.png/revision/latest/scale-to-width-down/64?cb=20171212223718"
       },
       {
        "id": "koi-fish-king",
        "name": "Koi Fish",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/3/31/Koi_Fish.png/revision/latest/scale-to-width-down/64?cb=20171105160647"
       },
       {
        "id": "gladiator-fish-king",
        "name": "Gladiator Fish",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/a/ad/Gladiator_Fish.png/revision/latest/scale-to-width-down/64?cb=20190116185116"
       },
       {
        "id": "lantern-fish-king",
        "name": "Lantern Fish",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/9/9f/Lantern_Fish.png/revision/latest/scale-to-width-down/64?cb=20171031063442"
       },
       {
        "id": "goliath-king",
        "name": "Goliath",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/e/e5/Goliath.png/revision/latest/scale-to-width-down/64?cb=20171105160648"
       },
       {
        "id": "wise-fish-king",
        "name": "Wise Fish",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/4/4d/Wise_Fish.png/revision/latest/scale-to-width-down/64?cb=20171105160647"
       },
       {
        "id": "blue-mackerel-king",
        "name": "Blue Mackerel",
-       "note": "All 13: Crystal Fish Tank"
+       "note": "All 13: Crystal Fish Tank",
+       "image": "https://static.wikia.nocookie.net/mytimeatportia/images/2/26/Blue_Mackerel.png/revision/latest/scale-to-width-down/64?cb=20171105160645"
       }
      ]
     }

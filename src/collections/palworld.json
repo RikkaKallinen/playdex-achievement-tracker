@@ -13,352 +13,422 @@
       {
        "id": "1",
        "name": "Lamball",
-       "note": "No. 1 · Neutral"
+       "note": "No. 1 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Lamball_icon.png/64px-Lamball_icon.png?f3023b"
       },
       {
        "id": "2",
        "name": "Cattiva",
-       "note": "No. 2 · Neutral"
+       "note": "No. 2 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Cattiva_icon.png/64px-Cattiva_icon.png?49069d"
       },
       {
        "id": "3",
        "name": "Chikipi",
-       "note": "No. 3 · Neutral"
+       "note": "No. 3 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Chikipi_icon.png/64px-Chikipi_icon.png?d0901b"
       },
       {
        "id": "4",
        "name": "Lifmunk",
-       "note": "No. 4 · Grass"
+       "note": "No. 4 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Lifmunk_icon.png/64px-Lifmunk_icon.png?2b112c"
       },
       {
        "id": "5",
        "name": "Fuack",
-       "note": "No. 5 · Water"
+       "note": "No. 5 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Fuack_icon.png/64px-Fuack_icon.png?5083d7"
       },
       {
        "id": "5B",
        "name": "Fuack Ignis",
-       "note": "No. 5B · Water · Fire"
+       "note": "No. 5B · Water · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Fuack_Ignis_icon.png/64px-Fuack_Ignis_icon.png?471fd5"
       },
       {
        "id": "6",
        "name": "Vixy",
-       "note": "No. 6 · Neutral"
+       "note": "No. 6 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Vixy_icon.png/64px-Vixy_icon.png?cd5bb2"
       },
       {
        "id": "7",
        "name": "Celaray",
-       "note": "No. 7 · Water"
+       "note": "No. 7 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Celaray_icon.png/64px-Celaray_icon.png?fa4e56"
       },
       {
        "id": "7B",
        "name": "Celaray Lux",
-       "note": "No. 7B · Water · Electric"
+       "note": "No. 7B · Water · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Celaray_Lux_icon.png/64px-Celaray_Lux_icon.png?3f0e02"
       },
       {
        "id": "8",
        "name": "Cremis",
-       "note": "No. 8 · Neutral"
+       "note": "No. 8 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Cremis_icon.png/64px-Cremis_icon.png?f736fd"
       },
       {
        "id": "9",
        "name": "Croajiro",
-       "note": "No. 9 · Water"
+       "note": "No. 9 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Croajiro_icon.png/64px-Croajiro_icon.png?27ab60"
       },
       {
        "id": "9B",
        "name": "Croajiro Noct",
-       "note": "No. 9B · Water · Dark"
+       "note": "No. 9B · Water · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Croajiro_Noct_icon.png/64px-Croajiro_Noct_icon.png?cefc9f"
       },
       {
        "id": "10",
        "name": "Herbil",
-       "note": "No. 10 · Grass · Neutral"
+       "note": "No. 10 · Grass · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Herbil_icon.png/64px-Herbil_icon.png?3b6af8"
       },
       {
        "id": "11",
        "name": "Teafant",
-       "note": "No. 11 · Water"
+       "note": "No. 11 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Teafant_icon.png/64px-Teafant_icon.png?708186"
       },
       {
        "id": "12",
        "name": "Gumoss",
-       "note": "No. 12 · Grass · Ground"
+       "note": "No. 12 · Grass · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Gumoss_icon.png/64px-Gumoss_icon.png?392db1"
       },
       {
        "id": "13",
        "name": "Pupperai",
-       "note": "No. 13 · Ground"
+       "note": "No. 13 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Pupperai_icon.png/64px-Pupperai_icon.png?9e7124"
       },
       {
        "id": "14",
        "name": "Clovee",
-       "note": "No. 14 · Grass · Neutral"
+       "note": "No. 14 · Grass · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Clovee_icon.png/64px-Clovee_icon.png?9528dd"
       },
       {
        "id": "15",
        "name": "Jolthog",
-       "note": "No. 15 · Electric"
+       "note": "No. 15 · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Jolthog_icon.png/64px-Jolthog_icon.png?88b075"
       },
       {
        "id": "15B",
        "name": "Jolthog Cryst",
-       "note": "No. 15B · Ice"
+       "note": "No. 15B · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Jolthog_Cryst_icon.png/64px-Jolthog_Cryst_icon.png?69e0e5"
       },
       {
        "id": "16",
        "name": "Depresso",
-       "note": "No. 16 · Dark"
+       "note": "No. 16 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Depresso_icon.png/64px-Depresso_icon.png?c26582"
       },
       {
        "id": "17",
        "name": "Pengullet",
-       "note": "No. 17 · Water · Ice"
+       "note": "No. 17 · Water · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Pengullet_icon.png/64px-Pengullet_icon.png?a30b1f"
       },
       {
        "id": "17B",
        "name": "Pengullet Lux",
-       "note": "No. 17B · Water · Electric"
+       "note": "No. 17B · Water · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Pengullet_Lux_icon.png/64px-Pengullet_Lux_icon.png?90740d"
       },
       {
        "id": "18",
        "name": "Penking",
-       "note": "No. 18 · Water · Ice"
+       "note": "No. 18 · Water · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Penking_icon.png/64px-Penking_icon.png?b93b62"
       },
       {
        "id": "18B",
        "name": "Penking Lux",
-       "note": "No. 18B · Water · Electric"
+       "note": "No. 18B · Water · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Penking_Lux_icon.png/64px-Penking_Lux_icon.png?efcab8"
       },
       {
        "id": "19",
        "name": "Hoocrates",
-       "note": "No. 19 · Dark"
+       "note": "No. 19 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Hoocrates_icon.png/64px-Hoocrates_icon.png?7fea53"
       },
       {
        "id": "20",
        "name": "Melpaca",
-       "note": "No. 20 · Neutral"
+       "note": "No. 20 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Melpaca_icon.png/64px-Melpaca_icon.png?dbbb35"
       },
       {
        "id": "21",
        "name": "Kingpaca",
-       "note": "No. 21 · Neutral"
+       "note": "No. 21 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Kingpaca_icon.png/64px-Kingpaca_icon.png?dfb621"
       },
       {
        "id": "21B",
        "name": "Kingpaca Cryst",
-       "note": "No. 21B · Ice"
+       "note": "No. 21B · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Kingpaca_Cryst_icon.png/64px-Kingpaca_Cryst_icon.png?7a98ba"
       },
       {
        "id": "22",
        "name": "Daedream",
-       "note": "No. 22 · Dark"
+       "note": "No. 22 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Daedream_icon.png/64px-Daedream_icon.png?cbe356"
       },
       {
        "id": "23",
        "name": "Tanzee",
-       "note": "No. 23 · Grass"
+       "note": "No. 23 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Tanzee_icon.png/64px-Tanzee_icon.png?5f5484"
       },
       {
        "id": "23B",
        "name": "Tanzee Ignis",
-       "note": "No. 23B · Fire"
+       "note": "No. 23B · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Tanzee_Ignis_icon.png/64px-Tanzee_Ignis_icon.png?17b9d3"
       },
       {
        "id": "24",
        "name": "Nox",
-       "note": "No. 24 · Dark"
+       "note": "No. 24 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Nox_icon.png/64px-Nox_icon.png?de4f10"
       },
       {
        "id": "25",
        "name": "Flambelle",
-       "note": "No. 25 · Fire"
+       "note": "No. 25 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Flambelle_icon.png/64px-Flambelle_icon.png?8bd156"
       },
       {
        "id": "26",
        "name": "Rooby",
-       "note": "No. 26 · Fire"
+       "note": "No. 26 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Rooby_icon.png/64px-Rooby_icon.png?89ea97"
       },
       {
        "id": "27",
        "name": "Mau",
-       "note": "No. 27 · Dark"
+       "note": "No. 27 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Mau_icon.png/64px-Mau_icon.png?865fea"
       },
       {
        "id": "27B",
        "name": "Mau Cryst",
-       "note": "No. 27B · Ice"
+       "note": "No. 27B · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Mau_Cryst_icon.png/64px-Mau_Cryst_icon.png?8c46bf"
       },
       {
        "id": "28",
        "name": "Rushoar",
-       "note": "No. 28 · Ground"
+       "note": "No. 28 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Rushoar_icon.png/64px-Rushoar_icon.png?617a36"
       },
       {
        "id": "29",
        "name": "Foxparks",
-       "note": "No. 29 · Fire"
+       "note": "No. 29 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Foxparks_icon.png/64px-Foxparks_icon.png?10c8c7"
       },
       {
        "id": "29B",
        "name": "Foxparks Cryst",
-       "note": "No. 29B · Ice"
+       "note": "No. 29B · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Foxparks_Cryst_icon.png/64px-Foxparks_Cryst_icon.png?a3094c"
       },
       {
        "id": "30",
        "name": "Killamari",
-       "note": "No. 30 · Dark · Water"
+       "note": "No. 30 · Dark · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Killamari_icon.png/64px-Killamari_icon.png?ca6dde"
       },
       {
        "id": "30B",
        "name": "Killamari Primo",
-       "note": "No. 30B · Neutral · Water"
+       "note": "No. 30B · Neutral · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Killamari_Primo_icon.png/64px-Killamari_Primo_icon.png?f427a2"
       },
       {
        "id": "31",
        "name": "Fuddler",
-       "note": "No. 31 · Ground"
+       "note": "No. 31 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Fuddler_icon.png/64px-Fuddler_icon.png?81a56a"
       },
       {
        "id": "32",
        "name": "Eikthyrdeer",
-       "note": "No. 32 · Neutral"
+       "note": "No. 32 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Eikthyrdeer_icon.png/64px-Eikthyrdeer_icon.png?5d37d7"
       },
       {
        "id": "32B",
        "name": "Eikthyrdeer Terra",
-       "note": "No. 32B · Ground"
+       "note": "No. 32B · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Eikthyrdeer_Terra_icon.png/64px-Eikthyrdeer_Terra_icon.png?d780d0"
       },
       {
        "id": "33",
        "name": "Direhowl",
-       "note": "No. 33 · Neutral"
+       "note": "No. 33 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Direhowl_icon.png/64px-Direhowl_icon.png?61533f"
       },
       {
        "id": "34",
        "name": "Caprity",
-       "note": "No. 34 · Grass"
+       "note": "No. 34 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Caprity_icon.png/64px-Caprity_icon.png?6fbd40"
       },
       {
        "id": "34B",
        "name": "Caprity Noct",
-       "note": "No. 34B · Dark"
+       "note": "No. 34B · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Caprity_Noct_icon.png/64px-Caprity_Noct_icon.png?44b269"
       },
       {
        "id": "35",
        "name": "Swee",
-       "note": "No. 35 · Ice"
+       "note": "No. 35 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Swee_icon.png/64px-Swee_icon.png?5e42ac"
       },
       {
        "id": "36",
        "name": "Sweepa",
-       "note": "No. 36 · Ice"
+       "note": "No. 36 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Sweepa_icon.png/64px-Sweepa_icon.png?e14389"
       },
       {
        "id": "37",
        "name": "Turtacle",
-       "note": "No. 37 · Water"
+       "note": "No. 37 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Turtacle_icon.png/64px-Turtacle_icon.png?8bc73c"
       },
       {
        "id": "37B",
        "name": "Turtacle Terra",
-       "note": "No. 37B · Water · Ground"
+       "note": "No. 37B · Water · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Turtacle_Terra_icon.png/64px-Turtacle_Terra_icon.png?9b32ab"
       },
       {
        "id": "38",
        "name": "Hangyu",
-       "note": "No. 38 · Ground"
+       "note": "No. 38 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Hangyu_icon.png/64px-Hangyu_icon.png?855a09"
       },
       {
        "id": "38B",
        "name": "Hangyu Cryst",
-       "note": "No. 38B · Ice"
+       "note": "No. 38B · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Hangyu_Cryst_icon.png/64px-Hangyu_Cryst_icon.png?4192af"
       },
       {
        "id": "39",
        "name": "Woolipop",
-       "note": "No. 39 · Neutral"
+       "note": "No. 39 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Woolipop_icon.png/64px-Woolipop_icon.png?98c8c3"
       },
       {
        "id": "39B",
        "name": "Woolipop Terra",
-       "note": "No. 39B · Ground"
+       "note": "No. 39B · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Woolipop_Terra_icon.png/64px-Woolipop_Terra_icon.png?2dbe75"
       },
       {
        "id": "40",
        "name": "Mozzarina",
-       "note": "No. 40 · Neutral"
+       "note": "No. 40 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Mozzarina_icon.png/64px-Mozzarina_icon.png?11ef35"
       },
       {
        "id": "41",
        "name": "Azurobe",
-       "note": "No. 41 · Water · Dragon"
+       "note": "No. 41 · Water · Dragon",
+       "image": "https://palworld.wiki.gg/images/thumb/Azurobe_icon.png/64px-Azurobe_icon.png?69320a"
       },
       {
        "id": "41B",
        "name": "Azurobe Cryst",
-       "note": "No. 41B · Ice · Dragon"
+       "note": "No. 41B · Ice · Dragon",
+       "image": "https://palworld.wiki.gg/images/thumb/Azurobe_Cryst_icon.png/64px-Azurobe_Cryst_icon.png?d7913f"
       },
       {
        "id": "42",
        "name": "Sparkit",
-       "note": "No. 42 · Electric"
+       "note": "No. 42 · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Sparkit_icon.png/64px-Sparkit_icon.png?c141df"
       },
       {
        "id": "43",
        "name": "Kelpsea",
-       "note": "No. 43 · Water"
+       "note": "No. 43 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Kelpsea_icon.png/64px-Kelpsea_icon.png?aa3869"
       },
       {
        "id": "43B",
        "name": "Kelpsea Ignis",
-       "note": "No. 43B · Fire"
+       "note": "No. 43B · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Kelpsea_Ignis_icon.png/64px-Kelpsea_Ignis_icon.png?3d55ba"
       },
       {
        "id": "44",
        "name": "Ribbuny",
-       "note": "No. 44 · Neutral"
+       "note": "No. 44 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Ribbuny_icon.png/64px-Ribbuny_icon.png?372748"
       },
       {
        "id": "44B",
        "name": "Ribbuny Botan",
-       "note": "No. 44B · Grass"
+       "note": "No. 44B · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Ribbuny_Botan_icon.png/64px-Ribbuny_Botan_icon.png?46e967"
       },
       {
        "id": "45",
        "name": "Jelliette",
-       "note": "No. 45 · Water"
+       "note": "No. 45 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Jelliette_icon.png/64px-Jelliette_icon.png?c1a667"
       },
       {
        "id": "46",
        "name": "Jellroy",
-       "note": "No. 46 · Water · Dark"
+       "note": "No. 46 · Water · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Jellroy_icon.png/64px-Jellroy_icon.png?76ad26"
       },
       {
        "id": "47",
        "name": "Amione",
-       "note": "No. 47 · Water"
+       "note": "No. 47 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Amione_icon.png/64px-Amione_icon.png?730ff3"
       },
       {
        "id": "48",
        "name": "Gloopie",
-       "note": "No. 48 · Water · Dark"
+       "note": "No. 48 · Water · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Gloopie_icon.png/64px-Gloopie_icon.png?46936d"
       },
       {
        "id": "48B",
        "name": "Gloopie Primo",
-       "note": "No. 48B · Water · Neutral"
+       "note": "No. 48B · Water · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Gloopie_Primo_icon.png/64px-Gloopie_Primo_icon.png?43133e"
       },
       {
        "id": "49",
        "name": "Galeclaw",
-       "note": "No. 49 · Neutral"
+       "note": "No. 49 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Galeclaw_icon.png/64px-Galeclaw_icon.png?4e860d"
       },
       {
        "id": "50",
        "name": "Wispaw",
-       "note": "No. 50 · Dark"
+       "note": "No. 50 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Wispaw_icon.png/64px-Wispaw_icon.png?842ed7"
       }
      ]
     },
@@ -368,397 +438,476 @@
       {
        "id": "51",
        "name": "Nitewing",
-       "note": "No. 51 · Neutral"
+       "note": "No. 51 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Nitewing_icon.png/64px-Nitewing_icon.png?f79fc7"
       },
       {
        "id": "52",
        "name": "Tombat",
-       "note": "No. 52 · Dark"
+       "note": "No. 52 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Tombat_icon.png/64px-Tombat_icon.png?81e38f"
       },
       {
        "id": "53",
        "name": "Tocotoco",
-       "note": "No. 53 · Neutral"
+       "note": "No. 53 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Tocotoco_icon.png/64px-Tocotoco_icon.png?7351bb"
       },
       {
        "id": "54",
        "name": "Univolt",
-       "note": "No. 54 · Electric"
+       "note": "No. 54 · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Univolt_icon.png/64px-Univolt_icon.png?50f337"
       },
       {
        "id": "54B",
        "name": "Univolt Cryst",
-       "note": "No. 54B · Ice"
+       "note": "No. 54B · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Univolt_Cryst_icon.png/64px-Univolt_Cryst_icon.png?f60e10"
       },
       {
        "id": "55",
        "name": "Gobfin",
-       "note": "No. 55 · Water"
+       "note": "No. 55 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Gobfin_icon.png/64px-Gobfin_icon.png?254f12"
       },
       {
        "id": "55B",
        "name": "Gobfin Ignis",
-       "note": "No. 55B · Fire"
+       "note": "No. 55B · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Gobfin_Ignis_icon.png/64px-Gobfin_Ignis_icon.png?ee8af4"
       },
       {
        "id": "56",
        "name": "Loupmoon",
-       "note": "No. 56 · Dark"
+       "note": "No. 56 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Loupmoon_icon.png/64px-Loupmoon_icon.png?40e5f3"
       },
       {
        "id": "56B",
        "name": "Loupmoon Cryst",
-       "note": "No. 56B · Ice"
+       "note": "No. 56B · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Loupmoon_Cryst_icon.png/64px-Loupmoon_Cryst_icon.png?615607"
       },
       {
        "id": "57",
        "name": "Cawgnito",
-       "note": "No. 57 · Dark"
+       "note": "No. 57 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Cawgnito_icon.png/64px-Cawgnito_icon.png?7baa83"
       },
       {
        "id": "58",
        "name": "Arsox",
-       "note": "No. 58 · Fire"
+       "note": "No. 58 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Arsox_icon.png/64px-Arsox_icon.png?40b329"
       },
       {
        "id": "59",
        "name": "Muffly",
-       "note": "No. 59 · Ice"
+       "note": "No. 59 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Muffly_icon.png/64px-Muffly_icon.png?1c2da0"
       },
       {
        "id": "60",
        "name": "Bristla",
-       "note": "No. 60 · Grass"
+       "note": "No. 60 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Bristla_icon.png/64px-Bristla_icon.png?7e44ff"
       },
       {
        "id": "61",
        "name": "Cinnamoth",
-       "note": "No. 61 · Grass"
+       "note": "No. 61 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Cinnamoth_icon.png/64px-Cinnamoth_icon.png?9c3e5e"
       },
       {
        "id": "62",
        "name": "Puffolt",
-       "note": "No. 62 · Electric"
+       "note": "No. 62 · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Puffolt_icon.png/64px-Puffolt_icon.png?2fa6d6"
       },
       {
        "id": "63",
        "name": "Elphidran",
-       "note": "No. 63 · Dragon"
+       "note": "No. 63 · Dragon",
+       "image": "https://palworld.wiki.gg/images/thumb/Elphidran_icon.png/64px-Elphidran_icon.png?ebe918"
       },
       {
        "id": "63B",
        "name": "Elphidran Aqua",
-       "note": "No. 63B · Dragon · Water"
+       "note": "No. 63B · Dragon · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Elphidran_Aqua_icon.png/64px-Elphidran_Aqua_icon.png?7642ac"
       },
       {
        "id": "64",
        "name": "Vanwyrm",
-       "note": "No. 64 · Fire · Dark"
+       "note": "No. 64 · Fire · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Vanwyrm_icon.png/64px-Vanwyrm_icon.png?56a2aa"
       },
       {
        "id": "64B",
        "name": "Vanwyrm Cryst",
-       "note": "No. 64B · Ice · Dark"
+       "note": "No. 64B · Ice · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Vanwyrm_Cryst_icon.png/64px-Vanwyrm_Cryst_icon.png?65e723"
       },
       {
        "id": "65",
        "name": "Felbat",
-       "note": "No. 65 · Dark"
+       "note": "No. 65 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Felbat_icon.png/64px-Felbat_icon.png?1c4849"
       },
       {
        "id": "66",
        "name": "Vaelet",
-       "note": "No. 66 · Grass"
+       "note": "No. 66 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Vaelet_icon.png/64px-Vaelet_icon.png?c5d829"
       },
       {
        "id": "67",
        "name": "Beegarde",
-       "note": "No. 67 · Grass"
+       "note": "No. 67 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Beegarde_icon.png/64px-Beegarde_icon.png?35e4c3"
       },
       {
        "id": "68",
        "name": "Elizabee",
-       "note": "No. 68 · Grass"
+       "note": "No. 68 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Elizabee_icon.png/64px-Elizabee_icon.png?75fac1"
       },
       {
        "id": "69",
        "name": "Lovander",
-       "note": "No. 69 · Dark"
+       "note": "No. 69 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Lovander_icon.png/64px-Lovander_icon.png?8591ac"
       },
       {
        "id": "70",
        "name": "Grintale",
-       "note": "No. 70 · Neutral"
+       "note": "No. 70 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Grintale_icon.png/64px-Grintale_icon.png?86d794"
       },
       {
        "id": "71",
        "name": "Tarantriss",
-       "note": "No. 71 · Dark"
+       "note": "No. 71 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Tarantriss_icon.png/64px-Tarantriss_icon.png?33d8cf"
       },
       {
        "id": "72",
        "name": "Polapup",
-       "note": "No. 72 · Ice · Water"
+       "note": "No. 72 · Ice · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Polapup_icon.png/64px-Polapup_icon.png?a2ac7d"
       },
       {
        "id": "72B",
        "name": "Polapup Terra",
-       "note": "No. 72B · Ice · Ground"
+       "note": "No. 72B · Ice · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Polapup_Terra_icon.png/64px-Polapup_Terra_icon.png?734a0b"
       },
       {
        "id": "73",
        "name": "Leezpunk",
-       "note": "No. 73 · Dark"
+       "note": "No. 73 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Leezpunk_icon.png/64px-Leezpunk_icon.png?492f1c"
       },
       {
        "id": "73B",
        "name": "Leezpunk Ignis",
-       "note": "No. 73B · Fire"
+       "note": "No. 73B · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Leezpunk_Ignis_icon.png/64px-Leezpunk_Ignis_icon.png?31882a"
       },
       {
        "id": "74",
        "name": "Gorirat",
-       "note": "No. 74 · Neutral"
+       "note": "No. 74 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Gorirat_icon.png/64px-Gorirat_icon.png?5520a2"
       },
       {
        "id": "74B",
        "name": "Gorirat Terra",
-       "note": "No. 74B · Ground"
+       "note": "No. 74B · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Gorirat_Terra_icon.png/64px-Gorirat_Terra_icon.png?1151b7"
       },
       {
        "id": "75",
        "name": "Surfent",
-       "note": "No. 75 · Water"
+       "note": "No. 75 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Surfent_icon.png/64px-Surfent_icon.png?1f5cd6"
       },
       {
        "id": "75B",
        "name": "Surfent Terra",
-       "note": "No. 75B · Ground"
+       "note": "No. 75B · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Surfent_Terra_icon.png/64px-Surfent_Terra_icon.png?cea96a"
       },
       {
        "id": "76",
        "name": "Robinquill",
-       "note": "No. 76 · Grass"
+       "note": "No. 76 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Robinquill_icon.png/64px-Robinquill_icon.png?56b028"
       },
       {
        "id": "76B",
        "name": "Robinquill Terra",
-       "note": "No. 76B · Grass · Ground"
+       "note": "No. 76B · Grass · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Robinquill_Terra_icon.png/64px-Robinquill_Terra_icon.png?19c0d2"
       },
       {
        "id": "77",
        "name": "Flopie",
-       "note": "No. 77 · Grass"
+       "note": "No. 77 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Flopie_icon.png/64px-Flopie_icon.png?1ed387"
       },
       {
        "id": "78",
        "name": "Wixen",
-       "note": "No. 78 · Fire"
+       "note": "No. 78 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Wixen_icon.png/64px-Wixen_icon.png?a28434"
       },
       {
        "id": "78B",
        "name": "Wixen Noct",
-       "note": "No. 78B · Fire · Dark"
+       "note": "No. 78B · Fire · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Wixen_Noct_icon.png/64px-Wixen_Noct_icon.png?f5d03f"
       },
       {
        "id": "79",
        "name": "Katress",
-       "note": "No. 79 · Dark"
+       "note": "No. 79 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Katress_icon.png/64px-Katress_icon.png?257337"
       },
       {
        "id": "79B",
        "name": "Katress Ignis",
-       "note": "No. 79B · Dark · Fire"
+       "note": "No. 79B · Dark · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Katress_Ignis_icon.png/64px-Katress_Ignis_icon.png?b7d8c8"
       },
       {
        "id": "80",
        "name": "Helzephyr",
-       "note": "No. 80 · Dark"
+       "note": "No. 80 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Helzephyr_icon.png/64px-Helzephyr_icon.png?c802d0"
       },
       {
        "id": "80B",
        "name": "Helzephyr Lux",
-       "note": "No. 80B · Dark · Electric"
+       "note": "No. 80B · Dark · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Helzephyr_Lux_icon.png/64px-Helzephyr_Lux_icon.png?30d4b3"
       },
       {
        "id": "81",
        "name": "Elgrove",
-       "note": "No. 81 · Grass"
+       "note": "No. 81 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Elgrove_icon.png/64px-Elgrove_icon.png?201892"
       },
       {
        "id": "81B",
        "name": "Elgrove Cryst",
-       "note": "No. 81B · Ice"
+       "note": "No. 81B · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Elgrove_Cryst_icon.png/64px-Elgrove_Cryst_icon.png?81b9c0"
       },
       {
        "id": "82",
        "name": "Lunaris",
-       "note": "No. 82 · Neutral"
+       "note": "No. 82 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Lunaris_icon.png/64px-Lunaris_icon.png?ff568f"
       },
       {
        "id": "83",
        "name": "Fenglope",
-       "note": "No. 83 · Neutral"
+       "note": "No. 83 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Fenglope_icon.png/64px-Fenglope_icon.png?f94a8b"
       },
       {
        "id": "83B",
        "name": "Fenglope Lux",
-       "note": "No. 83B · Electric"
+       "note": "No. 83B · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Fenglope_Lux_icon.png/64px-Fenglope_Lux_icon.png?842b61"
       },
       {
        "id": "84",
        "name": "Dinossom",
-       "note": "No. 84 · Grass · Dragon"
+       "note": "No. 84 · Grass · Dragon",
+       "image": "https://palworld.wiki.gg/images/thumb/Dinossom_icon.png/64px-Dinossom_icon.png?1a05fb"
       },
       {
        "id": "84B",
        "name": "Dinossom Lux",
-       "note": "No. 84B · Electric · Dragon"
+       "note": "No. 84B · Electric · Dragon",
+       "image": "https://palworld.wiki.gg/images/thumb/Dinossom_Lux_icon.png/64px-Dinossom_Lux_icon.png?54c742"
       },
       {
        "id": "85",
        "name": "Bushi",
-       "note": "No. 85 · Fire"
+       "note": "No. 85 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Bushi_icon.png/64px-Bushi_icon.png?2dca60"
       },
       {
        "id": "85B",
        "name": "Bushi Noct",
-       "note": "No. 85B · Fire · Dark"
+       "note": "No. 85B · Fire · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Bushi_Noct_icon.png/64px-Bushi_Noct_icon.png?e02d67"
       },
       {
        "id": "86",
        "name": "Munchill",
-       "note": "No. 86 · Ice · Water"
+       "note": "No. 86 · Ice · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Munchill_icon.png/64px-Munchill_icon.png?e2c11c"
       },
       {
        "id": "87",
        "name": "Mammorest",
-       "note": "No. 87 · Grass · Ground"
+       "note": "No. 87 · Grass · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Mammorest_icon.png/64px-Mammorest_icon.png?8a1bab"
       },
       {
        "id": "87B",
        "name": "Mammorest Cryst",
-       "note": "No. 87B · Ice · Ground"
+       "note": "No. 87B · Ice · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Mammorest_Cryst_icon.png/64px-Mammorest_Cryst_icon.png?334bb5"
       },
       {
        "id": "88",
        "name": "Finsider",
-       "note": "No. 88 · Water"
+       "note": "No. 88 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Finsider_icon.png/64px-Finsider_icon.png?a711b3"
       },
       {
        "id": "88B",
        "name": "Finsider Ignis",
-       "note": "No. 88B · Water · Fire"
+       "note": "No. 88B · Water · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Finsider_Ignis_icon.png/64px-Finsider_Ignis_icon.png?d59c5c"
       },
       {
        "id": "89",
        "name": "Petallia",
-       "note": "No. 89 · Grass"
+       "note": "No. 89 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Petallia_icon.png/64px-Petallia_icon.png?422250"
       },
       {
        "id": "89B",
        "name": "Petallia Ignis",
-       "note": "No. 89B · Grass · Fire"
+       "note": "No. 89B · Grass · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Petallia_Ignis_icon.png/64px-Petallia_Ignis_icon.png?75e8d3"
       },
       {
        "id": "90",
        "name": "Leafan",
-       "note": "No. 90 · Grass"
+       "note": "No. 90 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Leafan_icon.png/64px-Leafan_icon.png?240659"
       },
       {
        "id": "91",
        "name": "Incineram",
-       "note": "No. 91 · Fire · Dark"
+       "note": "No. 91 · Fire · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Incineram_icon.png/64px-Incineram_icon.png?832bd6"
       },
       {
        "id": "91B",
        "name": "Incineram Noct",
-       "note": "No. 91B · Dark"
+       "note": "No. 91B · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Incineram_Noct_icon.png/64px-Incineram_Noct_icon.png?cb1a05"
       },
       {
        "id": "92",
        "name": "Dazzi",
-       "note": "No. 92 · Electric"
+       "note": "No. 92 · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Dazzi_icon.png/64px-Dazzi_icon.png?a8a528"
       },
       {
        "id": "92B",
        "name": "Dazzi Noct",
-       "note": "No. 92B · Dark · Electric"
+       "note": "No. 92B · Dark · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Dazzi_Noct_icon.png/64px-Dazzi_Noct_icon.png?d6ed02"
       },
       {
        "id": "93",
        "name": "Pyrin",
-       "note": "No. 93 · Fire"
+       "note": "No. 93 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Pyrin_icon.png/64px-Pyrin_icon.png?95f37d"
       },
       {
        "id": "93B",
        "name": "Pyrin Noct",
-       "note": "No. 93B · Fire · Dark"
+       "note": "No. 93B · Fire · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Pyrin_Noct_icon.png/64px-Pyrin_Noct_icon.png?e4ce1f"
       },
       {
        "id": "94",
        "name": "Relaxaurus",
-       "note": "No. 94 · Dragon · Water"
+       "note": "No. 94 · Dragon · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Relaxaurus_icon.png/64px-Relaxaurus_icon.png?e4a31d"
       },
       {
        "id": "94B",
        "name": "Relaxaurus Lux",
-       "note": "No. 94B · Dragon · Electric"
+       "note": "No. 94B · Dragon · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Relaxaurus_Lux_icon.png/64px-Relaxaurus_Lux_icon.png?1e3c37"
       },
       {
        "id": "95",
        "name": "Foxcicle",
-       "note": "No. 95 · Ice"
+       "note": "No. 95 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Foxcicle_icon.png/64px-Foxcicle_icon.png?272ea1"
       },
       {
        "id": "96",
        "name": "Beakon",
-       "note": "No. 96 · Electric"
+       "note": "No. 96 · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Beakon_icon.png/64px-Beakon_icon.png?1394c4"
       },
       {
        "id": "96B",
        "name": "Beakon Cryst",
-       "note": "No. 96B · Ice"
+       "note": "No. 96B · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Beakon_Cryst_icon.png/64px-Beakon_Cryst_icon.png?874ecd"
       },
       {
        "id": "97",
        "name": "Ghangler",
-       "note": "No. 97 · Dark · Water"
+       "note": "No. 97 · Dark · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Ghangler_icon.png/64px-Ghangler_icon.png?e9600c"
       },
       {
        "id": "97B",
        "name": "Ghangler Ignis",
-       "note": "No. 97B · Fire · Water"
+       "note": "No. 97B · Fire · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Ghangler_Ignis_icon.png/64px-Ghangler_Ignis_icon.png?3a3962"
       },
       {
        "id": "98",
        "name": "Rayhound",
-       "note": "No. 98 · Electric"
+       "note": "No. 98 · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Rayhound_icon.png/64px-Rayhound_icon.png?831470"
       },
       {
        "id": "98B",
        "name": "Rayhound Cryst",
-       "note": "No. 98B · Ice"
+       "note": "No. 98B · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Rayhound_Cryst_icon.png/64px-Rayhound_Cryst_icon.png?e4fb2c"
       },
       {
        "id": "99",
        "name": "Menasting",
-       "note": "No. 99 · Dark · Ground"
+       "note": "No. 99 · Dark · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Menasting_icon.png/64px-Menasting_icon.png?5dc6ae"
       },
       {
        "id": "99B",
        "name": "Menasting Terra",
-       "note": "No. 99B · Ground"
+       "note": "No. 99B · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Menasting_Terra_icon.png/64px-Menasting_Terra_icon.png?dcb7b5"
       },
       {
        "id": "100",
        "name": "Needoll",
-       "note": "No. 100 · Grass"
+       "note": "No. 100 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Needoll_icon.png/64px-Needoll_icon.png?746cc9"
       },
       {
        "id": "100B",
        "name": "Needoll Noct",
-       "note": "No. 100B · Dark · Grass"
+       "note": "No. 100B · Dark · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Needoll_Noct_icon.png/64px-Needoll_Noct_icon.png?d0c01a"
       }
      ]
     },
@@ -768,377 +917,452 @@
       {
        "id": "101",
        "name": "Reindrix",
-       "note": "No. 101 · Ice"
+       "note": "No. 101 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Reindrix_icon.png/64px-Reindrix_icon.png?a50810"
       },
       {
        "id": "102",
        "name": "Mossanda",
-       "note": "No. 102 · Grass"
+       "note": "No. 102 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Mossanda_icon.png/64px-Mossanda_icon.png?162777"
       },
       {
        "id": "102B",
        "name": "Mossanda Lux",
-       "note": "No. 102B · Electric"
+       "note": "No. 102B · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Mossanda_Lux_icon.png/64px-Mossanda_Lux_icon.png?b1b912"
       },
       {
        "id": "103",
        "name": "Chillet",
-       "note": "No. 103 · Ice · Dragon"
+       "note": "No. 103 · Ice · Dragon",
+       "image": "https://palworld.wiki.gg/images/thumb/Chillet_icon.png/64px-Chillet_icon.png?785b0a"
       },
       {
        "id": "103B",
        "name": "Chillet Ignis",
-       "note": "No. 103B · Fire · Dragon"
+       "note": "No. 103B · Fire · Dragon",
+       "image": "https://palworld.wiki.gg/images/thumb/Chillet_Ignis_icon.png/64px-Chillet_Ignis_icon.png?761982"
       },
       {
        "id": "104",
        "name": "Ragnahawk",
-       "note": "No. 104 · Fire"
+       "note": "No. 104 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Ragnahawk_icon.png/64px-Ragnahawk_icon.png?f71b8a"
       },
       {
        "id": "105",
        "name": "Moldron",
-       "note": "No. 105 · Fire · Ground"
+       "note": "No. 105 · Fire · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Moldron_icon.png/64px-Moldron_icon.png?fc1a75"
       },
       {
        "id": "105B",
        "name": "Moldron Cryst",
-       "note": "No. 105B · Ice · Ground"
+       "note": "No. 105B · Ice · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Moldron_Cryst_icon.png/64px-Moldron_Cryst_icon.png?b9b722"
       },
       {
        "id": "106",
        "name": "Palumba",
-       "note": "No. 106 · Grass"
+       "note": "No. 106 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Palumba_icon.png/64px-Palumba_icon.png?4f2350"
       },
       {
        "id": "107",
        "name": "Digtoise",
-       "note": "No. 107 · Ground"
+       "note": "No. 107 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Digtoise_icon.png/64px-Digtoise_icon.png?b0d300"
       },
       {
        "id": "108",
        "name": "Broncherry",
-       "note": "No. 108 · Grass"
+       "note": "No. 108 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Broncherry_icon.png/64px-Broncherry_icon.png?e536c9"
       },
       {
        "id": "108B",
        "name": "Broncherry Aqua",
-       "note": "No. 108B · Grass · Water"
+       "note": "No. 108B · Grass · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Broncherry_Aqua_icon.png/64px-Broncherry_Aqua_icon.png?106cb3"
       },
       {
        "id": "109",
        "name": "Dumud",
-       "note": "No. 109 · Ground · Water"
+       "note": "No. 109 · Ground · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Dumud_icon.png/64px-Dumud_icon.png?97bf36"
       },
       {
        "id": "109B",
        "name": "Dumud Gild",
-       "note": "No. 109B · Ground · Water"
+       "note": "No. 109B · Ground · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Dumud_Gild_icon.png/64px-Dumud_Gild_icon.png?b9203f"
       },
       {
        "id": "110",
        "name": "Braloha",
-       "note": "No. 110 · Grass · Ground"
+       "note": "No. 110 · Grass · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Braloha_icon.png/64px-Braloha_icon.png?df38c5"
       },
       {
        "id": "111",
        "name": "Kitsun",
-       "note": "No. 111 · Fire"
+       "note": "No. 111 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Kitsun_icon.png/64px-Kitsun_icon.png?e59203"
       },
       {
        "id": "111B",
        "name": "Kitsun Noct",
-       "note": "No. 111B · Dark"
+       "note": "No. 111B · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Kitsun_Noct_icon.png/64px-Kitsun_Noct_icon.png?5cc7a0"
       },
       {
        "id": "112",
        "name": "Blazehowl",
-       "note": "No. 112 · Fire"
+       "note": "No. 112 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Blazehowl_icon.png/64px-Blazehowl_icon.png?4ace07"
       },
       {
        "id": "112B",
        "name": "Blazehowl Noct",
-       "note": "No. 112B · Fire · Dark"
+       "note": "No. 112B · Fire · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Blazehowl_Noct_icon.png/64px-Blazehowl_Noct_icon.png?d2225f"
       },
       {
        "id": "113",
        "name": "Warsect",
-       "note": "No. 113 · Ground · Grass"
+       "note": "No. 113 · Ground · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Warsect_icon.png/64px-Warsect_icon.png?9ab983"
       },
       {
        "id": "113B",
        "name": "Warsect Terra",
-       "note": "No. 113B · Ground"
+       "note": "No. 113B · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Warsect_Terra_icon.png/64px-Warsect_Terra_icon.png?fe499a"
       },
       {
        "id": "114",
        "name": "Frostplume",
-       "note": "No. 114 · Ice"
+       "note": "No. 114 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Frostplume_icon.png/64px-Frostplume_icon.png?48f217"
       },
       {
        "id": "115",
        "name": "Majex",
-       "note": "No. 115 · Dark · Fire"
+       "note": "No. 115 · Dark · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Majex_icon.png/64px-Majex_icon.png?8e8514"
       },
       {
        "id": "116",
        "name": "Sibelyx",
-       "note": "No. 116 · Ice"
+       "note": "No. 116 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Sibelyx_icon.png/64px-Sibelyx_icon.png?20516a"
       },
       {
        "id": "116B",
        "name": "Sibelyx Primo",
-       "note": "No. 116B · Neutral"
+       "note": "No. 116B · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Sibelyx_Primo_icon.png/64px-Sibelyx_Primo_icon.png?135725"
       },
       {
        "id": "117",
        "name": "Maraith",
-       "note": "No. 117 · Dark"
+       "note": "No. 117 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Maraith_icon.png/64px-Maraith_icon.png?a98346"
       },
       {
        "id": "118",
        "name": "Shroomer",
-       "note": "No. 118 · Grass"
+       "note": "No. 118 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Shroomer_icon.png/64px-Shroomer_icon.png?8d7eec"
       },
       {
        "id": "118B",
        "name": "Shroomer Noct",
-       "note": "No. 118B · Grass · Dark"
+       "note": "No. 118B · Grass · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Shroomer_Noct_icon.png/64px-Shroomer_Noct_icon.png?9b1fd9"
       },
       {
        "id": "119",
        "name": "Icelyn",
-       "note": "No. 119 · Ice"
+       "note": "No. 119 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Icelyn_icon.png/64px-Icelyn_icon.png?f551d0"
       },
       {
        "id": "120",
        "name": "Gildra",
-       "note": "No. 120 · Dark · Ground"
+       "note": "No. 120 · Dark · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Gildra_icon.png/64px-Gildra_icon.png?5c2486"
       },
       {
        "id": "121",
        "name": "Jormuntide",
-       "note": "No. 121 · Dragon · Water"
+       "note": "No. 121 · Dragon · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Jormuntide_icon.png/64px-Jormuntide_icon.png?d20571"
       },
       {
        "id": "121B",
        "name": "Jormuntide Ignis",
-       "note": "No. 121B · Dragon · Fire"
+       "note": "No. 121B · Dragon · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Jormuntide_Ignis_icon.png/64px-Jormuntide_Ignis_icon.png?d39ccb"
       },
       {
        "id": "122",
        "name": "Suzaku",
-       "note": "No. 122 · Fire"
+       "note": "No. 122 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Suzaku_icon.png/64px-Suzaku_icon.png?392743"
       },
       {
        "id": "122B",
        "name": "Suzaku Aqua",
-       "note": "No. 122B · Water"
+       "note": "No. 122B · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Suzaku_Aqua_icon.png/64px-Suzaku_Aqua_icon.png?daeeb7"
       },
       {
        "id": "123",
        "name": "Dazemu",
-       "note": "No. 123 · Ground"
+       "note": "No. 123 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Dazemu_icon.png/64px-Dazemu_icon.png?6cbc3f"
       },
       {
        "id": "124",
        "name": "Quivern",
-       "note": "No. 124 · Dragon"
+       "note": "No. 124 · Dragon",
+       "image": "https://palworld.wiki.gg/images/thumb/Quivern_icon.png/64px-Quivern_icon.png?9fe099"
       },
       {
        "id": "124B",
        "name": "Quivern Botan",
-       "note": "No. 124B · Dragon · Grass"
+       "note": "No. 124B · Dragon · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Quivern_Botan_icon.png/64px-Quivern_Botan_icon.png?b89aaf"
       },
       {
        "id": "125",
        "name": "Lullu",
-       "note": "No. 125 · Grass"
+       "note": "No. 125 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Lullu_icon.png/64px-Lullu_icon.png?cc4c0e"
       },
       {
        "id": "126",
        "name": "Kikit",
-       "note": "No. 126 · Ground"
+       "note": "No. 126 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Kikit_icon.png/64px-Kikit_icon.png?317228"
       },
       {
        "id": "127",
        "name": "Yakumo",
-       "note": "No. 127 · Neutral"
+       "note": "No. 127 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Yakumo_icon.png/64px-Yakumo_icon.png?116fbb"
       },
       {
        "id": "128",
        "name": "Skutlass",
-       "note": "No. 128 · Water"
+       "note": "No. 128 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Skutlass_icon.png/64px-Skutlass_icon.png?61af6e"
       },
       {
        "id": "128B",
        "name": "Skutlass Ignis",
-       "note": "No. 128B · Water · Fire"
+       "note": "No. 128B · Water · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Skutlass_Ignis_icon.png/64px-Skutlass_Ignis_icon.png?8c8529"
       },
       {
        "id": "129",
        "name": "Reptyro",
-       "note": "No. 129 · Fire · Ground"
+       "note": "No. 129 · Fire · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Reptyro_icon.png/64px-Reptyro_icon.png?6f284b"
       },
       {
        "id": "129B",
        "name": "Reptyro Cryst",
-       "note": "No. 129B · Ice · Ground"
+       "note": "No. 129B · Ice · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Reptyro_Cryst_icon.png/64px-Reptyro_Cryst_icon.png?ac3603"
       },
       {
        "id": "130",
        "name": "Starryon",
-       "note": "No. 130 · Dark"
+       "note": "No. 130 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Starryon_icon.png/64px-Starryon_icon.png?e8a762"
       },
       {
        "id": "130B",
        "name": "Starryon Primo",
-       "note": "No. 130B · Neutral"
+       "note": "No. 130B · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Starryon_Primo_icon.png/64px-Starryon_Primo_icon.png?b6b885"
       },
       {
        "id": "131",
        "name": "Pierdon",
-       "note": "No. 131 · Ground"
+       "note": "No. 131 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Pierdon_icon.png/64px-Pierdon_icon.png?49248e"
       },
       {
        "id": "131B",
        "name": "Pierdon Cryst",
-       "note": "No. 131B · Ice"
+       "note": "No. 131B · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Pierdon_Cryst_icon.png/64px-Pierdon_Cryst_icon.png?8cd9a6"
       },
       {
        "id": "132",
        "name": "Cryolinx",
-       "note": "No. 132 · Ice"
+       "note": "No. 132 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Cryolinx_icon.png/64px-Cryolinx_icon.png?28c35d"
       },
       {
        "id": "132B",
        "name": "Cryolinx Terra",
-       "note": "No. 132B · Ground"
+       "note": "No. 132B · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Cryolinx_Terra_icon.png/64px-Cryolinx_Terra_icon.png?c133e4"
       },
       {
        "id": "133",
        "name": "Snugloo",
-       "note": "No. 133 · Ice"
+       "note": "No. 133 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Snugloo_icon.png/64px-Snugloo_icon.png?368ae5"
       },
       {
        "id": "134",
        "name": "Wumpo",
-       "note": "No. 134 · Ice"
+       "note": "No. 134 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Wumpo_icon.png/64px-Wumpo_icon.png?9e2a42"
       },
       {
        "id": "134B",
        "name": "Wumpo Botan",
-       "note": "No. 134B · Grass"
+       "note": "No. 134B · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Wumpo_Botan_icon.png/64px-Wumpo_Botan_icon.png?538030"
       },
       {
        "id": "135",
        "name": "Sootseer",
-       "note": "No. 135 · Dark · Fire"
+       "note": "No. 135 · Dark · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Sootseer_icon.png/64px-Sootseer_icon.png?aa70c4"
       },
       {
        "id": "136",
        "name": "Carnibora",
-       "note": "No. 136 · Grass"
+       "note": "No. 136 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Carnibora_icon.png/64px-Carnibora_icon.png?5ec6a8"
       },
       {
        "id": "137",
        "name": "Blazamut",
-       "note": "No. 137 · Fire"
+       "note": "No. 137 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Blazamut_icon.png/64px-Blazamut_icon.png?6e777c"
       },
       {
        "id": "137B",
        "name": "Blazamut Ryu",
-       "note": "No. 137B · Dragon · Fire"
+       "note": "No. 137B · Dragon · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Blazamut_Ryu_icon.png/64px-Blazamut_Ryu_icon.png?9b3c2a"
       },
       {
        "id": "138",
        "name": "Dualith",
-       "note": "No. 138 · Ground · Grass"
+       "note": "No. 138 · Ground · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Dualith_icon.png/64px-Dualith_icon.png?eade2e"
       },
       {
        "id": "138B",
        "name": "Dualith Noct",
-       "note": "No. 138B · Ground · Dark"
+       "note": "No. 138B · Ground · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Dualith_Noct_icon.png/64px-Dualith_Noct_icon.png?e98734"
       },
       {
        "id": "139",
        "name": "Anubis",
-       "note": "No. 139 · Ground"
+       "note": "No. 139 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Anubis_icon.png/64px-Anubis_icon.png?a3c3f5"
       },
       {
        "id": "140",
        "name": "Sekhmet",
-       "note": "No. 140 · Ground"
+       "note": "No. 140 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Sekhmet_icon.png/64px-Sekhmet_icon.png?5cfd8c"
       },
       {
        "id": "141",
        "name": "Prixter",
-       "note": "No. 141 · Dark · Ground"
+       "note": "No. 141 · Dark · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Prixter_icon.png/64px-Prixter_icon.png?4cee39"
       },
       {
        "id": "141B",
        "name": "Prixter Lux",
-       "note": "No. 141B · Electric · Ground"
+       "note": "No. 141B · Electric · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Prixter_Lux_icon.png/64px-Prixter_Lux_icon.png?475575"
       },
       {
        "id": "142",
        "name": "Tetroise",
-       "note": "No. 142 · Ground"
+       "note": "No. 142 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Tetroise_icon.png/64px-Tetroise_icon.png?b8d67f"
       },
       {
        "id": "142B",
        "name": "Tetroise Primo",
-       "note": "No. 142B · Neutral"
+       "note": "No. 142B · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Tetroise_Primo_icon.png/64px-Tetroise_Primo_icon.png?8b9780"
       },
       {
        "id": "143",
        "name": "Nyafia",
-       "note": "No. 143 · Dark"
+       "note": "No. 143 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Nyafia_icon.png/64px-Nyafia_icon.png?c4f053"
       },
       {
        "id": "144",
        "name": "Mimog",
-       "note": "No. 144 · Neutral"
+       "note": "No. 144 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Mimog_icon.png/64px-Mimog_icon.png?739ace"
       },
       {
        "id": "145",
        "name": "Xenovader",
-       "note": "No. 145 · Dark"
+       "note": "No. 145 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Xenovader_icon.png/64px-Xenovader_icon.png?b2cb26"
       },
       {
        "id": "146",
        "name": "Xenogard",
-       "note": "No. 146 · Dragon"
+       "note": "No. 146 · Dragon",
+       "image": "https://palworld.wiki.gg/images/thumb/Xenogard_icon.png/64px-Xenogard_icon.png?9a7a91"
       },
       {
        "id": "147",
        "name": "Prunelia",
-       "note": "No. 147 · Grass · Dark"
+       "note": "No. 147 · Grass · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Prunelia_icon.png/64px-Prunelia_icon.png?e3ac28"
       },
       {
        "id": "148",
        "name": "Nitemary",
-       "note": "No. 148 · Dark"
+       "note": "No. 148 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Nitemary_icon.png/64px-Nitemary_icon.png?5e9e49"
       },
       {
        "id": "148B",
        "name": "Nitemary Botan",
-       "note": "No. 148B · Grass"
+       "note": "No. 148B · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Nitemary_Botan_icon.png/64px-Nitemary_Botan_icon.png?863a56"
       },
       {
        "id": "149",
        "name": "Smokie",
-       "note": "No. 149 · Dark"
+       "note": "No. 149 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Smokie_icon.png/64px-Smokie_icon.png?876a7a"
       },
       {
        "id": "149B",
        "name": "Smokie Cryst",
-       "note": "No. 149B · Dark · Ice"
+       "note": "No. 149B · Dark · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Smokie_Cryst_icon.png/64px-Smokie_Cryst_icon.png?45e713"
       },
       {
        "id": "150",
        "name": "Omascul",
-       "note": "No. 150 · Dark"
+       "note": "No. 150 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Omascul_icon.png/64px-Omascul_icon.png?d09507"
       }
      ]
     },
@@ -1148,302 +1372,362 @@
       {
        "id": "151",
        "name": "Whalaska",
-       "note": "No. 151 · Ice · Water"
+       "note": "No. 151 · Ice · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Whalaska_icon.png/64px-Whalaska_icon.png?e4c503"
       },
       {
        "id": "151B",
        "name": "Whalaska Ignis",
-       "note": "No. 151B · Ice · Fire"
+       "note": "No. 151B · Ice · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Whalaska_Ignis_icon.png/64px-Whalaska_Ignis_icon.png?79f73f"
       },
       {
        "id": "152",
        "name": "Verdash",
-       "note": "No. 152 · Grass"
+       "note": "No. 152 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Verdash_icon.png/64px-Verdash_icon.png?ed4ef9"
       },
       {
        "id": "153",
        "name": "Splatterina",
-       "note": "No. 153 · Dark"
+       "note": "No. 153 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Splatterina_icon.png/64px-Splatterina_icon.png?e694c6"
       },
       {
        "id": "154",
        "name": "Gildane",
-       "note": "No. 154 · Ground"
+       "note": "No. 154 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Gildane_icon.png/64px-Gildane_icon.png?274891"
       },
       {
        "id": "155",
        "name": "Dogen",
-       "note": "No. 155 · Neutral"
+       "note": "No. 155 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Dogen_icon.png/64px-Dogen_icon.png?d65b2a"
       },
       {
        "id": "156",
        "name": "Bulldosu",
-       "note": "No. 156 · Ground"
+       "note": "No. 156 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Bulldosu_icon.png/64px-Bulldosu_icon.png?e9bd63"
       },
       {
        "id": "157",
        "name": "Celesdir",
-       "note": "No. 157 · Neutral"
+       "note": "No. 157 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Celesdir_icon.png/64px-Celesdir_icon.png?af9295"
       },
       {
        "id": "157B",
        "name": "Celesdir Noct",
-       "note": "No. 157B · Dark"
+       "note": "No. 157B · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Celesdir_Noct_icon.png/64px-Celesdir_Noct_icon.png?58685d"
       },
       {
        "id": "158",
        "name": "Astegon",
-       "note": "No. 158 · Dragon · Dark"
+       "note": "No. 158 · Dragon · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Astegon_icon.png/64px-Astegon_icon.png?dfb532"
       },
       {
        "id": "159",
        "name": "Knocklem",
-       "note": "No. 159 · Ground"
+       "note": "No. 159 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Knocklem_icon.png/64px-Knocklem_icon.png?609a39"
       },
       {
        "id": "159B",
        "name": "Knocklem Ignis",
-       "note": "No. 159B · Fire"
+       "note": "No. 159B · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Knocklem_Ignis_icon.png/64px-Knocklem_Ignis_icon.png?d3c2e0"
       },
       {
        "id": "160",
        "name": "Silvegis",
-       "note": "No. 160 · Dragon"
+       "note": "No. 160 · Dragon",
+       "image": "https://palworld.wiki.gg/images/thumb/Silvegis_icon.png/64px-Silvegis_icon.png?28ba58"
       },
       {
        "id": "161",
        "name": "Azurmane",
-       "note": "No. 161 · Electric"
+       "note": "No. 161 · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Azurmane_icon.png/64px-Azurmane_icon.png?b8acaf"
       },
       {
        "id": "162",
        "name": "Valentail",
-       "note": "No. 162 · Neutral"
+       "note": "No. 162 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Valentail_icon.png/64px-Valentail_icon.png?6ee1cc"
       },
       {
        "id": "163",
        "name": "Snock",
-       "note": "No. 163 · Electric"
+       "note": "No. 163 · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Snock_icon.png/64px-Snock_icon.png?264512"
       },
       {
        "id": "163B",
        "name": "Snock Terra",
-       "note": "No. 163B · Electric · Ground"
+       "note": "No. 163B · Electric · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Snock_Terra_icon.png/64px-Snock_Terra_icon.png?6ecb68"
       },
       {
        "id": "164",
        "name": "Souffline",
-       "note": "No. 164 · Grass"
+       "note": "No. 164 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Souffline_icon.png/64px-Souffline_icon.png?890f1a"
       },
       {
        "id": "165",
        "name": "Lapiron",
-       "note": "No. 165 · Ground"
+       "note": "No. 165 · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Lapiron_icon.png/64px-Lapiron_icon.png?9207ae"
       },
       {
        "id": "166",
        "name": "Hoodle",
-       "note": "No. 166 · Dark"
+       "note": "No. 166 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Hoodle_icon.png/64px-Hoodle_icon.png?23193d"
       },
       {
        "id": "167",
        "name": "Slowatt",
-       "note": "No. 167 · Electric"
+       "note": "No. 167 · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Slowatt_icon.png/64px-Slowatt_icon.png?5cd36f"
       },
       {
        "id": "168",
        "name": "Bakemi",
-       "note": "No. 168 · Dark"
+       "note": "No. 168 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Bakemi_icon.png/64px-Bakemi_icon.png?41554f"
       },
       {
        "id": "169",
        "name": "Solmora",
-       "note": "No. 169 · Water"
+       "note": "No. 169 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Solmora_icon.png/64px-Solmora_icon.png?49fc8b"
       },
       {
        "id": "169B",
        "name": "Solmora Lux",
-       "note": "No. 169B · Water · Electric"
+       "note": "No. 169B · Water · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Solmora_Lux_icon.png/64px-Solmora_Lux_icon.png?8ec884"
       },
       {
        "id": "170",
        "name": "Lapure",
-       "note": "No. 170 · Neutral"
+       "note": "No. 170 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Lapure_icon.png/64px-Lapure_icon.png?8e1cb6"
       },
       {
        "id": "171",
        "name": "Eidrolon",
-       "note": "No. 171 · Dragon · Dark"
+       "note": "No. 171 · Dragon · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Eidrolon_icon.png/64px-Eidrolon_icon.png?dc67b2"
       },
       {
        "id": "171B",
        "name": "Eidrolon Ignis",
-       "note": "No. 171B · Dragon · Fire"
+       "note": "No. 171B · Dragon · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Eidrolon_Ignis_icon.png/64px-Eidrolon_Ignis_icon.png?19bb17"
       },
       {
        "id": "172",
        "name": "Dynamoff",
-       "note": "No. 172 · Electric"
+       "note": "No. 172 · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Dynamoff_icon.png/64px-Dynamoff_icon.png?515d45"
       },
       {
        "id": "173",
        "name": "Tropicaw",
-       "note": "No. 173 · Grass"
+       "note": "No. 173 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Tropicaw_icon.png/64px-Tropicaw_icon.png?644fea"
       },
       {
        "id": "174",
        "name": "Flaracle",
-       "note": "No. 174 · Fire"
+       "note": "No. 174 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Flaracle_icon.png/64px-Flaracle_icon.png?919416"
       },
       {
        "id": "175",
        "name": "Ophydia",
-       "note": "No. 175 · Grass · Water"
+       "note": "No. 175 · Grass · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Ophydia_icon.png/64px-Ophydia_icon.png?38fd63"
       },
       {
        "id": "176",
        "name": "Dupin",
-       "note": "No. 176 · Fire"
+       "note": "No. 176 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Dupin_icon.png/64px-Dupin_icon.png?ca0837"
       },
       {
        "id": "177",
        "name": "Roujay",
-       "note": "No. 177 · Dark"
+       "note": "No. 177 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Roujay_icon.png/64px-Roujay_icon.png?cf47d6"
       },
       {
        "id": "178",
        "name": "Venusa",
-       "note": "No. 178 · Dark"
+       "note": "No. 178 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Venusa_icon.png/64px-Venusa_icon.png?68c15c"
       },
       {
        "id": "179",
        "name": "Mycora",
-       "note": "No. 179 · Grass"
+       "note": "No. 179 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Mycora_icon.png/64px-Mycora_icon.png?796a98"
       },
       {
        "id": "180",
        "name": "Loomen",
-       "note": "No. 180 · Dark · Fire"
+       "note": "No. 180 · Dark · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Loomen_icon.png/64px-Loomen_icon.png?26566a"
       },
       {
        "id": "181",
        "name": "Wistella",
-       "note": "No. 181 · Dark"
+       "note": "No. 181 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Wistella_icon.png/64px-Wistella_icon.png?9a2505"
       },
       {
        "id": "182",
        "name": "Solenne",
-       "note": "No. 182 · Dark · Neutral"
+       "note": "No. 182 · Dark · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Solenne_icon.png/64px-Solenne_icon.png?445faa"
       },
       {
        "id": "183",
        "name": "Renjishi",
-       "note": "No. 183 · Fire"
+       "note": "No. 183 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Renjishi_icon.png/64px-Renjishi_icon.png?63334e"
       },
       {
        "id": "184",
        "name": "Aegidron",
-       "note": "No. 184 · Dragon · Ground"
+       "note": "No. 184 · Dragon · Ground",
+       "image": "https://palworld.wiki.gg/images/thumb/Aegidron_icon.png/64px-Aegidron_icon.png?3fdf5b"
       },
       {
        "id": "185",
        "name": "Grizzbolt",
-       "note": "No. 185 · Electric"
+       "note": "No. 185 · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Grizzbolt_icon.png/64px-Grizzbolt_icon.png?710f77"
       },
       {
        "id": "186",
        "name": "Lyleen",
-       "note": "No. 186 · Grass"
+       "note": "No. 186 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Lyleen_icon.png/64px-Lyleen_icon.png?4b1d1f"
       },
       {
        "id": "186B",
        "name": "Lyleen Noct",
-       "note": "No. 186B · Dark"
+       "note": "No. 186B · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Lyleen_Noct_icon.png/64px-Lyleen_Noct_icon.png?629a65"
       },
       {
        "id": "187",
        "name": "Orserk",
-       "note": "No. 187 · Dragon · Electric"
+       "note": "No. 187 · Dragon · Electric",
+       "image": "https://palworld.wiki.gg/images/thumb/Orserk_icon.png/64px-Orserk_icon.png?c1acac"
       },
       {
        "id": "188",
        "name": "Faleris",
-       "note": "No. 188 · Fire"
+       "note": "No. 188 · Fire",
+       "image": "https://palworld.wiki.gg/images/thumb/Faleris_icon.png/64px-Faleris_icon.png?6c04c6"
       },
       {
        "id": "188B",
        "name": "Faleris Aqua",
-       "note": "No. 188B · Water"
+       "note": "No. 188B · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Faleris_Aqua_icon.png/64px-Faleris_Aqua_icon.png?2edcbf"
       },
       {
        "id": "189",
        "name": "Shadowbeak",
-       "note": "No. 189 · Dark"
+       "note": "No. 189 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Shadowbeak_icon.png/64px-Shadowbeak_icon.png?b2822e"
       },
       {
        "id": "190",
        "name": "Selyne",
-       "note": "No. 190 · Dark · Neutral"
+       "note": "No. 190 · Dark · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Selyne_icon.png/64px-Selyne_icon.png?680565"
       },
       {
        "id": "191",
        "name": "Bastigor",
-       "note": "No. 191 · Ice"
+       "note": "No. 191 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Bastigor_icon.png/64px-Bastigor_icon.png?e9e13d"
       },
       {
        "id": "192",
        "name": "Shaolong",
-       "note": "No. 192 · Dragon · Water"
+       "note": "No. 192 · Dragon · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Shaolong_icon.png/64px-Shaolong_icon.png?d9bef5"
       },
       {
        "id": "193",
        "name": "Silvance",
-       "note": "No. 193 · Grass"
+       "note": "No. 193 · Grass",
+       "image": "https://palworld.wiki.gg/images/thumb/Silvance_icon.png/64px-Silvance_icon.png?6033dc"
       },
       {
        "id": "194",
        "name": "Dandilord",
-       "note": "No. 194 · Grass · Dark"
+       "note": "No. 194 · Grass · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Dandilord_icon.png/64px-Dandilord_icon.png?c63b2e"
       },
       {
        "id": "195",
        "name": "Bellanoir",
-       "note": "No. 195 · Dark"
+       "note": "No. 195 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Bellanoir_icon.png/64px-Bellanoir_icon.png?3973e1"
       },
       {
        "id": "195B",
        "name": "Bellanoir Libero",
-       "note": "No. 195B · Dark"
+       "note": "No. 195B · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Bellanoir_Libero_icon.png/64px-Bellanoir_Libero_icon.png?bf7ca4"
       },
       {
        "id": "196",
        "name": "Xenolord",
-       "note": "No. 196 · Dark · Dragon"
+       "note": "No. 196 · Dark · Dragon",
+       "image": "https://palworld.wiki.gg/images/thumb/Xenolord_icon.png/64px-Xenolord_icon.png?178279"
       },
       {
        "id": "197",
        "name": "Hartalis",
-       "note": "No. 197 · Neutral"
+       "note": "No. 197 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Hartalis_icon.png/64px-Hartalis_icon.png?47456d"
       },
       {
        "id": "198",
        "name": "Paladius",
-       "note": "No. 198 · Neutral"
+       "note": "No. 198 · Neutral",
+       "image": "https://palworld.wiki.gg/images/thumb/Paladius_icon.png/64px-Paladius_icon.png?67b60c"
       },
       {
        "id": "199",
        "name": "Necromus",
-       "note": "No. 199 · Dark"
+       "note": "No. 199 · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Necromus_icon.png/64px-Necromus_icon.png?248040"
       },
       {
        "id": "200",
        "name": "Frostallion",
-       "note": "No. 200 · Ice"
+       "note": "No. 200 · Ice",
+       "image": "https://palworld.wiki.gg/images/thumb/Frostallion_icon.png/64px-Frostallion_icon.png?1f1515"
       },
       {
        "id": "200B",
        "name": "Frostallion Noct",
-       "note": "No. 200B · Dark"
+       "note": "No. 200B · Dark",
+       "image": "https://palworld.wiki.gg/images/thumb/Frostallion_Noct_icon.png/64px-Frostallion_Noct_icon.png?9fe789"
       }
      ]
     },
@@ -1453,22 +1737,26 @@
       {
        "id": "201",
        "name": "Neptilius",
-       "note": "No. 201 · Water"
+       "note": "No. 201 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Neptilius_icon.png/64px-Neptilius_icon.png?eeadec"
       },
       {
        "id": "202",
        "name": "Jetragon",
-       "note": "No. 202 · Dragon"
+       "note": "No. 202 · Dragon",
+       "image": "https://palworld.wiki.gg/images/thumb/Jetragon_icon.png/64px-Jetragon_icon.png?afb96c"
       },
       {
        "id": "203",
        "name": "Panthalus",
-       "note": "No. 203 · Water"
+       "note": "No. 203 · Water",
+       "image": "https://palworld.wiki.gg/images/thumb/Panthalus_icon.png/64px-Panthalus_icon.png?3699ea"
       },
       {
        "id": "204",
        "name": "Astralym",
-       "note": "No. 204"
+       "note": "No. 204",
+       "image": "https://palworld.wiki.gg/images/thumb/Astralym_icon.png/64px-Astralym_icon.png?5ccaf9"
       }
      ]
     }

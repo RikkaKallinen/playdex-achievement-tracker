@@ -94,6 +94,8 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
     const progress = listProgress(chosen, game);
     const picked = file.maps ? pickedMaps(file, game) : [];
     const mapChoices = file.maps ? file.maps.choices.filter((map) => isAscended(game) || !map.ascendedOnly) : [];
+    // Pictures load from the game's wiki. Items without one still get the empty space, so names line up in the list
+    const hasPictures = chosen.groups.some((group) => group.items.some((item) => item.image));
 
     function itemRow(item) {
         const isTicked = ticked.has(item.id);
@@ -111,6 +113,21 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
                     <span className="collection-check" aria-hidden="true">
                         {isTicked && <Check size={14} />}
                     </span>
+                    {hasPictures && (
+                        <span className="collection-picture" aria-hidden="true">
+                            {/* Fandom wikis refuse pictures asked for from other sites, so the browser doesn't say where it's from */}
+                            {item.image && (
+                                <img
+                                    src={item.image}
+                                    alt=""
+                                    loading="lazy"
+                                    decoding="async"
+                                    referrerPolicy="no-referrer"
+                                    onError={(event) => { event.currentTarget.hidden = true; }}
+                                />
+                            )}
+                        </span>
+                    )}
                     <span className="collection-item-text">
                         <span className="collection-item-name">{item.name}</span>
                         {item.note && <span className="collection-item-note">{item.note}</span>}

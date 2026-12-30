@@ -13,7 +13,7 @@
 #   src/collections/dave-the-diver.json     from dave-the-diver.fandom.com (fish by zone)
 # Run: python3 scripts/wiki-collections.py [portia|ark|hollow-knight|coral-island|hades|palworld|dreamlight-valley|
 #   animal-crossing|fields-of-mistria|slime-rancher|subnautica|dave-the-diver]
-# (all of them when left out). It asks the wikis' public API, a handful of requests per game. Wiki text is CC BY-SA;
+# (all of them when left out), then scripts/collection-images.py for the items' pictures. It asks the wikis' public API, a handful of requests per game. Wiki text is CC BY-SA;
 # only names and short facts (size, points, diet) are kept, and each game's lists say where they came from.
 
 import json
@@ -377,7 +377,7 @@ def hollow_knight():
 
     journal = []
     for row in next(table for table in tables(page_text(wiki, "Hunter's Journal")) if len(table) > 100)[2:]:
-        name, kills = plain(row[0]), plain(row[1]) if len(row) > 1 else ""
+        name, kills = plain(row[0]).lstrip("| "), plain(row[1]) if len(row) > 1 else ""
         if name:
             journal.append(item(name, f"Defeat {kills} for the full entry" if kills.isdigit() and kills != "0" else ""))
 

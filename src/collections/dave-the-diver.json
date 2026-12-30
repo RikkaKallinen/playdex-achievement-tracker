@@ -13,12 +13,14 @@
       {
        "id": "american-lobster",
        "name": "American Lobster",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/2/2a/American_Lobster_Thumbnail.png/revision/latest?cb=20240612160157"
       },
       {
        "id": "barrel-jellyfish",
        "name": "Barrel Jellyfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/3/3f/Barrel_Jellyfish_Thumbnail.png/revision/latest?cb=20230727174136"
       },
       {
        "id": "big-belly-seahorse",
@@ -28,92 +30,110 @@
       {
        "id": "black-and-white-snapper",
        "name": "Black and White Snapper",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/1/15/Black_and_White_Snapper_Thumbnail.png/revision/latest?cb=20230727174907"
       },
       {
        "id": "blacktip-reefshark",
        "name": "Blacktip Reefshark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/a/a6/Blacktip_ReefShark_PU.png/revision/latest/scale-to-width-down/64?cb=20230727175303"
       },
       {
        "id": "blue-lobster",
        "name": "Blue Lobster",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/a/ab/Blue_Lobster_Thumbnail.png/revision/latest/scale-to-width-down/64?cb=20231228012904"
       },
       {
        "id": "blue-tang",
        "name": "Blue Tang",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/6c/Bluetang_PU.png/revision/latest/scale-to-width-down/64?cb=20230727175502"
       },
       {
        "id": "bluefin-tuna",
        "name": "Bluefin Tuna",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/49/BlueFin_Tuna_PU.png/revision/latest/scale-to-width-down/64?cb=20230727175758"
       },
       {
        "id": "box-jellyfish",
        "name": "Box Jellyfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/e/e0/Box_Jellyfish_Thumbnail.png/revision/latest?cb=20230727180046"
       },
       {
        "id": "cardinal-fish",
        "name": "Cardinal Fish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/b/be/Ruby_CardinalFish_PU.png/revision/latest/scale-to-width-down/64?cb=20230727180112"
       },
       {
        "id": "clearfin-lionfish",
        "name": "Clearfin Lionfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/b/b2/Clearfin_Lionfish_Thumbnail.png/revision/latest/scale-to-width-down/64?cb=20231225175749"
       },
       {
        "id": "clownfish",
        "name": "Clownfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/8/8d/ClownFish_PU.png/revision/latest/scale-to-width-down/64?cb=20230725175736"
       },
       {
        "id": "comber",
        "name": "Comber",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/d9/Comber_Thumbnail.png/revision/latest?cb=20230727180248"
       },
       {
        "id": "copper-shark",
        "name": "Copper Shark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/d3/Copper_Shark_Thumbnail.png/revision/latest?cb=20230728040629"
       },
       {
        "id": "emperor-angelfish",
        "name": "Emperor Angelfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/8/82/EmperorAngelfish_PU.png/revision/latest/scale-to-width-down/64?cb=20230727180429"
       },
       {
        "id": "european-lobster",
        "name": "European Lobster",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/f/f3/European_Lobster_Thumbnail.png/revision/latest?cb=20240612160213"
       },
       {
        "id": "flame-angelfish",
        "name": "Flame Angelfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/4e/FlameAngelFish_PU.png/revision/latest/scale-to-width-down/64?cb=20230727180532"
       },
       {
        "id": "fried-egg-jellyfish",
        "name": "Fried Egg Jellyfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/8/80/Fried_Egg_Jellyfish_Thumbnail.png/revision/latest?cb=20230727180705"
       },
       {
        "id": "great-white-shark-klaus",
        "name": "Great White Shark Klaus",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/9/9c/Boss_Klaus_PU.png/revision/latest/scale-to-width-down/64?cb=20230728043231"
       },
       {
        "id": "green-humphead-parrotfish",
        "name": "Green Humphead Parrotfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/b/b0/Green_Humphead_Parrotfish_Thumbnail.png/revision/latest?cb=20230727180813"
       },
       {
        "id": "green-sea-urchin",
        "name": "Green Sea Urchin",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/f/ff/Green_Sea_Urchin_Thumbnail.png/revision/latest?cb=20250812041448"
       },
       {
        "id": "jayakar-s-seahorse",
@@ -123,7 +143,8 @@
       {
        "id": "lagoon-triggerfish",
        "name": "Lagoon Triggerfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/5/51/Reef_Triggerfish_PU.png/revision/latest/scale-to-width-down/64?cb=20230727181002"
       },
       {
        "id": "long-snouted-seahorse",
@@ -133,52 +154,62 @@
       {
        "id": "longfin-batfish",
        "name": "Longfin Batfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/2/2b/Longfin_BatFish_PU.png/revision/latest/scale-to-width-down/64?cb=20230727184900"
       },
       {
        "id": "longspine-porcupinefish",
        "name": "Longspine Porcupinefish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/cc/Longspine_Porcupinefish_Thumbnail.png/revision/latest/scale-to-width-down/64?cb=20231225183601"
       },
       {
        "id": "longspine-squirrelfish",
        "name": "Longspine Squirrelfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/0/0c/Longspine_Squirrelfish_Thumbnail.png/revision/latest/scale-to-width-down/64?cb=20231225183912"
       },
       {
        "id": "mantis-shrimp",
        "name": "Mantis Shrimp",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/cb/Boss_MantisShrimp_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042523"
       },
       {
        "id": "marbled-electric-ray",
        "name": "Marbled Electric Ray",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/f/fc/Marbled_Electric_Ray_Thumbnail.png/revision/latest?cb=20230727185429"
       },
       {
        "id": "marlin",
        "name": "Marlin",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/41/Striped_Marlin_PU.png/revision/latest/scale-to-width-down/64?cb=20230727185523"
       },
       {
        "id": "mediterranean-parrotfish",
        "name": "Mediterranean Parrotfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/7/7b/Mediterranean_Parrotfish_Thumbnail.png/revision/latest?cb=20230727185602"
       },
       {
        "id": "moray-eel",
        "name": "Moray Eel",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/7/77/Moray_eel_PU.png/revision/latest/scale-to-width-down/64?cb=20230727185702"
       },
       {
        "id": "orbicular-batfish",
        "name": "Orbicular Batfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/45/Juvenile_Circular_BatFish_PU.png/revision/latest/scale-to-width-down/64?cb=20230727190742"
       },
       {
        "id": "ornate-wrasse",
        "name": "Ornate Wrasse",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/d2/Ornate_Wrasse_Thumbnail.png/revision/latest?cb=20230727190815"
       },
       {
        "id": "pacific-seahorse",
@@ -188,122 +219,146 @@
       {
        "id": "purple-sea-urchin",
        "name": "Purple Sea Urchin",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/d0/Purple_Sea_Urchin_Thumbnail.png/revision/latest?cb=20230727192957"
       },
       {
        "id": "pyramid-butterflyfish",
        "name": "Pyramid Butterflyfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/de/Pyramid_butterflyFish_PU.png/revision/latest/scale-to-width-down/64?cb=20230727193201"
       },
       {
        "id": "rainbow-wrasse",
        "name": "Rainbow Wrasse",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/9/9d/Mediterranean_Rainbow_Wrasse_PU.png/revision/latest/scale-to-width-down/64?cb=20230727193303"
       },
       {
        "id": "red-lionfish",
        "name": "Red Lionfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/8/86/Red_Lionfish_Thumbnail.png/revision/latest?cb=20230727193423"
       },
       {
        "id": "red-banded-lobster",
        "name": "Red-banded Lobster",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/2/29/Red-Banded_Lobster_PU.png/revision/latest/scale-to-width-down/64?cb=20231228013157"
       },
       {
        "id": "redtoothed-triggerfish",
        "name": "Redtoothed Triggerfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/c7/Redtoothed_Triggerfish_Thumbnail.png/revision/latest?cb=20230727193701"
       },
       {
        "id": "salema-porgy",
        "name": "Salema Porgy",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/6e/Salema_Porgy_Thumbnail.png/revision/latest/scale-to-width-down/64?cb=20231225184146"
       },
       {
        "id": "sea-goldie",
        "name": "Sea Goldie",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/5/5f/SquareSpot_Anthias_PU.png/revision/latest/scale-to-width-down/64?cb=20230727194335"
       },
       {
        "id": "sheepshead",
        "name": "Sheepshead",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/e/e8/AsianSheepshead_PU.png/revision/latest/scale-to-width-down/64?cb=20230727194529"
       },
       {
        "id": "shortfin-mako",
        "name": "Shortfin Mako",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/2/26/Shortfin_Mako_Thumbnail.png/revision/latest?cb=20230728051516"
       },
       {
        "id": "small-spotted-dart",
        "name": "Small Spotted Dart",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/0/06/Smallspotted_dart_PU.png/revision/latest/scale-to-width-down/64?cb=20230727194611"
       },
       {
        "id": "starry-puffer",
        "name": "Starry Puffer",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/c3/Stellate_Puffer_PU.png/revision/latest/scale-to-width-down/64?cb=20230727194739"
       },
       {
        "id": "stingray",
        "name": "Stingray",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/7/71/Red_Stingray_PU.png/revision/latest/scale-to-width-down/64?cb=20230727194823"
       },
       {
        "id": "striped-catfish",
        "name": "Striped Catfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/c4/Striped_Catfish_Thumbnail.png/revision/latest?cb=20230727194901"
       },
       {
        "id": "thresher-shark",
        "name": "Thresher Shark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/7/71/Thresher_Shark_Thumbnail.png/revision/latest?cb=20230728045756"
       },
       {
        "id": "titan-triggerfish",
        "name": "Titan Triggerfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/0/03/Titan_Triggerfish_Thumbnail.png/revision/latest?cb=20230727195009"
       },
       {
        "id": "truck-hermit-crab",
        "name": "Truck Hermit Crab",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/a/a5/Boss_Crab_Hermit_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042438"
       },
       {
        "id": "white-shrimp",
        "name": "White Shrimp",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/3/3f/White_Shrimp_Thumbnail.png/revision/latest?cb=20230728045549"
       },
       {
        "id": "whiteleg-shrimp",
        "name": "Whiteleg Shrimp",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/ca/Whiteleg_Shrimp_Thumbnail.png/revision/latest?cb=20230727195049"
       },
       {
        "id": "whitetip-reefshark",
        "name": "Whitetip Reefshark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/9/95/Whitetip_Reefshark_Thumbnail.png/revision/latest?cb=20230727050737"
       },
       {
        "id": "yellow-tang",
        "name": "Yellow Tang",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/9/94/Yellow_Tang_Thumbnail.png/revision/latest?cb=20230727195211"
       },
       {
        "id": "yellowback-fusilier",
        "name": "Yellowback Fusilier",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/0/0b/Yellowback_Fusilier_Thumbnail.png/revision/latest?cb=20230727195556"
       },
       {
        "id": "yellowfin-tuna",
        "name": "Yellowfin Tuna",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/e/eb/YellowFin_Tuna_PU.png/revision/latest/scale-to-width-down/64?cb=20230727195738"
       },
       {
        "id": "zebra-shark",
        "name": "Zebra Shark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/3/39/Zebra_Shark_Thumbnail.png/revision/latest?cb=20230728045555"
       }
      ]
     },
@@ -313,77 +368,92 @@
       {
        "id": "atlantic-anglerfish",
        "name": "Atlantic Anglerfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/6c/Atlantic_Anglerfish_Thumbnail.png/revision/latest?cb=20230728040545"
       },
       {
        "id": "atlantic-bonito",
        "name": "Atlantic Bonito",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/0/0a/Atlantic_Bonito_Thumbnail.png/revision/latest?cb=20230728040546"
       },
       {
        "id": "atlantic-mackerel",
        "name": "Atlantic Mackerel",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/d7/Atlantic_Mackerel_Thumbnail.png/revision/latest?cb=20230728040546"
       },
       {
        "id": "bigeye-scad",
        "name": "Bigeye Scad",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/1/1d/Bigeye_Scad_Thumbnail.png/revision/latest?cb=20230728040554"
       },
       {
        "id": "bigeye-trevally",
        "name": "Bigeye Trevally",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/b/b6/Bigeye_Trevally_Thumbnail.png/revision/latest?cb=20230728040554"
       },
       {
        "id": "black-tiger-shrimp",
        "name": "Black Tiger Shrimp",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/e/ea/BlackTigerShrimp_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042326"
       },
       {
        "id": "blackfin-barracuda",
        "name": "Blackfin Barracuda",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/1/1a/Blackfin_Barracuda_Thumbnail.png/revision/latest?cb=20230728040600"
       },
       {
        "id": "bluehead-tilefish",
        "name": "Bluehead Tilefish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/8/81/Bluehead_Tilefish_Thumbnail.png/revision/latest?cb=20230728040613"
       },
       {
        "id": "california-spiny-lobster",
        "name": "California Spiny Lobster",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/2/23/California_Spiny_Lobster_Thumbnail.png/revision/latest/scale-to-width-down/64?cb=20240612162206"
       },
       {
        "id": "clown-frogfish",
        "name": "Clown Frogfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/4e/Warty_Frogfish_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042908"
       },
       {
        "id": "coral-trout",
        "name": "Coral Trout",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/6f/Coral_Trout_Thumbnail.png/revision/latest?cb=20230728040631"
       },
       {
        "id": "crystal-lobster",
        "name": "Crystal Lobster",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/8/84/Crystal_Lobster_Thumbnail.png/revision/latest?cb=20240612163858"
       },
       {
        "id": "cuttlefish",
        "name": "Cuttlefish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/9/9c/CuttleFish_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042548"
       },
       {
        "id": "devil-scorpionfish",
        "name": "Devil Scorpionfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/8/87/Devil_ScorpionFish_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042549"
       },
       {
        "id": "dusky-grouper",
        "name": "Dusky Grouper",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/6a/Dusky_Grouper_Thumbnail.png/revision/latest?cb=20230728050110"
       },
       {
        "id": "dwarf-seahorse",
@@ -393,17 +463,20 @@
       {
        "id": "fan-lobster",
        "name": "Fan Lobster",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/3/3b/Fan_Lobster_Thumbnail.png/revision/latest?cb=20240612161527"
       },
       {
        "id": "giant-squid",
        "name": "Giant Squid",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/7/79/Boss_Giant_Squid_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042446"
       },
       {
        "id": "giant-trevally",
        "name": "Giant Trevally",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/a/ad/Giant_Trevally_Thumbnail.png/revision/latest?cb=20230728050237"
       },
       {
        "id": "giraffe-seahorse",
@@ -413,17 +486,20 @@
       {
        "id": "great-barracuda",
        "name": "Great Barracuda",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/3/34/Great_Barracuda_Thumbnail.png/revision/latest?cb=20230728050503"
       },
       {
        "id": "grey-triggerfish",
        "name": "Grey Triggerfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/7/73/Grey_Triggerfish_Thumbnail.png/revision/latest?cb=20230728050512"
       },
       {
        "id": "harlequin-hind",
        "name": "Harlequin Hind",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/4d/Harlequin_Hind_Thumbnail.png/revision/latest?cb=20230728050514"
       },
       {
        "id": "hedgehog-seahorse",
@@ -433,67 +509,80 @@
       {
        "id": "humboldt-squid",
        "name": "Humboldt Squid",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/42/Humboldt_Squid_Thumbnail.png/revision/latest?cb=20230728050517"
       },
       {
        "id": "longnose-sawshark",
        "name": "Longnose Sawshark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/5/5b/Longnosesaw_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042703"
       },
       {
        "id": "lusca",
        "name": "Lusca",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/e/ec/Lusca_Thumbnail.png/revision/latest?cb=20240612161509"
       },
       {
        "id": "mackerel-scad",
        "name": "Mackerel Scad",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/0/0e/Mackerel_Scad_Thumbnail.png/revision/latest?cb=20230728050801"
       },
       {
        "id": "narrow-barred-spanish-mackerel",
        "name": "Narrow-Barred Spanish Mackerel",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/9/9f/Narrow-barred_Spanish_mackerel_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042734"
       },
       {
        "id": "painted-comber",
        "name": "Painted Comber",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/0/01/Painted_Comber_Thumbnail.png/revision/latest?cb=20230728050831"
       },
       {
        "id": "sailfish",
        "name": "Sailfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/6e/Sail_Fish_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042826"
       },
       {
        "id": "sally-lightfoot-crab",
        "name": "Sally Lightfoot Crab",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/0/09/Sally_Lightfoot_Crab_Thumbnail.png/revision/latest?cb=20230728051217"
       },
       {
        "id": "smooth-hammerhead",
        "name": "Smooth Hammerhead",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/f/f9/Smooth_Hammershark_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042844"
       },
       {
        "id": "spear-squid",
        "name": "Spear Squid",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/2/2c/Spear_Squid_Thumbnail.png/revision/latest/scale-to-width-down/64?cb=20231225190513"
       },
       {
        "id": "spiny-seahorse",
        "name": "Spiny Seahorse",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/d7/Spiny_Seahorse_Thumbnail.png/revision/latest?cb=20230728045915"
       },
       {
        "id": "striped-red-mullet",
        "name": "Striped Red Mullet",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/48/Red_Mullet_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042807"
       },
       {
        "id": "tiger-shark",
        "name": "Tiger Shark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/6a/Tiger_Shark_Thumbnail.png/revision/latest?cb=20230725190109"
       },
       {
        "id": "tiger-tail-seahorse",
@@ -503,17 +592,20 @@
       {
        "id": "tropical-rock-lobster",
        "name": "Tropical Rock Lobster",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/f/f9/Tropical_Rock_Lobster_Thumbnail.png/revision/latest?cb=20240612163913"
       },
       {
        "id": "white-spotted-jellyfish",
        "name": "White Spotted Jellyfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/63/Australian_Spotted_Jellyfish_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042255"
       },
       {
        "id": "white-trevally",
        "name": "White Trevally",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/d6/White_Trevally_Thumbnail.png/revision/latest?cb=20230728045550"
       },
       {
        "id": "zebra-seahorse",
@@ -528,37 +620,44 @@
       {
        "id": "blood-belly-comb-jellyfish",
        "name": "Blood-belly Comb Jellyfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/c0/Bloodbelly_Comb_Jelly_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042351"
       },
       {
        "id": "bluespotted-stargazer",
        "name": "Bluespotted Stargazer",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/60/BluespottedStargazer_Thumbnail.png/revision/latest?cb=20230728040614"
       },
       {
        "id": "chambered-nautilus",
        "name": "Chambered Nautilus",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/1/19/Chambered_Nautilus_Thumbnail.png/revision/latest?cb=20230728040622"
       },
       {
        "id": "clione",
        "name": "Clione",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/7/79/Clione_Thumbnail.png/revision/latest?cb=20230728040623"
       },
       {
        "id": "clione-queen",
        "name": "Clione Queen",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/1/18/Boss_ClioneQueen_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042427"
       },
       {
        "id": "comb-jelly",
        "name": "Comb Jelly",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/40/Comb_Jelly_Thumbnail.png/revision/latest?cb=20230727172700"
       },
       {
        "id": "cookiecutter-shark",
        "name": "Cookiecutter Shark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/9/9a/Cookiecutter_Shark_Thumbnail.png/revision/latest?cb=20230728040628"
       },
       {
        "id": "crowned-seahorse",
@@ -568,27 +667,32 @@
       {
        "id": "eastern-rock-lobster",
        "name": "Eastern Rock Lobster",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/9/96/Eastern_Rock_Lobster_Thumbnail.png/revision/latest?cb=20240612161427"
       },
       {
        "id": "fangtooth",
        "name": "Fangtooth",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/e/ec/Fangtooth_Thumbnail.png/revision/latest?cb=20230728050117"
       },
       {
        "id": "frilled-shark",
        "name": "Frilled Shark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/cf/Frilled_Shark_Thumbnail.png/revision/latest?cb=20230728050229"
       },
       {
        "id": "giant-wolf-eel",
        "name": "Giant Wolf Eel",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/c3/Boss_Wolffish_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042525"
       },
       {
        "id": "goblin-shark",
        "name": "Goblin Shark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/4d/Goblin_Shark_Thumbnail.png/revision/latest?cb=20230728050502"
       },
       {
        "id": "lined-seahorse",
@@ -598,42 +702,50 @@
       {
        "id": "megamouth-shark",
        "name": "Megamouth Shark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/d9/Megamouth_Shark_Thumbnail.png/revision/latest?cb=20230728050822"
       },
       {
        "id": "norway-lobster",
        "name": "Norway Lobster",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/1/11/Norway_Lobster_Thumbnail.png/revision/latest?cb=20240612163920"
       },
       {
        "id": "pacific-fanfish",
        "name": "Pacific Fanfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/e/e5/Pacificfanfish_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042742"
       },
       {
        "id": "red-bream",
        "name": "Red Bream",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/4d/Red_Bream_Thumbnail.png/revision/latest?cb=20230728051205"
       },
       {
        "id": "rhinochimaeridae",
        "name": "Rhinochimaeridae",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/e/e3/Rhinochimaeridae_Thumbnail.png/revision/latest?cb=20230728051211"
       },
       {
        "id": "salmon-snailfish",
        "name": "Salmon Snailfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/0/0b/Salmon_Snailfish_Thumbnail.png/revision/latest?cb=20230728051218"
       },
       {
        "id": "sea-toad",
        "name": "Sea Toad",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/7/76/Sea_Toad_Thumbnail.png/revision/latest?cb=20230728051223"
       },
       {
        "id": "spider-crab",
        "name": "Spider Crab",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/3/34/Great_Spider_Crab_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042623"
       },
       {
        "id": "spotted-seahorse",
@@ -643,7 +755,8 @@
       {
        "id": "threetooth-puffer",
        "name": "Threetooth Puffer",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/8/8e/Threetooth_Puffer_Thumbnail.png/revision/latest?cb=20230728045928"
       },
       {
        "id": "white-seahorse",
@@ -658,32 +771,38 @@
       {
        "id": "barreleye",
        "name": "Barreleye",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/e/ef/Barreleye_Thumbnail.png/revision/latest?cb=20230728040553"
       },
       {
        "id": "blobfish",
        "name": "Blobfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/e/eb/Blobfish_Thumbnail.png/revision/latest?cb=20230728040608"
       },
       {
        "id": "dumbo-octopus",
        "name": "Dumbo Octopus",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/42/Dumbo_Octopus_Thumbnail.png/revision/latest?cb=20230728050109"
       },
       {
        "id": "peacock-squid",
        "name": "Peacock Squid",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/f/fc/Peacock_Squid_Thumbnail.png/revision/latest?cb=20230728050832"
       },
       {
        "id": "pelican-eel",
        "name": "Pelican Eel",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/5/5c/Pelican_Eel_Thumbnail.png/revision/latest?cb=20230728052355"
       },
       {
        "id": "vampire-squid",
        "name": "Vampire Squid",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/c9/Vampire_Squid_Thumbnail.png/revision/latest?cb=20230728045647"
       }
      ]
     },
@@ -693,107 +812,128 @@
       {
        "id": "alaska-pollock",
        "name": "Alaska Pollock",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/9/90/Alaska_Pollock_Thumbnail.png/revision/latest?cb=20230728040529"
       },
       {
        "id": "antarctic-octopus",
        "name": "Antarctic Octopus",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/de/Antarctic_Octopus_Thumbnail.png/revision/latest?cb=20230728040536"
       },
       {
        "id": "arctic-cod",
        "name": "Arctic Cod",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/3/30/Arctic_Cod_Thumbnail.png/revision/latest?cb=20230728040542"
       },
       {
        "id": "arctic-telescope-fish",
        "name": "Arctic Telescope Fish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/46/Arctic_TelescopeFish_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042238"
       },
       {
        "id": "capelin",
        "name": "Capelin",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/4/48/Capelin_Thumbnail.png/revision/latest?cb=20230728040619"
       },
       {
        "id": "gelatinous-snailfish",
        "name": "Gelatinous Snailfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/f/f8/Gelatinous_Snailfish_Thumbnail.png/revision/latest?cb=20230728050235"
       },
       {
        "id": "golden-king-crab",
        "name": "Golden King Crab",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/e/ef/Golden_King_Crab_Thumbnail.png/revision/latest/scale-to-width-down/64?cb=20231226232621"
       },
       {
        "id": "greenland-shark",
        "name": "Greenland Shark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/6d/Greenland_Shark_Thumbnail.png/revision/latest?cb=20230728050511"
       },
       {
        "id": "haddock",
        "name": "Haddock",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/7/7e/Haddock_Thumbnail.png/revision/latest?cb=20230728050513"
       },
       {
        "id": "horsehair-crab",
        "name": "Horsehair Crab",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/d2/Horsehair_Crab_Thumbnail.png/revision/latest?cb=20240612161653"
       },
       {
        "id": "ice-fish",
        "name": "Ice Fish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/1/1f/Ice_Fish_Thumbnail.png/revision/latest?cb=20230728050520"
       },
       {
        "id": "leafy-seadragon",
        "name": "Leafy Seadragon",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/b/bc/Leafy_Seadragon_Card_Img.png/revision/latest/scale-to-width-down/43?cb=20230728044738"
       },
       {
        "id": "lumpfish",
        "name": "Lumpfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/1/16/LumpFish_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042706"
       },
       {
        "id": "narwhal",
        "name": "Narwhal",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/cd/Narwhals_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042735"
       },
       {
        "id": "phantom-jellyfish",
        "name": "Phantom Jellyfish",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/b/be/Boss_PhantomJelly_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042524"
       },
       {
        "id": "polar-eelpout",
        "name": "Polar Eelpout",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/b/b6/Polar_Eelpout_Thumbnail.png/revision/latest?cb=20230728051200"
       },
       {
        "id": "porbeagle-shark",
        "name": "Porbeagle Shark",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/9/90/Porbeagle_Shark_Thumbnail.png/revision/latest?cb=20230728051201"
       },
       {
        "id": "snow-crab",
        "name": "Snow Crab",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/a/a9/Snow_Crab_Thumbnail.png/revision/latest/scale-to-width-down/64?cb=20231227231941"
       },
       {
        "id": "snub-nosed-spiny-eel",
        "name": "Snub-nosed Spiny Eel",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/0/0e/SnubNosedSpiny_Eel_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042845"
       },
       {
        "id": "starry-skate",
        "name": "Starry Skate",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/f/fc/Antarctic_Starry_Skate_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042220"
       },
       {
        "id": "weedy-seadragon",
        "name": "Weedy Seadragon",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/6e/Weedy_Seadragon_Card_Img.png/revision/latest/scale-to-width-down/43?cb=20230728044931"
       }
      ]
     },
@@ -803,52 +943,62 @@
       {
        "id": "allenypterus",
        "name": "Allenypterus",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/f/ff/Allenypterus_Thumbnail.png/revision/latest?cb=20230728040530"
       },
       {
        "id": "anomalocaris",
        "name": "Anomalocaris",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/c7/Baby_Anomalocaris_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042258"
       },
       {
        "id": "dollocaris-ingens",
        "name": "Dollocaris Ingens",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/a/a6/Dollocaris_Ingens_Thumbnail.png/revision/latest?cb=20240612162241"
       },
       {
        "id": "drepanaspis",
        "name": "Drepanaspis",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/5/5a/Drepanaspis_Thumbnail.png/revision/latest?cb=20230728040639"
       },
       {
        "id": "dunkleosteus",
        "name": "Dunkleosteus",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/c/c8/Dunkleosteus_Thumbnail.png/revision/latest?cb=20230728050109"
       },
       {
        "id": "falcatus",
        "name": "Falcatus",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/64/Falcatus_Thumbnail.png/revision/latest?cb=20230728050117"
       },
       {
        "id": "helicoprion",
        "name": "Helicoprion",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/8/87/Boss_Helicoprion_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042458"
       },
       {
        "id": "kronosaurus",
        "name": "Kronosaurus",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/6/61/Boss_Kronosaurus_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042515"
       },
       {
        "id": "megalograptus",
        "name": "Megalograptus",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/f/fb/Megalograptus_Thumbnail.png/revision/latest?cb=20230728050820"
       },
       {
        "id": "pikaia",
        "name": "Pikaia",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/8/83/Pikaia_Thumbnail.png/revision/latest?cb=20230728051159"
       },
       {
        "id": "qingmenodus",
@@ -858,27 +1008,32 @@
       {
        "id": "ruby-seadragon",
        "name": "Ruby Seadragon",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/1/1f/Ruby_Seadragon_Card_Img.png/revision/latest/scale-to-width-down/43?cb=20230728044902"
       },
       {
        "id": "tokummia-katalepsis",
        "name": "Tokummia Katalepsis",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/db/Tokummia_Katalepsis_Thumbnail.png/revision/latest?cb=20240612163925"
       },
       {
        "id": "waptia-fieldensis",
        "name": "Waptia Fieldensis",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/1/15/Waptia_Fieldensis_PU.png/revision/latest/scale-to-width-down/64?cb=20230728042907"
       },
       {
        "id": "xenacanthus",
        "name": "Xenacanthus",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/de/Xenacanthus_Thumbnail.png/revision/latest?cb=20230728045553"
       },
       {
        "id": "yawie",
        "name": "Yawie",
-       "note": ""
+       "note": "",
+       "image": "https://static.wikia.nocookie.net/dave-the-diver/images/d/d2/Boss_Anomalocaris_PU.png/revision/latest/scale-to-width-down/64?cb=20230728043009"
       }
      ]
     }

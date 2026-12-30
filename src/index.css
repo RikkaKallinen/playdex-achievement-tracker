@@ -4805,15 +4805,32 @@ body::before {
     border-color: var(--accent);
 }
 
+/* The item's picture from its wiki, sized to fit whatever shape the wiki's file is */
+.collection-picture {
+    display: flex;
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+}
+
+.collection-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
 .collection-item-text {
     display: grid;
     min-width: 0;
 }
 
+/* Long names get a second line before they're cut off */
 .collection-item-name {
+    display: -webkit-box;
     overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow-wrap: anywhere;
 }
 
 .collection-item-note {
@@ -4965,6 +4982,11 @@ body::before {
 .bundle-card .collection-check {
     width: 18px;
     height: 18px;
+}
+
+.bundle-card .collection-picture {
+    width: 24px;
+    height: 24px;
 }
 
 /* ARK: which maps the lists cover, with a button to pick more */

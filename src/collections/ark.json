@@ -90,7 +90,8 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Acrocanthosaurus.png/64px-Acrocanthosaurus.png?32d90c"
       },
       {
        "id": "allosaurus",
@@ -110,7 +111,8 @@
         "Astraeos",
         "Lost Colony",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Allosaurus.png/64px-Allosaurus.png?d9a97b"
       },
       {
        "id": "amargasaurus",
@@ -118,37 +120,44 @@
        "note": "Herbivore · Extremely Aggressive",
        "maps": [
         "Lost Island"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Amargasaurus.png/64px-Amargasaurus.png?a75a0d"
       },
       {
        "id": "ankylosaurus",
        "name": "Ankylosaurus",
-       "note": "Herbivore · Docile"
+       "note": "Herbivore · Docile",
+       "image": "https://ark.wiki.gg/images/thumb/Ankylosaurus.png/64px-Ankylosaurus.png?9a17f3"
       },
       {
        "id": "archaeopteryx",
        "name": "Archaeopteryx",
-       "note": "Flyer · Carnivore · Fearful"
+       "note": "Flyer · Carnivore · Fearful",
+       "image": "https://ark.wiki.gg/images/thumb/Archaeopteryx.png/64px-Archaeopteryx.png?7e083e"
       },
       {
        "id": "baryonyx",
        "name": "Baryonyx",
-       "note": "Amphibious · Piscivore · Territorial"
+       "note": "Amphibious · Piscivore · Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Baryonyx.png/64px-Baryonyx.png?9572ee"
       },
       {
        "id": "brontosaurus",
        "name": "Brontosaurus",
-       "note": "Herbivore · Docile"
+       "note": "Herbivore · Docile",
+       "image": "https://ark.wiki.gg/images/thumb/Brontosaurus.png/64px-Brontosaurus.png?af2fda"
       },
       {
        "id": "carcharodontosaurus",
        "name": "Carcharodontosaurus",
-       "note": "Carnivore · Extremely Aggressive"
+       "note": "Carnivore · Extremely Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Carcharodontosaurus.png/64px-Carcharodontosaurus.png?6ffac2"
       },
       {
        "id": "carnotaurus",
        "name": "Carnotaurus",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Carnotaurus.png/64px-Carnotaurus.png?50f3ae"
       },
       {
        "id": "ceratosaurus",
@@ -166,12 +175,14 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Ceratosaurus.png/64px-Ceratosaurus.png?71a6ee"
       },
       {
        "id": "compy",
        "name": "Compy",
-       "note": "Carnivore · Curious"
+       "note": "Carnivore · Curious",
+       "image": "https://ark.wiki.gg/images/thumb/Compy.png/64px-Compy.png?3339c6"
       },
       {
        "id": "concavenator",
@@ -185,7 +196,8 @@
         "Genesis: Part 1",
         "Astraeos"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Concavenator.png/64px-Concavenator.png?bab3d2"
       },
       {
        "id": "cryolophosaurus",
@@ -202,17 +214,20 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Cryolophosaurus.png/64px-Cryolophosaurus.png?2a1126"
       },
       {
        "id": "dilophosaur",
        "name": "Dilophosaur",
-       "note": "Carnivore · Territorial"
+       "note": "Carnivore · Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Dilophosaur.png/64px-Dilophosaur.png?a46a27"
       },
       {
        "id": "diplodocus",
        "name": "Diplodocus",
-       "note": "Herbivore · Naive"
+       "note": "Herbivore · Naive",
+       "image": "https://ark.wiki.gg/images/thumb/Diplodocus.png/64px-Diplodocus.png?cc8a84"
       },
       {
        "id": "dreadnoughtus",
@@ -221,32 +236,38 @@
        "maps": [
         "Extinction",
         "Astraeos"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Dreadnoughtus.png/64px-Dreadnoughtus.png?cb795d"
       },
       {
        "id": "gallimimus",
        "name": "Gallimimus",
-       "note": "Herbivore · Skittish"
+       "note": "Herbivore · Skittish",
+       "image": "https://ark.wiki.gg/images/thumb/Gallimimus.png/64px-Gallimimus.png?d19c02"
       },
       {
        "id": "giganotosaurus",
        "name": "Giganotosaurus",
-       "note": "Carnivore · Extremely Aggressive"
+       "note": "Carnivore · Extremely Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Giganotosaurus.png/64px-Giganotosaurus.png?b3135f"
       },
       {
        "id": "iguanodon",
        "name": "Iguanodon",
-       "note": "Herbivore · Reactive"
+       "note": "Herbivore · Reactive",
+       "image": "https://ark.wiki.gg/images/thumb/Iguanodon.png/64px-Iguanodon.png?58b657"
       },
       {
        "id": "kentrosaurus",
        "name": "Kentrosaurus",
-       "note": "Herbivore · Short-Tempered"
+       "note": "Herbivore · Short-Tempered",
+       "image": "https://ark.wiki.gg/images/thumb/Kentrosaurus.png/64px-Kentrosaurus.png?81d6d2"
       },
       {
        "id": "megalosaurus",
        "name": "Megalosaurus",
-       "note": "Carnivore · Nocturnally Aggressive"
+       "note": "Carnivore · Nocturnally Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Megalosaurus.png/64px-Megalosaurus.png?3a8f93"
       },
       {
        "id": "megaraptor",
@@ -259,12 +280,14 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Megaraptor.png/64px-Megaraptor.png?65cb1a"
       },
       {
        "id": "microraptor",
        "name": "Microraptor",
-       "note": "Flyer · Carnivore · Aggressive"
+       "note": "Flyer · Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Microraptor.png/64px-Microraptor.png?fd2fed"
       },
       {
        "id": "morellatops",
@@ -279,37 +302,44 @@
         "Genesis: Part 2",
         "Astraeos",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Morellatops.png/64px-Morellatops.png?ecf506"
       },
       {
        "id": "oviraptor",
        "name": "Oviraptor",
-       "note": "Ovivore · Skittish"
+       "note": "Ovivore · Skittish",
+       "image": "https://ark.wiki.gg/images/thumb/Oviraptor.png/64px-Oviraptor.png?895dbd"
       },
       {
        "id": "pachy",
        "name": "Pachy",
-       "note": "Herbivore · Docile"
+       "note": "Herbivore · Docile",
+       "image": "https://ark.wiki.gg/images/thumb/Pachy.png/64px-Pachy.png?29902d"
       },
       {
        "id": "pachyrhinosaurus",
        "name": "Pachyrhinosaurus",
-       "note": "Herbivore · Evasive"
+       "note": "Herbivore · Evasive",
+       "image": "https://ark.wiki.gg/images/thumb/Pachyrhinosaurus.png/64px-Pachyrhinosaurus.png?759897"
       },
       {
        "id": "parasaur",
        "name": "Parasaur",
-       "note": "Herbivore · Skittish"
+       "note": "Herbivore · Skittish",
+       "image": "https://ark.wiki.gg/images/thumb/Parasaur.png/64px-Parasaur.png?c00f83"
       },
       {
        "id": "pegomastax",
        "name": "Pegomastax",
-       "note": "Herbivore · Aggressive"
+       "note": "Herbivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Pegomastax.png/64px-Pegomastax.png?3a14d8"
       },
       {
        "id": "raptor",
        "name": "Raptor",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Raptor.png/64px-Raptor.png?890a1f"
       },
       {
        "id": "rex",
@@ -329,37 +359,44 @@
         "Fjordur",
         "Astraeos",
         "Lost Colony"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Rex.png/64px-Rex.png?6ef0e5"
       },
       {
        "id": "spino",
        "name": "Spino",
-       "note": "Amphibious · Carnivore · Territorial"
+       "note": "Amphibious · Carnivore · Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Spino.png/64px-Spino.png?f951f5"
       },
       {
        "id": "stegosaurus",
        "name": "Stegosaurus",
-       "note": "Herbivore · Docile"
+       "note": "Herbivore · Docile",
+       "image": "https://ark.wiki.gg/images/thumb/Stegosaurus.png/64px-Stegosaurus.png?46762b"
       },
       {
        "id": "therizinosaur",
        "name": "Therizinosaur",
-       "note": "Herbivore · Territorial"
+       "note": "Herbivore · Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Therizinosaur.png/64px-Therizinosaur.png?b5cb34"
       },
       {
        "id": "titanosaur",
        "name": "Titanosaur",
-       "note": "Herbivore · Docile"
+       "note": "Herbivore · Docile",
+       "image": "https://ark.wiki.gg/images/thumb/Titanosaur.png/64px-Titanosaur.png?872f31"
       },
       {
        "id": "triceratops",
        "name": "Triceratops",
-       "note": "Herbivore · Docile"
+       "note": "Herbivore · Docile",
+       "image": "https://ark.wiki.gg/images/thumb/Trike.png/64px-Trike.png?346fde"
       },
       {
        "id": "troodon",
        "name": "Troodon",
-       "note": "Carnivore · Nocturnally Aggressive"
+       "note": "Carnivore · Nocturnally Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Troodon.png/64px-Troodon.png?ca1866"
       },
       {
        "id": "velonasaur",
@@ -371,7 +408,8 @@
         "Fjordur",
         "Astraeos",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Velonasaur.png/64px-Velonasaur.png?267307"
       },
       {
        "id": "yi-ling",
@@ -383,12 +421,14 @@
         "Genesis: Part 1",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Yi_Ling.png/64px-Yi_Ling.png?3e802c"
       },
       {
        "id": "yutyrannus",
        "name": "Yutyrannus",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Yutyrannus.png/64px-Yutyrannus.png?25fbfa"
       }
      ]
     },
@@ -401,7 +441,8 @@
        "note": "Omnivore · Opportunistic",
        "maps": [
         "Fjordur"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Andrewsarchus.png/64px-Andrewsarchus.png?5e02f1"
       },
       {
        "id": "armadoggo",
@@ -412,7 +453,8 @@
         "Genesis: Part 1",
         "Astraeos",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Armadoggo.png/64px-Armadoggo.png?96982d"
       },
       {
        "id": "astrocetus",
@@ -422,7 +464,8 @@
         "Genesis: Part 1",
         "Genesis: Part 2",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Astrocetus.png/64px-Astrocetus.png?bdbef3"
       },
       {
        "id": "astrodelphis",
@@ -430,12 +473,14 @@
        "note": "Carnivore · Curious",
        "maps": [
         "Genesis: Part 2"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Astrodelphis.png/64px-Astrodelphis.png?a41483"
       },
       {
        "id": "basilosaurus",
        "name": "Basilosaurus",
-       "note": "Carnivore · Passive"
+       "note": "Carnivore · Passive",
+       "image": "https://ark.wiki.gg/images/thumb/Basilosaurus.png/64px-Basilosaurus.png?5f9c9d"
       },
       {
        "id": "bison",
@@ -449,7 +494,8 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Bison.png/64px-Bison.png?38bdd1"
       },
       {
        "id": "boaratos",
@@ -458,7 +504,8 @@
        "maps": [
         "Astraeos"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Boaratos.png/64px-Boaratos.png?1733fb"
       },
       {
        "id": "bulbdog",
@@ -472,7 +519,8 @@
         "Fjordur",
         "Astraeos",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Bulbdog.png/64px-Bulbdog.png?d33da2"
       },
       {
        "id": "burrowbuck",
@@ -490,12 +538,14 @@
         "Astraeos",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Burrowbuck.png/64px-Burrowbuck.png?f564cb"
       },
       {
        "id": "castoroides",
        "name": "Castoroides",
-       "note": "Amphibious · Herbivore · Friendly"
+       "note": "Amphibious · Herbivore · Friendly",
+       "image": "https://ark.wiki.gg/images/thumb/Giant_Beaver.png/64px-Giant_Beaver.png?28b36f"
       },
       {
        "id": "cat",
@@ -510,7 +560,8 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Cat.png/64px-Cat.png?ce72ce"
       },
       {
        "id": "cerberax",
@@ -528,17 +579,20 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Cerberax.png/64px-Cerberax.png?c0d9f5"
       },
       {
        "id": "chalicotherium",
        "name": "Chalicotherium",
-       "note": "Herbivore · Territorial"
+       "note": "Herbivore · Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Chalicotherium.png/64px-Chalicotherium.png?8cfdf8"
       },
       {
        "id": "daeodon",
        "name": "Daeodon",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Daeodon.png/64px-Daeodon.png?27a252"
       },
       {
        "id": "deinotherium",
@@ -556,7 +610,8 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Deinotherium.png/64px-Deinotherium.png?af2eb2"
       },
       {
        "id": "desmodus",
@@ -567,12 +622,14 @@
         "Astraeos",
         "Lost Colony",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Desmodus.png/64px-Desmodus.png?f06162"
       },
       {
        "id": "dire-bear",
        "name": "Dire Bear",
-       "note": "Omnivore · Territorial"
+       "note": "Omnivore · Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Dire_Bear.png/64px-Dire_Bear.png?e56f5b"
       },
       {
        "id": "dire-polar-bear",
@@ -581,17 +638,20 @@
        "maps": [
         "Ragnarok",
         "Valguero"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Dire_Polar_Bear.png/64px-Dire_Polar_Bear.png?1ae413"
       },
       {
        "id": "direwolf",
        "name": "Direwolf",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Direwolf.png/64px-Direwolf.png?b0e001"
       },
       {
        "id": "doedicurus",
        "name": "Doedicurus",
-       "note": "Herbivore · Docile"
+       "note": "Herbivore · Docile",
+       "image": "https://ark.wiki.gg/images/thumb/Doedicurus.png/64px-Doedicurus.png?9c6749"
       },
       {
        "id": "dreadmare",
@@ -608,12 +668,14 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Dreadmare.png/64px-Dreadmare.png?771ba2"
       },
       {
        "id": "equus",
        "name": "Equus",
-       "note": "Herbivore · Loyal"
+       "note": "Herbivore · Loyal",
+       "image": "https://ark.wiki.gg/images/thumb/Equus.png/64px-Equus.png?c65726"
       },
       {
        "id": "ferox",
@@ -625,7 +687,8 @@
         "Lost Island",
         "Fjordur",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Ferox.png/64px-Ferox.png?ba1b0e"
       },
       {
        "id": "gacha",
@@ -636,17 +699,20 @@
         "Genesis: Part 2",
         "Fjordur",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Gacha.png/64px-Gacha.png?c0c17f"
       },
       {
        "id": "gigantopithecus",
        "name": "Gigantopithecus",
-       "note": "Herbivore · Territorial"
+       "note": "Herbivore · Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Gigantopithecus.png/64px-Gigantopithecus.png?18ecd5"
       },
       {
        "id": "hyaenodon",
        "name": "Hyaenodon",
-       "note": "Carnivore · Opportunistic"
+       "note": "Carnivore · Opportunistic",
+       "image": "https://ark.wiki.gg/images/thumb/Hyaenodon.png/64px-Hyaenodon.png?785765"
       },
       {
        "id": "jerboa",
@@ -662,7 +728,8 @@
         "Lost Island",
         "Astraeos",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Jerboa.png/64px-Jerboa.png?5833c1"
       },
       {
        "id": "maewing",
@@ -672,12 +739,14 @@
         "Genesis: Part 2",
         "Lost Island",
         "Fjordur"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Maewing.png/64px-Maewing.png?df773c"
       },
       {
        "id": "mammoth",
        "name": "Mammoth",
-       "note": "Herbivore · Docile"
+       "note": "Herbivore · Docile",
+       "image": "https://ark.wiki.gg/images/thumb/Mammoth.png/64px-Mammoth.png?2cd242"
       },
       {
        "id": "managarmr",
@@ -690,22 +759,26 @@
         "Astraeos",
         "Lost Colony",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Managarmr.png/64px-Managarmr.png?d757f0"
       },
       {
        "id": "megaloceros",
        "name": "Megaloceros",
-       "note": "Herbivore · Skittish"
+       "note": "Herbivore · Skittish",
+       "image": "https://ark.wiki.gg/images/thumb/Megaloceros.png/64px-Megaloceros.png?7ec99c"
       },
       {
        "id": "megatherium",
        "name": "Megatherium",
-       "note": "Omnivore · Neutral"
+       "note": "Omnivore · Neutral",
+       "image": "https://ark.wiki.gg/images/thumb/Megatherium.png/64px-Megatherium.png?ab479f"
       },
       {
        "id": "mesopithecus",
        "name": "Mesopithecus",
-       "note": "Omnivore · Curious"
+       "note": "Omnivore · Curious",
+       "image": "https://ark.wiki.gg/images/thumb/Mesopithecus.png/64px-Mesopithecus.png?df9696"
       },
       {
        "id": "monodon",
@@ -713,7 +786,8 @@
        "note": "Piscivore · Defensive",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Monodon.png/64px-Monodon.png?187930"
       },
       {
        "id": "onyc",
@@ -732,7 +806,8 @@
         "Fjordur",
         "Astraeos",
         "Lost Colony"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Onyc.png/64px-Onyc.png?9af18a"
       },
       {
        "id": "ossidon",
@@ -742,32 +817,38 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Ossidon.png/64px-Ossidon.png?1cbcb3"
       },
       {
        "id": "otter",
        "name": "Otter",
-       "note": "Amphibious · Piscivore · Friendly"
+       "note": "Amphibious · Piscivore · Friendly",
+       "image": "https://ark.wiki.gg/images/thumb/Otter.png/64px-Otter.png?b4fb7b"
       },
       {
        "id": "ovis",
        "name": "Ovis",
-       "note": "Herbivore · Stupid"
+       "note": "Herbivore · Stupid",
+       "image": "https://ark.wiki.gg/images/thumb/Ovis.png/64px-Ovis.png?607487"
       },
       {
        "id": "paraceratherium",
        "name": "Paraceratherium",
-       "note": "Herbivore · Docile"
+       "note": "Herbivore · Docile",
+       "image": "https://ark.wiki.gg/images/thumb/Paraceratherium.png/64px-Paraceratherium.png?6bce9f"
       },
       {
        "id": "phiomia",
        "name": "Phiomia",
-       "note": "Herbivore · Skittish"
+       "note": "Herbivore · Skittish",
+       "image": "https://ark.wiki.gg/images/thumb/Phiomia.png/64px-Phiomia.png?a6df26"
       },
       {
        "id": "procoptodon",
        "name": "Procoptodon",
-       "note": "Herbivore · Reactive"
+       "note": "Herbivore · Reactive",
+       "image": "https://ark.wiki.gg/images/thumb/Procoptodon.png/64px-Procoptodon.png?3223ab"
       },
       {
        "id": "pyromane",
@@ -784,7 +865,8 @@
         "Astraeos",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Pyromane.png/64px-Pyromane.png?b12163"
       },
       {
        "id": "qilin",
@@ -793,7 +875,8 @@
        "maps": [
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Qilin.png/64px-Qilin.png?9c1627"
       },
       {
        "id": "ravager",
@@ -809,7 +892,8 @@
         "Fjordur",
         "Astraeos",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Ravager.png/64px-Ravager.png?f32adf"
       },
       {
        "id": "roll-rat",
@@ -823,12 +907,14 @@
         "Fjordur",
         "Astraeos",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Roll_Rat.png/64px-Roll_Rat.png?242352"
       },
       {
        "id": "sabertooth",
        "name": "Sabertooth",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Sabertooth.png/64px-Sabertooth.png?275e00"
       },
       {
        "id": "shadowmane",
@@ -837,7 +923,8 @@
        "maps": [
         "Genesis: Part 2",
         "Fjordur"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Shadowmane.png/64px-Shadowmane.png?8ff549"
       },
       {
        "id": "shinehorn",
@@ -851,7 +938,8 @@
         "Genesis: Part 2",
         "Fjordur",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Shinehorn.png/64px-Shinehorn.png?df20eb"
       },
       {
        "id": "spirit-dire-bear",
@@ -859,17 +947,20 @@
        "note": "Omnivore · Territorial",
        "maps": [
         "Ragnarok"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Spirit_Dire_Bear.png/64px-Spirit_Dire_Bear.png?9fee5a"
       },
       {
        "id": "thylacoleo",
        "name": "Thylacoleo",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Thylacoleo.png/64px-Thylacoleo.png?2db865"
       },
       {
        "id": "unicorn",
        "name": "Unicorn",
-       "note": "Herbivore · Loyal"
+       "note": "Herbivore · Loyal",
+       "image": "https://ark.wiki.gg/images/thumb/Unicorn.png/64px-Unicorn.png?e19e41"
       },
       {
        "id": "veilwyn",
@@ -879,12 +970,14 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Veilwyn.png/64px-Veilwyn.png?1a3e8f"
       },
       {
        "id": "woolly-rhino",
        "name": "Woolly Rhino",
-       "note": "Herbivore · Friendly"
+       "note": "Herbivore · Friendly",
+       "image": "https://ark.wiki.gg/images/thumb/Woolly_Rhinoceros.png/64px-Woolly_Rhinoceros.png?e83be1"
       }
      ]
     },
@@ -904,7 +997,8 @@
         "Astraeos",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Archelon.png/64px-Archelon.png?f704d4"
       },
       {
        "id": "aureliax",
@@ -914,7 +1008,8 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Aureliax.png/64px-Aureliax.png?bfcc34"
       },
       {
        "id": "autumn-drakeling",
@@ -923,7 +1018,8 @@
        "maps": [
         "Ragnarok"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Autumn_Drakeling.png/64px-Autumn_Drakeling.png?3871e2"
       },
       {
        "id": "basilisk",
@@ -938,7 +1034,8 @@
         "Lost Island",
         "Fjordur",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Basilisk.png/64px-Basilisk.png?b4c259"
       },
       {
        "id": "blood-crystal-wyvern",
@@ -946,12 +1043,14 @@
        "note": "Carnivore · Docile",
        "maps": [
         "Crystal Isles"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Blood_Crystal_Wyvern.png/64px-Blood_Crystal_Wyvern.png?79e6e9"
       },
       {
        "id": "carbonemys",
        "name": "Carbonemys",
-       "note": "Amphibious · Herbivore · Defensive"
+       "note": "Amphibious · Herbivore · Defensive",
+       "image": "https://ark.wiki.gg/images/thumb/Carbonemys.png/64px-Carbonemys.png?d649c2"
       },
       {
        "id": "crystal-wyvern",
@@ -960,7 +1059,8 @@
        "maps": [
         "Crystal Isles",
         "Genesis: Part 2"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Crystal_Wyvern.png/64px-Crystal_Wyvern.png?ed3fc0"
       },
       {
        "id": "dakosaurus",
@@ -968,7 +1068,8 @@
        "note": "Carnivore · Aggressive",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Dakosaurus.png/64px-Dakosaurus.png?2e5fb5"
       },
       {
        "id": "deinosuchus",
@@ -985,12 +1086,14 @@
         "Astraeos",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Deinosuchus.png/64px-Deinosuchus.png?64db86"
       },
       {
        "id": "dimorphodon",
        "name": "Dimorphodon",
-       "note": "Flyer · Carnivore · Reactive"
+       "note": "Flyer · Carnivore · Reactive",
+       "image": "https://ark.wiki.gg/images/thumb/Dimorphodon.png/64px-Dimorphodon.png?ab5395"
       },
       {
        "id": "drakeling",
@@ -1008,7 +1111,8 @@
         "Lost Colony",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Drakeling.png/64px-Drakeling.png?cd441c"
       },
       {
        "id": "ember-crystal-wyvern",
@@ -1016,7 +1120,8 @@
        "note": "Carnivore · Docile",
        "maps": [
         "Crystal Isles"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Ember_Crystal_Wyvern.png/64px-Ember_Crystal_Wyvern.png?351c97"
       },
       {
        "id": "enigmasaur",
@@ -1033,7 +1138,8 @@
         "Lost Colony",
         "Astraeos"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Enigmasaur.png/64px-Enigmasaur.png?e76b16"
       },
       {
        "id": "fasolasuchus",
@@ -1046,7 +1152,8 @@
         "Astraeos",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Fasolasuchus.png/64px-Fasolasuchus.png?863b2e"
       },
       {
        "id": "gargantar",
@@ -1055,7 +1162,8 @@
        "maps": [
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Gargantar.png/64px-Gargantar.png?efd151"
       },
       {
        "id": "glowtail",
@@ -1070,7 +1178,8 @@
         "Fjordur",
         "Astraeos",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Glowtail.png/64px-Glowtail.png?acffd2"
       },
       {
        "id": "grand-tortugar",
@@ -1079,17 +1188,20 @@
        "maps": [
         "Astraeos"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Grand_Tortugar.png/64px-Grand_Tortugar.png?6d4c40"
       },
       {
        "id": "ichthyosaurus",
        "name": "Ichthyosaurus",
-       "note": "Carnivore · Curious"
+       "note": "Carnivore · Curious",
+       "image": "https://ark.wiki.gg/images/thumb/Ichthyosaurus.png/64px-Ichthyosaurus.png?36dba5"
       },
       {
        "id": "kaprosuchus",
        "name": "Kaprosuchus",
-       "note": "Carnivore · Patient"
+       "note": "Carnivore · Patient",
+       "image": "https://ark.wiki.gg/images/thumb/Kaprosuchus.png/64px-Kaprosuchus.png?13daa7"
       },
       {
        "id": "khoron",
@@ -1098,12 +1210,14 @@
        "maps": [
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Khoron.png/64px-Khoron.png?1d5666"
       },
       {
        "id": "liopleurodon",
        "name": "Liopleurodon",
-       "note": "Omnivore · Elusive"
+       "note": "Omnivore · Elusive",
+       "image": "https://ark.wiki.gg/images/thumb/Liopleurodon.png/64px-Liopleurodon.png?abd608"
       },
       {
        "id": "lumina",
@@ -1112,7 +1226,8 @@
        "maps": [
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Lumina.png/64px-Lumina.png?f23163"
       },
       {
        "id": "maeguana",
@@ -1121,7 +1236,8 @@
        "maps": [
         "Astraeos"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Maeguana.png/64px-Maeguana.png?d125c9"
       },
       {
        "id": "megachelon",
@@ -1132,17 +1248,20 @@
         "Genesis: Part 2",
         "Lost Island",
         "Fjordur"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Megachelon.png/64px-Megachelon.png?8bdbee"
       },
       {
        "id": "megalania",
        "name": "Megalania",
-       "note": "Carnivore · Territorial"
+       "note": "Carnivore · Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Megalania.png/64px-Megalania.png?a0e27e"
       },
       {
        "id": "mosasaurus",
        "name": "Mosasaurus",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Mosasaurus.png/64px-Mosasaurus.png?6ff515"
       },
       {
        "id": "nanuqo",
@@ -1151,7 +1270,8 @@
        "maps": [
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Nanuqo.png/64px-Nanuqo.png?2ea60d"
       },
       {
        "id": "ocepechelon",
@@ -1159,17 +1279,20 @@
        "note": "Amphibious · Piscivore · Defensive",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Ocepechelon.png/64px-Ocepechelon.png?123a74"
       },
       {
        "id": "plesiosaur",
        "name": "Plesiosaur",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Plesiosaur.png/64px-Plesiosaur.png?d81a41"
       },
       {
        "id": "pteranodon",
        "name": "Pteranodon",
-       "note": "Carnivore · Skittish"
+       "note": "Carnivore · Skittish",
+       "image": "https://ark.wiki.gg/images/thumb/Pteranodon.png/64px-Pteranodon.png?b0436a"
       },
       {
        "id": "pyraxus",
@@ -1178,17 +1301,20 @@
        "maps": [
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Pyraxus.png/64px-Pyraxus.png?59a1ad"
       },
       {
        "id": "quetzal",
        "name": "Quetzal",
-       "note": "Carnivore · Skittish"
+       "note": "Carnivore · Skittish",
+       "image": "https://ark.wiki.gg/images/thumb/Quetzal.png/64px-Quetzal.png?e8ffdd"
       },
       {
        "id": "sarco",
        "name": "Sarco",
-       "note": "Carnivore · Patient"
+       "note": "Carnivore · Patient",
+       "image": "https://ark.wiki.gg/images/thumb/Sarco.png/64px-Sarco.png?4559fe"
       },
       {
        "id": "shastasaurus",
@@ -1199,7 +1325,8 @@
         "Genesis: Part 1",
         "Astraeos"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Shastasaurus.png/64px-Shastasaurus.png?611b32"
       },
       {
        "id": "silvanor",
@@ -1208,7 +1335,8 @@
        "maps": [
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Silvanor.png/64px-Silvanor.png?ac9fd1"
       },
       {
        "id": "sinomacrops",
@@ -1216,7 +1344,8 @@
        "note": "Flyer · Insectivore · Docile... usually",
        "maps": [
         "Lost Island"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Sinomacrops.png/64px-Sinomacrops.png?933eef"
       },
       {
        "id": "spring-drakeling",
@@ -1225,7 +1354,8 @@
        "maps": [
         "Ragnarok"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Spring_Drakeling.png/64px-Spring_Drakeling.png?fe97d9"
       },
       {
        "id": "summer-drakeling",
@@ -1234,12 +1364,14 @@
        "maps": [
         "Ragnarok"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Summer_Drakeling.png/64px-Summer_Drakeling.png?35ad2c"
       },
       {
        "id": "tapejara",
        "name": "Tapejara",
-       "note": "Carnivore · Skittish"
+       "note": "Carnivore · Skittish",
+       "image": "https://ark.wiki.gg/images/thumb/Tapejara.png/64px-Tapejara.png?563761"
       },
       {
        "id": "thorny-dragon",
@@ -1256,12 +1388,14 @@
         "Fjordur",
         "Astraeos",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Thorny_Dragon.png/64px-Thorny_Dragon.png?a77d1a"
       },
       {
        "id": "titanoboa",
        "name": "Titanoboa",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Titanoboa.png/64px-Titanoboa.png?466cf9"
       },
       {
        "id": "tropeognathus",
@@ -1271,7 +1405,8 @@
         "Crystal Isles",
         "Genesis: Part 2",
         "Fjordur"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Tropeognathus.png/64px-Tropeognathus.png?6514c9"
       },
       {
        "id": "tropical-crystal-wyvern",
@@ -1279,7 +1414,8 @@
        "note": "Carnivore · Docile",
        "maps": [
         "Crystal Isles"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Tropical_Crystal_Wyvern.png/64px-Tropical_Crystal_Wyvern.png?7ae510"
       },
       {
        "id": "umbra",
@@ -1288,7 +1424,8 @@
        "maps": [
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Umbra.png/64px-Umbra.png?fcbef1"
       },
       {
        "id": "vitryon",
@@ -1297,7 +1434,8 @@
        "maps": [
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Vitryon.png/64px-Vitryon.png?a9ebad"
       },
       {
        "id": "winter-drakeling",
@@ -1306,7 +1444,8 @@
        "maps": [
         "Ragnarok"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Winter_Drakeling.png/64px-Winter_Drakeling.png?d80929"
       },
       {
        "id": "xeranox",
@@ -1315,7 +1454,8 @@
        "maps": [
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Xeranox.png/64px-Xeranox.png?90ce41"
       },
       {
        "id": "zuffin",
@@ -1324,7 +1464,8 @@
        "maps": [
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Zuffin.png/64px-Zuffin.png?71743d"
       }
      ]
     },
@@ -1334,12 +1475,14 @@
       {
        "id": "argentavis",
        "name": "Argentavis",
-       "note": "Flyer · Carrion feeder · Territorial"
+       "note": "Flyer · Carrion feeder · Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Argentavis.png/64px-Argentavis.png?ae3459"
       },
       {
        "id": "dodo",
        "name": "Dodo",
-       "note": "Herbivore · Oblivious"
+       "note": "Herbivore · Oblivious",
+       "image": "https://ark.wiki.gg/images/thumb/Dodo.png/64px-Dodo.png?51ac8d"
       },
       {
        "id": "featherlight",
@@ -1354,7 +1497,8 @@
         "Genesis: Part 2",
         "Fjordur",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Featherlight.png/64px-Featherlight.png?a98972"
       },
       {
        "id": "fjordhawk",
@@ -1362,7 +1506,8 @@
        "note": "Flyer · Carnivore · Calculating",
        "maps": [
         "Fjordur"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Fjordhawk.png/64px-Fjordhawk.png?77783c"
       },
       {
        "id": "griffin",
@@ -1375,22 +1520,26 @@
         "Fjordur",
         "Dragontopia",
         "Astraeos"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Griffin.png/64px-Griffin.png?e6694b"
       },
       {
        "id": "hesperornis",
        "name": "Hesperornis",
-       "note": "Amphibious · Piscivore · Flippant"
+       "note": "Amphibious · Piscivore · Flippant",
+       "image": "https://ark.wiki.gg/images/thumb/Hesperornis.png/64px-Hesperornis.png?386890"
       },
       {
        "id": "ichthyornis",
        "name": "Ichthyornis",
-       "note": "Flyer · Piscivore · Aggressive"
+       "note": "Flyer · Piscivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Ichthyornis.png/64px-Ichthyornis.png?b9ca6c"
       },
       {
        "id": "kairuku",
        "name": "Kairuku",
-       "note": "Amphibious · Carnivore · Friendly"
+       "note": "Amphibious · Carnivore · Friendly",
+       "image": "https://ark.wiki.gg/images/thumb/Kairuku.png/64px-Kairuku.png?e332e4"
       },
       {
        "id": "parrot",
@@ -1399,12 +1548,14 @@
        "maps": [
         "Genesis: Part 1"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Parrot.png/64px-Parrot.png?2e7e2b"
       },
       {
        "id": "pelagornis",
        "name": "Pelagornis",
-       "note": "Piscivore · Skittish"
+       "note": "Piscivore · Skittish",
+       "image": "https://ark.wiki.gg/images/thumb/Pelagornis.png/64px-Pelagornis.png?eaca54"
       },
       {
        "id": "phoenix",
@@ -1415,7 +1566,8 @@
         "Genesis: Part 1",
         "Genesis: Part 2",
         "Astraeos"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Phoenix.png/64px-Phoenix.png?ae719b"
       },
       {
        "id": "snow-owl",
@@ -1429,12 +1581,14 @@
         "Astraeos",
         "Lost Colony",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Snow_Owl.png/64px-Snow_Owl.png?fb2809"
       },
       {
        "id": "terror-bird",
        "name": "Terror Bird",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Terror_Bird.png/64px-Terror_Bird.png?7f31d0"
       },
       {
        "id": "vulture",
@@ -1450,7 +1604,8 @@
         "Fjordur",
         "Lost Colony",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Vulture.png/64px-Vulture.png?8a1f88"
       }
      ]
     },
@@ -1460,22 +1615,26 @@
       {
        "id": "anglerfish",
        "name": "Anglerfish",
-       "note": "Carnivore · Opportunistic"
+       "note": "Carnivore · Opportunistic",
+       "image": "https://ark.wiki.gg/images/thumb/Anglerfish.png/64px-Anglerfish.png?508e89"
       },
       {
        "id": "coelacanth",
        "name": "Coelacanth",
-       "note": "Water · Omnivore · Reactive"
+       "note": "Water · Omnivore · Reactive",
+       "image": "https://ark.wiki.gg/images/thumb/Coelacanth.png/64px-Coelacanth.png?8e2236"
       },
       {
        "id": "dunkleosteus",
        "name": "Dunkleosteus",
-       "note": "Carnivore · Territorial"
+       "note": "Carnivore · Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Dunkleosteus.png/64px-Dunkleosteus.png?554189"
       },
       {
        "id": "electrophorus",
        "name": "Electrophorus",
-       "note": "Water · Carnivore · Extremely Territorial"
+       "note": "Water · Carnivore · Extremely Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Electrophorus.png/64px-Electrophorus.png?dcc04e"
       },
       {
        "id": "helicoprion",
@@ -1489,7 +1648,8 @@
         "Genesis: Part 1",
         "Astraeos"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Helicoprion.png/64px-Helicoprion.png?3ef9f3"
       },
       {
        "id": "istiophorus",
@@ -1497,7 +1657,8 @@
        "note": "Water · Piscivore · Defensive",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Istiophorus.png/64px-Istiophorus.png?f54b46"
       },
       {
        "id": "lamprey",
@@ -1512,7 +1673,8 @@
         "Fjordur",
         "Lost Colony",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Lamprey.png/64px-Lamprey.png?cbd7c4"
       },
       {
        "id": "malleocephalus",
@@ -1520,12 +1682,14 @@
        "note": "Piscivore · Aggressive",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Malleocephalus.png/64px-Malleocephalus.png?da9f56"
       },
       {
        "id": "manta",
        "name": "Manta",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Manta.png/64px-Manta.png?4e1a7b"
       },
       {
        "id": "megalodon",
@@ -1538,12 +1702,14 @@
        "note": "Piscivore · Defensive",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Onchopristis.png/64px-Onchopristis.png?3d1e30"
       },
       {
        "id": "piranha",
        "name": "Piranha",
-       "note": "Water · Carnivore · Aggressive"
+       "note": "Water · Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Piranha.png/64px-Piranha.png?382bbc"
       },
       {
        "id": "qarmoutus",
@@ -1551,12 +1717,14 @@
        "note": "Water · Carrion feeder · Skittish",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Qarmoutus.png/64px-Qarmoutus.png?3d2329"
       },
       {
        "id": "sabertooth-salmon",
        "name": "Sabertooth Salmon",
-       "note": "Water · Carnivore · Evasive, Aggressive when attacked"
+       "note": "Water · Carnivore · Evasive, Aggressive when attacked",
+       "image": "https://ark.wiki.gg/images/thumb/Salmon.png/64px-Salmon.png?f23886"
       },
       {
        "id": "seahorse",
@@ -1564,7 +1732,8 @@
        "note": "Herbivore · Defensive",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Seahorse.png/64px-Seahorse.png?4f34cb"
       },
       {
        "id": "shark",
@@ -1581,7 +1750,8 @@
        "note": "Water · Piscivore · Skittish",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Stereolepis.png/64px-Stereolepis.png?683d11"
       },
       {
        "id": "thunnus",
@@ -1589,7 +1759,8 @@
        "note": "Water · Piscivore · Defensive",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Thunnus.png/64px-Thunnus.png?517d53"
       },
       {
        "id": "tiktaalik",
@@ -1597,7 +1768,8 @@
        "note": "Amphibious · Piscivore · Skittish",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Tiktaalik.png/64px-Tiktaalik.png?67e7d1"
       },
       {
        "id": "xiphactinus",
@@ -1611,7 +1783,8 @@
         "Genesis: Part 1",
         "Astraeos"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Xiphactinus.png/64px-Xiphactinus.png?98f696"
       }
      ]
     },
@@ -1621,17 +1794,20 @@
       {
        "id": "achatina",
        "name": "Achatina",
-       "note": "Herbivore · Passive"
+       "note": "Herbivore · Passive",
+       "image": "https://ark.wiki.gg/images/thumb/Achatina.png/64px-Achatina.png?7e6b96"
       },
       {
        "id": "araneo",
        "name": "Araneo",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Spider.png/64px-Spider.png?b8a6b9"
       },
       {
        "id": "arthropluera",
        "name": "Arthropluera",
-       "note": "Carrion feeder · Aggressive"
+       "note": "Carrion feeder · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Arthropluera.png/64px-Arthropluera.png?2c1186"
       },
       {
        "id": "bloodstalker",
@@ -1641,7 +1817,8 @@
         "Genesis: Part 1",
         "Genesis: Part 2",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Bloodstalker.png/64px-Bloodstalker.png?323dbc"
       },
       {
        "id": "chrysaora",
@@ -1649,7 +1826,8 @@
        "note": "Piscivore · Aggressive",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Chrysaora.png/64px-Chrysaora.png?e6bd92"
       },
       {
        "id": "cosmo",
@@ -1662,17 +1840,20 @@
         "Astraeos",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Cosmo.png/64px-Cosmo.png?589e12"
       },
       {
        "id": "diseased-leech",
        "name": "Diseased Leech",
-       "note": "Sanguinivore · Passive-Aggressive"
+       "note": "Sanguinivore · Passive-Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Diseased_Leech.png/64px-Diseased_Leech.png?7a7e30"
       },
       {
        "id": "dung-beetle",
        "name": "Dung Beetle",
-       "note": "Coprophagic · Neutral"
+       "note": "Coprophagic · Neutral",
+       "image": "https://ark.wiki.gg/images/thumb/Dung_Beetle.png/64px-Dung_Beetle.png?12beb5"
       },
       {
        "id": "gasbags",
@@ -1684,17 +1865,20 @@
         "Genesis: Part 2",
         "Fjordur",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Gasbags.png/64px-Gasbags.png?e0aa3e"
       },
       {
        "id": "giant-bee",
        "name": "Giant Bee",
-       "note": "Flyer · Herbivore · Territorial"
+       "note": "Flyer · Herbivore · Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Giant_Bee.png/64px-Giant_Bee.png?6b5676"
       },
       {
        "id": "giant-queen-bee",
        "name": "Giant Queen Bee",
-       "note": "Herbivore · Territorial"
+       "note": "Herbivore · Territorial",
+       "image": "https://ark.wiki.gg/images/thumb/Giant_Queen_Bee.png/64px-Giant_Queen_Bee.png?25c53b"
       },
       {
        "id": "homarus",
@@ -1702,7 +1886,8 @@
        "note": "Amphibious · Piscivore · Aggressive",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Homarus.png/64px-Homarus.png?b500ef"
       },
       {
        "id": "karkinos",
@@ -1718,7 +1903,8 @@
         "Ragnarok",
         "Astraeos",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Karkinos.png/64px-Karkinos.png?1c8a57"
       },
       {
        "id": "kathreptis",
@@ -1726,12 +1912,14 @@
        "note": "Piscivore · Skittish",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Kathreptis.png/64px-Kathreptis.png?c691ce"
       },
       {
        "id": "leech",
        "name": "Leech",
-       "note": "Amphibious · Sanguinivore · Aggressive"
+       "note": "Amphibious · Sanguinivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Leech.png/64px-Leech.png?78bdb7"
       },
       {
        "id": "lymantria",
@@ -1747,7 +1935,8 @@
         "Lost Island",
         "Astraeos",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Lymantria.png/64px-Lymantria.png?2cacab"
       },
       {
        "id": "mantis",
@@ -1763,7 +1952,8 @@
         "Lost Island",
         "Fjordur",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Mantis.png/64px-Mantis.png?b6e5fc"
       },
       {
        "id": "mantis-shrimp",
@@ -1771,7 +1961,8 @@
        "note": "Water · Piscivore · Territorial",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Mantis_Shrimp.png/64px-Mantis_Shrimp.png?22c24f"
       },
       {
        "id": "oasisaur",
@@ -1782,7 +1973,8 @@
         "Astraeos",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Oasisaur.png/64px-Oasisaur.png?46199f"
       },
       {
        "id": "palaeoctopus",
@@ -1793,12 +1985,14 @@
         "Astraeos",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Palaeoctopus.png/64px-Palaeoctopus.png?ba728e"
       },
       {
        "id": "pulmonoscorpius",
        "name": "Pulmonoscorpius",
-       "note": "Carnivore · Aggressive"
+       "note": "Carnivore · Aggressive",
+       "image": "https://ark.wiki.gg/images/thumb/Scorpion.png/64px-Scorpion.png?2e95f5"
       },
       {
        "id": "riftcrawler",
@@ -1806,7 +2000,8 @@
        "note": "Amphibious · Herbivore · Defensive",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Riftcrawler.png/64px-Riftcrawler.png?544007"
       },
       {
        "id": "squid",
@@ -1823,12 +2018,14 @@
        "note": "Water · Carnivore · Territorial",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Tridacna.png/64px-Tridacna.png?d899fb"
       },
       {
        "id": "trilobite",
        "name": "Trilobite",
-       "note": "Amphibious · Carnivore · Evasive"
+       "note": "Amphibious · Carnivore · Evasive",
+       "image": "https://ark.wiki.gg/images/thumb/Trilobite.png/64px-Trilobite.png?da380e"
       },
       {
        "id": "tusoteuthis",
@@ -1843,12 +2040,14 @@
       {
        "id": "beelzebufo",
        "name": "Beelzebufo",
-       "note": "Amphibious · Carnivore · Languorous"
+       "note": "Amphibious · Carnivore · Languorous",
+       "image": "https://ark.wiki.gg/images/thumb/Beelzebufo.png/64px-Beelzebufo.png?114e7f"
       },
       {
        "id": "diplocaulus",
        "name": "Diplocaulus",
-       "note": "Piscivore · Skittish"
+       "note": "Piscivore · Skittish",
+       "image": "https://ark.wiki.gg/images/thumb/Diplocaulus.png/64px-Diplocaulus.png?93b813"
       },
       {
        "id": "gloon",
@@ -1857,7 +2056,8 @@
        "maps": [
         "Lost Colony"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Gloon.png/64px-Gloon.png?280c8b"
       },
       {
        "id": "mudpuppy",
@@ -1865,7 +2065,8 @@
        "note": "Amphibious · Piscivore · Defensive",
        "maps": [
         "Aquatica"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Mudpuppy.png/64px-Mudpuppy.png?c78fd2"
       },
       {
        "id": "tidepup",
@@ -1876,7 +2077,8 @@
         "Astraeos",
         "Dragontopia"
        ],
-       "ascendedOnly": true
+       "ascendedOnly": true,
+       "image": "https://ark.wiki.gg/images/thumb/Tidepup.png/64px-Tidepup.png?be327e"
       }
      ]
     },
@@ -1886,17 +2088,20 @@
       {
        "id": "dimetrodon",
        "name": "Dimetrodon",
-       "note": "Carnivore · Reactive"
+       "note": "Carnivore · Reactive",
+       "image": "https://ark.wiki.gg/images/thumb/Dimetrodon.png/64px-Dimetrodon.png?722f29"
       },
       {
        "id": "lystrosaurus",
        "name": "Lystrosaurus",
-       "note": "Herbivore · Loyal"
+       "note": "Herbivore · Loyal",
+       "image": "https://ark.wiki.gg/images/thumb/Lystrosaurus.png/64px-Lystrosaurus.png?5be325"
       },
       {
        "id": "moschops",
        "name": "Moschops",
-       "note": "Omnivore · Cowardly"
+       "note": "Omnivore · Cowardly",
+       "image": "https://ark.wiki.gg/images/thumb/Moschops.png/64px-Moschops.png?1cc350"
       },
       {
        "id": "noglin",
@@ -1904,12 +2109,14 @@
        "note": "Free Will · Aggressive",
        "maps": [
         "Genesis: Part 2"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Noglin.png/64px-Noglin.png?9eb12d"
       },
       {
        "id": "purlovia",
        "name": "Purlovia",
-       "note": "Carnivore · Patient"
+       "note": "Carnivore · Patient",
+       "image": "https://ark.wiki.gg/images/thumb/Purlovia.png/64px-Purlovia.png?390ea5"
       }
      ]
     },
@@ -1922,7 +2129,8 @@
        "note": "Minerals · Extremely Territorial",
        "maps": [
         "Valguero"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Chalk_Golem.png/64px-Chalk_Golem.png?3ac656"
       },
       {
        "id": "dinopithecus",
@@ -1930,7 +2138,8 @@
        "note": "Omnivore · Aggressive in large groups, Skittish in small groups",
        "maps": [
         "Lost Island"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Dinopithecus.png/64px-Dinopithecus.png?ccb4e5"
       },
       {
        "id": "ice-golem",
@@ -1939,7 +2148,8 @@
        "maps": [
         "Valguero",
         "Genesis: Part 1"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Ice_Golem.png/64px-Ice_Golem.png?2bd6b3"
       },
       {
        "id": "rock-elemental",
@@ -1958,7 +2168,8 @@
         "Astraeos",
         "Lost Colony",
         "Dragontopia"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Rock_Elemental.png/64px-Rock_Elemental.png?cb963a"
       },
       {
        "id": "voidwyrm",
@@ -1966,7 +2177,8 @@
        "note": "Carnivore · Aggressive",
        "maps": [
         "Genesis: Part 2"
-       ]
+       ],
+       "image": "https://ark.wiki.gg/images/thumb/Voidwyrm.png/64px-Voidwyrm.png?bb1bf2"
       }
      ]
     }
@@ -1986,52 +2198,62 @@
       {
        "id": "the-island-artifact-of-the-brute",
        "name": "Artifact of the Brute",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Brute.png/64px-Artifact_of_the_Brute.png?93ced7"
       },
       {
        "id": "the-island-artifact-of-the-clever",
        "name": "Artifact of the Clever",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Clever.png/64px-Artifact_of_the_Clever.png?8d39e0"
       },
       {
        "id": "the-island-artifact-of-the-cunning",
        "name": "Artifact of the Cunning",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Cunning.png/64px-Artifact_of_the_Cunning.png?e148d0"
       },
       {
        "id": "the-island-artifact-of-the-devourer",
        "name": "Artifact of the Devourer",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Devourer.png/64px-Artifact_of_the_Devourer.png?b24160"
       },
       {
        "id": "the-island-artifact-of-the-hunter",
        "name": "Artifact of the Hunter",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Hunter.png/64px-Artifact_of_the_Hunter.png?5efa57"
       },
       {
        "id": "the-island-artifact-of-the-immune",
        "name": "Artifact of the Immune",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Immune.png/64px-Artifact_of_the_Immune.png?22b63b"
       },
       {
        "id": "the-island-artifact-of-the-massive",
        "name": "Artifact of the Massive",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Massive.png/64px-Artifact_of_the_Massive.png?fff2a0"
       },
       {
        "id": "the-island-artifact-of-the-pack",
        "name": "Artifact of the Pack",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Pack.png/64px-Artifact_of_the_Pack.png?80de7c"
       },
       {
        "id": "the-island-artifact-of-the-skylord",
        "name": "Artifact of the Skylord",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Skylord.png/64px-Artifact_of_the_Skylord.png?425059"
       },
       {
        "id": "the-island-artifact-of-the-strong",
        "name": "Artifact of the Strong",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Strong.png/64px-Artifact_of_the_Strong.png?e65189"
       }
      ]
     },
@@ -2044,57 +2266,68 @@
       {
        "id": "the-center-artifact-of-the-brute",
        "name": "Artifact of the Brute",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Brute.png/64px-Artifact_of_the_Brute.png?93ced7"
       },
       {
        "id": "the-center-artifact-of-the-clever",
        "name": "Artifact of the Clever",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Clever.png/64px-Artifact_of_the_Clever.png?8d39e0"
       },
       {
        "id": "the-center-artifact-of-the-cunning",
        "name": "Artifact of the Cunning",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Cunning.png/64px-Artifact_of_the_Cunning.png?e148d0"
       },
       {
        "id": "the-center-artifact-of-the-devious",
        "name": "Artifact of the Devious",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Devious.png/64px-Artifact_of_the_Devious.png?fba6f6"
       },
       {
        "id": "the-center-artifact-of-the-devourer",
        "name": "Artifact of the Devourer",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Devourer.png/64px-Artifact_of_the_Devourer.png?b24160"
       },
       {
        "id": "the-center-artifact-of-the-hunter",
        "name": "Artifact of the Hunter",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Hunter.png/64px-Artifact_of_the_Hunter.png?5efa57"
       },
       {
        "id": "the-center-artifact-of-the-immune",
        "name": "Artifact of the Immune",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Immune.png/64px-Artifact_of_the_Immune.png?22b63b"
       },
       {
        "id": "the-center-artifact-of-the-massive",
        "name": "Artifact of the Massive",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Massive.png/64px-Artifact_of_the_Massive.png?fff2a0"
       },
       {
        "id": "the-center-artifact-of-the-pack",
        "name": "Artifact of the Pack",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Pack.png/64px-Artifact_of_the_Pack.png?80de7c"
       },
       {
        "id": "the-center-artifact-of-the-skylord",
        "name": "Artifact of the Skylord",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Skylord.png/64px-Artifact_of_the_Skylord.png?425059"
       },
       {
        "id": "the-center-artifact-of-the-strong",
        "name": "Artifact of the Strong",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Strong.png/64px-Artifact_of_the_Strong.png?e65189"
       }
      ]
     },
@@ -2107,17 +2340,20 @@
       {
        "id": "scorched-earth-artifact-of-the-crag",
        "name": "Artifact of the Crag",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Crag.png/64px-Artifact_of_the_Crag.png?6796aa"
       },
       {
        "id": "scorched-earth-artifact-of-the-destroyer",
        "name": "Artifact of the Destroyer",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Destroyer.png/64px-Artifact_of_the_Destroyer.png?db10dc"
       },
       {
        "id": "scorched-earth-artifact-of-the-gatekeeper",
        "name": "Artifact of the Gatekeeper",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Gatekeeper.png/64px-Artifact_of_the_Gatekeeper.png?1a9ce2"
       }
      ]
     },
@@ -2130,57 +2366,68 @@
       {
        "id": "ragnarok-artifact-of-the-brute",
        "name": "Artifact of the Brute",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Brute.png/64px-Artifact_of_the_Brute.png?93ced7"
       },
       {
        "id": "ragnarok-artifact-of-the-clever",
        "name": "Artifact of the Clever",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Clever.png/64px-Artifact_of_the_Clever.png?8d39e0"
       },
       {
        "id": "ragnarok-artifact-of-the-cunning",
        "name": "Artifact of the Cunning",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Cunning.png/64px-Artifact_of_the_Cunning.png?e148d0"
       },
       {
        "id": "ragnarok-artifact-of-the-devious",
        "name": "Artifact of the Devious",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Devious.png/64px-Artifact_of_the_Devious.png?fba6f6"
       },
       {
        "id": "ragnarok-artifact-of-the-devourer",
        "name": "Artifact of the Devourer",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Devourer.png/64px-Artifact_of_the_Devourer.png?b24160"
       },
       {
        "id": "ragnarok-artifact-of-the-hunter",
        "name": "Artifact of the Hunter",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Hunter.png/64px-Artifact_of_the_Hunter.png?5efa57"
       },
       {
        "id": "ragnarok-artifact-of-the-immune",
        "name": "Artifact of the Immune",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Immune.png/64px-Artifact_of_the_Immune.png?22b63b"
       },
       {
        "id": "ragnarok-artifact-of-the-massive",
        "name": "Artifact of the Massive",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Massive.png/64px-Artifact_of_the_Massive.png?fff2a0"
       },
       {
        "id": "ragnarok-artifact-of-the-pack",
        "name": "Artifact of the Pack",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Pack.png/64px-Artifact_of_the_Pack.png?80de7c"
       },
       {
        "id": "ragnarok-artifact-of-the-skylord",
        "name": "Artifact of the Skylord",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Skylord.png/64px-Artifact_of_the_Skylord.png?425059"
       },
       {
        "id": "ragnarok-artifact-of-the-strong",
        "name": "Artifact of the Strong",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Strong.png/64px-Artifact_of_the_Strong.png?e65189"
       }
      ]
     },
@@ -2193,17 +2440,20 @@
       {
        "id": "aberration-artifact-of-the-depths",
        "name": "Artifact of the Depths",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Depths.png/64px-Artifact_of_the_Depths.png?d22a7c"
       },
       {
        "id": "aberration-artifact-of-the-shadows",
        "name": "Artifact of the Shadows",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Shadows.png/64px-Artifact_of_the_Shadows.png?cd73a2"
       },
       {
        "id": "aberration-artifact-of-the-stalker",
        "name": "Artifact of the Stalker",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Stalker.png/64px-Artifact_of_the_Stalker.png?165696"
       }
      ]
     },
@@ -2216,17 +2466,20 @@
       {
        "id": "extinction-artifact-of-chaos",
        "name": "Artifact of Chaos",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_Chaos.png/64px-Artifact_of_Chaos.png?cf4301"
       },
       {
        "id": "extinction-artifact-of-growth",
        "name": "Artifact of Growth",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_Growth.png/64px-Artifact_of_Growth.png?457756"
       },
       {
        "id": "extinction-artifact-of-the-void",
        "name": "Artifact of the Void",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Void.png/64px-Artifact_of_the_Void.png?822ef2"
       }
      ]
     },
@@ -2239,52 +2492,62 @@
       {
        "id": "valguero-artifact-of-the-brute",
        "name": "Artifact of the Brute",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Brute.png/64px-Artifact_of_the_Brute.png?93ced7"
       },
       {
        "id": "valguero-artifact-of-the-crag",
        "name": "Artifact of the Crag",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Crag.png/64px-Artifact_of_the_Crag.png?6796aa"
       },
       {
        "id": "valguero-artifact-of-the-cunning",
        "name": "Artifact of the Cunning",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Cunning.png/64px-Artifact_of_the_Cunning.png?e148d0"
       },
       {
        "id": "valguero-artifact-of-the-destroyer",
        "name": "Artifact of the Destroyer",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Destroyer.png/64px-Artifact_of_the_Destroyer.png?db10dc"
       },
       {
        "id": "valguero-artifact-of-the-devourer",
        "name": "Artifact of the Devourer",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Devourer.png/64px-Artifact_of_the_Devourer.png?b24160"
       },
       {
        "id": "valguero-artifact-of-the-gatekeeper",
        "name": "Artifact of the Gatekeeper",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Gatekeeper.png/64px-Artifact_of_the_Gatekeeper.png?1a9ce2"
       },
       {
        "id": "valguero-artifact-of-the-immune",
        "name": "Artifact of the Immune",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Immune.png/64px-Artifact_of_the_Immune.png?22b63b"
       },
       {
        "id": "valguero-artifact-of-the-pack",
        "name": "Artifact of the Pack",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Pack.png/64px-Artifact_of_the_Pack.png?80de7c"
       },
       {
        "id": "valguero-artifact-of-the-skylord",
        "name": "Artifact of the Skylord",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Skylord.png/64px-Artifact_of_the_Skylord.png?425059"
       },
       {
        "id": "valguero-artifact-of-the-strong",
        "name": "Artifact of the Strong",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Strong.png/64px-Artifact_of_the_Strong.png?e65189"
       }
      ]
     },
@@ -2297,92 +2560,110 @@
       {
        "id": "crystal-isles-artifact-of-the-brute",
        "name": "Artifact of the Brute",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Brute.png/64px-Artifact_of_the_Brute.png?93ced7"
       },
       {
        "id": "crystal-isles-artifact-of-the-clever",
        "name": "Artifact of the Clever",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Clever.png/64px-Artifact_of_the_Clever.png?8d39e0"
       },
       {
        "id": "crystal-isles-artifact-of-the-crag",
        "name": "Artifact of the Crag",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Crag.png/64px-Artifact_of_the_Crag.png?6796aa"
       },
       {
        "id": "crystal-isles-artifact-of-the-cunning",
        "name": "Artifact of the Cunning",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Cunning.png/64px-Artifact_of_the_Cunning.png?e148d0"
       },
       {
        "id": "crystal-isles-artifact-of-the-depths",
        "name": "Artifact of the Depths",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Depths.png/64px-Artifact_of_the_Depths.png?d22a7c"
       },
       {
        "id": "crystal-isles-artifact-of-the-destroyer",
        "name": "Artifact of the Destroyer",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Destroyer.png/64px-Artifact_of_the_Destroyer.png?db10dc"
       },
       {
        "id": "crystal-isles-artifact-of-the-devious",
        "name": "Artifact of the Devious",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Devious.png/64px-Artifact_of_the_Devious.png?fba6f6"
       },
       {
        "id": "crystal-isles-artifact-of-the-devourer",
        "name": "Artifact of the Devourer",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Devourer.png/64px-Artifact_of_the_Devourer.png?b24160"
       },
       {
        "id": "crystal-isles-artifact-of-the-gatekeeper",
        "name": "Artifact of the Gatekeeper",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Gatekeeper.png/64px-Artifact_of_the_Gatekeeper.png?1a9ce2"
       },
       {
        "id": "crystal-isles-artifact-of-the-hunter",
        "name": "Artifact of the Hunter",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Hunter.png/64px-Artifact_of_the_Hunter.png?5efa57"
       },
       {
        "id": "crystal-isles-artifact-of-the-immune",
        "name": "Artifact of the Immune",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Immune.png/64px-Artifact_of_the_Immune.png?22b63b"
       },
       {
        "id": "crystal-isles-artifact-of-the-lost",
        "name": "Artifact of the Lost",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Lost.png/64px-Artifact_of_the_Lost.png?5f13ce"
       },
       {
        "id": "crystal-isles-artifact-of-the-massive",
        "name": "Artifact of the Massive",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Massive.png/64px-Artifact_of_the_Massive.png?fff2a0"
       },
       {
        "id": "crystal-isles-artifact-of-the-pack",
        "name": "Artifact of the Pack",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Pack.png/64px-Artifact_of_the_Pack.png?80de7c"
       },
       {
        "id": "crystal-isles-artifact-of-the-shadows",
        "name": "Artifact of the Shadows",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Shadows.png/64px-Artifact_of_the_Shadows.png?cd73a2"
       },
       {
        "id": "crystal-isles-artifact-of-the-skylord",
        "name": "Artifact of the Skylord",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Skylord.png/64px-Artifact_of_the_Skylord.png?425059"
       },
       {
        "id": "crystal-isles-artifact-of-the-stalker",
        "name": "Artifact of the Stalker",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Stalker.png/64px-Artifact_of_the_Stalker.png?165696"
       },
       {
        "id": "crystal-isles-artifact-of-the-strong",
        "name": "Artifact of the Strong",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Strong.png/64px-Artifact_of_the_Strong.png?e65189"
       }
      ]
     },
@@ -2395,57 +2676,68 @@
       {
        "id": "lost-island-artifact-of-the-brute",
        "name": "Artifact of the Brute",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Brute.png/64px-Artifact_of_the_Brute.png?93ced7"
       },
       {
        "id": "lost-island-artifact-of-the-clever",
        "name": "Artifact of the Clever",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Clever.png/64px-Artifact_of_the_Clever.png?8d39e0"
       },
       {
        "id": "lost-island-artifact-of-the-cunning",
        "name": "Artifact of the Cunning",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Cunning.png/64px-Artifact_of_the_Cunning.png?e148d0"
       },
       {
        "id": "lost-island-artifact-of-the-devious",
        "name": "Artifact of the Devious",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Devious.png/64px-Artifact_of_the_Devious.png?fba6f6"
       },
       {
        "id": "lost-island-artifact-of-the-devourer",
        "name": "Artifact of the Devourer",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Devourer.png/64px-Artifact_of_the_Devourer.png?b24160"
       },
       {
        "id": "lost-island-artifact-of-the-hunter",
        "name": "Artifact of the Hunter",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Hunter.png/64px-Artifact_of_the_Hunter.png?5efa57"
       },
       {
        "id": "lost-island-artifact-of-the-immune",
        "name": "Artifact of the Immune",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Immune.png/64px-Artifact_of_the_Immune.png?22b63b"
       },
       {
        "id": "lost-island-artifact-of-the-massive",
        "name": "Artifact of the Massive",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Massive.png/64px-Artifact_of_the_Massive.png?fff2a0"
       },
       {
        "id": "lost-island-artifact-of-the-pack",
        "name": "Artifact of the Pack",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Pack.png/64px-Artifact_of_the_Pack.png?80de7c"
       },
       {
        "id": "lost-island-artifact-of-the-skylord",
        "name": "Artifact of the Skylord",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Skylord.png/64px-Artifact_of_the_Skylord.png?425059"
       },
       {
        "id": "lost-island-artifact-of-the-strong",
        "name": "Artifact of the Strong",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Strong.png/64px-Artifact_of_the_Strong.png?e65189"
       }
      ]
     },
@@ -2458,52 +2750,62 @@
       {
        "id": "fjordur-artifact-of-the-brute",
        "name": "Artifact of the Brute",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Brute.png/64px-Artifact_of_the_Brute.png?93ced7"
       },
       {
        "id": "fjordur-artifact-of-the-clever",
        "name": "Artifact of the Clever",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Clever.png/64px-Artifact_of_the_Clever.png?8d39e0"
       },
       {
        "id": "fjordur-artifact-of-the-cunning",
        "name": "Artifact of the Cunning",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Cunning.png/64px-Artifact_of_the_Cunning.png?e148d0"
       },
       {
        "id": "fjordur-artifact-of-the-devourer",
        "name": "Artifact of the Devourer",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Devourer.png/64px-Artifact_of_the_Devourer.png?b24160"
       },
       {
        "id": "fjordur-artifact-of-the-hunter",
        "name": "Artifact of the Hunter",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Hunter.png/64px-Artifact_of_the_Hunter.png?5efa57"
       },
       {
        "id": "fjordur-artifact-of-the-immune",
        "name": "Artifact of the Immune",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Immune.png/64px-Artifact_of_the_Immune.png?22b63b"
       },
       {
        "id": "fjordur-artifact-of-the-massive",
        "name": "Artifact of the Massive",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Massive.png/64px-Artifact_of_the_Massive.png?fff2a0"
       },
       {
        "id": "fjordur-artifact-of-the-pack",
        "name": "Artifact of the Pack",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Pack.png/64px-Artifact_of_the_Pack.png?80de7c"
       },
       {
        "id": "fjordur-artifact-of-the-skylord",
        "name": "Artifact of the Skylord",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Skylord.png/64px-Artifact_of_the_Skylord.png?425059"
       },
       {
        "id": "fjordur-artifact-of-the-strong",
        "name": "Artifact of the Strong",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Strong.png/64px-Artifact_of_the_Strong.png?e65189"
       }
      ]
     },
@@ -2516,17 +2818,20 @@
       {
        "id": "aquatica-artifact-of-the-fallen",
        "name": "Artifact of the Fallen",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Fallen.png/64px-Artifact_of_the_Fallen.png?d348e5"
       },
       {
        "id": "aquatica-artifact-of-the-mighty",
        "name": "Artifact of the Mighty",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Mighty.png/64px-Artifact_of_the_Mighty.png?579ecd"
       },
       {
        "id": "aquatica-artifact-of-the-seeking",
        "name": "Artifact of the Seeking",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Artifact_of_the_Seeking.png/64px-Artifact_of_the_Seeking.png?f48a35"
       }
      ]
     }
@@ -2546,62 +2851,74 @@
       {
        "id": "the-island-broodmother-lysrix-gamma",
        "name": "Broodmother Lysrix",
-       "note": "Gamma"
+       "note": "Gamma",
+       "image": "https://ark.wiki.gg/images/thumb/Broodmother.png/64px-Broodmother.png?a5279d"
       },
       {
        "id": "the-island-broodmother-lysrix-beta",
        "name": "Broodmother Lysrix",
-       "note": "Beta"
+       "note": "Beta",
+       "image": "https://ark.wiki.gg/images/thumb/Broodmother.png/64px-Broodmother.png?a5279d"
       },
       {
        "id": "the-island-broodmother-lysrix-alpha",
        "name": "Broodmother Lysrix",
-       "note": "Alpha"
+       "note": "Alpha",
+       "image": "https://ark.wiki.gg/images/thumb/Broodmother.png/64px-Broodmother.png?a5279d"
       },
       {
        "id": "the-island-megapithecus-gamma",
        "name": "Megapithecus",
-       "note": "Gamma"
+       "note": "Gamma",
+       "image": "https://ark.wiki.gg/images/thumb/Megapithecus.png/64px-Megapithecus.png?1d70de"
       },
       {
        "id": "the-island-megapithecus-beta",
        "name": "Megapithecus",
-       "note": "Beta"
+       "note": "Beta",
+       "image": "https://ark.wiki.gg/images/thumb/Megapithecus.png/64px-Megapithecus.png?1d70de"
       },
       {
        "id": "the-island-megapithecus-alpha",
        "name": "Megapithecus",
-       "note": "Alpha"
+       "note": "Alpha",
+       "image": "https://ark.wiki.gg/images/thumb/Megapithecus.png/64px-Megapithecus.png?1d70de"
       },
       {
        "id": "the-island-dragon-gamma",
        "name": "Dragon",
-       "note": "Gamma"
+       "note": "Gamma",
+       "image": "https://ark.wiki.gg/images/thumb/Dragon.png/64px-Dragon.png?396eef"
       },
       {
        "id": "the-island-dragon-beta",
        "name": "Dragon",
-       "note": "Beta"
+       "note": "Beta",
+       "image": "https://ark.wiki.gg/images/thumb/Dragon.png/64px-Dragon.png?396eef"
       },
       {
        "id": "the-island-dragon-alpha",
        "name": "Dragon",
-       "note": "Alpha"
+       "note": "Alpha",
+       "image": "https://ark.wiki.gg/images/thumb/Dragon.png/64px-Dragon.png?396eef"
       },
       {
        "id": "the-island-overseer-gamma",
        "name": "Overseer",
-       "note": "Gamma"
+       "note": "Gamma",
+       "image": "https://ark.wiki.gg/images/thumb/Overseer.png/64px-Overseer.png?ba7a69"
       },
       {
        "id": "the-island-overseer-beta",
        "name": "Overseer",
-       "note": "Beta"
+       "note": "Beta",
+       "image": "https://ark.wiki.gg/images/thumb/Overseer.png/64px-Overseer.png?ba7a69"
       },
       {
        "id": "the-island-overseer-alpha",
        "name": "Overseer",
-       "note": "Alpha"
+       "note": "Alpha",
+       "image": "https://ark.wiki.gg/images/thumb/Overseer.png/64px-Overseer.png?ba7a69"
       }
      ]
     },
@@ -2614,17 +2931,20 @@
       {
        "id": "scorched-earth-manticore-gamma",
        "name": "Manticore",
-       "note": "Gamma"
+       "note": "Gamma",
+       "image": "https://ark.wiki.gg/images/thumb/Manticore.png/64px-Manticore.png?5ecc3a"
       },
       {
        "id": "scorched-earth-manticore-beta",
        "name": "Manticore",
-       "note": "Beta"
+       "note": "Beta",
+       "image": "https://ark.wiki.gg/images/thumb/Manticore.png/64px-Manticore.png?5ecc3a"
       },
       {
        "id": "scorched-earth-manticore-alpha",
        "name": "Manticore",
-       "note": "Alpha"
+       "note": "Alpha",
+       "image": "https://ark.wiki.gg/images/thumb/Manticore.png/64px-Manticore.png?5ecc3a"
       }
      ]
     },
@@ -2637,17 +2957,20 @@
       {
        "id": "aberration-rockwell-gamma",
        "name": "Rockwell",
-       "note": "Gamma"
+       "note": "Gamma",
+       "image": "https://ark.wiki.gg/images/thumb/Rockwell.png/64px-Rockwell.png?5fddd6"
       },
       {
        "id": "aberration-rockwell-beta",
        "name": "Rockwell",
-       "note": "Beta"
+       "note": "Beta",
+       "image": "https://ark.wiki.gg/images/thumb/Rockwell.png/64px-Rockwell.png?5fddd6"
       },
       {
        "id": "aberration-rockwell-alpha",
        "name": "Rockwell",
-       "note": "Alpha"
+       "note": "Alpha",
+       "image": "https://ark.wiki.gg/images/thumb/Rockwell.png/64px-Rockwell.png?5fddd6"
       }
      ]
     },
@@ -2660,32 +2983,38 @@
       {
        "id": "extinction-forest-titan",
        "name": "Forest Titan",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Forest_Titan.png/64px-Forest_Titan.png?5c7e44"
       },
       {
        "id": "extinction-desert-titan",
        "name": "Desert Titan",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Desert_Titan.png/64px-Desert_Titan.png?580197"
       },
       {
        "id": "extinction-ice-titan",
        "name": "Ice Titan",
-       "note": ""
+       "note": "",
+       "image": "https://ark.wiki.gg/images/thumb/Ice_Titan.png/64px-Ice_Titan.png?7a4621"
       },
       {
        "id": "extinction-king-titan-gamma",
        "name": "King Titan",
-       "note": "Gamma"
+       "note": "Gamma",
+       "image": "https://ark.wiki.gg/images/thumb/King_Titan.png/64px-King_Titan.png?f0b60f"
       },
       {
        "id": "extinction-king-titan-beta",
        "name": "King Titan",
-       "note": "Beta"
+       "note": "Beta",
+       "image": "https://ark.wiki.gg/images/thumb/King_Titan.png/64px-King_Titan.png?f0b60f"
       },
       {
        "id": "extinction-king-titan-alpha",
        "name": "King Titan",
-       "note": "Alpha"
+       "note": "Alpha",
+       "image": "https://ark.wiki.gg/images/thumb/King_Titan.png/64px-King_Titan.png?f0b60f"
       }
      ]
     },
@@ -2698,32 +3027,38 @@
       {
        "id": "genesis-part-1-moeder-master-of-the-ocean-gamma",
        "name": "Moeder, Master of the Ocean",
-       "note": "Gamma"
+       "note": "Gamma",
+       "image": "https://ark.wiki.gg/images/thumb/Moeder%2C_Master_of_the_Ocean.png/64px-Moeder%2C_Master_of_the_Ocean.png?66f2e1"
       },
       {
        "id": "genesis-part-1-moeder-master-of-the-ocean-beta",
        "name": "Moeder, Master of the Ocean",
-       "note": "Beta"
+       "note": "Beta",
+       "image": "https://ark.wiki.gg/images/thumb/Moeder%2C_Master_of_the_Ocean.png/64px-Moeder%2C_Master_of_the_Ocean.png?66f2e1"
       },
       {
        "id": "genesis-part-1-moeder-master-of-the-ocean-alpha",
        "name": "Moeder, Master of the Ocean",
-       "note": "Alpha"
+       "note": "Alpha",
+       "image": "https://ark.wiki.gg/images/thumb/Moeder%2C_Master_of_the_Ocean.png/64px-Moeder%2C_Master_of_the_Ocean.png?66f2e1"
       },
       {
        "id": "genesis-part-1-corrupted-master-controller-gamma",
        "name": "Corrupted Master Controller",
-       "note": "Gamma"
+       "note": "Gamma",
+       "image": "https://ark.wiki.gg/images/thumb/Corrupted_Master_Controller.png/64px-Corrupted_Master_Controller.png?b1333f"
       },
       {
        "id": "genesis-part-1-corrupted-master-controller-beta",
        "name": "Corrupted Master Controller",
-       "note": "Beta"
+       "note": "Beta",
+       "image": "https://ark.wiki.gg/images/thumb/Corrupted_Master_Controller.png/64px-Corrupted_Master_Controller.png?b1333f"
       },
       {
        "id": "genesis-part-1-corrupted-master-controller-alpha",
        "name": "Corrupted Master Controller",
-       "note": "Alpha"
+       "note": "Alpha",
+       "image": "https://ark.wiki.gg/images/thumb/Corrupted_Master_Controller.png/64px-Corrupted_Master_Controller.png?b1333f"
       }
      ]
     },
@@ -2736,17 +3071,20 @@
       {
        "id": "genesis-part-2-rockwell-prime-gamma",
        "name": "Rockwell Prime",
-       "note": "Gamma"
+       "note": "Gamma",
+       "image": "https://ark.wiki.gg/images/thumb/Rockwell_Prime.png/64px-Rockwell_Prime.png?e20740"
       },
       {
        "id": "genesis-part-2-rockwell-prime-beta",
        "name": "Rockwell Prime",
-       "note": "Beta"
+       "note": "Beta",
+       "image": "https://ark.wiki.gg/images/thumb/Rockwell_Prime.png/64px-Rockwell_Prime.png?e20740"
       },
       {
        "id": "genesis-part-2-rockwell-prime-alpha",
        "name": "Rockwell Prime",
-       "note": "Alpha"
+       "note": "Alpha",
+       "image": "https://ark.wiki.gg/images/thumb/Rockwell_Prime.png/64px-Rockwell_Prime.png?e20740"
       }
      ]
     }
