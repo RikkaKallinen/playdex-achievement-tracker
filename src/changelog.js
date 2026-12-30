@@ -3,6 +3,14 @@
 // Notes are written for players: one short sentence per change.
 export const changelog = [
     {
+        version: "1.5",
+        date: "2026-12-29",
+        notes: [
+            "PlayStation games call their achievements trophies, on the cards, the game page, sessions and recaps.",
+            "Summary says \"1 hour\" instead of \"1 hours\"."
+        ]
+    },
+    {
         version: "1.4",
         date: "2026-12-29",
         notes: [

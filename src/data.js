@@ -5,11 +5,16 @@ export const platformNames = {
     nintendo: "Nintendo"
 };
 
-// Nintendo games have no achievements, so their list is a checklist you write yourself ("Beat the final boss")
+// Nintendo games have no achievements, so their list is a checklist you write yourself ("Beat the final boss").
+// PlayStation calls its achievements trophies
 export function listWords(platform) {
-    return platform === "nintendo"
-        ? { item: "checklist item", items: "checklist items", section: "Checklist", add: "Add item", empty: "No checklist yet" }
-        : { item: "achievement", items: "achievements", section: "Achievements", add: "Add achievement", empty: "No achievements yet" };
+    if (platform === "nintendo") {
+        return { item: "checklist item", items: "checklist items", section: "Checklist", add: "Add item", empty: "No checklist yet" };
+    }
+    if (platform === "playstation") {
+        return { item: "trophy", items: "trophies", section: "Trophies", add: "Add trophy", empty: "No trophies yet" };
+    }
+    return { item: "achievement", items: "achievements", section: "Achievements", add: "Add achievement", empty: "No achievements yet" };
 }
 
 // Games and gamertags added as "Other - Switch" (or Nintendo, Wii, 3DS...) before Nintendo had its own platform.

@@ -32,7 +32,7 @@ function AddAchievementForm({ platform, onAddAchievement, onCancel }) {
 
     return (
         <form onSubmit={handleSubmit}>
-            <label htmlFor="achievement-name">{platform === "nintendo" ? "Checklist item" : "Achievement name"}</label>
+            <label htmlFor="achievement-name">{platform === "nintendo" ? "Checklist item" : platform === "playstation" ? "Trophy name" : "Achievement name"}</label>
             <input
                 type="text"
                 id="achievement-name"

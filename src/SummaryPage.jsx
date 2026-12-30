@@ -389,10 +389,10 @@ function SummaryPage({ games, goals, sessions, journalEntries, hiddenPlatforms, 
                                     </p>
 
                                     {section.platform === "steam" && hoursPlayed > 0 && (
-                                        <p className="stat-detail">{hoursPlayed.toLocaleString()} hours played</p>
+                                        <p className="stat-detail">{hoursPlayed.toLocaleString()} {hoursPlayed === 1 ? "hour" : "hours"} played</p>
                                     )}
                                     {section.platform === "nintendo" && nintendoHours > 0 && (
-                                        <p className="stat-detail">{nintendoHours.toLocaleString()} hours in Playdex sessions</p>
+                                        <p className="stat-detail">{nintendoHours.toLocaleString()} {nintendoHours === 1 ? "hour" : "hours"} in Playdex sessions</p>
                                     )}
                                     {section.platform === "xbox" && (
                                         <p className="stat-detail">

@@ -5,6 +5,7 @@ import { bannerFor, compareMinutes, monthNames, weekdayNames } from "./recap";
 import { formatPercent } from "./summaryStats";
 import { formatDate, formatMinutes } from "./formatDate";
 import { screenshotUrl } from "./screenshots";
+import { listWords } from "./data";
 
 const nextPeriodName = { month: "next month", year: "next year" };
 const periodName = { month: "month", year: "year" };
@@ -230,7 +231,7 @@ function buildSlides(recap) {
                         <div key={game.id} className="recap-runner-up">
                             <span className="recap-rank"><Trophy size={16} aria-hidden="true" /></span>
                             {game.coverUrl && <img src={game.coverUrl} alt="" />}
-                            <span>{game.title}<span className="recap-small"> · {game.achievements.length} achievements</span></span>
+                            <span>{game.title}<span className="recap-small"> · {game.achievements.length} {listWords(game.platform).items}</span></span>
                         </div>
                     ))}
                 </div>
