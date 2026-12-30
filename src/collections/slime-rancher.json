@@ -1,0 +1,390 @@
+{
+ "game": "Slime Rancher",
+ "source": "https://slimerancher.fandom.com/wiki/Slimepedia",
+ "lists": [
+  {
+   "id": "slimes",
+   "name": "Slimes",
+   "about": "Discover every Slimepedia slime",
+   "achievement": "Pro Style",
+   "groups": [
+    {
+     "name": "Slimes",
+     "items": [
+      {
+       "id": "pink-slime",
+       "name": "Pink Slime",
+       "note": ""
+      },
+      {
+       "id": "rock-slime",
+       "name": "Rock Slime",
+       "note": ""
+      },
+      {
+       "id": "tabby-slime",
+       "name": "Tabby Slime",
+       "note": ""
+      },
+      {
+       "id": "phosphor-slime",
+       "name": "Phosphor Slime",
+       "note": ""
+      },
+      {
+       "id": "rad-slime",
+       "name": "Rad Slime",
+       "note": ""
+      },
+      {
+       "id": "boom-slime",
+       "name": "Boom Slime",
+       "note": ""
+      },
+      {
+       "id": "honey-slime",
+       "name": "Honey Slime",
+       "note": ""
+      },
+      {
+       "id": "puddle-slime",
+       "name": "Puddle Slime",
+       "note": ""
+      },
+      {
+       "id": "crystal-slime",
+       "name": "Crystal Slime",
+       "note": ""
+      },
+      {
+       "id": "hunter-slime",
+       "name": "Hunter Slime",
+       "note": ""
+      },
+      {
+       "id": "quantum-slime",
+       "name": "Quantum Slime",
+       "note": ""
+      },
+      {
+       "id": "fire-slime",
+       "name": "Fire Slime",
+       "note": ""
+      },
+      {
+       "id": "dervish-slime",
+       "name": "Dervish Slime",
+       "note": ""
+      },
+      {
+       "id": "tangle-slime",
+       "name": "Tangle Slime",
+       "note": ""
+      },
+      {
+       "id": "mosaic-slime",
+       "name": "Mosaic Slime",
+       "note": ""
+      },
+      {
+       "id": "saber-slime",
+       "name": "Saber Slime",
+       "note": ""
+      },
+      {
+       "id": "quicksilver-slime",
+       "name": "Quicksilver Slime",
+       "note": ""
+      },
+      {
+       "id": "glitch-slime",
+       "name": "Glitch Slime",
+       "note": ""
+      },
+      {
+       "id": "gold-slime",
+       "name": "Gold Slime",
+       "note": ""
+      },
+      {
+       "id": "lucky-slime",
+       "name": "Lucky Slime",
+       "note": ""
+      },
+      {
+       "id": "largo-slime",
+       "name": "Largo Slime",
+       "note": ""
+      },
+      {
+       "id": "gordo-slime",
+       "name": "Gordo Slime",
+       "note": ""
+      },
+      {
+       "id": "party-gordo",
+       "name": "Party Gordo",
+       "note": ""
+      },
+      {
+       "id": "twinkle-slime",
+       "name": "Twinkle Slime",
+       "note": ""
+      },
+      {
+       "id": "feral-slimes",
+       "name": "Feral Slimes",
+       "note": ""
+      },
+      {
+       "id": "the-tarr",
+       "name": "The Tarr",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "name": "Food",
+   "about": "Vac one of each food",
+   "achievement": "Pro Style",
+   "groups": [
+    {
+     "name": "Veggie",
+     "items": [
+      {
+       "id": "carrot",
+       "name": "Carrot",
+       "note": ""
+      },
+      {
+       "id": "heart-beet",
+       "name": "Heart Beet",
+       "note": ""
+      },
+      {
+       "id": "oca-oca",
+       "name": "Oca Oca",
+       "note": ""
+      },
+      {
+       "id": "odd-onion",
+       "name": "Odd Onion",
+       "note": ""
+      },
+      {
+       "id": "silver-parsnip",
+       "name": "Silver Parsnip",
+       "note": ""
+      },
+      {
+       "id": "gilded-ginger",
+       "name": "Gilded Ginger",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fruit",
+     "items": [
+      {
+       "id": "pogofruit",
+       "name": "Pogofruit",
+       "note": ""
+      },
+      {
+       "id": "cuberry",
+       "name": "Cuberry",
+       "note": ""
+      },
+      {
+       "id": "mint-mango",
+       "name": "Mint Mango",
+       "note": ""
+      },
+      {
+       "id": "phase-lemon",
+       "name": "Phase Lemon",
+       "note": ""
+      },
+      {
+       "id": "prickle-pear",
+       "name": "Prickle Pear",
+       "note": ""
+      },
+      {
+       "id": "kookadoba",
+       "name": "Kookadoba",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Meat",
+     "items": [
+      {
+       "id": "hen-hen",
+       "name": "Hen Hen",
+       "note": ""
+      },
+      {
+       "id": "stony-hen",
+       "name": "Stony Hen",
+       "note": ""
+      },
+      {
+       "id": "briar-hen",
+       "name": "Briar Hen",
+       "note": ""
+      },
+      {
+       "id": "painted-hen",
+       "name": "Painted Hen",
+       "note": ""
+      },
+      {
+       "id": "roostro",
+       "name": "Roostro",
+       "note": ""
+      },
+      {
+       "id": "elder-hen",
+       "name": "Elder Hen",
+       "note": ""
+      },
+      {
+       "id": "elder-roostro",
+       "name": "Elder Roostro",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Chickadoos",
+     "items": [
+      {
+       "id": "chickadoo",
+       "name": "Chickadoo",
+       "note": ""
+      },
+      {
+       "id": "stony-chickadoo",
+       "name": "Stony Chickadoo",
+       "note": ""
+      },
+      {
+       "id": "briar-chickadoo",
+       "name": "Briar Chickadoo",
+       "note": ""
+      },
+      {
+       "id": "painted-chickadoo",
+       "name": "Painted Chickadoo",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resources",
+   "name": "Resources",
+   "about": "Collect every Slime Science resource",
+   "achievement": "Pro Style",
+   "groups": [
+    {
+     "name": "Drill Resources",
+     "items": [
+      {
+       "id": "jellystone",
+       "name": "Jellystone",
+       "note": ""
+      },
+      {
+       "id": "slime-fossil",
+       "name": "Slime Fossil",
+       "note": ""
+      },
+      {
+       "id": "strange-diamond",
+       "name": "Strange Diamond",
+       "note": ""
+      },
+      {
+       "id": "indigonium",
+       "name": "Indigonium",
+       "note": ""
+      },
+      {
+       "id": "glass-shard",
+       "name": "Glass Shard",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Apiary Resources",
+     "items": [
+      {
+       "id": "buzz-wax",
+       "name": "Buzz Wax",
+       "note": ""
+      },
+      {
+       "id": "hexacomb",
+       "name": "Hexacomb",
+       "note": ""
+      },
+      {
+       "id": "royal-jelly",
+       "name": "Royal Jelly",
+       "note": ""
+      },
+      {
+       "id": "wild-honey",
+       "name": "Wild Honey",
+       "note": ""
+      },
+      {
+       "id": "pepper-jam",
+       "name": "Pepper Jam",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Pump Resources",
+     "items": [
+      {
+       "id": "primordy-oil",
+       "name": "Primordy Oil",
+       "note": ""
+      },
+      {
+       "id": "spiral-steam",
+       "name": "Spiral Steam",
+       "note": ""
+      },
+      {
+       "id": "lava-dust",
+       "name": "Lava Dust",
+       "note": ""
+      },
+      {
+       "id": "deep-brine",
+       "name": "Deep Brine",
+       "note": ""
+      },
+      {
+       "id": "silky-sand",
+       "name": "Silky Sand",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

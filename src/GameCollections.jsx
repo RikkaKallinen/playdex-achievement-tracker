@@ -211,7 +211,7 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
                         <div>
                             <h3>{chosen.name}</h3>
                             <p className="stat-detail">
-                                {chosen.about} · {progress.count} of {progress.total} {isBundles ? "bundles done" : chosen.found ? "donated" : "collected"}
+                                {chosen.about} · {progress.count} of {progress.total} {isBundles ? (chosen.groupWord || "bundles") + " done" : chosen.found ? "donated" : "collected"}
                                 {progress.found > 0 && " · " + progress.found + " " + foundLabel.toLowerCase() + ", not donated yet"}
                                 {progress.totalPoints > 0 && " · " + progress.points.toLocaleString() + " of " + progress.totalPoints.toLocaleString() + " reputation"}
                             </p>

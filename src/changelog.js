@@ -3,6 +3,16 @@
 // Notes are written for players: one short sentence per change.
 export const changelog = [
     {
+        version: "1.2",
+        date: "2026-12-29",
+        notes: [
+            "Five more games have collections: Animal Crossing: New Horizons, Fields of Mistria, Slime Rancher, Subnautica and Dave the Diver.",
+            "Animal Crossing's museum tracks what you've caught or found as well as what you've donated, for fish, bugs, sea creatures, fossils and art.",
+            "Fields of Mistria's museum shows each wing's sets as cards, like Stardew's bundles.",
+            "Slime Rancher's Slimepedia, Subnautica's databank and Dave the Diver's fish are ready to tick off too."
+        ]
+    },
+    {
         version: "1.1",
         date: "2026-12-29",
         notes: [

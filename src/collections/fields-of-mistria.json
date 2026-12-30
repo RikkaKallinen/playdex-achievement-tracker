@@ -1,0 +1,2583 @@
+{
+ "game": "Fields of Mistria",
+ "source": "https://fieldsofmistria.wiki.gg/wiki/Museum",
+ "lists": [
+  {
+   "id": "archaeology",
+   "name": "Archaeology Wing",
+   "about": "Donate every set to the museum",
+   "kind": "bundles",
+   "groupWord": "sets",
+   "achievement": "Celebrated Curator",
+   "groups": [
+    {
+     "name": "Dig Site Material",
+     "needed": 5,
+     "items": [
+      {
+       "id": "clay",
+       "name": "Clay",
+       "note": ""
+      },
+      {
+       "id": "peat",
+       "name": "Peat",
+       "note": ""
+      },
+      {
+       "id": "shard-mass",
+       "name": "Shard Mass",
+       "note": ""
+      },
+      {
+       "id": "shards",
+       "name": "Shards",
+       "note": ""
+      },
+      {
+       "id": "sod",
+       "name": "Sod",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Prehistoric Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "amber-trapped-insect",
+       "name": "Amber Trapped Insect",
+       "note": ""
+      },
+      {
+       "id": "fossilized-egg",
+       "name": "Fossilized Egg",
+       "note": ""
+      },
+      {
+       "id": "meteorite",
+       "name": "Meteorite",
+       "note": ""
+      },
+      {
+       "id": "tiny-dinosaur-skeleton",
+       "name": "Tiny Dinosaur Skeleton",
+       "note": ""
+      },
+      {
+       "id": "trilobite-fossil",
+       "name": "Trilobite Fossil",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Ancient Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "ancient-crystal-goblet",
+       "name": "Ancient Crystal Goblet",
+       "note": ""
+      },
+      {
+       "id": "ancient-gold-coin",
+       "name": "Ancient Gold Coin",
+       "note": ""
+      },
+      {
+       "id": "ancient-horn-circlet",
+       "name": "Ancient Horn Circlet",
+       "note": ""
+      },
+      {
+       "id": "ancient-royal-scepter",
+       "name": "Ancient Royal Scepter",
+       "note": ""
+      },
+      {
+       "id": "ancient-stone-lantern",
+       "name": "Ancient Stone Lantern",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Alda Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "alda-bronze-sword",
+       "name": "Alda Bronze Sword",
+       "note": ""
+      },
+      {
+       "id": "alda-clay-pot",
+       "name": "Alda Clay Pot",
+       "note": ""
+      },
+      {
+       "id": "alda-feather-pendant",
+       "name": "Alda Feather Pendant",
+       "note": ""
+      },
+      {
+       "id": "alda-gem-bracelet",
+       "name": "Alda Gem Bracelet",
+       "note": ""
+      },
+      {
+       "id": "alda-mural-tablet",
+       "name": "Alda Mural Tablet",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Caldosian Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "caldosian-breastplate",
+       "name": "Caldosian Breastplate",
+       "note": ""
+      },
+      {
+       "id": "caldosian-drinking-horn",
+       "name": "Caldosian Drinking Horn",
+       "note": ""
+      },
+      {
+       "id": "caldosian-emperor-bust",
+       "name": "Caldosian Emperor Bust",
+       "note": ""
+      },
+      {
+       "id": "caldosian-sword",
+       "name": "Caldosian Sword",
+       "note": ""
+      },
+      {
+       "id": "statuette-of-caldarus",
+       "name": "Statuette of Caldarus",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Aldarian Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "aldarian-gauntlet",
+       "name": "Aldarian Gauntlet",
+       "note": ""
+      },
+      {
+       "id": "aldarian-sword",
+       "name": "Aldarian Sword",
+       "note": ""
+      },
+      {
+       "id": "aldarian-war-banner",
+       "name": "Aldarian War Banner",
+       "note": ""
+      },
+      {
+       "id": "family-crest-pendant",
+       "name": "Family Crest Pendant",
+       "note": ""
+      },
+      {
+       "id": "lost-crown-of-aldaria",
+       "name": "Lost Crown of Aldaria",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Oopart Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "black-tablet",
+       "name": "Black Tablet",
+       "note": ""
+      },
+      {
+       "id": "completely-wrong-map",
+       "name": "Completely Wrong Map",
+       "note": ""
+      },
+      {
+       "id": "muttering-cube",
+       "name": "Muttering Cube",
+       "note": ""
+      },
+      {
+       "id": "unknown-dragon-statuette",
+       "name": "Unknown Dragon Statuette",
+       "note": ""
+      },
+      {
+       "id": "weightless-stone",
+       "name": "Weightless Stone",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Aquatic Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "coin-lump",
+       "name": "Coin Lump",
+       "note": ""
+      },
+      {
+       "id": "giant-fish-scale",
+       "name": "Giant Fish Scale",
+       "note": ""
+      },
+      {
+       "id": "rubber-fish",
+       "name": "Rubber Fish",
+       "note": ""
+      },
+      {
+       "id": "rusted-treasure-chest",
+       "name": "Rusted Treasure Chest",
+       "note": ""
+      },
+      {
+       "id": "water-sphere",
+       "name": "Water Sphere",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Sunken Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "criminal-confession",
+       "name": "Criminal Confession",
+       "note": ""
+      },
+      {
+       "id": "mermaid-s-comb",
+       "name": "Mermaid's Comb",
+       "note": ""
+      },
+      {
+       "id": "rainbow-seaweed",
+       "name": "Rainbow Seaweed",
+       "note": ""
+      },
+      {
+       "id": "rock-with-a-hole",
+       "name": "Rock with a Hole",
+       "note": ""
+      },
+      {
+       "id": "rusted-shield",
+       "name": "Rusted Shield",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Deep Woods Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "crystal-apple",
+       "name": "Crystal Apple",
+       "note": ""
+      },
+      {
+       "id": "fossilized-mandrake-root",
+       "name": "Fossilized Mandrake Root",
+       "note": ""
+      },
+      {
+       "id": "gathering-basket",
+       "name": "Gathering Basket",
+       "note": ""
+      },
+      {
+       "id": "metal-leaf",
+       "name": "Metal Leaf",
+       "note": ""
+      },
+      {
+       "id": "petrified-wood",
+       "name": "Petrified Wood",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fish Trap Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "clay-amphora",
+       "name": "Clay Amphora",
+       "note": ""
+      },
+      {
+       "id": "message-in-a-bottle",
+       "name": "Message in a Bottle",
+       "note": ""
+      },
+      {
+       "id": "porcelain-figure",
+       "name": "Porcelain Figure",
+       "note": ""
+      },
+      {
+       "id": "sea-glass",
+       "name": "Sea Glass",
+       "note": ""
+      },
+      {
+       "id": "worn-pendant",
+       "name": "Worn Pendant",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Buried Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "diamond-backed-mirror",
+       "name": "Diamond-Backed Mirror",
+       "note": ""
+      },
+      {
+       "id": "flint-arrowhead",
+       "name": "Flint Arrowhead",
+       "note": ""
+      },
+      {
+       "id": "obsidian-blade",
+       "name": "Obsidian Blade",
+       "note": ""
+      },
+      {
+       "id": "shortcut-scroll",
+       "name": "Shortcut Scroll",
+       "note": ""
+      },
+      {
+       "id": "stone-horse",
+       "name": "Stone Horse",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Upper Mines Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "miner-s-helmet",
+       "name": "Miner's Helmet",
+       "note": ""
+      },
+      {
+       "id": "miner-s-pickaxe",
+       "name": "Miner's Pickaxe",
+       "note": ""
+      },
+      {
+       "id": "miner-s-rucksack",
+       "name": "Miner's Rucksack",
+       "note": ""
+      },
+      {
+       "id": "miner-s-slab",
+       "name": "Miner's Slab",
+       "note": ""
+      },
+      {
+       "id": "tin-lunchbox",
+       "name": "Tin Lunchbox",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Tide Cavern Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "crab-statue",
+       "name": "Crab Statue",
+       "note": ""
+      },
+      {
+       "id": "dense-water",
+       "name": "Dense Water",
+       "note": ""
+      },
+      {
+       "id": "starlight-coral",
+       "name": "Starlight Coral",
+       "note": ""
+      },
+      {
+       "id": "stone-shell",
+       "name": "Stone Shell",
+       "note": ""
+      },
+      {
+       "id": "tidestone",
+       "name": "Tidestone",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Deep Earth Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "earth-infused-stone",
+       "name": "Earth-infused Stone",
+       "note": ""
+      },
+      {
+       "id": "faceted-rock-gem",
+       "name": "Faceted Rock Gem",
+       "note": ""
+      },
+      {
+       "id": "really-round-rock",
+       "name": "Really Round Rock",
+       "note": ""
+      },
+      {
+       "id": "rock-statue",
+       "name": "Rock Statue",
+       "note": ""
+      },
+      {
+       "id": "seriously-square-stone",
+       "name": "Seriously Square Stone",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Lava Caves Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "fire-crystal",
+       "name": "Fire Crystal",
+       "note": ""
+      },
+      {
+       "id": "rainbow-geode",
+       "name": "Rainbow Geode",
+       "note": ""
+      },
+      {
+       "id": "red-obsidian",
+       "name": "Red Obsidian",
+       "note": ""
+      },
+      {
+       "id": "tiny-volcano",
+       "name": "Tiny Volcano",
+       "note": ""
+      },
+      {
+       "id": "warm-rock",
+       "name": "Warm Rock",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Dragon Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "dragon-claw",
+       "name": "Dragon Claw",
+       "note": ""
+      },
+      {
+       "id": "dragon-forged-bracelet",
+       "name": "Dragon-Forged Bracelet",
+       "note": ""
+      },
+      {
+       "id": "dragon-pact-tablet",
+       "name": "Dragon Pact Tablet",
+       "note": ""
+      },
+      {
+       "id": "dragon-scale",
+       "name": "Dragon Scale",
+       "note": ""
+      },
+      {
+       "id": "hardened-essence",
+       "name": "Hardened Essence",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Ritual Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "ritual-beads",
+       "name": "Ritual Beads",
+       "note": ""
+      },
+      {
+       "id": "ritual-chalice",
+       "name": "Ritual Chalice",
+       "note": ""
+      },
+      {
+       "id": "ritual-incense-burner",
+       "name": "Ritual Incense Burner",
+       "note": ""
+      },
+      {
+       "id": "ritual-scepter",
+       "name": "Ritual Scepter",
+       "note": ""
+      },
+      {
+       "id": "ritual-tablet",
+       "name": "Ritual Tablet",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Mist Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "mist-crystal",
+       "name": "Mist Crystal",
+       "note": ""
+      },
+      {
+       "id": "mist-flute",
+       "name": "Mist Flute",
+       "note": ""
+      },
+      {
+       "id": "mist-scroll",
+       "name": "Mist Scroll",
+       "note": ""
+      },
+      {
+       "id": "misty-black-mirror",
+       "name": "Misty Black Mirror",
+       "note": ""
+      },
+      {
+       "id": "misty-feather-quill",
+       "name": "Misty Feather Quill",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Vintage Farm Tools Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "vintage-brush",
+       "name": "Vintage Brush",
+       "note": ""
+      },
+      {
+       "id": "vintage-cow-bell",
+       "name": "Vintage Cow Bell",
+       "note": ""
+      },
+      {
+       "id": "vintage-hammer",
+       "name": "Vintage Hammer",
+       "note": ""
+      },
+      {
+       "id": "vintage-sickle",
+       "name": "Vintage Sickle",
+       "note": ""
+      },
+      {
+       "id": "vintage-watering-can",
+       "name": "Vintage Watering Can",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Metals Of Mistria Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "perfect-copper-ore",
+       "name": "Perfect Copper Ore",
+       "note": ""
+      },
+      {
+       "id": "perfect-gold-ore",
+       "name": "Perfect Gold Ore",
+       "note": ""
+      },
+      {
+       "id": "perfect-iron-ore",
+       "name": "Perfect Iron Ore",
+       "note": ""
+      },
+      {
+       "id": "perfect-mistril-ore",
+       "name": "Perfect Mistril Ore",
+       "note": ""
+      },
+      {
+       "id": "perfect-silver-ore",
+       "name": "Perfect Silver Ore",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Gems Of Mistria Artifact",
+     "needed": 5,
+     "items": [
+      {
+       "id": "perfect-diamond",
+       "name": "Perfect Diamond",
+       "note": ""
+      },
+      {
+       "id": "perfect-emerald",
+       "name": "Perfect Emerald",
+       "note": ""
+      },
+      {
+       "id": "perfect-pink-diamond",
+       "name": "Perfect Pink Diamond",
+       "note": ""
+      },
+      {
+       "id": "perfect-ruby",
+       "name": "Perfect Ruby",
+       "note": ""
+      },
+      {
+       "id": "perfect-sapphire",
+       "name": "Perfect Sapphire",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flora",
+   "name": "Flora Wing",
+   "about": "Donate every set to the museum",
+   "kind": "bundles",
+   "groupWord": "sets",
+   "achievement": "Celebrated Curator",
+   "groups": [
+    {
+     "name": "Spring Crop",
+     "needed": 5,
+     "items": [
+      {
+       "id": "cabbage",
+       "name": "Cabbage",
+       "note": ""
+      },
+      {
+       "id": "cherry",
+       "name": "Cherry",
+       "note": ""
+      },
+      {
+       "id": "potato",
+       "name": "Potato",
+       "note": ""
+      },
+      {
+       "id": "strawberry",
+       "name": "Strawberry",
+       "note": ""
+      },
+      {
+       "id": "turnip",
+       "name": "Turnip",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Spring Flower",
+     "needed": 5,
+     "items": [
+      {
+       "id": "daffodil",
+       "name": "Daffodil",
+       "note": ""
+      },
+      {
+       "id": "dandelion",
+       "name": "Dandelion",
+       "note": ""
+      },
+      {
+       "id": "lilac",
+       "name": "Lilac",
+       "note": ""
+      },
+      {
+       "id": "snowdrop-anemone",
+       "name": "Snowdrop Anemone",
+       "note": ""
+      },
+      {
+       "id": "tulip",
+       "name": "Tulip",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Spring Forage",
+     "needed": 5,
+     "items": [
+      {
+       "id": "fennel",
+       "name": "Fennel",
+       "note": ""
+      },
+      {
+       "id": "fiddlehead",
+       "name": "Fiddlehead",
+       "note": ""
+      },
+      {
+       "id": "morel-mushroom",
+       "name": "Morel Mushroom",
+       "note": ""
+      },
+      {
+       "id": "nettle",
+       "name": "Nettle",
+       "note": ""
+      },
+      {
+       "id": "wild-leek",
+       "name": "Wild Leek",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Summer Crop",
+     "needed": 5,
+     "items": [
+      {
+       "id": "chili-pepper",
+       "name": "Chili Pepper",
+       "note": ""
+      },
+      {
+       "id": "corn",
+       "name": "Corn",
+       "note": ""
+      },
+      {
+       "id": "cucumber",
+       "name": "Cucumber",
+       "note": ""
+      },
+      {
+       "id": "tomato",
+       "name": "Tomato",
+       "note": ""
+      },
+      {
+       "id": "watermelon",
+       "name": "Watermelon",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Summer Flower",
+     "needed": 5,
+     "items": [
+      {
+       "id": "catmint",
+       "name": "Catmint",
+       "note": ""
+      },
+      {
+       "id": "cosmos",
+       "name": "Cosmos",
+       "note": ""
+      },
+      {
+       "id": "daisy",
+       "name": "Daisy",
+       "note": ""
+      },
+      {
+       "id": "iris",
+       "name": "Iris",
+       "note": ""
+      },
+      {
+       "id": "marigold",
+       "name": "Marigold",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Summer Forage",
+     "needed": 5,
+     "items": [
+      {
+       "id": "basil",
+       "name": "Basil",
+       "note": ""
+      },
+      {
+       "id": "dill",
+       "name": "Dill",
+       "note": ""
+      },
+      {
+       "id": "oregano",
+       "name": "Oregano",
+       "note": ""
+      },
+      {
+       "id": "sage",
+       "name": "Sage",
+       "note": ""
+      },
+      {
+       "id": "thyme",
+       "name": "Thyme",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fall Crop",
+     "needed": 5,
+     "items": [
+      {
+       "id": "apple",
+       "name": "Apple",
+       "note": ""
+      },
+      {
+       "id": "broccoli",
+       "name": "Broccoli",
+       "note": ""
+      },
+      {
+       "id": "cranberry",
+       "name": "Cranberry",
+       "note": ""
+      },
+      {
+       "id": "pumpkin",
+       "name": "Pumpkin",
+       "note": ""
+      },
+      {
+       "id": "sweet-potato",
+       "name": "Sweet Potato",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fall Flower",
+     "needed": 5,
+     "items": [
+      {
+       "id": "celosia",
+       "name": "Celosia",
+       "note": ""
+      },
+      {
+       "id": "chrysanthemum",
+       "name": "Chrysanthemum",
+       "note": ""
+      },
+      {
+       "id": "fog-orchid",
+       "name": "Fog Orchid",
+       "note": ""
+      },
+      {
+       "id": "heather",
+       "name": "Heather",
+       "note": ""
+      },
+      {
+       "id": "viola",
+       "name": "Viola",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fall Forage",
+     "needed": 5,
+     "items": [
+      {
+       "id": "chestnut",
+       "name": "Chestnut",
+       "note": ""
+      },
+      {
+       "id": "garlic",
+       "name": "Garlic",
+       "note": ""
+      },
+      {
+       "id": "horseradish",
+       "name": "Horseradish",
+       "note": ""
+      },
+      {
+       "id": "moon-fruit",
+       "name": "Moon Fruit",
+       "note": ""
+      },
+      {
+       "id": "rosemary",
+       "name": "Rosemary",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Winter Crop",
+     "needed": 5,
+     "items": [
+      {
+       "id": "beet",
+       "name": "Beet",
+       "note": ""
+      },
+      {
+       "id": "cauliflower",
+       "name": "Cauliflower",
+       "note": ""
+      },
+      {
+       "id": "daikon-radish",
+       "name": "Daikon Radish",
+       "note": ""
+      },
+      {
+       "id": "pomegranate",
+       "name": "Pomegranate",
+       "note": ""
+      },
+      {
+       "id": "snow-peas",
+       "name": "Snow Peas",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Winter Flower",
+     "needed": 5,
+     "items": [
+      {
+       "id": "crocus",
+       "name": "Crocus",
+       "note": ""
+      },
+      {
+       "id": "frost-lily",
+       "name": "Frost Lily",
+       "note": ""
+      },
+      {
+       "id": "jasmine",
+       "name": "Jasmine",
+       "note": ""
+      },
+      {
+       "id": "poinsettia",
+       "name": "Poinsettia",
+       "note": ""
+      },
+      {
+       "id": "snapdragon",
+       "name": "Snapdragon",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Winter Forage",
+     "needed": 5,
+     "items": [
+      {
+       "id": "burdock-root",
+       "name": "Burdock Root",
+       "note": ""
+      },
+      {
+       "id": "holly",
+       "name": "Holly",
+       "note": ""
+      },
+      {
+       "id": "oyster-mushroom",
+       "name": "Oyster Mushroom",
+       "note": ""
+      },
+      {
+       "id": "pineshroom",
+       "name": "Pineshroom",
+       "note": ""
+      },
+      {
+       "id": "rose-hip",
+       "name": "Rose Hip",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Deep Woods",
+     "needed": 5,
+     "items": [
+      {
+       "id": "thorn-vine",
+       "name": "Thorn Vine",
+       "note": ""
+      },
+      {
+       "id": "spirit-mushroom",
+       "name": "Spirit Mushroom",
+       "note": ""
+      },
+      {
+       "id": "temple-flower",
+       "name": "Temple Flower",
+       "note": ""
+      },
+      {
+       "id": "walnut",
+       "name": "Walnut",
+       "note": ""
+      },
+      {
+       "id": "bell-berry",
+       "name": "Bell Berry",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Upper Mines",
+     "needed": 5,
+     "items": [
+      {
+       "id": "narrows-moss",
+       "name": "Narrows Moss",
+       "note": ""
+      },
+      {
+       "id": "red-toadstool",
+       "name": "Red Toadstool",
+       "note": ""
+      },
+      {
+       "id": "shadow-flower",
+       "name": "Shadow Flower",
+       "note": ""
+      },
+      {
+       "id": "sweetroot",
+       "name": "Sweetroot",
+       "note": ""
+      },
+      {
+       "id": "upper-mines-mushroom",
+       "name": "Upper Mines Mushroom",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Tide Caverns",
+     "needed": 5,
+     "items": [
+      {
+       "id": "jade-dulse",
+       "name": "Jade Dulse",
+       "note": ""
+      },
+      {
+       "id": "mines-mussels",
+       "name": "Mines Mussels",
+       "note": ""
+      },
+      {
+       "id": "sea-grapes",
+       "name": "Sea Grapes",
+       "note": ""
+      },
+      {
+       "id": "tide-lettuce",
+       "name": "Tide Lettuce",
+       "note": ""
+      },
+      {
+       "id": "underseaweed",
+       "name": "Underseaweed",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Deep Earth",
+     "needed": 5,
+     "items": [
+      {
+       "id": "crystal-berries",
+       "name": "Crystal Berries",
+       "note": ""
+      },
+      {
+       "id": "crystal-rose",
+       "name": "Crystal Rose",
+       "note": ""
+      },
+      {
+       "id": "earthshroom",
+       "name": "Earthshroom",
+       "note": ""
+      },
+      {
+       "id": "rockroot",
+       "name": "Rockroot",
+       "note": ""
+      },
+      {
+       "id": "shale-grass",
+       "name": "Shale Grass",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Lava Caves",
+     "needed": 5,
+     "items": [
+      {
+       "id": "ash-mushroom",
+       "name": "Ash Mushroom",
+       "note": ""
+      },
+      {
+       "id": "breath-of-flame",
+       "name": "Breath of Flame",
+       "note": ""
+      },
+      {
+       "id": "flame-pepper",
+       "name": "Flame Pepper",
+       "note": ""
+      },
+      {
+       "id": "hot-potato",
+       "name": "Hot Potato",
+       "note": ""
+      },
+      {
+       "id": "lava-chestnuts",
+       "name": "Lava Chestnuts",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Ruins",
+     "needed": 5,
+     "items": [
+      {
+       "id": "chirping-fern",
+       "name": "Chirping Fern",
+       "note": ""
+      },
+      {
+       "id": "essence-blossom",
+       "name": "Essence Blossom",
+       "note": ""
+      },
+      {
+       "id": "ethereal-grass",
+       "name": "Ethereal Grass",
+       "note": ""
+      },
+      {
+       "id": "spell-fruit",
+       "name": "Spell Fruit",
+       "note": ""
+      },
+      {
+       "id": "written-root",
+       "name": "Written Root",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Void Forage",
+     "needed": 5,
+     "items": [
+      {
+       "id": "void-herb",
+       "name": "Void Herb",
+       "note": ""
+      },
+      {
+       "id": "void-pearl",
+       "name": "Void Pearl",
+       "note": ""
+      },
+      {
+       "id": "void-powder",
+       "name": "Void Powder",
+       "note": ""
+      },
+      {
+       "id": "void-stone",
+       "name": "Void Stone",
+       "note": ""
+      },
+      {
+       "id": "voidite",
+       "name": "Voidite",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "insects",
+   "name": "Insects Wing",
+   "about": "Donate every set to the museum",
+   "kind": "bundles",
+   "groupWord": "sets",
+   "achievement": "Celebrated Curator",
+   "groups": [
+    {
+     "name": "Multi-Season",
+     "needed": 5,
+     "items": [
+      {
+       "id": "ant",
+       "name": "Ant",
+       "note": ""
+      },
+      {
+       "id": "bumblebee",
+       "name": "Bumblebee",
+       "note": ""
+      },
+      {
+       "id": "fuzzy-moth",
+       "name": "Fuzzy Moth",
+       "note": ""
+      },
+      {
+       "id": "hummingbird-hawk-moth",
+       "name": "Hummingbird Hawk Moth",
+       "note": ""
+      },
+      {
+       "id": "praying-mantis",
+       "name": "Praying Mantis",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Spring",
+     "needed": 5,
+     "items": [
+      {
+       "id": "butterfly",
+       "name": "Butterfly",
+       "note": ""
+      },
+      {
+       "id": "caterpillar",
+       "name": "Caterpillar",
+       "note": ""
+      },
+      {
+       "id": "ladybug",
+       "name": "Ladybug",
+       "note": ""
+      },
+      {
+       "id": "luna-moth",
+       "name": "Luna Moth",
+       "note": ""
+      },
+      {
+       "id": "roly-poly",
+       "name": "Roly Poly",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Summer",
+     "needed": 5,
+     "items": [
+      {
+       "id": "cicada",
+       "name": "Cicada",
+       "note": ""
+      },
+      {
+       "id": "cricket",
+       "name": "Cricket",
+       "note": ""
+      },
+      {
+       "id": "dragonfly",
+       "name": "Dragonfly",
+       "note": ""
+      },
+      {
+       "id": "firefly",
+       "name": "Firefly",
+       "note": ""
+      },
+      {
+       "id": "sand-bug",
+       "name": "Sand Bug",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fall",
+     "needed": 5,
+     "items": [
+      {
+       "id": "cicada-nymph",
+       "name": "Cicada Nymph",
+       "note": ""
+      },
+      {
+       "id": "inchworm",
+       "name": "Inchworm",
+       "note": ""
+      },
+      {
+       "id": "monarch-butterfly",
+       "name": "Monarch Butterfly",
+       "note": ""
+      },
+      {
+       "id": "tiger-swallowtail-butterfly",
+       "name": "Tiger Swallowtail Butterfly",
+       "note": ""
+      },
+      {
+       "id": "walking-leaf",
+       "name": "Walking Leaf",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Winter",
+     "needed": 5,
+     "items": [
+      {
+       "id": "brightbulb-moth",
+       "name": "Brightbulb Moth",
+       "note": ""
+      },
+      {
+       "id": "crystal-caterpillar",
+       "name": "Crystal Caterpillar",
+       "note": ""
+      },
+      {
+       "id": "frost-flutter-butterfly",
+       "name": "Frost Flutter Butterfly",
+       "note": ""
+      },
+      {
+       "id": "walking-stick",
+       "name": "Walking Stick",
+       "note": ""
+      },
+      {
+       "id": "winterpillar",
+       "name": "Winterpillar",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Bee",
+     "needed": 5,
+     "items": [
+      {
+       "id": "big-bee",
+       "name": "Big Bee",
+       "note": ""
+      },
+      {
+       "id": "flower-bee",
+       "name": "Flower Bee",
+       "note": ""
+      },
+      {
+       "id": "fur-bee",
+       "name": "Fur Bee",
+       "note": ""
+      },
+      {
+       "id": "moonlight-bee",
+       "name": "Moonlight Bee",
+       "note": ""
+      },
+      {
+       "id": "sweet-bee",
+       "name": "Sweet Bee",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Bug Pheromone",
+     "needed": 5,
+     "items": [
+      {
+       "id": "ant-queen",
+       "name": "Ant Queen",
+       "note": ""
+      },
+      {
+       "id": "biggest-beetle",
+       "name": "Biggest Beetle",
+       "note": ""
+      },
+      {
+       "id": "queen-s-birdwing",
+       "name": "Queen's Birdwing",
+       "note": ""
+      },
+      {
+       "id": "saint-mantis",
+       "name": "Saint Mantis",
+       "note": ""
+      },
+      {
+       "id": "sunset-moth",
+       "name": "Sunset Moth",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Rare",
+     "needed": 5,
+     "items": [
+      {
+       "id": "jewel-beetle",
+       "name": "Jewel Beetle",
+       "note": ""
+      },
+      {
+       "id": "lightning-dragonfly",
+       "name": "Lightning Dragonfly",
+       "note": ""
+      },
+      {
+       "id": "magma-beetle",
+       "name": "Magma Beetle",
+       "note": ""
+      },
+      {
+       "id": "mistmoth",
+       "name": "Mistmoth",
+       "note": ""
+      },
+      {
+       "id": "orchid-mantis",
+       "name": "Orchid Mantis",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Legendary",
+     "needed": 5,
+     "items": [
+      {
+       "id": "fairy-bee",
+       "name": "Fairy Bee",
+       "note": ""
+      },
+      {
+       "id": "flower-crown-beetle",
+       "name": "Flower Crown Beetle",
+       "note": ""
+      },
+      {
+       "id": "snowball-beetle",
+       "name": "Snowball Beetle",
+       "note": ""
+      },
+      {
+       "id": "speedy-snail",
+       "name": "Speedy Snail",
+       "note": ""
+      },
+      {
+       "id": "strobe-firefly",
+       "name": "Strobe Firefly",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Upper Mines",
+     "needed": 5,
+     "items": [
+      {
+       "id": "copper-nugget-beetle",
+       "name": "Copper Nugget Beetle",
+       "note": ""
+      },
+      {
+       "id": "lantern-moth",
+       "name": "Lantern Moth",
+       "note": ""
+      },
+      {
+       "id": "mine-cricket",
+       "name": "Mine Cricket",
+       "note": ""
+      },
+      {
+       "id": "tunnel-millipede",
+       "name": "Tunnel Millipede",
+       "note": ""
+      },
+      {
+       "id": "worm",
+       "name": "Worm",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Tide Caverns",
+     "needed": 5,
+     "items": [
+      {
+       "id": "coral-mantis",
+       "name": "Coral Mantis",
+       "note": ""
+      },
+      {
+       "id": "hermit-snail",
+       "name": "Hermit Snail",
+       "note": ""
+      },
+      {
+       "id": "puddle-spider",
+       "name": "Puddle Spider",
+       "note": ""
+      },
+      {
+       "id": "sea-scarab",
+       "name": "Sea Scarab",
+       "note": ""
+      },
+      {
+       "id": "waterfly",
+       "name": "Waterfly",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Deep Earth",
+     "needed": 5,
+     "items": [
+      {
+       "id": "crystal-wing-moth",
+       "name": "Crystal Wing Moth",
+       "note": ""
+      },
+      {
+       "id": "crystalline-cricket",
+       "name": "Crystalline Cricket",
+       "note": ""
+      },
+      {
+       "id": "deep-earthworm",
+       "name": "Deep Earthworm",
+       "note": ""
+      },
+      {
+       "id": "gem-shard-caterpillar",
+       "name": "Gem Shard Caterpillar",
+       "note": ""
+      },
+      {
+       "id": "rock-roach",
+       "name": "Rock Roach",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Lava Caves",
+     "needed": 5,
+     "items": [
+      {
+       "id": "fire-wasp",
+       "name": "Fire Wasp",
+       "note": ""
+      },
+      {
+       "id": "cooktop-beetle",
+       "name": "Cooktop Beetle",
+       "note": ""
+      },
+      {
+       "id": "lava-snail",
+       "name": "Lava Snail",
+       "note": ""
+      },
+      {
+       "id": "smoke-moth",
+       "name": "Smoke Moth",
+       "note": ""
+      },
+      {
+       "id": "diamond-beetle",
+       "name": "Diamond Beetle",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Ruins",
+     "needed": 5,
+     "items": [
+      {
+       "id": "ancient-firefly",
+       "name": "Ancient Firefly",
+       "note": ""
+      },
+      {
+       "id": "giant-worm",
+       "name": "Giant Worm",
+       "note": ""
+      },
+      {
+       "id": "hidden-beetle",
+       "name": "Hidden Beetle",
+       "note": ""
+      },
+      {
+       "id": "parchment-moth",
+       "name": "Parchment Moth",
+       "note": ""
+      },
+      {
+       "id": "void-snail",
+       "name": "Void Snail",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Grass",
+     "needed": 5,
+     "items": [
+      {
+       "id": "grasshopper",
+       "name": "Grasshopper",
+       "note": ""
+      },
+      {
+       "id": "icehopper",
+       "name": "Icehopper",
+       "note": ""
+      },
+      {
+       "id": "leafhopper",
+       "name": "Leafhopper",
+       "note": ""
+      },
+      {
+       "id": "petalhopper",
+       "name": "Petalhopper",
+       "note": ""
+      },
+      {
+       "id": "strawhopper",
+       "name": "Strawhopper",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Beach",
+     "needed": 5,
+     "items": [
+      {
+       "id": "beach-hopper",
+       "name": "Beach Hopper",
+       "note": ""
+      },
+      {
+       "id": "hermit-crab",
+       "name": "Hermit Crab",
+       "note": ""
+      },
+      {
+       "id": "relic-crab",
+       "name": "Relic Crab",
+       "note": ""
+      },
+      {
+       "id": "surf-beetle",
+       "name": "Surf Beetle",
+       "note": ""
+      },
+      {
+       "id": "waterbug",
+       "name": "Waterbug",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Deep Woods",
+     "needed": 5,
+     "items": [
+      {
+       "id": "windleaf-butterfly",
+       "name": "Windleaf Butterfly",
+       "note": ""
+      },
+      {
+       "id": "mote-firefly",
+       "name": "Mote Firefly",
+       "note": ""
+      },
+      {
+       "id": "loam-caterpillar",
+       "name": "Loam Caterpillar",
+       "note": ""
+      },
+      {
+       "id": "dragon-horn-beetle",
+       "name": "Dragon Horn Beetle",
+       "note": ""
+      },
+      {
+       "id": "singing-katydid",
+       "name": "Singing Katydid",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Honey",
+     "needed": 5,
+     "items": [
+      {
+       "id": "honey",
+       "name": "Honey",
+       "note": ""
+      },
+      {
+       "id": "premium-honey",
+       "name": "Premium Honey",
+       "note": ""
+      },
+      {
+       "id": "deluxe-honey",
+       "name": "Deluxe Honey",
+       "note": ""
+      },
+      {
+       "id": "legendary-honey",
+       "name": "Legendary Honey",
+       "note": ""
+      },
+      {
+       "id": "honeycomb",
+       "name": "Honeycomb",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Terrarium",
+     "needed": 5,
+     "items": [
+      {
+       "id": "uncommon-bug-pheromones",
+       "name": "Uncommon Bug Pheromones",
+       "note": ""
+      },
+      {
+       "id": "rare-bug-pheromones",
+       "name": "Rare Bug Pheromones",
+       "note": ""
+      },
+      {
+       "id": "legendary-bug-pheromones",
+       "name": "Legendary Bug Pheromones",
+       "note": ""
+      },
+      {
+       "id": "uncommon-fish-bait",
+       "name": "Uncommon Fish Bait",
+       "note": ""
+      },
+      {
+       "id": "rare-fish-bait",
+       "name": "Rare Fish Bait",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fish",
+   "name": "Fish Wing",
+   "about": "Donate every set to the museum",
+   "kind": "bundles",
+   "groupWord": "sets",
+   "achievement": "Celebrated Curator",
+   "groups": [
+    {
+     "name": "Multi-Season Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "koi",
+       "name": "Koi",
+       "note": ""
+      },
+      {
+       "id": "pike",
+       "name": "Pike",
+       "note": ""
+      },
+      {
+       "id": "pollock",
+       "name": "Pollock",
+       "note": ""
+      },
+      {
+       "id": "smallmouth-bass",
+       "name": "Smallmouth Bass",
+       "note": ""
+      },
+      {
+       "id": "trout",
+       "name": "Trout",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Spring River Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "blue-gill",
+       "name": "Blue Gill",
+       "note": ""
+      },
+      {
+       "id": "carp",
+       "name": "Carp",
+       "note": ""
+      },
+      {
+       "id": "chub",
+       "name": "Chub",
+       "note": ""
+      },
+      {
+       "id": "paddlefish",
+       "name": "Paddlefish",
+       "note": ""
+      },
+      {
+       "id": "walleye",
+       "name": "Walleye",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Spring Pond Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "angel-fish",
+       "name": "Angel Fish",
+       "note": ""
+      },
+      {
+       "id": "barb",
+       "name": "Barb",
+       "note": ""
+      },
+      {
+       "id": "brown-trout",
+       "name": "Brown Trout",
+       "note": ""
+      },
+      {
+       "id": "crucian-carp",
+       "name": "Crucian Carp",
+       "note": ""
+      },
+      {
+       "id": "goldfish",
+       "name": "Goldfish",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Spring Ocean Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "anchovy",
+       "name": "Anchovy",
+       "note": ""
+      },
+      {
+       "id": "lobster",
+       "name": "Lobster",
+       "note": ""
+      },
+      {
+       "id": "mackerel",
+       "name": "Mackerel",
+       "note": ""
+      },
+      {
+       "id": "ocean-sunfish",
+       "name": "Ocean Sunfish",
+       "note": ""
+      },
+      {
+       "id": "shrimp",
+       "name": "Shrimp",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Summer River Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "bream",
+       "name": "Bream",
+       "note": ""
+      },
+      {
+       "id": "loach",
+       "name": "Loach",
+       "note": ""
+      },
+      {
+       "id": "minnow",
+       "name": "Minnow",
+       "note": ""
+      },
+      {
+       "id": "sweetfish",
+       "name": "Sweetfish",
+       "note": ""
+      },
+      {
+       "id": "tarpon",
+       "name": "Tarpon",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Summer Pond Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "brown-bullhead",
+       "name": "Brown Bullhead",
+       "note": ""
+      },
+      {
+       "id": "giant-koi",
+       "name": "Giant Koi",
+       "note": ""
+      },
+      {
+       "id": "golden-shiner",
+       "name": "Golden Shiner",
+       "note": ""
+      },
+      {
+       "id": "lake-chub",
+       "name": "Lake Chub",
+       "note": ""
+      },
+      {
+       "id": "sauger",
+       "name": "Sauger",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Summer Ocean Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "char",
+       "name": "Char",
+       "note": ""
+      },
+      {
+       "id": "crab",
+       "name": "Crab",
+       "note": ""
+      },
+      {
+       "id": "dart",
+       "name": "Dart",
+       "note": ""
+      },
+      {
+       "id": "grouper",
+       "name": "Grouper",
+       "note": ""
+      },
+      {
+       "id": "stingray",
+       "name": "Stingray",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fall River Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "grayling",
+       "name": "Grayling",
+       "note": ""
+      },
+      {
+       "id": "lamprey",
+       "name": "Lamprey",
+       "note": ""
+      },
+      {
+       "id": "perch",
+       "name": "Perch",
+       "note": ""
+      },
+      {
+       "id": "razorback",
+       "name": "Razorback",
+       "note": ""
+      },
+      {
+       "id": "shad",
+       "name": "Shad",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fall Pond Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "bluefish",
+       "name": "Bluefish",
+       "note": ""
+      },
+      {
+       "id": "killifish",
+       "name": "Killifish",
+       "note": ""
+      },
+      {
+       "id": "rainbow-trout",
+       "name": "Rainbow Trout",
+       "note": ""
+      },
+      {
+       "id": "striped-bass",
+       "name": "Striped Bass",
+       "note": ""
+      },
+      {
+       "id": "white-perch",
+       "name": "White Perch",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fall Ocean Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "butterfish",
+       "name": "Butterfish",
+       "note": ""
+      },
+      {
+       "id": "halibut",
+       "name": "Halibut",
+       "note": ""
+      },
+      {
+       "id": "mullet",
+       "name": "Mullet",
+       "note": ""
+      },
+      {
+       "id": "saury",
+       "name": "Saury",
+       "note": ""
+      },
+      {
+       "id": "shark",
+       "name": "Shark",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Winter River Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "bowfish",
+       "name": "Bowfish",
+       "note": ""
+      },
+      {
+       "id": "dace",
+       "name": "Dace",
+       "note": ""
+      },
+      {
+       "id": "freshwater-eel",
+       "name": "Freshwater Eel",
+       "note": ""
+      },
+      {
+       "id": "herring",
+       "name": "Herring",
+       "note": ""
+      },
+      {
+       "id": "shadow-bass",
+       "name": "Shadow Bass",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Winter Pond Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "alligator-gar",
+       "name": "Alligator Gar",
+       "note": ""
+      },
+      {
+       "id": "burbot",
+       "name": "Burbot",
+       "note": ""
+      },
+      {
+       "id": "flathead-catfish",
+       "name": "Flathead Catfish",
+       "note": ""
+      },
+      {
+       "id": "giant-tilapia",
+       "name": "Giant Tilapia",
+       "note": ""
+      },
+      {
+       "id": "tilapia",
+       "name": "Tilapia",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Winter Ocean Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "horse-mackerel",
+       "name": "Horse Mackerel",
+       "note": ""
+      },
+      {
+       "id": "king-crab",
+       "name": "King Crab",
+       "note": ""
+      },
+      {
+       "id": "oarfish",
+       "name": "Oarfish",
+       "note": ""
+      },
+      {
+       "id": "sand-lance",
+       "name": "Sand Lance",
+       "note": ""
+      },
+      {
+       "id": "sea-bass",
+       "name": "Sea Bass",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fish Bait",
+     "needed": 5,
+     "items": [
+      {
+       "id": "massive-minnow",
+       "name": "Massive Minnow",
+       "note": ""
+      },
+      {
+       "id": "copper-rockfish",
+       "name": "Copper Rockfish",
+       "note": ""
+      },
+      {
+       "id": "iron-fish",
+       "name": "Iron Fish",
+       "note": ""
+      },
+      {
+       "id": "silver-squid",
+       "name": "Silver Squid",
+       "note": ""
+      },
+      {
+       "id": "golden-eel",
+       "name": "Golden Eel",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fish Trap",
+     "needed": 5,
+     "items": [
+      {
+       "id": "blue-crab",
+       "name": "Blue Crab",
+       "note": ""
+      },
+      {
+       "id": "sea-urchin",
+       "name": "Sea Urchin",
+       "note": ""
+      },
+      {
+       "id": "bait-thief",
+       "name": "Bait Thief",
+       "note": ""
+      },
+      {
+       "id": "hake",
+       "name": "Hake",
+       "note": ""
+      },
+      {
+       "id": "amberjack",
+       "name": "Amberjack",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Deep Woods Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "sunny",
+       "name": "Sunny",
+       "note": ""
+      },
+      {
+       "id": "forest-perch",
+       "name": "Forest Perch",
+       "note": ""
+      },
+      {
+       "id": "silver-redhorse",
+       "name": "Silver Redhorse",
+       "note": ""
+      },
+      {
+       "id": "lake-trout",
+       "name": "Lake Trout",
+       "note": ""
+      },
+      {
+       "id": "muskie",
+       "name": "Muskie",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Upper Mines Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "cave-eel",
+       "name": "Cave Eel",
+       "note": ""
+      },
+      {
+       "id": "cave-shark",
+       "name": "Cave Shark",
+       "note": ""
+      },
+      {
+       "id": "cave-shrimp",
+       "name": "Cave Shrimp",
+       "note": ""
+      },
+      {
+       "id": "rock-guppy",
+       "name": "Rock Guppy",
+       "note": ""
+      },
+      {
+       "id": "stone-loach",
+       "name": "Stone Loach",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Tide Caverns Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "archerfish",
+       "name": "Archerfish",
+       "note": ""
+      },
+      {
+       "id": "mini-whale-shark",
+       "name": "Mini-Whale Shark",
+       "note": ""
+      },
+      {
+       "id": "sapphire-betta",
+       "name": "Sapphire Betta",
+       "note": ""
+      },
+      {
+       "id": "transparent-jellyfish",
+       "name": "Transparent Jellyfish",
+       "note": ""
+      },
+      {
+       "id": "water-balloon-fish",
+       "name": "Water Balloon Fish",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Deep Earth Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "earth-eel",
+       "name": "Earth Eel",
+       "note": ""
+      },
+      {
+       "id": "emerald-horned-charger",
+       "name": "Emerald-horned Charger",
+       "note": ""
+      },
+      {
+       "id": "pebble-minnow",
+       "name": "Pebble Minnow",
+       "note": ""
+      },
+      {
+       "id": "rockbiter",
+       "name": "Rockbiter",
+       "note": ""
+      },
+      {
+       "id": "shardfin",
+       "name": "Shardfin",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Lava Caves Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "armored-bass",
+       "name": "Armored Bass",
+       "note": ""
+      },
+      {
+       "id": "candelabra-seadragon",
+       "name": "Candelabra Seadragon",
+       "note": ""
+      },
+      {
+       "id": "firesail-fish",
+       "name": "Firesail Fish",
+       "note": ""
+      },
+      {
+       "id": "lava-piranha",
+       "name": "Lava Piranha",
+       "note": ""
+      },
+      {
+       "id": "sulfur-crab",
+       "name": "Sulfur Crab",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Ruins Fish",
+     "needed": 5,
+     "items": [
+      {
+       "id": "winged-shrimp",
+       "name": "Winged Shrimp",
+       "note": ""
+      },
+      {
+       "id": "gazer",
+       "name": "Gazer",
+       "note": ""
+      },
+      {
+       "id": "luminescent-crab",
+       "name": "Luminescent Crab",
+       "note": ""
+      },
+      {
+       "id": "giant-jellyfish",
+       "name": "Giant Jellyfish",
+       "note": ""
+      },
+      {
+       "id": "coelacanth",
+       "name": "Coelacanth",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Legendary Fish",
+     "needed": 4,
+     "items": [
+      {
+       "id": "cherry-fish",
+       "name": "Cherry Fish",
+       "note": ""
+      },
+      {
+       "id": "leaf-fish",
+       "name": "Leaf Fish",
+       "note": ""
+      },
+      {
+       "id": "lightning-fish",
+       "name": "Lightning Fish",
+       "note": ""
+      },
+      {
+       "id": "snow-fish",
+       "name": "Snow Fish",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

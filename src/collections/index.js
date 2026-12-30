@@ -6,7 +6,7 @@ import { demoCollections } from "./demo";
 //
 // A game's file: { game, source (where the lists came from, credited under them), maps (ARK maps, Dreamlight Valley expansions: see shownLists), lists }
 // A list: { id, name, about, achievement (the one for finishing it), found (also track found before donating), foundLabel,
-//   kind ("bundles"), groups: [{ name, section, needed, maps, items: [{ id, name, note, points, maps, ascendedOnly }] }] }
+//   kind ("bundles"), groupWord (what a card is called when it isn't a bundle: Fields of Mistria's "sets"), groups: [{ name, section, needed, maps, items: [{ id, name, note, points, maps, ascendedOnly }] }] }
 const matchesGame = (appIds, title) => (game) => appIds.includes(Number(game.steamAppId)) || title.test(game.title);
 
 const catalogs = [
@@ -44,6 +44,29 @@ const catalogs = [
         // Not Hades II, which has its own keepsakes and weapons
         matches: matchesGame([1145360], /^hades$/i),
         load: () => import("./hades.json").then((file) => file.default)
+    },
+    {
+        // Not on Steam: it matches a Nintendo game by its title
+        matches: matchesGame([], /animal crossing:? new horizons/i),
+        load: () => import("./animal-crossing-new-horizons.json").then((file) => file.default)
+    },
+    {
+        matches: matchesGame([2142790], /^fields of mistria/i),
+        load: () => import("./fields-of-mistria.json").then((file) => file.default)
+    },
+    {
+        // Not Slime Rancher 2, which has its own Slimepedia
+        matches: matchesGame([433340], /^slime rancher$/i),
+        load: () => import("./slime-rancher.json").then((file) => file.default)
+    },
+    {
+        // Not Below Zero, which has its own databank
+        matches: matchesGame([264710], /^subnautica$/i),
+        load: () => import("./subnautica.json").then((file) => file.default)
+    },
+    {
+        matches: matchesGame([1868140], /^dave the diver/i),
+        load: () => import("./dave-the-diver.json").then((file) => file.default)
     },
     // The demo's made-up games
     ...Object.entries(demoCollections).map(([gameId, catalog]) => ({
@@ -117,7 +140,8 @@ export function earnedAchievement(list, game) {
     }
 
     return game.achievements?.find((achievement) => achievement.earned
-        && achievement.name === list.achievement
+        // Trimmed, since a few of Steam's names end in a space (Fields of Mistria's "Celebrated Curator ")
+        && achievement.name?.trim() === list.achievement
         && (!game.playthroughStarted || (achievement.earnedDate && achievement.earnedDate > game.playthroughStarted)));
 }
 

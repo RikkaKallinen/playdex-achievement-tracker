@@ -1,0 +1,1457 @@
+{
+ "game": "Subnautica",
+ "source": "https://subnautica.fandom.com/wiki/Databank_(Subnautica)",
+ "lists": [
+  {
+   "id": "lifeforms",
+   "name": "Lifeforms",
+   "about": "Scan every creature and plant",
+   "groups": [
+    {
+     "name": "Coral",
+     "items": [
+      {
+       "id": "brain-coral",
+       "name": "Brain Coral",
+       "note": ""
+      },
+      {
+       "id": "coral-shell-plate",
+       "name": "Coral Shell Plate",
+       "note": ""
+      },
+      {
+       "id": "earthen-coral-tubes",
+       "name": "Earthen Coral Tubes",
+       "note": ""
+      },
+      {
+       "id": "giant-coral-tubes",
+       "name": "Giant Coral Tubes",
+       "note": ""
+      },
+      {
+       "id": "pyrocoral",
+       "name": "Pyrocoral",
+       "note": ""
+      },
+      {
+       "id": "table-coral",
+       "name": "Table Coral",
+       "note": ""
+      },
+      {
+       "id": "tree-mushroom",
+       "name": "Tree Mushroom",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Carnivores",
+     "items": [
+      {
+       "id": "ampeel",
+       "name": "Ampeel",
+       "note": ""
+      },
+      {
+       "id": "biter",
+       "name": "Biter",
+       "note": ""
+      },
+      {
+       "id": "blighter",
+       "name": "Blighter",
+       "note": ""
+      },
+      {
+       "id": "boneshark",
+       "name": "Boneshark",
+       "note": ""
+      },
+      {
+       "id": "crabsnake",
+       "name": "Crabsnake",
+       "note": ""
+      },
+      {
+       "id": "crabsquid",
+       "name": "Crabsquid",
+       "note": ""
+      },
+      {
+       "id": "crashfish",
+       "name": "Crashfish",
+       "note": ""
+      },
+      {
+       "id": "lava-lizard",
+       "name": "Lava Lizard",
+       "note": ""
+      },
+      {
+       "id": "mesmer",
+       "name": "Mesmer",
+       "note": ""
+      },
+      {
+       "id": "river-prowler",
+       "name": "River Prowler",
+       "note": ""
+      },
+      {
+       "id": "sand-shark",
+       "name": "Sand Shark",
+       "note": ""
+      },
+      {
+       "id": "stalker",
+       "name": "Stalker",
+       "note": ""
+      },
+      {
+       "id": "stalker-teeth",
+       "name": "Stalker Teeth",
+       "note": ""
+      },
+      {
+       "id": "warper",
+       "name": "Warper",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Deceased",
+     "items": [
+      {
+       "id": "ancient-fossilized-skeleton",
+       "name": "Ancient Fossilized Skeleton",
+       "note": ""
+      },
+      {
+       "id": "gargantuan-fossil",
+       "name": "Gargantuan Fossil",
+       "note": "Scan Skeletal Remains"
+      },
+      {
+       "id": "mixed-leviathan-fossils",
+       "name": "Mixed Leviathan Fossils",
+       "note": "Scan Alien Bone Specimen Case in Lost River Laboratory Cache"
+      },
+      {
+       "id": "reaper-leviathan-skeleton",
+       "name": "Reaper Leviathan Skeleton",
+       "note": "Scan Reaper Leviathan Skeletal Remains"
+      },
+      {
+       "id": "remains-of-research-specimen",
+       "name": "Remains of Research Specimen",
+       "note": "Scan Skeletal Remains in Disease Research Facility"
+      },
+      {
+       "id": "rib-cage-samples",
+       "name": "Rib Cage Samples",
+       "note": "Scan Rib Cage in Disease Research Facility"
+      },
+      {
+       "id": "sea-dragon-leviathan-skeleton",
+       "name": "Sea Dragon Leviathan Skeleton",
+       "note": "Scan Sea Dragon Leviathan Skeletal Remains"
+      }
+     ]
+    },
+    {
+     "name": "Herbivores - Large",
+     "items": [
+      {
+       "id": "crimson-ray",
+       "name": "Crimson Ray",
+       "note": ""
+      },
+      {
+       "id": "cuddlefish",
+       "name": "Cuddlefish",
+       "note": ""
+      },
+      {
+       "id": "gasopod",
+       "name": "Gasopod",
+       "note": ""
+      },
+      {
+       "id": "ghostray",
+       "name": "Ghostray",
+       "note": ""
+      },
+      {
+       "id": "jellyray",
+       "name": "Jellyray",
+       "note": ""
+      },
+      {
+       "id": "rabbit-ray",
+       "name": "Rabbit Ray",
+       "note": ""
+      },
+      {
+       "id": "skyray",
+       "name": "Skyray",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Herbivores - Small",
+     "items": [
+      {
+       "id": "bladderfish",
+       "name": "Bladderfish",
+       "note": ""
+      },
+      {
+       "id": "boomerang",
+       "name": "Boomerang",
+       "note": ""
+      },
+      {
+       "id": "eyeye",
+       "name": "Eyeye",
+       "note": ""
+      },
+      {
+       "id": "garryfish",
+       "name": "Garryfish",
+       "note": ""
+      },
+      {
+       "id": "holefish",
+       "name": "Holefish",
+       "note": ""
+      },
+      {
+       "id": "hoopfish",
+       "name": "Hoopfish",
+       "note": ""
+      },
+      {
+       "id": "hoverfish",
+       "name": "Hoverfish",
+       "note": ""
+      },
+      {
+       "id": "magmarang",
+       "name": "Magmarang",
+       "note": ""
+      },
+      {
+       "id": "oculus",
+       "name": "Oculus",
+       "note": ""
+      },
+      {
+       "id": "peeper",
+       "name": "Peeper",
+       "note": ""
+      },
+      {
+       "id": "red-eyeye",
+       "name": "Red Eyeye",
+       "note": ""
+      },
+      {
+       "id": "reginald",
+       "name": "Reginald",
+       "note": ""
+      },
+      {
+       "id": "spadefish",
+       "name": "Spadefish",
+       "note": ""
+      },
+      {
+       "id": "spinefish",
+       "name": "Spinefish",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Leviathans",
+     "items": [
+      {
+       "id": "ghost-leviathan",
+       "name": "Ghost Leviathan",
+       "note": ""
+      },
+      {
+       "id": "ghost-leviathan-juvenile",
+       "name": "Ghost Leviathan Juvenile",
+       "note": ""
+      },
+      {
+       "id": "reaper-leviathan",
+       "name": "Reaper Leviathan",
+       "note": ""
+      },
+      {
+       "id": "reefback-leviathan",
+       "name": "Reefback Leviathan",
+       "note": ""
+      },
+      {
+       "id": "sea-dragon-leviathan",
+       "name": "Sea Dragon Leviathan",
+       "note": ""
+      },
+      {
+       "id": "sea-emperor-juvenile",
+       "name": "Sea Emperor Juvenile",
+       "note": ""
+      },
+      {
+       "id": "sea-treader-leviathan",
+       "name": "Sea Treader Leviathan",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Scavengers & Parasites",
+     "items": [
+      {
+       "id": "amoeboid",
+       "name": "Amoeboid",
+       "note": ""
+      },
+      {
+       "id": "ancient-floater",
+       "name": "Ancient Floater",
+       "note": ""
+      },
+      {
+       "id": "bleeder",
+       "name": "Bleeder",
+       "note": ""
+      },
+      {
+       "id": "blood-crawler",
+       "name": "Blood Crawler",
+       "note": ""
+      },
+      {
+       "id": "cave-crawler",
+       "name": "Cave Crawler",
+       "note": ""
+      },
+      {
+       "id": "floater",
+       "name": "Floater",
+       "note": ""
+      },
+      {
+       "id": "lava-larva",
+       "name": "Lava Larva",
+       "note": ""
+      },
+      {
+       "id": "rockgrub",
+       "name": "Rockgrub",
+       "note": ""
+      },
+      {
+       "id": "shuttlebug",
+       "name": "Shuttlebug",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Flora: Exploitable",
+     "items": [
+      {
+       "id": "acid-mushroom",
+       "name": "Acid Mushroom",
+       "note": ""
+      },
+      {
+       "id": "bloodroot",
+       "name": "Bloodroot",
+       "note": ""
+      },
+      {
+       "id": "bloodvine",
+       "name": "Bloodvine",
+       "note": ""
+      },
+      {
+       "id": "bulbo-tree",
+       "name": "Bulbo Tree",
+       "note": ""
+      },
+      {
+       "id": "chinese-potato-plant",
+       "name": "Chinese Potato Plant",
+       "note": ""
+      },
+      {
+       "id": "creepvine",
+       "name": "Creepvine",
+       "note": ""
+      },
+      {
+       "id": "creepvine-seeds",
+       "name": "Creepvine Seeds",
+       "note": "Scan Creepvine Seed Cluster"
+      },
+      {
+       "id": "deep-shroom",
+       "name": "Deep Shroom",
+       "note": ""
+      },
+      {
+       "id": "gel-sack",
+       "name": "Gel Sack",
+       "note": ""
+      },
+      {
+       "id": "lantern-tree",
+       "name": "Lantern Tree",
+       "note": ""
+      },
+      {
+       "id": "marblemelon-plant",
+       "name": "Marblemelon Plant",
+       "note": ""
+      },
+      {
+       "id": "sulfur-plant",
+       "name": "Sulfur Plant",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Flora: Land",
+     "items": [
+      {
+       "id": "fern-palm",
+       "name": "Fern Palm",
+       "note": ""
+      },
+      {
+       "id": "grub-basket",
+       "name": "Grub Basket",
+       "note": ""
+      },
+      {
+       "id": "jaffa-cup",
+       "name": "Jaffa Cup",
+       "note": ""
+      },
+      {
+       "id": "ming-plant",
+       "name": "Ming Plant",
+       "note": ""
+      },
+      {
+       "id": "pink-cap",
+       "name": "Pink Cap",
+       "note": ""
+      },
+      {
+       "id": "speckled-rattler",
+       "name": "Speckled Rattler",
+       "note": ""
+      },
+      {
+       "id": "voxel-shrub",
+       "name": "Voxel Shrub",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Flora: Sea",
+     "items": [
+      {
+       "id": "anchor-pods",
+       "name": "Anchor Pods",
+       "note": ""
+      },
+      {
+       "id": "blue-palm",
+       "name": "Blue Palm",
+       "note": ""
+      },
+      {
+       "id": "brine-lily",
+       "name": "Brine Lily",
+       "note": ""
+      },
+      {
+       "id": "bulb-bush",
+       "name": "Bulb Bush",
+       "note": ""
+      },
+      {
+       "id": "cave-bush",
+       "name": "Cave Bush",
+       "note": ""
+      },
+      {
+       "id": "crab-claw-kelp",
+       "name": "Crab Claw Kelp",
+       "note": ""
+      },
+      {
+       "id": "drooping-stingers",
+       "name": "Drooping Stingers",
+       "note": ""
+      },
+      {
+       "id": "eye-stalk",
+       "name": "Eye Stalk",
+       "note": ""
+      },
+      {
+       "id": "furled-papyrus",
+       "name": "Furled Papyrus",
+       "note": ""
+      },
+      {
+       "id": "gabe-s-feather",
+       "name": "Gabe's Feather",
+       "note": ""
+      },
+      {
+       "id": "ghost-weed",
+       "name": "Ghost Weed",
+       "note": ""
+      },
+      {
+       "id": "giant-bulb-bush",
+       "name": "Giant Bulb Bush",
+       "note": ""
+      },
+      {
+       "id": "giant-cove-tree",
+       "name": "Giant Cove Tree",
+       "note": ""
+      },
+      {
+       "id": "jellyshroom",
+       "name": "Jellyshroom",
+       "note": ""
+      },
+      {
+       "id": "membrain-tree",
+       "name": "Membrain Tree",
+       "note": ""
+      },
+      {
+       "id": "pygmy-fan",
+       "name": "Pygmy Fan",
+       "note": "Scan Pygmy Fan or Pygmy Fan Cluster"
+      },
+      {
+       "id": "redwort",
+       "name": "Redwort",
+       "note": ""
+      },
+      {
+       "id": "regress-shell",
+       "name": "Regress Shell",
+       "note": ""
+      },
+      {
+       "id": "rouge-cradle",
+       "name": "Rouge Cradle",
+       "note": ""
+      },
+      {
+       "id": "sea-crown",
+       "name": "Sea Crown",
+       "note": ""
+      },
+      {
+       "id": "spiked-horn-grass",
+       "name": "Spiked Horn Grass",
+       "note": ""
+      },
+      {
+       "id": "spotted-dockleaf",
+       "name": "Spotted Dockleaf",
+       "note": ""
+      },
+      {
+       "id": "tiger-plant",
+       "name": "Tiger Plant",
+       "note": ""
+      },
+      {
+       "id": "tree-leech",
+       "name": "Tree Leech",
+       "note": ""
+      },
+      {
+       "id": "veined-nettle",
+       "name": "Veined Nettle",
+       "note": ""
+      },
+      {
+       "id": "violet-beau",
+       "name": "Violet Beau",
+       "note": ""
+      },
+      {
+       "id": "writhing-weed",
+       "name": "Writhing Weed",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blueprints",
+   "name": "Blueprints",
+   "about": "Unlock every blueprint",
+   "groups": [
+    {
+     "name": "Equipment",
+     "items": [
+      {
+       "id": "air-pumps",
+       "name": "Air Pumps",
+       "note": "Unlocked by default"
+      },
+      {
+       "id": "creature-decoy",
+       "name": "Creature Decoy",
+       "note": "Unlock Creature Decoy Blueprint"
+      },
+      {
+       "id": "handheld-scanner",
+       "name": "Handheld Scanner",
+       "note": "Unlocked by default"
+      },
+      {
+       "id": "laser-cutter",
+       "name": "Laser Cutter",
+       "note": ""
+      },
+      {
+       "id": "light-stick",
+       "name": "Light Stick",
+       "note": "Scan Light Stick Fragments"
+      },
+      {
+       "id": "propulsion-cannon",
+       "name": "Propulsion Cannon",
+       "note": "Scan Propulsion Cannon Fragments"
+      },
+      {
+       "id": "radiation-suit",
+       "name": "Radiation Suit",
+       "note": "Unlock Radiation Suit Blueprint"
+      },
+      {
+       "id": "reinforced-dive-suit",
+       "name": "Reinforced Dive Suit",
+       "note": "Unlock Reinforced Dive Suit Blueprint"
+      },
+      {
+       "id": "repair-tool",
+       "name": "Repair Tool",
+       "note": "Unlocked by default"
+      },
+      {
+       "id": "repulsion-cannon",
+       "name": "Repulsion Cannon",
+       "note": "Unlock Repulsion Cannon Blueprint"
+      },
+      {
+       "id": "stasis-rifle",
+       "name": "Stasis Rifle",
+       "note": "Scan Stasis Rifle Fragments"
+      },
+      {
+       "id": "water-filtration-suit",
+       "name": "Water Filtration Suit",
+       "note": "Unlock Water Filtration Suit Blueprint"
+      },
+      {
+       "id": "time-capsule",
+       "name": "Time Capsule",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Habitat Installations",
+     "items": [
+      {
+       "id": "alien-containment",
+       "name": "Alien Containment",
+       "note": "Unlock Blueprint or Scan Alien Containment"
+      },
+      {
+       "id": "aquarium",
+       "name": "Aquarium",
+       "note": "Unlocked by default"
+      },
+      {
+       "id": "bulkhead-door",
+       "name": "Bulkhead Door",
+       "note": "Scan Bulkhead"
+      },
+      {
+       "id": "exterior-growbed",
+       "name": "Exterior Growbed",
+       "note": ""
+      },
+      {
+       "id": "fabricator",
+       "name": "Fabricator",
+       "note": "Unlocked by default"
+      },
+      {
+       "id": "floodlight",
+       "name": "Floodlight",
+       "note": ""
+      },
+      {
+       "id": "habitat-builder",
+       "name": "Habitat Builder",
+       "note": "Unlocked by default"
+      },
+      {
+       "id": "interior-growbed",
+       "name": "Interior Growbed",
+       "note": ""
+      },
+      {
+       "id": "modification-station",
+       "name": "Modification Station",
+       "note": "Scan Modification Station Fragments"
+      },
+      {
+       "id": "moonpool",
+       "name": "Moonpool",
+       "note": "Scan Moonpool Fragments"
+      },
+      {
+       "id": "planter-pots",
+       "name": "Planter & Pots",
+       "note": "Scan Plant Pots"
+      },
+      {
+       "id": "scanner-room",
+       "name": "Scanner Room",
+       "note": "Scan Scanner Room Fragments"
+      },
+      {
+       "id": "spotlight",
+       "name": "Spotlight",
+       "note": ""
+      },
+      {
+       "id": "water-filtration-machine",
+       "name": "Water Filtration Machine",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Power",
+     "items": [
+      {
+       "id": "bioreactor",
+       "name": "Bioreactor",
+       "note": "Scan Bioreactor Fragments"
+      },
+      {
+       "id": "nuclear-reactor",
+       "name": "Nuclear Reactor",
+       "note": "Scan Nuclear Reactor Fragments"
+      },
+      {
+       "id": "solar-panel",
+       "name": "Solar Panel",
+       "note": "Unlocked by default"
+      },
+      {
+       "id": "thermal-plant",
+       "name": "Thermal Plant",
+       "note": "Scan Thermal Plant Fragments"
+      }
+     ]
+    },
+    {
+     "name": "Vehicles",
+     "items": [
+      {
+       "id": "cyclops",
+       "name": "Cyclops",
+       "note": "Scan Cyclops Fragments"
+      },
+      {
+       "id": "mobile-vehicle-bay",
+       "name": "Mobile Vehicle Bay",
+       "note": "Scan Mobile Vehicle Bay Fragments"
+      },
+      {
+       "id": "neptune-escape-rocket",
+       "name": "Neptune Escape Rocket",
+       "note": "Unlock Neptune Escape Rocket Blueprint"
+      },
+      {
+       "id": "prawn-suit-mk-iii",
+       "name": "Prawn Suit (Mk.III)",
+       "note": "Scan Prawn Suit Fragments"
+      },
+      {
+       "id": "seaglide",
+       "name": "Seaglide",
+       "note": "Scan Seaglide Fragments"
+      },
+      {
+       "id": "seamoth",
+       "name": "Seamoth",
+       "note": "Scan Seamoth Fragments"
+      },
+      {
+       "id": "vehicle-upgrade-console",
+       "name": "Vehicle Upgrade Console",
+       "note": "Unlock Vehicle Upgrade Console Blueprint"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data",
+   "name": "Data downloads",
+   "about": "Find every log and data download",
+   "groups": [
+    {
+     "name": "Artifacts",
+     "items": [
+      {
+       "id": "alien-building-block",
+       "name": "Alien Building Block",
+       "note": "Scan Alien Object in Primary Containment Facility"
+      },
+      {
+       "id": "alien-carving",
+       "name": "Alien Carving",
+       "note": "Scan Strange Carving in Primary Containment Facility"
+      },
+      {
+       "id": "alien-rifle",
+       "name": "Alien Rifle",
+       "note": "Scan Alien Rifle in Quarantine Enforcement Platform"
+      },
+      {
+       "id": "alien-statue",
+       "name": "Alien Statue",
+       "note": "Scan Alien Statue in Primary Containment Facility"
+      },
+      {
+       "id": "ancient-earth-blade",
+       "name": "Ancient Earth Blade",
+       "note": "Scan Ancient Blade in Primary Containment Facility"
+      },
+      {
+       "id": "doomsday-device",
+       "name": "Doomsday Device",
+       "note": "Scan Doomsday Device in Quarantine Enforcement Platform"
+      },
+      {
+       "id": "holographic-projector",
+       "name": "Holographic Projector",
+       "note": "Scan Circular Object in Primary Containment Facility"
+      },
+      {
+       "id": "nanobots",
+       "name": "Nanobots",
+       "note": "Scan Empty Case in Primary Containment Facility"
+      },
+      {
+       "id": "organic-matter-particulator",
+       "name": "Organic Matter Particulator",
+       "note": "Scan Unusual Box in Primary Containment Facility"
+      },
+      {
+       "id": "rudimentary-tablet",
+       "name": "Rudimentary Tablet",
+       "note": "Scan Rudimentary Tablet in Primary Containment Facility"
+      },
+      {
+       "id": "tracking-implant",
+       "name": "Tracking Implant",
+       "note": "Scan Crescent Artifact in Primary Containment Facility"
+      },
+      {
+       "id": "translation-device",
+       "name": "Translation Device",
+       "note": "Scan Alien Technology in Primary Containment Facility"
+      }
+     ]
+    },
+    {
+     "name": "Scan Data",
+     "items": [
+      {
+       "id": "alien-arch",
+       "name": "Alien Arch",
+       "note": ""
+      },
+      {
+       "id": "alien-flora-research",
+       "name": "Alien Flora Research",
+       "note": "Scan Alien Flora Specimen Case in Lost River Laboratory Cache"
+      },
+      {
+       "id": "alien-robot",
+       "name": "Alien Robot",
+       "note": ""
+      },
+      {
+       "id": "alien-thermal-plant",
+       "name": "Alien Thermal Plant",
+       "note": "Scan Alien Thermal Plant (The thermal plant, NOT the facility itself)"
+      },
+      {
+       "id": "alien-vent",
+       "name": "Alien Vent",
+       "note": ""
+      },
+      {
+       "id": "aquarium-arch",
+       "name": "Aquarium Arch",
+       "note": "Scan Aquarium Arch inside the Primary Containment Facility's Aquarium"
+      },
+      {
+       "id": "aquarium-pipe-access-point",
+       "name": "Aquarium Pipe Access Point",
+       "note": "Scan Aquarium Pipe Access Point inside the Primary Containment Facility's Aquarium"
+      },
+      {
+       "id": "blue-tablet",
+       "name": "Blue Tablet",
+       "note": ""
+      },
+      {
+       "id": "damaged-anchor-cable",
+       "name": "Damaged Anchor Cable",
+       "note": "Scan Damaged Cable at Disease Research Facility"
+      },
+      {
+       "id": "energy-core",
+       "name": "Energy Core",
+       "note": "Scan Energy Core in Quarantine Enforcement Platform"
+      },
+      {
+       "id": "forcefield-control-terminal",
+       "name": "Forcefield Control Terminal",
+       "note": "Scan Forcefield Control"
+      },
+      {
+       "id": "ion-cube",
+       "name": "Ion Cube",
+       "note": ""
+      },
+      {
+       "id": "ion-cube-fabricator",
+       "name": "Ion Cube Fabricator",
+       "note": ""
+      },
+      {
+       "id": "orange-tablet",
+       "name": "Orange Tablet",
+       "note": ""
+      },
+      {
+       "id": "production-line",
+       "name": "Production Line",
+       "note": "Scan Conveyor System in the Disease Research Facility"
+      },
+      {
+       "id": "purple-tablet",
+       "name": "Purple Tablet",
+       "note": "Scan Purple Tablet or Purple Tablet Fragment"
+      },
+      {
+       "id": "research-equipment",
+       "name": "Research Equipment",
+       "note": "Scan Alien Research Equipment in Lost River Laboratory Cache"
+      },
+      {
+       "id": "research-probes",
+       "name": "Research Probes",
+       "note": "Scan Alien Sensor in Lost River Laboratory Cache"
+      },
+      {
+       "id": "self-warping-quarantine-enforcer-unit",
+       "name": "Self-Warping Quarantine Enforcer Unit",
+       "note": "Scan Warper in the Disease Research Facility"
+      },
+      {
+       "id": "sonic-deterrent",
+       "name": "Sonic Deterrent",
+       "note": "Scan Sonic Deterrent near Primary Containment Facility"
+      },
+      {
+       "id": "warper-parts",
+       "name": "Warper Parts",
+       "note": "Scan Biological Matter in the Disease Research Facility"
+      }
+     ]
+    },
+    {
+     "name": "Terminal Data",
+     "items": [
+      {
+       "id": "alien-biological-history",
+       "name": "Alien Biological History",
+       "note": "Download from Alien Data Terminal in the Dunes Sanctuary"
+      },
+      {
+       "id": "alien-data-terminal",
+       "name": "Alien Data Terminal",
+       "note": "Download from Alien Data Terminal in Quarantine Enforcement Platform's Upper Section"
+      },
+      {
+       "id": "alien-sanctuary-alpha",
+       "name": "Alien Sanctuary Alpha",
+       "note": "Download from Alien Data Terminal in the Deep Sparse Reef Sanctuary"
+      },
+      {
+       "id": "alien-sanctuary-beta",
+       "name": "Alien Sanctuary Beta",
+       "note": "Download from Alien Data Terminal in the Northern Blood Kelp Zone Sanctuary"
+      },
+      {
+       "id": "damage-report",
+       "name": "Damage Report",
+       "note": "Download from Alien Data Terminal in the Disease Research Facility"
+      },
+      {
+       "id": "enforcement-platform-schematic",
+       "name": "Enforcement Platform Schematic",
+       "note": "Download from Alien Data Terminal in Quarantine Enforcement Platform's Upper Section"
+      },
+      {
+       "id": "enzyme-42-project-data",
+       "name": "Enzyme 42 Project Data",
+       "note": "Download from Alien Data Terminal in Primary Containment Facility's Antechamber"
+      },
+      {
+       "id": "fauna-reproductive-data",
+       "name": "Fauna Reproductive Data",
+       "note": "Download from Alien Data Terminal in the Lost River Laboratory Cache"
+      },
+      {
+       "id": "fossil-data",
+       "name": "Fossil Data",
+       "note": "Download from Alien Data Terminal in the Alien Thermal Plant"
+      },
+      {
+       "id": "ion-power-data",
+       "name": "Ion Power Data",
+       "note": "Download from Alien Data Terminal in the Alien Thermal Plant"
+      },
+      {
+       "id": "kharaa-contagion-profile",
+       "name": "Kharaa Contagion Profile",
+       "note": "Download from Alien Data Terminal in the Disease Research Facility"
+      },
+      {
+       "id": "sea-emperor-leviathan-research-data",
+       "name": "Sea Emperor Leviathan Research Data",
+       "note": "Download from Alien Data Terminal in the Primary Containment Facility's Egg Laboratory"
+      },
+      {
+       "id": "specimen-research-data",
+       "name": "Specimen Research Data",
+       "note": "Download from Alien Data Terminal in the Disease Research Facility"
+      },
+      {
+       "id": "ventilation-control",
+       "name": "Ventilation Control",
+       "note": "Download from Alien Data Terminal in the Primary Containment Facility's Pipe Room"
+      }
+     ]
+    },
+    {
+     "name": "Aurora Survivors",
+     "items": [
+      {
+       "id": "aurora-engineering-drone-log",
+       "name": "Aurora Engineering Drone - Log",
+       "note": "Pick up Abandoned PDA in the Aurora"
+      },
+      {
+       "id": "aurora-scanner-room-voice-log",
+       "name": "Aurora Scanner Room Voice Log",
+       "note": "Pick up Abandoned PDA from Northwestern Mushroom Forest Wreck"
+      },
+      {
+       "id": "captain-s-log",
+       "name": "Captain's Log",
+       "note": "Pick up Abandoned PDA in the Aurora"
+      },
+      {
+       "id": "lifepod-12-medical-officer-danby-s-crew-log",
+       "name": "Lifepod 12 Medical Officer Danby's Crew Log",
+       "note": "Pick up Abandoned PDA from Lifepod 12"
+      },
+      {
+       "id": "lifepod-13-emissary-s-voicelog",
+       "name": "Lifepod 13 Emissary's Voicelog",
+       "note": "Pick up Abandoned PDA from Lifepod 13"
+      },
+      {
+       "id": "lifepod-17-crew-log",
+       "name": "Lifepod 17 Crew Log",
+       "note": "Pick up Abandoned PDA from Lifepod 17"
+      },
+      {
+       "id": "lifepod-19-second-officer-keen-s-crew-log",
+       "name": "Lifepod 19 Second Officer Keen's Crew Log",
+       "note": "Pick up Abandoned PDA from Lifepod 19"
+      },
+      {
+       "id": "lifepod-19-second-officer-keen-s-voicelog",
+       "name": "Lifepod 19 Second Officer Keen's Voicelog",
+       "note": "Pick up Abandoned PDA from Lifepod 19"
+      },
+      {
+       "id": "lifepod-2-chief-technical-officer-yu-s-voicelog-t-2min",
+       "name": "Lifepod 2 Chief Technical Officer Yu's Voicelog (T+2min)",
+       "note": "Pick up Abandoned PDA from Lifepod 2"
+      },
+      {
+       "id": "lifepod-3-crew-log",
+       "name": "Lifepod 3 Crew Log",
+       "note": "Pick up Abandoned PDA from Lifepod 3"
+      },
+      {
+       "id": "lifepod-4-crew-log",
+       "name": "Lifepod 4 Crew Log",
+       "note": "Pick up Abandoned PDA from Lifepod 4"
+      },
+      {
+       "id": "lifepod-6-crew-log-1",
+       "name": "Lifepod 6 Crew Log #1",
+       "note": "Pick up Abandoned PDA from Lifepod 6"
+      },
+      {
+       "id": "lifepod-6-crew-log-2",
+       "name": "Lifepod 6 Crew Log #2",
+       "note": "Pick up Abandoned PDA from Lifepod 6"
+      },
+      {
+       "id": "lifepod-7-crew-log",
+       "name": "Lifepod 7 Crew Log",
+       "note": "Pick up Abandoned PDA from Lifepod 7"
+      },
+      {
+       "id": "profitability-projections",
+       "name": "Profitability Projections",
+       "note": "Pick up Abandoned PDA from Dunes Wreck"
+      },
+      {
+       "id": "rendezvous-voicelog",
+       "name": "Rendezvous Voicelog",
+       "note": "Pick up Abandoned PDA on Floating Island"
+      },
+      {
+       "id": "surveillance-log-leisure-deck-b",
+       "name": "Surveillance Log, Leisure Deck B",
+       "note": "Pick up Abandoned PDA from Grand Reef Wreck"
+      }
+     ]
+    },
+    {
+     "name": "Codes & Clues",
+     "items": [
+      {
+       "id": "alien-facility-locations",
+       "name": "Alien Facility Locations",
+       "note": "Obtained by trying to deactivate the Quarantine Enforcement Platform while infected"
+      },
+      {
+       "id": "high-security-terminal-captain-s-quarters",
+       "name": "High Security Terminal - Captain's Quarters",
+       "note": "Receive message from Radio"
+      },
+      {
+       "id": "lifepod-4-transmission-origin",
+       "name": "Lifepod 4 Transmission Origin",
+       "note": "Receive message from Radio"
+      },
+      {
+       "id": "lifepod-6-transmission-origin",
+       "name": "Lifepod 6 Transmission Origin",
+       "note": "Receive message from Radio"
+      },
+      {
+       "id": "lifepod-7-transmission-origin",
+       "name": "Lifepod 7 Transmission Origin",
+       "note": "Receive message from Radio"
+      },
+      {
+       "id": "lab-access",
+       "name": "Lab Access",
+       "note": "Pick up Abandoned PDA in the Aurora"
+      },
+      {
+       "id": "notes-to-self",
+       "name": "Notes to self",
+       "note": "Pick up Abandoned PDA in the Aurora"
+      },
+      {
+       "id": "primary-containment-facility",
+       "name": "Primary Containment Facility",
+       "note": "Download from Alien Data Terminal in the Alien Thermal Plant"
+      },
+      {
+       "id": "sweet-offer",
+       "name": "Sweet Offer",
+       "note": "Pick up Abandoned PDA in the Aurora"
+      }
+     ]
+    },
+    {
+     "name": "Operation Logs",
+     "items": [
+      {
+       "id": "alterra-hq-last-recorded-transmissions",
+       "name": "Alterra HQ - Last Recorded Transmissions",
+       "note": "Download from Data Terminal in the Aurora"
+      },
+      {
+       "id": "aurora-black-box-data",
+       "name": "Aurora Black Box Data",
+       "note": "Download from Data Terminal in the Aurora"
+      },
+      {
+       "id": "drive-core-shielding-breach",
+       "name": "Drive Core Shielding Breach",
+       "note": "Scan Breach"
+      },
+      {
+       "id": "vr-suite-log",
+       "name": "VR Suite Log",
+       "note": "Pick up Abandoned PDA in the Aurora"
+      }
+     ]
+    },
+    {
+     "name": "Alterra Search & Rescue Mission",
+     "items": [
+      {
+       "id": "aurora-auxiliary-mission-orders",
+       "name": "Aurora Auxiliary Mission Orders",
+       "note": "Pick up Abandoned PDA in the Aurora"
+      },
+      {
+       "id": "degasi-crew-manifest-bart-torgal",
+       "name": "Degasi Crew Manifest: Bart Torgal",
+       "note": "Pick up Abandoned PDA from Kelp Forest Wreck"
+      },
+      {
+       "id": "degasi-crew-manifest-marguerit-maida",
+       "name": "Degasi Crew Manifest: Marguerit Maida",
+       "note": "Pick up Abandoned PDA from Grassy Plateaus Wreck"
+      },
+      {
+       "id": "degasi-crew-manifest-paul-torgal",
+       "name": "Degasi Crew Manifest: Paul Torgal",
+       "note": "Pick up Abandoned PDA from Safe Shallows Wreck"
+      }
+     ]
+    },
+    {
+     "name": "Bart Torgal's Logs",
+     "items": [
+      {
+       "id": "bart-torgal-s-log-1-this-world",
+       "name": "Bart Torgal's Log #1 - This World",
+       "note": "Pick up Abandoned PDA in Jellyshroom Cave Degasi Seabase"
+      },
+      {
+       "id": "bart-torgal-s-log-2-stalker-teeth",
+       "name": "Bart Torgal's Log #2 - Stalker Teeth",
+       "note": "Pick up Abandoned PDA in Jellyshroom Cave Degasi Seabase"
+      },
+      {
+       "id": "bart-torgal-s-log-3-return-from-the-deep",
+       "name": "Bart Torgal's Log #3 - Return From the Deep",
+       "note": "Pick up Abandoned PDA in Floating Island Degasi Seabase"
+      }
+     ]
+    },
+    {
+     "name": "Degasi Voice Logs",
+     "items": [
+      {
+       "id": "degasi-voice-log-1-habitation-location",
+       "name": "Degasi Voice Log #1 - Habitation Location",
+       "note": "Pick up Abandoned PDA in Floating Island Degasi Seabase"
+      },
+      {
+       "id": "degasi-voice-log-2-storm",
+       "name": "Degasi Voice Log #2 - Storm!",
+       "note": "Pick up Abandoned PDA in Floating Island Degasi Seabase"
+      },
+      {
+       "id": "degasi-voice-log-3-aftermath",
+       "name": "Degasi Voice Log #3 - Aftermath",
+       "note": "Pick up Abandoned PDA in Floating Island Degasi Seabase"
+      },
+      {
+       "id": "degasi-voice-log-4-curious-discovery",
+       "name": "Degasi Voice Log #4 - Curious Discovery",
+       "note": "Pick up Abandoned PDA in Floating Island Degasi Seabase"
+      },
+      {
+       "id": "degasi-voice-log-5-pecking-order",
+       "name": "Degasi Voice Log #5 - Pecking Order",
+       "note": "Pick up Abandoned PDA in Jellyshroom Cave Degasi Seabase"
+      },
+      {
+       "id": "degasi-voice-log-6-deeper",
+       "name": "Degasi Voice Log #6 - Deeper?!",
+       "note": "Pick up Abandoned PDA in Jellyshroom Cave Degasi Seabase"
+      },
+      {
+       "id": "degasi-voice-log-7-malady",
+       "name": "Degasi Voice Log #7 - Malady",
+       "note": "Pick up Abandoned PDA in Deep Grand Reef Degasi Seabase"
+      },
+      {
+       "id": "degasi-voice-log-8-risk-taking",
+       "name": "Degasi Voice Log #8 - Risk Taking",
+       "note": "Pick up Abandoned PDA in Deep Grand Reef Degasi Seabase"
+      },
+      {
+       "id": "degasi-voice-log-9-disaster",
+       "name": "Degasi Voice Log #9 - Disaster",
+       "note": "Pick up Abandoned PDA in Deep Grand Reef Degasi Seabase"
+      }
+     ]
+    },
+    {
+     "name": "Environment Log",
+     "items": [
+      {
+       "id": "environment-log",
+       "name": "Environment Log",
+       "note": "Pick up Abandoned PDA in Jellyshroom Cave"
+      }
+     ]
+    },
+    {
+     "name": "Marguerit Maida's Log",
+     "items": [
+      {
+       "id": "marguerit-maida-s-log-speaking-freely",
+       "name": "Marguerit Maida's Log - Speaking Freely",
+       "note": "Pick up Abandoned PDA in Jellyshroom Cave Degasi Seabase"
+      }
+     ]
+    },
+    {
+     "name": "Paul Torgal's Logs",
+     "items": [
+      {
+       "id": "paul-torgal-s-log-1-marooned",
+       "name": "Paul Torgal's Log #1 - Marooned",
+       "note": "Pick up Abandoned PDA in Floating Island Degasi Seabase"
+      },
+      {
+       "id": "paul-torgal-s-log-2-dilemma",
+       "name": "Paul Torgal's Log #2 - Dilemma",
+       "note": "Pick up Abandoned PDA in Jellyshroom Cave Degasi Seabase"
+      },
+      {
+       "id": "paul-torgal-s-log-3-the-end",
+       "name": "Paul Torgal's Log #3 - The End",
+       "note": "Pick up Abandoned PDA in Deep Grand Reef Degasi Seabase"
+      }
+     ]
+    },
+    {
+     "name": "Public Documents",
+     "items": [
+      {
+       "id": "alterra-alms-pamphlet",
+       "name": "Alterra Alms Pamphlet",
+       "note": "Pick up Abandoned PDA from Sea Treader's Path Wreck or the Aurora"
+      },
+      {
+       "id": "alterra-citizen-testimonials",
+       "name": "Alterra Citizen Testimonials",
+       "note": "Pick up Abandoned PDA from Grassy Plateaus Wreck"
+      },
+      {
+       "id": "alterra-launches-the-aurora",
+       "name": "Alterra Launches the Aurora",
+       "note": "Download from Data Terminal in the Aurora"
+      },
+      {
+       "id": "corporate-profile-torgal-corp",
+       "name": "Corporate Profile: Torgal Corp.",
+       "note": "Pick up Abandoned PDA from Grand Reef Wreck"
+      },
+      {
+       "id": "join-alterra-s-board-of-directors",
+       "name": "Join Alterra's Board of Directors",
+       "note": "Pick up Abandoned PDA from Blood Kelp Trench Wreck"
+      },
+      {
+       "id": "relationship-contract-legal-recording",
+       "name": "Relationship Contract Legal Recording",
+       "note": "Pick up Abandoned PDA in the Aurora"
+      },
+      {
+       "id": "responsible-autonomous-relationships",
+       "name": "Responsible Autonomous Relationships",
+       "note": "Pick up Abandoned PDA in the Aurora"
+      },
+      {
+       "id": "the-charter",
+       "name": "The Charter",
+       "note": "Pick up Abandoned PDA from Bulb Zone Wreck"
+      },
+      {
+       "id": "today-s-menu",
+       "name": "Today's Menu",
+       "note": "Pick up Abandoned PDA in the Aurora"
+      },
+      {
+       "id": "trans-gov-profile-alterra-corp",
+       "name": "Trans-Gov Profile: Alterra Corp.",
+       "note": "Pick up Abandoned PDA in the Aurora"
+      },
+      {
+       "id": "trans-gov-profile-mongolian-independent-states",
+       "name": "Trans-Gov Profile: Mongolian Independent States",
+       "note": "Pick up Abandoned PDA from Grassy Plateaus Wreck"
+      },
+      {
+       "id": "what-can-we-learn-from-the-hive-mind-of-strader-vi",
+       "name": "What Can We Learn From the Hive Mind of Strader VI?",
+       "note": "Pick up Abandoned PDA in the Aurora"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

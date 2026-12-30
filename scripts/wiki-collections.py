@@ -6,7 +6,13 @@
 #   src/collections/hades.json              from hades.fandom.com (weapons, aspects, keepsakes, companions)
 #   src/collections/palworld.json           from palworld.wiki.gg (the Paldeck)
 #   src/collections/disney-dreamlight-valley.json  from disneydreamlightvalley.fandom.com (the Collection menu)
-# Run: python3 scripts/wiki-collections.py [portia|ark|hollow-knight|coral-island|hades|palworld|dreamlight-valley]
+#   src/collections/animal-crossing-new-horizons.json  from nookipedia.com (the museum's fish, bugs, sea creatures, fossils, art)
+#   src/collections/fields-of-mistria.json  from fieldsofmistria.wiki.gg (the museum's four wings and their sets)
+#   src/collections/slime-rancher.json      from slimerancher.fandom.com (the Slimepedia's slimes, food and resources)
+#   src/collections/subnautica.json         from subnautica.fandom.com (the PDA databank)
+#   src/collections/dave-the-diver.json     from dave-the-diver.fandom.com (fish by zone)
+# Run: python3 scripts/wiki-collections.py [portia|ark|hollow-knight|coral-island|hades|palworld|dreamlight-valley|
+#   animal-crossing|fields-of-mistria|slime-rancher|subnautica|dave-the-diver]
 # (all of them when left out). It asks the wikis' public API, a handful of requests per game. Wiki text is CC BY-SA;
 # only names and short facts (size, points, diet) are kept, and each game's lists say where they came from.
 
@@ -670,7 +676,198 @@ def dreamlight_valley():
     })
 
 
+# A wiki's Cargo table (Nookipedia keeps its lists in them), as a list of rows of named fields
+def cargo(wiki, table, fields, **extra):
+    rows = ask(wiki, action="cargoquery", tables=table, fields=fields, limit=500, **extra)["cargoquery"]
+    return [row["title"] for row in rows]
+
+
+# Wikitext with its templates and list queries run, for pages whose tables are filled in by the wiki itself. Sent as a
+# POST, since the page text is too long for an address
+def expanded(wiki, text, title):
+    body = urllib.parse.urlencode({"action": "expandtemplates", "text": text, "title": title, "prop": "wikitext",
+                                   "format": "json", "formatversion": "2"}).encode()
+    request = urllib.request.Request(f"https://{wiki}/api.php", data=body, headers={"User-Agent": "Playdex collections builder"})
+    with urllib.request.urlopen(request, timeout=60) as response:
+        time.sleep(0.5)
+        return json.load(response)["expandtemplates"]["wikitext"]
+
+
+# Animal Crossing: New Horizons: the museum's five halls (fish, bugs, sea creatures, fossils, art), from Nookipedia's
+# tables. Each one tracks caught or found as well as donated, like the Critterpedia does
+def animal_crossing():
+    wiki = "nookipedia.com/w"
+    capital = lambda name: name[:1].upper() + name[1:]
+
+    def critters(table, fields, note_of):
+        rows = sorted(cargo(wiki, table, fields, group_by="name"), key=lambda row: int(row["number"]))
+        return [item(capital(row["name"]), note_of(row)) for row in rows]
+
+    fish = critters("nh_fish", "number,name,location,shadow_size",
+                    lambda row: f"{row['location']} · {row['shadow size']} shadow")
+    bugs = critters("nh_bug", "number,name,location,weather",
+                    lambda row: " · ".join(filter(None, [row["location"], row["weather"]])))
+    sea = critters("nh_sea_creature", "number,name,shadow_size,shadow_movement",
+                   lambda row: f"{row['shadow size']} shadow · {row['shadow movement']}")
+
+    fossils = {"Standalone fossils": [], "Fossil sets": []}
+    for row in sorted(cargo(wiki, "nh_fossil", "name,fossil_group", group_by="name"), key=lambda row: row["name"]):
+        group = "Fossil sets" if row["fossil group"] else "Standalone fossils"
+        fossils[group].append(item(capital(row["name"]), row["fossil group"]))
+
+    art = {}
+    for row in sorted(cargo(wiki, "nh_art", "name,art_name,author,art_type,has_fake", group_by="name"), key=lambda row: row["name"]):
+        kind = capital(row["art type"] or "Art") + "s"
+        note = " · ".join(filter(None, [row["art name"], row["author"], "has a forgery" if row["has fake"] == "1" else ""]))
+        art.setdefault(kind, []).append(item(capital(row["name"]), note))
+
+    save("animal-crossing-new-horizons.json", {
+        "game": "Animal Crossing: New Horizons",
+        "source": "https://nookipedia.com/wiki/Museum",
+        "lists": [
+            {"id": "fish", "name": "Fish", "about": "Catch and donate every fish", "found": True, "foundLabel": "Caught",
+             "groups": [{"name": "Fish", "items": fish}]},
+            {"id": "bugs", "name": "Bugs", "about": "Catch and donate every bug", "found": True, "foundLabel": "Caught",
+             "groups": [{"name": "Bugs", "items": bugs}]},
+            {"id": "sea-creatures", "name": "Sea creatures", "about": "Dive for and donate every sea creature", "found": True,
+             "foundLabel": "Caught", "groups": [{"name": "Sea creatures", "items": sea}]},
+            {"id": "fossils", "name": "Fossils", "about": "Dig up, assess and donate every fossil", "found": True,
+             "groups": [{"name": name, "items": items} for name, items in fossils.items()]},
+            {"id": "art", "name": "Art", "about": "Buy every genuine piece from Redd and donate it", "found": True,
+             "groups": [{"name": name, "items": items} for name, items in art.items()]},
+        ],
+    })
+
+
+# Fields of Mistria: the museum's four wings, each made of sets (mostly 5 items), shown as cards like Stardew's bundles.
+# The archaeology sets are filled in by a template on the wiki, so they're read expanded
+def fields_of_mistria():
+    wiki = "fieldsofmistria.wiki.gg"
+
+    def wing_sets(text):
+        sets = []
+        for heading, body in re.findall(r"\n===\s*([^=\n]+?)\s*===\s*\n(.*?)(?=\n==|\Z)", text, flags=re.S):
+            names = []
+            for row in re.split(r"\n\|-", body)[1:]:
+                link = re.search(r"\n?\|\|?\s*\[\[([^\]|:]+)(?:\|([^\]]*))?\]\]", row)
+                if link:
+                    names.append((link.group(2) or link.group(1)).strip())
+            if names:
+                set_name = re.sub(r"\s+Set$", "", plain(heading))
+                sets.append({"name": set_name, "needed": len(names), "items": [item(name) for name in names]})
+        return sets
+
+    archaeology = page_text(wiki, "Archaeology Wing")
+    archaeology = expanded(wiki, archaeology, "Archaeology Wing")
+    wings = [("archaeology", "Archaeology", archaeology)] + [
+        (wing.lower(), wing, page_text(wiki, wing + " Wing")) for wing in ["Flora", "Insects", "Fish"]]
+
+    save("fields-of-mistria.json", {
+        "game": "Fields of Mistria",
+        "source": "https://fieldsofmistria.wiki.gg/wiki/Museum",
+        "lists": [{"id": list_id, "name": name + " Wing", "about": "Donate every set to the museum", "kind": "bundles",
+                   "groupWord": "sets", "achievement": "Celebrated Curator", "groups": wing_sets(text)} for list_id, name, text in wings],
+    })
+
+
+# Slime Rancher (the first game): the Slimepedia's slimes, food and Slime Science resources. Pro Style is for
+# completing the Slimepedia, so it finishes each of these
+def slime_rancher():
+    wiki = "slimerancher.fandom.com"
+
+    def headed_names(text):
+        groups = []
+        for heading, body in re.findall(r"\n===\s*'*([^=\n']+?)'*\s*===\s*\n(.*?)(?=\n==|\Z)", text, flags=re.S):
+            names = [found.group(2) or found.group(1) for found in re.finditer(r"\|\s*\[\[([^\]|]+)(?:\|([^\]]*))?\]\]\s*$", body, flags=re.M)]
+            if names:
+                groups.append({"name": heading, "items": [item(name) for name in names]})
+        return groups
+
+    slimepedia = page_text(wiki, "Slimepedia")
+    slimes_part = re.search(r"\n==Slimes==(.*?)\n==[^=]", slimepedia, flags=re.S).group(1)
+    slimes = [item(page.group(2) or page.group(1)) for page in re.finditer(r"'''\[\[([^\]|]+)(?:\|([^\]]*))?\]\]'''", slimes_part)]
+    first_game = lambda text: re.search(r"\n==\s*Slime Rancher\s*==(.*?)(?:\n==\s*Slime Rancher 2\s*==|\Z)", text, flags=re.S).group(1)
+    # The food page also lists the Slimeulation's charges and odds and ends (water, ash), which the Slimepedia doesn't
+    # count as food. Chickadoos are "Future Meat" there
+    food = [{**group, "name": "Chickadoos" if group["name"] == "Future Meat" else group["name"]}
+            for group in headed_names(first_game(page_text(wiki, "Food"))) if group["name"] in ("Veggie", "Fruit", "Meat", "Future Meat")]
+    resources_page = page_text(wiki, "Slime Science Resources")
+    resources = headed_names(re.search(r"\n==Resources==(.*?)(?:\n==[^=]|\Z)", resources_page, flags=re.S).group(1))
+
+    save("slime-rancher.json", {
+        "game": "Slime Rancher",
+        "source": "https://slimerancher.fandom.com/wiki/Slimepedia",
+        "lists": [
+            {"id": "slimes", "name": "Slimes", "about": "Discover every Slimepedia slime", "achievement": "Pro Style",
+             "groups": [{"name": "Slimes", "items": slimes}]},
+            {"id": "food", "name": "Food", "about": "Vac one of each food", "achievement": "Pro Style", "groups": food},
+            {"id": "resources", "name": "Resources", "about": "Collect every Slime Science resource", "achievement": "Pro Style",
+             "groups": resources},
+        ],
+    })
+
+
+# Subnautica (the first game): the PDA databank's lifeforms, blueprints and data downloads, with how each entry
+# unlocks. Entries only reachable with console commands are left out
+def subnautica():
+    wiki = "subnautica.fandom.com"
+    text = page_text(wiki, "Databank (Subnautica)")
+    wanted = {"Indigenous Lifeforms": "lifeforms", "Blueprints": "blueprints", "Data Downloads": "data"}
+    found, top, middle, sub = {}, None, None, None
+    for entry in re.split(r"\n(?=={2,4}[^=])|\{\{Databank", text):
+        heading = re.match(r"(={2,4})\s*(.*?)\s*\1", entry)
+        if heading:
+            level = len(heading.group(1))
+            if level == 2:
+                top, middle, sub = heading.group(2), None, None
+            elif level == 3:
+                middle = sub = heading.group(2)
+            else:
+                # Flora's Land and Sea say which flora they are
+                sub = (middle + ": " + heading.group(2)) if middle == "Flora" else heading.group(2)
+            continue
+        name = re.search(r"\|\s*name\s*=\s*(.*)", entry)
+        if top in wanted and name:
+            source = re.search(r"\|\s*source\s*=\s*(.*)", entry)
+            note = plain(source.group(1)) if source else ""
+            entry_name = plain(name.group(1))
+            if note == "Scan " + entry_name:
+                note = ""
+            found.setdefault(top, {}).setdefault(sub or top, []).append(item(entry_name, note[:90]))
+
+    about = {"lifeforms": "Scan every creature and plant", "blueprints": "Unlock every blueprint", "data": "Find every log and data download"}
+    names = {"lifeforms": "Lifeforms", "blueprints": "Blueprints", "data": "Data downloads"}
+    save("subnautica.json", {
+        "game": "Subnautica",
+        "source": "https://subnautica.fandom.com/wiki/Databank_(Subnautica)",
+        "lists": [{"id": list_id, "name": names[list_id], "about": about[list_id],
+                   "groups": [{"name": name, "items": items} for name, items in found[top].items()]}
+                  for top, list_id in wanted.items()],
+    })
+
+
+# Dave the Diver: the fish, by the zone they're caught in, from the wiki's Fish page (its tables are built by a list
+# query, so the page is read expanded)
+def dave_the_diver():
+    wiki = "dave-the-diver.fandom.com"
+    text = page_text(wiki, "Fish").split("==Fish farm columns==")[0]
+    text = expanded(wiki, text, "Fish")
+    zones = []
+    for heading, body in re.findall(r"\n==([^=\n]+)==\s*\n(.*?)(?=\n==[^=]|\Z)", text, flags=re.S):
+        names = re.findall(r'text-align:left"; \| \[\[[^\]|]+\|([^\]]+)\]\]', body)
+        if names:
+            zones.append({"name": plain(heading).strip(), "items": [item(name.strip()) for name in names]})
+
+    save("dave-the-diver.json", {
+        "game": "Dave the Diver",
+        "source": "https://dave-the-diver.fandom.com/wiki/Fish",
+        "lists": [{"id": "fish", "name": "Fish", "about": "Catch one of each", "groups": zones}],
+    })
+
+
 builders = {"portia": portia, "ark": ark, "hollow-knight": hollow_knight, "coral-island": coral_island, "hades": hades,
-            "palworld": palworld, "dreamlight-valley": dreamlight_valley}
+            "palworld": palworld, "dreamlight-valley": dreamlight_valley, "animal-crossing": animal_crossing,
+            "fields-of-mistria": fields_of_mistria, "slime-rancher": slime_rancher, "subnautica": subnautica,
+            "dave-the-diver": dave_the_diver}
 for name in sys.argv[1:] or builders:
     builders[name]()

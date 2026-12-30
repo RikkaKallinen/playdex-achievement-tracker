@@ -1,0 +1,1664 @@
+{
+ "game": "Animal Crossing: New Horizons",
+ "source": "https://nookipedia.com/wiki/Museum",
+ "lists": [
+  {
+   "id": "fish",
+   "name": "Fish",
+   "about": "Catch and donate every fish",
+   "found": true,
+   "foundLabel": "Caught",
+   "groups": [
+    {
+     "name": "Fish",
+     "items": [
+      {
+       "id": "bitterling",
+       "name": "Bitterling",
+       "note": "River · Tiny shadow"
+      },
+      {
+       "id": "pale-chub",
+       "name": "Pale chub",
+       "note": "River · Tiny shadow"
+      },
+      {
+       "id": "crucian-carp",
+       "name": "Crucian carp",
+       "note": "River · Small shadow"
+      },
+      {
+       "id": "dace",
+       "name": "Dace",
+       "note": "River · Medium shadow"
+      },
+      {
+       "id": "carp",
+       "name": "Carp",
+       "note": "Pond · Large shadow"
+      },
+      {
+       "id": "koi",
+       "name": "Koi",
+       "note": "Pond · Large shadow"
+      },
+      {
+       "id": "goldfish",
+       "name": "Goldfish",
+       "note": "Pond · Tiny shadow"
+      },
+      {
+       "id": "pop-eyed-goldfish",
+       "name": "Pop-eyed goldfish",
+       "note": "Pond · Tiny shadow"
+      },
+      {
+       "id": "ranchu-goldfish",
+       "name": "Ranchu goldfish",
+       "note": "Pond · Small shadow"
+      },
+      {
+       "id": "killifish",
+       "name": "Killifish",
+       "note": "Pond · Tiny shadow"
+      },
+      {
+       "id": "crawfish",
+       "name": "Crawfish",
+       "note": "Pond · Small shadow"
+      },
+      {
+       "id": "soft-shelled-turtle",
+       "name": "Soft-shelled turtle",
+       "note": "River · Large shadow"
+      },
+      {
+       "id": "snapping-turtle",
+       "name": "Snapping turtle",
+       "note": "River · Large shadow"
+      },
+      {
+       "id": "tadpole",
+       "name": "Tadpole",
+       "note": "Pond · Tiny shadow"
+      },
+      {
+       "id": "frog",
+       "name": "Frog",
+       "note": "Pond · Small shadow"
+      },
+      {
+       "id": "freshwater-goby",
+       "name": "Freshwater goby",
+       "note": "River · Small shadow"
+      },
+      {
+       "id": "loach",
+       "name": "Loach",
+       "note": "River · Small shadow"
+      },
+      {
+       "id": "catfish",
+       "name": "Catfish",
+       "note": "Pond · Large shadow"
+      },
+      {
+       "id": "giant-snakehead",
+       "name": "Giant snakehead",
+       "note": "Pond · Large shadow"
+      },
+      {
+       "id": "bluegill",
+       "name": "Bluegill",
+       "note": "River · Small shadow"
+      },
+      {
+       "id": "yellow-perch",
+       "name": "Yellow perch",
+       "note": "River · Medium shadow"
+      },
+      {
+       "id": "black-bass",
+       "name": "Black bass",
+       "note": "River · Large shadow"
+      },
+      {
+       "id": "tilapia",
+       "name": "Tilapia",
+       "note": "River · Medium shadow"
+      },
+      {
+       "id": "pike",
+       "name": "Pike",
+       "note": "River · Very large shadow"
+      },
+      {
+       "id": "pond-smelt",
+       "name": "Pond smelt",
+       "note": "River · Small shadow"
+      },
+      {
+       "id": "sweetfish",
+       "name": "Sweetfish",
+       "note": "River · Medium shadow"
+      },
+      {
+       "id": "cherry-salmon",
+       "name": "Cherry salmon",
+       "note": "River (clifftop) · Medium shadow"
+      },
+      {
+       "id": "char",
+       "name": "Char",
+       "note": "River (clifftop) · Medium shadow"
+      },
+      {
+       "id": "golden-trout",
+       "name": "Golden trout",
+       "note": "River (clifftop) · Medium shadow"
+      },
+      {
+       "id": "stringfish",
+       "name": "Stringfish",
+       "note": "River (clifftop) · Very large shadow"
+      },
+      {
+       "id": "salmon",
+       "name": "Salmon",
+       "note": "River (mouth) · Large shadow"
+      },
+      {
+       "id": "king-salmon",
+       "name": "King salmon",
+       "note": "River (mouth) · Very large shadow"
+      },
+      {
+       "id": "mitten-crab",
+       "name": "Mitten crab",
+       "note": "River · Small shadow"
+      },
+      {
+       "id": "guppy",
+       "name": "Guppy",
+       "note": "River · Tiny shadow"
+      },
+      {
+       "id": "nibble-fish",
+       "name": "Nibble fish",
+       "note": "River · Tiny shadow"
+      },
+      {
+       "id": "angelfish",
+       "name": "Angelfish",
+       "note": "River · Small shadow"
+      },
+      {
+       "id": "betta",
+       "name": "Betta",
+       "note": "River · Small shadow"
+      },
+      {
+       "id": "neon-tetra",
+       "name": "Neon tetra",
+       "note": "River · Tiny shadow"
+      },
+      {
+       "id": "rainbowfish",
+       "name": "Rainbowfish",
+       "note": "River · Tiny shadow"
+      },
+      {
+       "id": "piranha",
+       "name": "Piranha",
+       "note": "River · Small shadow"
+      },
+      {
+       "id": "arowana",
+       "name": "Arowana",
+       "note": "River · Large shadow"
+      },
+      {
+       "id": "dorado",
+       "name": "Dorado",
+       "note": "River · Very large shadow"
+      },
+      {
+       "id": "gar",
+       "name": "Gar",
+       "note": "Pond · Very large shadow"
+      },
+      {
+       "id": "arapaima",
+       "name": "Arapaima",
+       "note": "River · Huge shadow"
+      },
+      {
+       "id": "saddled-bichir",
+       "name": "Saddled bichir",
+       "note": "River · Large shadow"
+      },
+      {
+       "id": "sturgeon",
+       "name": "Sturgeon",
+       "note": "River (mouth) · Huge shadow"
+      },
+      {
+       "id": "sea-butterfly",
+       "name": "Sea butterfly",
+       "note": "Sea · Tiny shadow"
+      },
+      {
+       "id": "sea-horse",
+       "name": "Sea horse",
+       "note": "Sea · Tiny shadow"
+      },
+      {
+       "id": "clown-fish",
+       "name": "Clown fish",
+       "note": "Sea · Tiny shadow"
+      },
+      {
+       "id": "surgeonfish",
+       "name": "Surgeonfish",
+       "note": "Sea · Small shadow"
+      },
+      {
+       "id": "butterfly-fish",
+       "name": "Butterfly fish",
+       "note": "Sea · Small shadow"
+      },
+      {
+       "id": "napoleonfish",
+       "name": "Napoleonfish",
+       "note": "Sea · Huge shadow"
+      },
+      {
+       "id": "zebra-turkeyfish",
+       "name": "Zebra turkeyfish",
+       "note": "Sea · Medium shadow"
+      },
+      {
+       "id": "blowfish",
+       "name": "Blowfish",
+       "note": "Sea · Medium shadow"
+      },
+      {
+       "id": "puffer-fish",
+       "name": "Puffer fish",
+       "note": "Sea · Medium shadow"
+      },
+      {
+       "id": "anchovy",
+       "name": "Anchovy",
+       "note": "Sea · Small shadow"
+      },
+      {
+       "id": "horse-mackerel",
+       "name": "Horse mackerel",
+       "note": "Sea · Small shadow"
+      },
+      {
+       "id": "barred-knifejaw",
+       "name": "Barred knifejaw",
+       "note": "Sea · Medium shadow"
+      },
+      {
+       "id": "sea-bass",
+       "name": "Sea bass",
+       "note": "Sea · Very large shadow"
+      },
+      {
+       "id": "red-snapper",
+       "name": "Red snapper",
+       "note": "Sea · Large shadow"
+      },
+      {
+       "id": "dab",
+       "name": "Dab",
+       "note": "Sea · Medium shadow"
+      },
+      {
+       "id": "olive-flounder",
+       "name": "Olive flounder",
+       "note": "Sea · Very large shadow"
+      },
+      {
+       "id": "squid",
+       "name": "Squid",
+       "note": "Sea · Medium shadow"
+      },
+      {
+       "id": "moray-eel",
+       "name": "Moray eel",
+       "note": "Sea · Long shadow"
+      },
+      {
+       "id": "ribbon-eel",
+       "name": "Ribbon eel",
+       "note": "Sea · Long shadow"
+      },
+      {
+       "id": "tuna",
+       "name": "Tuna",
+       "note": "Pier · Huge shadow"
+      },
+      {
+       "id": "blue-marlin",
+       "name": "Blue marlin",
+       "note": "Pier · Huge shadow"
+      },
+      {
+       "id": "giant-trevally",
+       "name": "Giant trevally",
+       "note": "Pier · Very large shadow"
+      },
+      {
+       "id": "mahi-mahi",
+       "name": "Mahi-mahi",
+       "note": "Pier · Very large shadow"
+      },
+      {
+       "id": "ocean-sunfish",
+       "name": "Ocean sunfish",
+       "note": "Sea · Very large (finned) shadow"
+      },
+      {
+       "id": "ray",
+       "name": "Ray",
+       "note": "Sea · Very large shadow"
+      },
+      {
+       "id": "saw-shark",
+       "name": "Saw shark",
+       "note": "Sea · Very large (finned) shadow"
+      },
+      {
+       "id": "hammerhead-shark",
+       "name": "Hammerhead shark",
+       "note": "Sea · Very large (finned) shadow"
+      },
+      {
+       "id": "great-white-shark",
+       "name": "Great white shark",
+       "note": "Sea · Very large (finned) shadow"
+      },
+      {
+       "id": "whale-shark",
+       "name": "Whale shark",
+       "note": "Sea · Very large (finned) shadow"
+      },
+      {
+       "id": "suckerfish",
+       "name": "Suckerfish",
+       "note": "Sea · Very large (finned) shadow"
+      },
+      {
+       "id": "football-fish",
+       "name": "Football fish",
+       "note": "Sea · Large shadow"
+      },
+      {
+       "id": "oarfish",
+       "name": "Oarfish",
+       "note": "Sea · Huge shadow"
+      },
+      {
+       "id": "barreleye",
+       "name": "Barreleye",
+       "note": "Sea · Small shadow"
+      },
+      {
+       "id": "coelacanth",
+       "name": "Coelacanth",
+       "note": "Sea (raining) · Huge shadow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bugs",
+   "name": "Bugs",
+   "about": "Catch and donate every bug",
+   "found": true,
+   "foundLabel": "Caught",
+   "groups": [
+    {
+     "name": "Bugs",
+     "items": [
+      {
+       "id": "common-butterfly",
+       "name": "Common butterfly",
+       "note": "Flying · Any except rain"
+      },
+      {
+       "id": "yellow-butterfly",
+       "name": "Yellow butterfly",
+       "note": "Flying · Any except rain"
+      },
+      {
+       "id": "tiger-butterfly",
+       "name": "Tiger butterfly",
+       "note": "Flying · Any except rain"
+      },
+      {
+       "id": "peacock-butterfly",
+       "name": "Peacock butterfly",
+       "note": "Flying near blue, purple, and black flowers · Any except rain"
+      },
+      {
+       "id": "common-bluebottle",
+       "name": "Common bluebottle",
+       "note": "Flying · Any except rain"
+      },
+      {
+       "id": "paper-kite-butterfly",
+       "name": "Paper kite butterfly",
+       "note": "Flying near flowers · Any except rain"
+      },
+      {
+       "id": "great-purple-emperor",
+       "name": "Great purple emperor",
+       "note": "Flying near flowers · Any except rain"
+      },
+      {
+       "id": "monarch-butterfly",
+       "name": "Monarch butterfly",
+       "note": "Flying near flowers · Any except rain"
+      },
+      {
+       "id": "emperor-butterfly",
+       "name": "Emperor butterfly",
+       "note": "Flying near flowers · Any except rain"
+      },
+      {
+       "id": "agrias-butterfly",
+       "name": "Agrias butterfly",
+       "note": "Flying near flowers · Any except rain"
+      },
+      {
+       "id": "rajah-brooke-s-birdwing",
+       "name": "Rajah Brooke's birdwing",
+       "note": "Flying near flowers · Any except rain"
+      },
+      {
+       "id": "queen-alexandra-s-birdwing",
+       "name": "Queen Alexandra's birdwing",
+       "note": "Flying near flowers · Any except rain"
+      },
+      {
+       "id": "moth",
+       "name": "Moth",
+       "note": "Flying near light sources · Any except rain"
+      },
+      {
+       "id": "atlas-moth",
+       "name": "Atlas moth",
+       "note": "On trees (any kind) · Any weather"
+      },
+      {
+       "id": "madagascan-sunset-moth",
+       "name": "Madagascan sunset moth",
+       "note": "Flying near flowers · Any except rain"
+      },
+      {
+       "id": "long-locust",
+       "name": "Long locust",
+       "note": "On the ground · Any weather"
+      },
+      {
+       "id": "migratory-locust",
+       "name": "Migratory locust",
+       "note": "On the ground · Any weather"
+      },
+      {
+       "id": "rice-grasshopper",
+       "name": "Rice grasshopper",
+       "note": "On the ground · Any weather"
+      },
+      {
+       "id": "grasshopper",
+       "name": "Grasshopper",
+       "note": "On the ground · Any except rain"
+      },
+      {
+       "id": "cricket",
+       "name": "Cricket",
+       "note": "On the ground · Any except rain"
+      },
+      {
+       "id": "bell-cricket",
+       "name": "Bell cricket",
+       "note": "On the ground · Any except rain"
+      },
+      {
+       "id": "mantis",
+       "name": "Mantis",
+       "note": "On flowers · Any except rain"
+      },
+      {
+       "id": "orchid-mantis",
+       "name": "Orchid mantis",
+       "note": "On white flowers · Any except rain"
+      },
+      {
+       "id": "honeybee",
+       "name": "Honeybee",
+       "note": "Flying near flowers · Any except rain"
+      },
+      {
+       "id": "wasp",
+       "name": "Wasp",
+       "note": "Shaking non-fruit hardwood trees or cedar trees · Any weather"
+      },
+      {
+       "id": "brown-cicada",
+       "name": "Brown cicada",
+       "note": "On trees (hardwood and cedar) · Any weather"
+      },
+      {
+       "id": "robust-cicada",
+       "name": "Robust cicada",
+       "note": "On trees (hardwood and cedar) · Any weather"
+      },
+      {
+       "id": "giant-cicada",
+       "name": "Giant cicada",
+       "note": "On trees (hardwood and cedar) · Any weather"
+      },
+      {
+       "id": "walker-cicada",
+       "name": "Walker cicada",
+       "note": "On trees (hardwood and cedar) · Any weather"
+      },
+      {
+       "id": "evening-cicada",
+       "name": "Evening cicada",
+       "note": "On trees (hardwood and cedar) · Any weather"
+      },
+      {
+       "id": "cicada-shell",
+       "name": "Cicada shell",
+       "note": "On trees (hardwood and cedar) · Any weather"
+      },
+      {
+       "id": "red-dragonfly",
+       "name": "Red dragonfly",
+       "note": "Flying near water · Any except rain"
+      },
+      {
+       "id": "darner-dragonfly",
+       "name": "Darner dragonfly",
+       "note": "Flying near water · Any except rain"
+      },
+      {
+       "id": "banded-dragonfly",
+       "name": "Banded dragonfly",
+       "note": "Flying near water · Any except rain"
+      },
+      {
+       "id": "damselfly",
+       "name": "Damselfly",
+       "note": "Flying near water · Any except rain"
+      },
+      {
+       "id": "firefly",
+       "name": "Firefly",
+       "note": "Flying near water · Any except rain"
+      },
+      {
+       "id": "mole-cricket",
+       "name": "Mole cricket",
+       "note": "Underground · Any weather"
+      },
+      {
+       "id": "pondskater",
+       "name": "Pondskater",
+       "note": "On rivers and ponds · Any weather"
+      },
+      {
+       "id": "diving-beetle",
+       "name": "Diving beetle",
+       "note": "On rivers and ponds · Any weather"
+      },
+      {
+       "id": "giant-water-bug",
+       "name": "Giant water bug",
+       "note": "On rivers and ponds · Any weather"
+      },
+      {
+       "id": "stinkbug",
+       "name": "Stinkbug",
+       "note": "On flowers · Any except rain"
+      },
+      {
+       "id": "man-faced-stink-bug",
+       "name": "Man-faced stink bug",
+       "note": "On flowers · Any except rain"
+      },
+      {
+       "id": "ladybug",
+       "name": "Ladybug",
+       "note": "On flowers · Any except rain"
+      },
+      {
+       "id": "tiger-beetle",
+       "name": "Tiger beetle",
+       "note": "On the ground · Any except rain"
+      },
+      {
+       "id": "jewel-beetle",
+       "name": "Jewel beetle",
+       "note": "On tree stumps · Any except rain"
+      },
+      {
+       "id": "violin-beetle",
+       "name": "Violin beetle",
+       "note": "On tree stumps · Any except rain"
+      },
+      {
+       "id": "citrus-long-horned-beetle",
+       "name": "Citrus long-horned beetle",
+       "note": "On tree stumps · Any except rain"
+      },
+      {
+       "id": "rosalia-batesi-beetle",
+       "name": "Rosalia batesi beetle",
+       "note": "On tree stumps · Any except rain"
+      },
+      {
+       "id": "blue-weevil-beetle",
+       "name": "Blue weevil beetle",
+       "note": "On palm trees · Any weather"
+      },
+      {
+       "id": "dung-beetle",
+       "name": "Dung beetle",
+       "note": "Pushing snowballs · Any weather"
+      },
+      {
+       "id": "earth-boring-dung-beetle",
+       "name": "Earth-boring dung beetle",
+       "note": "On the ground · Any weather"
+      },
+      {
+       "id": "scarab-beetle",
+       "name": "Scarab beetle",
+       "note": "On trees (any kind) · Any weather"
+      },
+      {
+       "id": "drone-beetle",
+       "name": "Drone beetle",
+       "note": "On trees (any kind) · Any weather"
+      },
+      {
+       "id": "goliath-beetle",
+       "name": "Goliath beetle",
+       "note": "On palm trees · Any weather"
+      },
+      {
+       "id": "saw-stag",
+       "name": "Saw stag",
+       "note": "On trees (any kind) · Any weather"
+      },
+      {
+       "id": "miyama-stag",
+       "name": "Miyama stag",
+       "note": "On trees (any kind) · Any weather"
+      },
+      {
+       "id": "giant-stag",
+       "name": "Giant stag",
+       "note": "On trees (any kind) · Any weather"
+      },
+      {
+       "id": "rainbow-stag",
+       "name": "Rainbow stag",
+       "note": "On trees (any kind) · Any weather"
+      },
+      {
+       "id": "cyclommatus-stag",
+       "name": "Cyclommatus stag",
+       "note": "On palm trees · Any weather"
+      },
+      {
+       "id": "golden-stag",
+       "name": "Golden stag",
+       "note": "On palm trees · Any weather"
+      },
+      {
+       "id": "giraffe-stag",
+       "name": "Giraffe stag",
+       "note": "On palm trees · Any weather"
+      },
+      {
+       "id": "horned-dynastid",
+       "name": "Horned dynastid",
+       "note": "On trees (any kind) · Any weather"
+      },
+      {
+       "id": "horned-atlas",
+       "name": "Horned atlas",
+       "note": "On palm trees · Any weather"
+      },
+      {
+       "id": "horned-elephant",
+       "name": "Horned elephant",
+       "note": "On palm trees · Any weather"
+      },
+      {
+       "id": "horned-hercules",
+       "name": "Horned hercules",
+       "note": "On palm trees · Any weather"
+      },
+      {
+       "id": "walking-stick",
+       "name": "Walking stick",
+       "note": "On trees (any kind) · Any weather"
+      },
+      {
+       "id": "walking-leaf",
+       "name": "Walking leaf",
+       "note": "Disguised under trees · Any weather"
+      },
+      {
+       "id": "bagworm",
+       "name": "Bagworm",
+       "note": "Shaking trees (hardwood and cedar) · Any weather"
+      },
+      {
+       "id": "ant",
+       "name": "Ant",
+       "note": "On/near spoiled turnips/candy/lollipops · Any weather"
+      },
+      {
+       "id": "hermit-crab",
+       "name": "Hermit crab",
+       "note": "Disguised on shoreline · Any weather"
+      },
+      {
+       "id": "wharf-roach",
+       "name": "Wharf roach",
+       "note": "On beach rocks · Any weather"
+      },
+      {
+       "id": "fly",
+       "name": "Fly",
+       "note": "Flying near trash or rotten turnips · Any weather"
+      },
+      {
+       "id": "mosquito",
+       "name": "Mosquito",
+       "note": "Flying · Any except rain"
+      },
+      {
+       "id": "flea",
+       "name": "Flea",
+       "note": "On villagers · Any weather"
+      },
+      {
+       "id": "snail",
+       "name": "Snail",
+       "note": "On rocks and bushes · Rain only"
+      },
+      {
+       "id": "pill-bug",
+       "name": "Pill bug",
+       "note": "From hitting rocks · Any weather"
+      },
+      {
+       "id": "centipede",
+       "name": "Centipede",
+       "note": "From hitting rocks · Any weather"
+      },
+      {
+       "id": "spider",
+       "name": "Spider",
+       "note": "Shaking trees · Any weather"
+      },
+      {
+       "id": "tarantula",
+       "name": "Tarantula",
+       "note": "On the ground · Any weather"
+      },
+      {
+       "id": "scorpion",
+       "name": "Scorpion",
+       "note": "On the ground · Any weather"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sea-creatures",
+   "name": "Sea creatures",
+   "about": "Dive for and donate every sea creature",
+   "found": true,
+   "foundLabel": "Caught",
+   "groups": [
+    {
+     "name": "Sea creatures",
+     "items": [
+      {
+       "id": "seaweed",
+       "name": "Seaweed",
+       "note": "Large shadow · Stationary"
+      },
+      {
+       "id": "sea-grapes",
+       "name": "Sea grapes",
+       "note": "Small shadow · Stationary"
+      },
+      {
+       "id": "sea-cucumber",
+       "name": "Sea cucumber",
+       "note": "Medium shadow · Very slow"
+      },
+      {
+       "id": "sea-pig",
+       "name": "Sea pig",
+       "note": "Small shadow · Very fast"
+      },
+      {
+       "id": "sea-star",
+       "name": "Sea star",
+       "note": "Small shadow · Very slow"
+      },
+      {
+       "id": "sea-urchin",
+       "name": "Sea urchin",
+       "note": "Small shadow · Slow"
+      },
+      {
+       "id": "slate-pencil-urchin",
+       "name": "Slate pencil urchin",
+       "note": "Medium shadow · Medium"
+      },
+      {
+       "id": "sea-anemone",
+       "name": "Sea anemone",
+       "note": "Large shadow · Stationary"
+      },
+      {
+       "id": "moon-jellyfish",
+       "name": "Moon jellyfish",
+       "note": "Small shadow · Very slow"
+      },
+      {
+       "id": "sea-slug",
+       "name": "Sea slug",
+       "note": "Tiny shadow · Very slow"
+      },
+      {
+       "id": "pearl-oyster",
+       "name": "Pearl oyster",
+       "note": "Small shadow · Medium"
+      },
+      {
+       "id": "mussel",
+       "name": "Mussel",
+       "note": "Small shadow · Slow"
+      },
+      {
+       "id": "oyster",
+       "name": "Oyster",
+       "note": "Small shadow · Slow"
+      },
+      {
+       "id": "scallop",
+       "name": "Scallop",
+       "note": "Medium shadow · Slow"
+      },
+      {
+       "id": "whelk",
+       "name": "Whelk",
+       "note": "Small shadow · Slow"
+      },
+      {
+       "id": "turban-shell",
+       "name": "Turban shell",
+       "note": "Small shadow · Slow"
+      },
+      {
+       "id": "abalone",
+       "name": "Abalone",
+       "note": "Medium shadow · Medium"
+      },
+      {
+       "id": "gigas-giant-clam",
+       "name": "Gigas giant clam",
+       "note": "Very large shadow · Very fast"
+      },
+      {
+       "id": "chambered-nautilus",
+       "name": "Chambered nautilus",
+       "note": "Medium shadow · Medium"
+      },
+      {
+       "id": "octopus",
+       "name": "Octopus",
+       "note": "Medium shadow · Slow"
+      },
+      {
+       "id": "umbrella-octopus",
+       "name": "Umbrella octopus",
+       "note": "Small shadow · Fast"
+      },
+      {
+       "id": "vampire-squid",
+       "name": "Vampire squid",
+       "note": "Medium shadow · Very fast"
+      },
+      {
+       "id": "firefly-squid",
+       "name": "Firefly squid",
+       "note": "Tiny shadow · Slow"
+      },
+      {
+       "id": "gazami-crab",
+       "name": "Gazami crab",
+       "note": "Medium shadow · Medium"
+      },
+      {
+       "id": "dungeness-crab",
+       "name": "Dungeness crab",
+       "note": "Medium shadow · Medium"
+      },
+      {
+       "id": "snow-crab",
+       "name": "Snow crab",
+       "note": "Large shadow · Fast"
+      },
+      {
+       "id": "red-king-crab",
+       "name": "Red king crab",
+       "note": "Large shadow · Very fast"
+      },
+      {
+       "id": "acorn-barnacle",
+       "name": "Acorn barnacle",
+       "note": "Tiny shadow · Stationary"
+      },
+      {
+       "id": "spider-crab",
+       "name": "Spider crab",
+       "note": "Very large shadow · Very fast"
+      },
+      {
+       "id": "tiger-prawn",
+       "name": "Tiger prawn",
+       "note": "Small shadow · Medium"
+      },
+      {
+       "id": "sweet-shrimp",
+       "name": "Sweet shrimp",
+       "note": "Small shadow · Slow"
+      },
+      {
+       "id": "mantis-shrimp",
+       "name": "Mantis shrimp",
+       "note": "Small shadow · Medium"
+      },
+      {
+       "id": "spiny-lobster",
+       "name": "Spiny lobster",
+       "note": "Large shadow · Fast"
+      },
+      {
+       "id": "lobster",
+       "name": "Lobster",
+       "note": "Large shadow · Fast"
+      },
+      {
+       "id": "giant-isopod",
+       "name": "Giant isopod",
+       "note": "Medium shadow · Very fast"
+      },
+      {
+       "id": "horseshoe-crab",
+       "name": "Horseshoe crab",
+       "note": "Medium shadow · Medium"
+      },
+      {
+       "id": "sea-pineapple",
+       "name": "Sea pineapple",
+       "note": "Small shadow · Slow"
+      },
+      {
+       "id": "spotted-garden-eel",
+       "name": "Spotted garden eel",
+       "note": "Small shadow · Slow"
+      },
+      {
+       "id": "flatworm",
+       "name": "Flatworm",
+       "note": "Tiny shadow · Very slow"
+      },
+      {
+       "id": "venus-flower-basket",
+       "name": "Venus' flower basket",
+       "note": "Medium shadow · Fast"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fossils",
+   "name": "Fossils",
+   "about": "Dig up, assess and donate every fossil",
+   "found": true,
+   "groups": [
+    {
+     "name": "Standalone fossils",
+     "items": [
+      {
+       "id": "acanthostega",
+       "name": "Acanthostega",
+       "note": ""
+      },
+      {
+       "id": "amber",
+       "name": "Amber",
+       "note": ""
+      },
+      {
+       "id": "ammonite",
+       "name": "Ammonite",
+       "note": ""
+      },
+      {
+       "id": "anomalocaris",
+       "name": "Anomalocaris",
+       "note": ""
+      },
+      {
+       "id": "archaeopteryx",
+       "name": "Archaeopteryx",
+       "note": ""
+      },
+      {
+       "id": "australopith",
+       "name": "Australopith",
+       "note": ""
+      },
+      {
+       "id": "coprolite",
+       "name": "Coprolite",
+       "note": ""
+      },
+      {
+       "id": "dinosaur-track",
+       "name": "Dinosaur track",
+       "note": ""
+      },
+      {
+       "id": "dunkleosteus",
+       "name": "Dunkleosteus",
+       "note": ""
+      },
+      {
+       "id": "eusthenopteron",
+       "name": "Eusthenopteron",
+       "note": ""
+      },
+      {
+       "id": "juramaia",
+       "name": "Juramaia",
+       "note": ""
+      },
+      {
+       "id": "myllokunmingia",
+       "name": "Myllokunmingia",
+       "note": ""
+      },
+      {
+       "id": "shark-tooth-pattern",
+       "name": "Shark-tooth pattern",
+       "note": ""
+      },
+      {
+       "id": "trilobite",
+       "name": "Trilobite",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Fossil sets",
+     "items": [
+      {
+       "id": "t-rex-skull",
+       "name": "T. rex skull",
+       "note": "T. Rex"
+      },
+      {
+       "id": "t-rex-tail",
+       "name": "T. rex tail",
+       "note": "T. Rex"
+      },
+      {
+       "id": "t-rex-torso",
+       "name": "T. rex torso",
+       "note": "T. Rex"
+      },
+      {
+       "id": "ankylo-skull",
+       "name": "Ankylo skull",
+       "note": "Ankylosaurus"
+      },
+      {
+       "id": "ankylo-tail",
+       "name": "Ankylo tail",
+       "note": "Ankylosaurus"
+      },
+      {
+       "id": "ankylo-torso",
+       "name": "Ankylo torso",
+       "note": "Ankylosaurus"
+      },
+      {
+       "id": "archelon-skull",
+       "name": "Archelon skull",
+       "note": "Archelon"
+      },
+      {
+       "id": "archelon-tail",
+       "name": "Archelon tail",
+       "note": "Archelon"
+      },
+      {
+       "id": "brachio-chest",
+       "name": "Brachio chest",
+       "note": "Brachiosaurus"
+      },
+      {
+       "id": "brachio-pelvis",
+       "name": "Brachio pelvis",
+       "note": "Brachiosaurus"
+      },
+      {
+       "id": "brachio-skull",
+       "name": "Brachio skull",
+       "note": "Brachiosaurus"
+      },
+      {
+       "id": "brachio-tail",
+       "name": "Brachio tail",
+       "note": "Brachiosaurus"
+      },
+      {
+       "id": "deinony-tail",
+       "name": "Deinony tail",
+       "note": "Deinonychus"
+      },
+      {
+       "id": "deinony-torso",
+       "name": "Deinony torso",
+       "note": "Deinonychus"
+      },
+      {
+       "id": "dimetrodon-skull",
+       "name": "Dimetrodon skull",
+       "note": "Dimetrodon"
+      },
+      {
+       "id": "dimetrodon-torso",
+       "name": "Dimetrodon torso",
+       "note": "Dimetrodon"
+      },
+      {
+       "id": "diplo-chest",
+       "name": "Diplo chest",
+       "note": "Diplodocus"
+      },
+      {
+       "id": "diplo-neck",
+       "name": "Diplo neck",
+       "note": "Diplodocus"
+      },
+      {
+       "id": "diplo-pelvis",
+       "name": "Diplo pelvis",
+       "note": "Diplodocus"
+      },
+      {
+       "id": "diplo-skull",
+       "name": "Diplo skull",
+       "note": "Diplodocus"
+      },
+      {
+       "id": "diplo-tail",
+       "name": "Diplo tail",
+       "note": "Diplodocus"
+      },
+      {
+       "id": "diplo-tail-tip",
+       "name": "Diplo tail tip",
+       "note": "Diplodocus"
+      },
+      {
+       "id": "iguanodon-skull",
+       "name": "Iguanodon skull",
+       "note": "Iguanodon"
+      },
+      {
+       "id": "iguanodon-tail",
+       "name": "Iguanodon tail",
+       "note": "Iguanodon"
+      },
+      {
+       "id": "iguanodon-torso",
+       "name": "Iguanodon torso",
+       "note": "Iguanodon"
+      },
+      {
+       "id": "left-megalo-side",
+       "name": "Left megalo side",
+       "note": "Megaloceros"
+      },
+      {
+       "id": "left-ptera-wing",
+       "name": "Left ptera wing",
+       "note": "Pteranodon"
+      },
+      {
+       "id": "left-quetzal-wing",
+       "name": "Left quetzal wing",
+       "note": "Quetzalcoatlus"
+      },
+      {
+       "id": "mammoth-skull",
+       "name": "Mammoth skull",
+       "note": "Mammoth"
+      },
+      {
+       "id": "mammoth-torso",
+       "name": "Mammoth torso",
+       "note": "Mammoth"
+      },
+      {
+       "id": "megacero-skull",
+       "name": "Megacero skull",
+       "note": "Megacerops"
+      },
+      {
+       "id": "megacero-tail",
+       "name": "Megacero tail",
+       "note": "Megacerops"
+      },
+      {
+       "id": "megacero-torso",
+       "name": "Megacero torso",
+       "note": "Megacerops"
+      },
+      {
+       "id": "ophthalmo-skull",
+       "name": "Ophthalmo skull",
+       "note": "Ophthalmosaurus"
+      },
+      {
+       "id": "ophthalmo-torso",
+       "name": "Ophthalmo torso",
+       "note": "Ophthalmosaurus"
+      },
+      {
+       "id": "pachy-skull",
+       "name": "Pachy skull",
+       "note": "Pachycephalosaurus"
+      },
+      {
+       "id": "pachy-tail",
+       "name": "Pachy tail",
+       "note": "Pachycephalosaurus"
+      },
+      {
+       "id": "parasaur-skull",
+       "name": "Parasaur skull",
+       "note": "Parasaurolophus"
+      },
+      {
+       "id": "parasaur-tail",
+       "name": "Parasaur tail",
+       "note": "Parasaurolophus"
+      },
+      {
+       "id": "parasaur-torso",
+       "name": "Parasaur torso",
+       "note": "Parasaurolophus"
+      },
+      {
+       "id": "plesio-skull",
+       "name": "Plesio skull",
+       "note": "Plesiosaurus"
+      },
+      {
+       "id": "plesio-tail",
+       "name": "Plesio tail",
+       "note": "Plesiosaurus"
+      },
+      {
+       "id": "plesio-torso",
+       "name": "Plesio torso",
+       "note": "Plesiosaurus"
+      },
+      {
+       "id": "ptera-body",
+       "name": "Ptera body",
+       "note": "Pteranodon"
+      },
+      {
+       "id": "quetzal-torso",
+       "name": "Quetzal torso",
+       "note": "Quetzalcoatlus"
+      },
+      {
+       "id": "right-megalo-side",
+       "name": "Right megalo side",
+       "note": "Megaloceros"
+      },
+      {
+       "id": "right-ptera-wing",
+       "name": "Right ptera wing",
+       "note": "Pteranodon"
+      },
+      {
+       "id": "right-quetzal-wing",
+       "name": "Right quetzal wing",
+       "note": "Quetzalcoatlus"
+      },
+      {
+       "id": "sabertooth-skull",
+       "name": "Sabertooth skull",
+       "note": "Sabertooth Tiger"
+      },
+      {
+       "id": "sabertooth-tail",
+       "name": "Sabertooth tail",
+       "note": "Sabertooth Tiger"
+      },
+      {
+       "id": "spino-skull",
+       "name": "Spino skull",
+       "note": "Spinosaurus"
+      },
+      {
+       "id": "spino-tail",
+       "name": "Spino tail",
+       "note": "Spinosaurus"
+      },
+      {
+       "id": "spino-torso",
+       "name": "Spino torso",
+       "note": "Spinosaurus"
+      },
+      {
+       "id": "stego-skull",
+       "name": "Stego skull",
+       "note": "Stegosaurus"
+      },
+      {
+       "id": "stego-tail",
+       "name": "Stego tail",
+       "note": "Stegosaurus"
+      },
+      {
+       "id": "stego-torso",
+       "name": "Stego torso",
+       "note": "Stegosaurus"
+      },
+      {
+       "id": "tricera-skull",
+       "name": "Tricera skull",
+       "note": "Triceratops"
+      },
+      {
+       "id": "tricera-tail",
+       "name": "Tricera tail",
+       "note": "Triceratops"
+      },
+      {
+       "id": "tricera-torso",
+       "name": "Tricera torso",
+       "note": "Triceratops"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "art",
+   "name": "Art",
+   "about": "Buy every genuine piece from Redd and donate it",
+   "found": true,
+   "groups": [
+    {
+     "name": "Paintings",
+     "items": [
+      {
+       "id": "academic-painting",
+       "name": "Academic painting",
+       "note": "Vitruvian Man · Leonardo da Vinci · has a forgery"
+      },
+      {
+       "id": "amazing-painting",
+       "name": "Amazing painting",
+       "note": "The Night Watch · Rembrandt van Rijn · has a forgery"
+      },
+      {
+       "id": "basic-painting",
+       "name": "Basic painting",
+       "note": "The Blue Boy · Thomas Gainsborough · has a forgery"
+      },
+      {
+       "id": "calm-painting",
+       "name": "Calm painting",
+       "note": "A Sunday Afternoon on the Island of La Grande Jatte · Georges Seurat"
+      },
+      {
+       "id": "common-painting",
+       "name": "Common painting",
+       "note": "The Gleaners · Jean-François Millet"
+      },
+      {
+       "id": "detailed-painting",
+       "name": "Detailed painting",
+       "note": "Ajisai Sōkeizu · Itō Jakuchū · has a forgery"
+      },
+      {
+       "id": "dynamic-painting",
+       "name": "Dynamic painting",
+       "note": "Thirty-Six Views of Mount Fuji The Great Wave off Kanagawa · Katsushika Hokusai"
+      },
+      {
+       "id": "famous-painting",
+       "name": "Famous painting",
+       "note": "Mona Lisa · Leonardo da Vinci · has a forgery"
+      },
+      {
+       "id": "flowery-painting",
+       "name": "Flowery painting",
+       "note": "Sunflowers · Vincent van Gogh"
+      },
+      {
+       "id": "glowing-painting",
+       "name": "Glowing painting",
+       "note": "The Fighting Temeraire · Joseph Mallord William Turner"
+      },
+      {
+       "id": "graceful-painting",
+       "name": "Graceful painting",
+       "note": "Beauty Looking Back · Hishikawa Moronobu · has a forgery"
+      },
+      {
+       "id": "jolly-painting",
+       "name": "Jolly painting",
+       "note": "Summer · Giuseppe Arcimboldo · has a forgery"
+      },
+      {
+       "id": "moody-painting",
+       "name": "Moody painting",
+       "note": "The Sower · Jean-François Millet"
+      },
+      {
+       "id": "moving-painting",
+       "name": "Moving painting",
+       "note": "The Birth of Venus · Sandro Botticelli · has a forgery"
+      },
+      {
+       "id": "mysterious-painting",
+       "name": "Mysterious painting",
+       "note": "Isle of The Dead · Arnold Böcklin"
+      },
+      {
+       "id": "nice-painting",
+       "name": "Nice painting",
+       "note": "The Fifer · Édouard Manet"
+      },
+      {
+       "id": "perfect-painting",
+       "name": "Perfect painting",
+       "note": "Apples and Oranges · Paul Cézanne"
+      },
+      {
+       "id": "proper-painting",
+       "name": "Proper painting",
+       "note": "A Bar at The Folies-Bergère · Édouard Manet"
+      },
+      {
+       "id": "quaint-painting",
+       "name": "Quaint painting",
+       "note": "The Milkmaid · Johannes Vermeer · has a forgery"
+      },
+      {
+       "id": "scary-painting",
+       "name": "Scary painting",
+       "note": "Ōtani Oniji the 3rd as Yakko Edobei · Tōshūsai Sharaku · has a forgery"
+      },
+      {
+       "id": "scenic-painting",
+       "name": "Scenic painting",
+       "note": "The Hunters in The Snow · Pieter Brueghel the Elder · has a forgery"
+      },
+      {
+       "id": "serene-painting",
+       "name": "Serene painting",
+       "note": "Lady with an Ermine · Leonardo da Vinci · has a forgery"
+      },
+      {
+       "id": "sinking-painting",
+       "name": "Sinking painting",
+       "note": "Ophelia · John Everett Millais"
+      },
+      {
+       "id": "solemn-painting",
+       "name": "Solemn painting",
+       "note": "Las Meninas · Diego Velázquez · has a forgery"
+      },
+      {
+       "id": "twinkling-painting",
+       "name": "Twinkling painting",
+       "note": "The Starry Night · Vincent van Gogh"
+      },
+      {
+       "id": "warm-painting",
+       "name": "Warm painting",
+       "note": "The Clothed Maja · Francisco de Goya"
+      },
+      {
+       "id": "wistful-painting",
+       "name": "Wistful painting",
+       "note": "Girl with a Pearl Earring · Johannes Vermeer · has a forgery"
+      },
+      {
+       "id": "worthy-painting",
+       "name": "Worthy painting",
+       "note": "Liberty Leading the People · Eugène Delacroix"
+      },
+      {
+       "id": "wild-painting-left-half",
+       "name": "Wild painting left half",
+       "note": "Folding Screen of Fūjin and Raijin · Tawaraya Sōtatsu · has a forgery"
+      },
+      {
+       "id": "wild-painting-right-half",
+       "name": "Wild painting right half",
+       "note": "Folding Screen of Fūjin and Raijin · Tawaraya Sōtatsu · has a forgery"
+      }
+     ]
+    },
+    {
+     "name": "Statues",
+     "items": [
+      {
+       "id": "ancient-statue",
+       "name": "Ancient statue",
+       "note": "Jōmon Period \"Dogū\" Figurine Shakōki-dogū · Artist Unknown · has a forgery"
+      },
+      {
+       "id": "beautiful-statue",
+       "name": "Beautiful statue",
+       "note": "Venus de Milo · Artist Unknown · has a forgery"
+      },
+      {
+       "id": "familiar-statue",
+       "name": "Familiar statue",
+       "note": "The Thinker · Auguste Rodin"
+      },
+      {
+       "id": "gallant-statue",
+       "name": "Gallant statue",
+       "note": "David · Michelangelo · has a forgery"
+      },
+      {
+       "id": "great-statue",
+       "name": "Great statue",
+       "note": "King Kamehameha I · Thomas Ridgeway Gould"
+      },
+      {
+       "id": "informative-statue",
+       "name": "Informative statue",
+       "note": "Rosetta Stone · Artist Unknown · has a forgery"
+      },
+      {
+       "id": "motherly-statue",
+       "name": "Motherly statue",
+       "note": "Capitoline Wolf · Artist Unknown · has a forgery"
+      },
+      {
+       "id": "mystic-statue",
+       "name": "Mystic statue",
+       "note": "Bust of Nefertiti · Thutmose · has a forgery"
+      },
+      {
+       "id": "robust-statue",
+       "name": "Robust statue",
+       "note": "Discobolus · Artist Unknown · has a forgery"
+      },
+      {
+       "id": "rock-head-statue",
+       "name": "Rock-head statue",
+       "note": "Olmec Colossal Head · Artist Unknown · has a forgery"
+      },
+      {
+       "id": "tremendous-statue",
+       "name": "Tremendous statue",
+       "note": "Houmuwu Ding · Artist Unknown · has a forgery"
+      },
+      {
+       "id": "valiant-statue",
+       "name": "Valiant statue",
+       "note": "Nike of Samothrace · Artist Unknown · has a forgery"
+      },
+      {
+       "id": "warrior-statue",
+       "name": "Warrior statue",
+       "note": "Terracotta Army · Artist Unknown · has a forgery"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

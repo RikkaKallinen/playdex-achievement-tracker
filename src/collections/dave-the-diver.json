@@ -1,0 +1,888 @@
+{
+ "game": "Dave the Diver",
+ "source": "https://dave-the-diver.fandom.com/wiki/Fish",
+ "lists": [
+  {
+   "id": "fish",
+   "name": "Fish",
+   "about": "Catch one of each",
+   "groups": [
+    {
+     "name": "Blue Hole Shallows (0-50m)",
+     "items": [
+      {
+       "id": "american-lobster",
+       "name": "American Lobster",
+       "note": ""
+      },
+      {
+       "id": "barrel-jellyfish",
+       "name": "Barrel Jellyfish",
+       "note": ""
+      },
+      {
+       "id": "big-belly-seahorse",
+       "name": "Big-Belly Seahorse",
+       "note": ""
+      },
+      {
+       "id": "black-and-white-snapper",
+       "name": "Black and White Snapper",
+       "note": ""
+      },
+      {
+       "id": "blacktip-reefshark",
+       "name": "Blacktip Reefshark",
+       "note": ""
+      },
+      {
+       "id": "blue-lobster",
+       "name": "Blue Lobster",
+       "note": ""
+      },
+      {
+       "id": "blue-tang",
+       "name": "Blue Tang",
+       "note": ""
+      },
+      {
+       "id": "bluefin-tuna",
+       "name": "Bluefin Tuna",
+       "note": ""
+      },
+      {
+       "id": "box-jellyfish",
+       "name": "Box Jellyfish",
+       "note": ""
+      },
+      {
+       "id": "cardinal-fish",
+       "name": "Cardinal Fish",
+       "note": ""
+      },
+      {
+       "id": "clearfin-lionfish",
+       "name": "Clearfin Lionfish",
+       "note": ""
+      },
+      {
+       "id": "clownfish",
+       "name": "Clownfish",
+       "note": ""
+      },
+      {
+       "id": "comber",
+       "name": "Comber",
+       "note": ""
+      },
+      {
+       "id": "copper-shark",
+       "name": "Copper Shark",
+       "note": ""
+      },
+      {
+       "id": "emperor-angelfish",
+       "name": "Emperor Angelfish",
+       "note": ""
+      },
+      {
+       "id": "european-lobster",
+       "name": "European Lobster",
+       "note": ""
+      },
+      {
+       "id": "flame-angelfish",
+       "name": "Flame Angelfish",
+       "note": ""
+      },
+      {
+       "id": "fried-egg-jellyfish",
+       "name": "Fried Egg Jellyfish",
+       "note": ""
+      },
+      {
+       "id": "great-white-shark-klaus",
+       "name": "Great White Shark Klaus",
+       "note": ""
+      },
+      {
+       "id": "green-humphead-parrotfish",
+       "name": "Green Humphead Parrotfish",
+       "note": ""
+      },
+      {
+       "id": "green-sea-urchin",
+       "name": "Green Sea Urchin",
+       "note": ""
+      },
+      {
+       "id": "jayakar-s-seahorse",
+       "name": "Jayakar's Seahorse",
+       "note": ""
+      },
+      {
+       "id": "lagoon-triggerfish",
+       "name": "Lagoon Triggerfish",
+       "note": ""
+      },
+      {
+       "id": "long-snouted-seahorse",
+       "name": "Long-Snouted Seahorse",
+       "note": ""
+      },
+      {
+       "id": "longfin-batfish",
+       "name": "Longfin Batfish",
+       "note": ""
+      },
+      {
+       "id": "longspine-porcupinefish",
+       "name": "Longspine Porcupinefish",
+       "note": ""
+      },
+      {
+       "id": "longspine-squirrelfish",
+       "name": "Longspine Squirrelfish",
+       "note": ""
+      },
+      {
+       "id": "mantis-shrimp",
+       "name": "Mantis Shrimp",
+       "note": ""
+      },
+      {
+       "id": "marbled-electric-ray",
+       "name": "Marbled Electric Ray",
+       "note": ""
+      },
+      {
+       "id": "marlin",
+       "name": "Marlin",
+       "note": ""
+      },
+      {
+       "id": "mediterranean-parrotfish",
+       "name": "Mediterranean Parrotfish",
+       "note": ""
+      },
+      {
+       "id": "moray-eel",
+       "name": "Moray Eel",
+       "note": ""
+      },
+      {
+       "id": "orbicular-batfish",
+       "name": "Orbicular Batfish",
+       "note": ""
+      },
+      {
+       "id": "ornate-wrasse",
+       "name": "Ornate Wrasse",
+       "note": ""
+      },
+      {
+       "id": "pacific-seahorse",
+       "name": "Pacific Seahorse",
+       "note": ""
+      },
+      {
+       "id": "purple-sea-urchin",
+       "name": "Purple Sea Urchin",
+       "note": ""
+      },
+      {
+       "id": "pyramid-butterflyfish",
+       "name": "Pyramid Butterflyfish",
+       "note": ""
+      },
+      {
+       "id": "rainbow-wrasse",
+       "name": "Rainbow Wrasse",
+       "note": ""
+      },
+      {
+       "id": "red-lionfish",
+       "name": "Red Lionfish",
+       "note": ""
+      },
+      {
+       "id": "red-banded-lobster",
+       "name": "Red-banded Lobster",
+       "note": ""
+      },
+      {
+       "id": "redtoothed-triggerfish",
+       "name": "Redtoothed Triggerfish",
+       "note": ""
+      },
+      {
+       "id": "salema-porgy",
+       "name": "Salema Porgy",
+       "note": ""
+      },
+      {
+       "id": "sea-goldie",
+       "name": "Sea Goldie",
+       "note": ""
+      },
+      {
+       "id": "sheepshead",
+       "name": "Sheepshead",
+       "note": ""
+      },
+      {
+       "id": "shortfin-mako",
+       "name": "Shortfin Mako",
+       "note": ""
+      },
+      {
+       "id": "small-spotted-dart",
+       "name": "Small Spotted Dart",
+       "note": ""
+      },
+      {
+       "id": "starry-puffer",
+       "name": "Starry Puffer",
+       "note": ""
+      },
+      {
+       "id": "stingray",
+       "name": "Stingray",
+       "note": ""
+      },
+      {
+       "id": "striped-catfish",
+       "name": "Striped Catfish",
+       "note": ""
+      },
+      {
+       "id": "thresher-shark",
+       "name": "Thresher Shark",
+       "note": ""
+      },
+      {
+       "id": "titan-triggerfish",
+       "name": "Titan Triggerfish",
+       "note": ""
+      },
+      {
+       "id": "truck-hermit-crab",
+       "name": "Truck Hermit Crab",
+       "note": ""
+      },
+      {
+       "id": "white-shrimp",
+       "name": "White Shrimp",
+       "note": ""
+      },
+      {
+       "id": "whiteleg-shrimp",
+       "name": "Whiteleg Shrimp",
+       "note": ""
+      },
+      {
+       "id": "whitetip-reefshark",
+       "name": "Whitetip Reefshark",
+       "note": ""
+      },
+      {
+       "id": "yellow-tang",
+       "name": "Yellow Tang",
+       "note": ""
+      },
+      {
+       "id": "yellowback-fusilier",
+       "name": "Yellowback Fusilier",
+       "note": ""
+      },
+      {
+       "id": "yellowfin-tuna",
+       "name": "Yellowfin Tuna",
+       "note": ""
+      },
+      {
+       "id": "zebra-shark",
+       "name": "Zebra Shark",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Blue Hole Medium Depth (50-130m)",
+     "items": [
+      {
+       "id": "atlantic-anglerfish",
+       "name": "Atlantic Anglerfish",
+       "note": ""
+      },
+      {
+       "id": "atlantic-bonito",
+       "name": "Atlantic Bonito",
+       "note": ""
+      },
+      {
+       "id": "atlantic-mackerel",
+       "name": "Atlantic Mackerel",
+       "note": ""
+      },
+      {
+       "id": "bigeye-scad",
+       "name": "Bigeye Scad",
+       "note": ""
+      },
+      {
+       "id": "bigeye-trevally",
+       "name": "Bigeye Trevally",
+       "note": ""
+      },
+      {
+       "id": "black-tiger-shrimp",
+       "name": "Black Tiger Shrimp",
+       "note": ""
+      },
+      {
+       "id": "blackfin-barracuda",
+       "name": "Blackfin Barracuda",
+       "note": ""
+      },
+      {
+       "id": "bluehead-tilefish",
+       "name": "Bluehead Tilefish",
+       "note": ""
+      },
+      {
+       "id": "california-spiny-lobster",
+       "name": "California Spiny Lobster",
+       "note": ""
+      },
+      {
+       "id": "clown-frogfish",
+       "name": "Clown Frogfish",
+       "note": ""
+      },
+      {
+       "id": "coral-trout",
+       "name": "Coral Trout",
+       "note": ""
+      },
+      {
+       "id": "crystal-lobster",
+       "name": "Crystal Lobster",
+       "note": ""
+      },
+      {
+       "id": "cuttlefish",
+       "name": "Cuttlefish",
+       "note": ""
+      },
+      {
+       "id": "devil-scorpionfish",
+       "name": "Devil Scorpionfish",
+       "note": ""
+      },
+      {
+       "id": "dusky-grouper",
+       "name": "Dusky Grouper",
+       "note": ""
+      },
+      {
+       "id": "dwarf-seahorse",
+       "name": "Dwarf Seahorse",
+       "note": ""
+      },
+      {
+       "id": "fan-lobster",
+       "name": "Fan Lobster",
+       "note": ""
+      },
+      {
+       "id": "giant-squid",
+       "name": "Giant Squid",
+       "note": ""
+      },
+      {
+       "id": "giant-trevally",
+       "name": "Giant Trevally",
+       "note": ""
+      },
+      {
+       "id": "giraffe-seahorse",
+       "name": "Giraffe Seahorse",
+       "note": ""
+      },
+      {
+       "id": "great-barracuda",
+       "name": "Great Barracuda",
+       "note": ""
+      },
+      {
+       "id": "grey-triggerfish",
+       "name": "Grey Triggerfish",
+       "note": ""
+      },
+      {
+       "id": "harlequin-hind",
+       "name": "Harlequin Hind",
+       "note": ""
+      },
+      {
+       "id": "hedgehog-seahorse",
+       "name": "Hedgehog Seahorse",
+       "note": ""
+      },
+      {
+       "id": "humboldt-squid",
+       "name": "Humboldt Squid",
+       "note": ""
+      },
+      {
+       "id": "longnose-sawshark",
+       "name": "Longnose Sawshark",
+       "note": ""
+      },
+      {
+       "id": "lusca",
+       "name": "Lusca",
+       "note": ""
+      },
+      {
+       "id": "mackerel-scad",
+       "name": "Mackerel Scad",
+       "note": ""
+      },
+      {
+       "id": "narrow-barred-spanish-mackerel",
+       "name": "Narrow-Barred Spanish Mackerel",
+       "note": ""
+      },
+      {
+       "id": "painted-comber",
+       "name": "Painted Comber",
+       "note": ""
+      },
+      {
+       "id": "sailfish",
+       "name": "Sailfish",
+       "note": ""
+      },
+      {
+       "id": "sally-lightfoot-crab",
+       "name": "Sally Lightfoot Crab",
+       "note": ""
+      },
+      {
+       "id": "smooth-hammerhead",
+       "name": "Smooth Hammerhead",
+       "note": ""
+      },
+      {
+       "id": "spear-squid",
+       "name": "Spear Squid",
+       "note": ""
+      },
+      {
+       "id": "spiny-seahorse",
+       "name": "Spiny Seahorse",
+       "note": ""
+      },
+      {
+       "id": "striped-red-mullet",
+       "name": "Striped Red Mullet",
+       "note": ""
+      },
+      {
+       "id": "tiger-shark",
+       "name": "Tiger Shark",
+       "note": ""
+      },
+      {
+       "id": "tiger-tail-seahorse",
+       "name": "Tiger-Tail Seahorse",
+       "note": ""
+      },
+      {
+       "id": "tropical-rock-lobster",
+       "name": "Tropical Rock Lobster",
+       "note": ""
+      },
+      {
+       "id": "white-spotted-jellyfish",
+       "name": "White Spotted Jellyfish",
+       "note": ""
+      },
+      {
+       "id": "white-trevally",
+       "name": "White Trevally",
+       "note": ""
+      },
+      {
+       "id": "zebra-seahorse",
+       "name": "Zebra Seahorse",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Blue Hole Depths (130-250m)",
+     "items": [
+      {
+       "id": "blood-belly-comb-jellyfish",
+       "name": "Blood-belly Comb Jellyfish",
+       "note": ""
+      },
+      {
+       "id": "bluespotted-stargazer",
+       "name": "Bluespotted Stargazer",
+       "note": ""
+      },
+      {
+       "id": "chambered-nautilus",
+       "name": "Chambered Nautilus",
+       "note": ""
+      },
+      {
+       "id": "clione",
+       "name": "Clione",
+       "note": ""
+      },
+      {
+       "id": "clione-queen",
+       "name": "Clione Queen",
+       "note": ""
+      },
+      {
+       "id": "comb-jelly",
+       "name": "Comb Jelly",
+       "note": ""
+      },
+      {
+       "id": "cookiecutter-shark",
+       "name": "Cookiecutter Shark",
+       "note": ""
+      },
+      {
+       "id": "crowned-seahorse",
+       "name": "Crowned Seahorse",
+       "note": ""
+      },
+      {
+       "id": "eastern-rock-lobster",
+       "name": "Eastern Rock Lobster",
+       "note": ""
+      },
+      {
+       "id": "fangtooth",
+       "name": "Fangtooth",
+       "note": ""
+      },
+      {
+       "id": "frilled-shark",
+       "name": "Frilled Shark",
+       "note": ""
+      },
+      {
+       "id": "giant-wolf-eel",
+       "name": "Giant Wolf Eel",
+       "note": ""
+      },
+      {
+       "id": "goblin-shark",
+       "name": "Goblin Shark",
+       "note": ""
+      },
+      {
+       "id": "lined-seahorse",
+       "name": "Lined Seahorse",
+       "note": ""
+      },
+      {
+       "id": "megamouth-shark",
+       "name": "Megamouth Shark",
+       "note": ""
+      },
+      {
+       "id": "norway-lobster",
+       "name": "Norway Lobster",
+       "note": ""
+      },
+      {
+       "id": "pacific-fanfish",
+       "name": "Pacific Fanfish",
+       "note": ""
+      },
+      {
+       "id": "red-bream",
+       "name": "Red Bream",
+       "note": ""
+      },
+      {
+       "id": "rhinochimaeridae",
+       "name": "Rhinochimaeridae",
+       "note": ""
+      },
+      {
+       "id": "salmon-snailfish",
+       "name": "Salmon Snailfish",
+       "note": ""
+      },
+      {
+       "id": "sea-toad",
+       "name": "Sea Toad",
+       "note": ""
+      },
+      {
+       "id": "spider-crab",
+       "name": "Spider Crab",
+       "note": ""
+      },
+      {
+       "id": "spotted-seahorse",
+       "name": "Spotted Seahorse",
+       "note": ""
+      },
+      {
+       "id": "threetooth-puffer",
+       "name": "Threetooth Puffer",
+       "note": ""
+      },
+      {
+       "id": "white-seahorse",
+       "name": "White Seahorse",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Glacial Passage",
+     "items": [
+      {
+       "id": "barreleye",
+       "name": "Barreleye",
+       "note": ""
+      },
+      {
+       "id": "blobfish",
+       "name": "Blobfish",
+       "note": ""
+      },
+      {
+       "id": "dumbo-octopus",
+       "name": "Dumbo Octopus",
+       "note": ""
+      },
+      {
+       "id": "peacock-squid",
+       "name": "Peacock Squid",
+       "note": ""
+      },
+      {
+       "id": "pelican-eel",
+       "name": "Pelican Eel",
+       "note": ""
+      },
+      {
+       "id": "vampire-squid",
+       "name": "Vampire Squid",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Glacier Zone",
+     "items": [
+      {
+       "id": "alaska-pollock",
+       "name": "Alaska Pollock",
+       "note": ""
+      },
+      {
+       "id": "antarctic-octopus",
+       "name": "Antarctic Octopus",
+       "note": ""
+      },
+      {
+       "id": "arctic-cod",
+       "name": "Arctic Cod",
+       "note": ""
+      },
+      {
+       "id": "arctic-telescope-fish",
+       "name": "Arctic Telescope Fish",
+       "note": ""
+      },
+      {
+       "id": "capelin",
+       "name": "Capelin",
+       "note": ""
+      },
+      {
+       "id": "gelatinous-snailfish",
+       "name": "Gelatinous Snailfish",
+       "note": ""
+      },
+      {
+       "id": "golden-king-crab",
+       "name": "Golden King Crab",
+       "note": ""
+      },
+      {
+       "id": "greenland-shark",
+       "name": "Greenland Shark",
+       "note": ""
+      },
+      {
+       "id": "haddock",
+       "name": "Haddock",
+       "note": ""
+      },
+      {
+       "id": "horsehair-crab",
+       "name": "Horsehair Crab",
+       "note": ""
+      },
+      {
+       "id": "ice-fish",
+       "name": "Ice Fish",
+       "note": ""
+      },
+      {
+       "id": "leafy-seadragon",
+       "name": "Leafy Seadragon",
+       "note": ""
+      },
+      {
+       "id": "lumpfish",
+       "name": "Lumpfish",
+       "note": ""
+      },
+      {
+       "id": "narwhal",
+       "name": "Narwhal",
+       "note": ""
+      },
+      {
+       "id": "phantom-jellyfish",
+       "name": "Phantom Jellyfish",
+       "note": ""
+      },
+      {
+       "id": "polar-eelpout",
+       "name": "Polar Eelpout",
+       "note": ""
+      },
+      {
+       "id": "porbeagle-shark",
+       "name": "Porbeagle Shark",
+       "note": ""
+      },
+      {
+       "id": "snow-crab",
+       "name": "Snow Crab",
+       "note": ""
+      },
+      {
+       "id": "snub-nosed-spiny-eel",
+       "name": "Snub-nosed Spiny Eel",
+       "note": ""
+      },
+      {
+       "id": "starry-skate",
+       "name": "Starry Skate",
+       "note": ""
+      },
+      {
+       "id": "weedy-seadragon",
+       "name": "Weedy Seadragon",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Hydrothermal Vents",
+     "items": [
+      {
+       "id": "allenypterus",
+       "name": "Allenypterus",
+       "note": ""
+      },
+      {
+       "id": "anomalocaris",
+       "name": "Anomalocaris",
+       "note": ""
+      },
+      {
+       "id": "dollocaris-ingens",
+       "name": "Dollocaris Ingens",
+       "note": ""
+      },
+      {
+       "id": "drepanaspis",
+       "name": "Drepanaspis",
+       "note": ""
+      },
+      {
+       "id": "dunkleosteus",
+       "name": "Dunkleosteus",
+       "note": ""
+      },
+      {
+       "id": "falcatus",
+       "name": "Falcatus",
+       "note": ""
+      },
+      {
+       "id": "helicoprion",
+       "name": "Helicoprion",
+       "note": ""
+      },
+      {
+       "id": "kronosaurus",
+       "name": "Kronosaurus",
+       "note": ""
+      },
+      {
+       "id": "megalograptus",
+       "name": "Megalograptus",
+       "note": ""
+      },
+      {
+       "id": "pikaia",
+       "name": "Pikaia",
+       "note": ""
+      },
+      {
+       "id": "qingmenodus",
+       "name": "Qingmenodus",
+       "note": ""
+      },
+      {
+       "id": "ruby-seadragon",
+       "name": "Ruby Seadragon",
+       "note": ""
+      },
+      {
+       "id": "tokummia-katalepsis",
+       "name": "Tokummia Katalepsis",
+       "note": ""
+      },
+      {
+       "id": "waptia-fieldensis",
+       "name": "Waptia Fieldensis",
+       "note": ""
+      },
+      {
+       "id": "xenacanthus",
+       "name": "Xenacanthus",
+       "note": ""
+      },
+      {
+       "id": "yawie",
+       "name": "Yawie",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
