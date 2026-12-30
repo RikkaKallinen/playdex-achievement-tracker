@@ -3,6 +3,14 @@
 // Notes are written for players: one short sentence per change.
 export const changelog = [
     {
+        version: "1.1",
+        date: "2026-12-29",
+        notes: [
+            "Disney Dreamlight Valley lets you choose the expansions you own, so its lists only show what you can get.",
+            "Dreamlight Valley's lists now include the newest Wishblossom Ranch foraging and gems, and the Honeyglow Woods meals."
+        ]
+    },
+    {
         version: "1.0",
         date: "2026-12-29",
         notes: [

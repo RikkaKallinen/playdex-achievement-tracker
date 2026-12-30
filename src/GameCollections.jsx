@@ -152,11 +152,11 @@ function GameCollections({ game, onUpdateGame, compact = false }) {
                     <div className="collection-maps-summary">
                         <MapIcon size={18} aria-hidden="true" />
                         <p>
-                            Showing what's on <strong>{picked.join(", ")}</strong>
-                            {picked.length === 1 && <span className="stat-detail"> · Play other maps or DLC? Add them and their creatures, artifacts and bosses join the lists.</span>}
+                            {file.maps.showing} <strong>{picked.join(", ")}</strong>
+                            {picked.length === 1 && <span className="stat-detail"> · {file.maps.hint}</span>}
                         </p>
                         <button type="button" className="button-quiet" aria-expanded={isChoosingMaps} onClick={() => setIsChoosingMaps(!isChoosingMaps)}>
-                            {isChoosingMaps ? "Done" : "Choose maps"}
+                            {isChoosingMaps ? "Done" : file.maps.button}
                         </button>
                     </div>
                     {isChoosingMaps && (

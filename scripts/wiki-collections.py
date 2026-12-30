@@ -302,6 +302,9 @@ def ark():
         "maps": {
             "base": "The Island",
             "choices": [{"name": name, **({"ascendedOnly": True} if name in ascended_maps else {})} for name in map_order],
+            "showing": "Showing what's on",
+            "hint": "Play other maps or DLC? Add them and their creatures, artifacts and bosses join the lists.",
+            "button": "Choose maps",
         },
         "lists": [
             {
@@ -591,6 +594,47 @@ def dreamlight_valley():
                 items.append(item(cells[0], " · ".join(filter(None, [cells[1], ", ".join(seen) if len(seen) < 7 else "Every day"]))))
         critters.append({"name": re.sub(r"(?<=[a-z])(?=[A-Z])", " ", species), "items": items})
 
+    # The expansions: each island's page names the paid expansion that opens it ("version=''[[A Rift in Time]]''")
+    islands = ["Eternity Isle", "Storybook Vale", "Wishblossom Mountains", "Honeyglow Woods", "Keepsake Sea"]
+    island_pages = page_texts(wiki, islands)
+    expansion_of = {island: plain(re.search(r"version=''(.*?)''", island_pages[island]).group(1)) for island in islands}
+
+    # What each island adds to a list, from the wiki's per-island pages (Fish/Eternity Isle, ...) and the galleries on the
+    # island's own page (Honeyglow Woods lists its meals there). Base-game items are read too, so an item found in both stays
+    # in the base game
+    def names_on(text):
+        names = [cells[0] for rows in tables(text) for cells in data_rows(rows)]
+        names += re.findall(r"\{\{il\|([^|}]+)", text) + re.findall(r"\|link=([^|\n]+)\|", text)
+        return {slug(name): name.strip() for name in names}
+
+    pages_for = {"critters": "Critters", "fish": "Fish", "foraging": "Foraging", "ingredients": "Ingredients",
+                 "meals": "Meals", "gems": "Gems"}
+    by_island = page_texts(wiki, [kind + "/" + island for kind in pages_for.values() for island in ["Dreamlight Valley", *islands]])
+    added_by = {}
+    for list_id, kind in pages_for.items():
+        added_by[list_id] = {island: names_on(by_island.get(kind + "/" + island, "")) for island in ["Dreamlight Valley", *islands]}
+        for island in islands:
+            for section in re.split(r"\n===", island_pages[island]):
+                if re.match(r"\s*\[\[" + kind + "/", section):
+                    added_by[list_id][island].update(names_on(section))
+
+    def tag_expansions(list_id, groups):
+        found = added_by[list_id]
+        # The main pages lag behind the newest expansions: what only an island's page lists joins as that island's group.
+        # Critters are left out, since their island pages also name foods and species
+        listed = {entry["id"] for group in groups for entry in group["items"]}
+        for island in islands if list_id != "critters" else []:
+            missing = sorted(set(found[island]) - listed - set(found["Dreamlight Valley"]))
+            if missing:
+                groups.append({"name": island, "items": [item(found[island][key]) for key in missing]})
+                listed |= set(missing)
+        for group in groups:
+            for entry in group["items"]:
+                expansions = [expansion_of[island] for island in islands if entry["id"] in found[island]]
+                if expansions and entry["id"] not in found["Dreamlight Valley"]:
+                    entry["maps"] = expansions
+        return groups
+
     gems = []
     for cells in data_rows(tables(page_text(wiki, "Gems"))[0]):
         gems.append(item(cells[0], "" if cells[0].startswith("Shiny") else cells_note(1)(cells)))
@@ -598,18 +642,29 @@ def dreamlight_valley():
     save("disney-dreamlight-valley.json", {
         "game": "Disney Dreamlight Valley",
         "source": "https://disneydreamlightvalley.fandom.com/wiki/Collection",
+        # Players pick the expansions they own; an item or island with "maps" shows once its expansion is picked
+        "maps": {
+            "base": "Dreamlight Valley",
+            "choices": [{"name": name} for name in ["Dreamlight Valley", *dict.fromkeys(expansion_of.values())]],
+            "showing": "Showing what's in",
+            "hint": "Own an expansion? Add it and its characters, critters, fish and recipes join the lists.",
+            "button": "Choose DLC",
+        },
         "lists": [
             {"id": "characters", "name": "Characters", "about": "Bring every character to the Valley",
-             "groups": [{"name": island, "items": items} for island, items in characters.items()]},
-            {"id": "critters", "name": "Critters", "about": "Befriend every critter, in every colour", "groups": critters},
+             "groups": [{"name": island, "items": items, **({"maps": [expansion_of[island]]} if island in expansion_of else {})}
+                        for island, items in characters.items()]},
+            {"id": "critters", "name": "Critters", "about": "Befriend every critter, in every colour", "groups": tag_expansions("critters", critters)},
             {"id": "fish", "name": "Fish", "about": "Catch one of each",
-             "groups": grouped_from("Fish", cells_note(1, 2))},
-            {"id": "foraging", "name": "Foraging", "about": "Gather one of each", "groups": grouped_from("Foraging (collection)", cells_note(1, 2))},
+             "groups": tag_expansions("fish", grouped_from("Fish", cells_note(1, 2)))},
+            {"id": "foraging", "name": "Foraging", "about": "Gather one of each",
+             "groups": tag_expansions("foraging", grouped_from("Foraging (collection)", cells_note(1, 2)))},
             {"id": "ingredients", "name": "Ingredients", "about": "Grow, forage or buy one of each",
-             "groups": grouped_from("Ingredients", cells_note(1))},
+             "groups": tag_expansions("ingredients", grouped_from("Ingredients", cells_note(1)))},
             {"id": "meals", "name": "Meals", "about": "Cook every recipe",
-             "groups": grouped_from("Meals", lambda cells: ", ".join(cell for cell in cells[1:6] if cell and cell != "IDe"))},
-            {"id": "gems", "name": "Gems", "about": "Mine every gem, and its Shiny version", "groups": [{"name": "Gems", "items": gems}]},
+             "groups": tag_expansions("meals", grouped_from("Meals", lambda cells: ", ".join(cell for cell in cells[1:6] if cell and cell != "IDe")))},
+            {"id": "gems", "name": "Gems", "about": "Mine every gem, and its Shiny version",
+             "groups": tag_expansions("gems", [{"name": "Gems", "items": gems}])},
             {"id": "crafting", "name": "Crafting", "about": "Craft one of each", "groups": grouped_from("Crafting (collection)", cells_note(1), skip=("Furniture Collection",))},
         ],
     })

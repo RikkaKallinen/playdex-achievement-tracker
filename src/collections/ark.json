@@ -60,7 +60,10 @@
     "name": "Fantastic Tames",
     "ascendedOnly": true
    }
-  ]
+  ],
+  "showing": "Showing what's on",
+  "hint": "Play other maps or DLC? Add them and their creatures, artifacts and bosses join the lists.",
+  "button": "Choose maps"
  },
  "lists": [
   {

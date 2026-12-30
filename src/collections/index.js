@@ -4,7 +4,7 @@ import { demoCollections } from "./demo";
 // A game's in-game collections, like Stardew Valley's items shipped, fish and museum. Each game's lists live in a file
 // here; what you've ticked is saved on the game as game.collected = { fish: ["128", "131"], ... } (item ids per list).
 //
-// A game's file: { game, source (where the lists came from, credited under them), maps (ARK: see shownLists), lists }
+// A game's file: { game, source (where the lists came from, credited under them), maps (ARK maps, Dreamlight Valley expansions: see shownLists), lists }
 // A list: { id, name, about, achievement (the one for finishing it), found (also track found before donating), foundLabel,
 //   kind ("bundles"), groups: [{ name, section, needed, maps, items: [{ id, name, note, points, maps, ascendedOnly }] }] }
 const matchesGame = (appIds, title) => (game) => appIds.includes(Number(game.steamAppId)) || title.test(game.title);
@@ -80,8 +80,9 @@ export function useCollections(game) {
     return loaded && loaded.catalog === catalog ? loaded.file : null;
 }
 
-// ARK's lists cover every map, so they're cut down to the maps the player picked (saved as game.collectionMaps; the base
-// map is always in). Survival Evolved also drops what only Survival Ascended has
+// ARK's lists cover every map and Dreamlight Valley's every expansion, so they're cut down to the ones the player picked
+// (saved as game.collectionMaps; the base game is always in). The file's maps also give the bar its words (showing, hint,
+// button). ARK: Survival Evolved also drops what only Survival Ascended has
 export function isAscended(game) {
     return Number(game.steamAppId) === 2399830 || /ascended/i.test(game.title);
 }

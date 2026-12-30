@@ -1,6 +1,32 @@
 {
  "game": "Disney Dreamlight Valley",
  "source": "https://disneydreamlightvalley.fandom.com/wiki/Collection",
+ "maps": {
+  "base": "Dreamlight Valley",
+  "choices": [
+   {
+    "name": "Dreamlight Valley"
+   },
+   {
+    "name": "A Rift in Time"
+   },
+   {
+    "name": "The Storybook Vale"
+   },
+   {
+    "name": "Wishblossom Ranch"
+   },
+   {
+    "name": "Honeyglow Woods"
+   },
+   {
+    "name": "The Keepsake Sea"
+   }
+  ],
+  "showing": "Showing what's in",
+  "hint": "Own an expansion? Add it and its characters, critters, fish and recipes join the lists.",
+  "button": "Choose DLC"
+ },
  "lists": [
   {
    "id": "characters",
@@ -330,6 +356,9 @@
        "name": "EVE",
        "note": "WALL•E"
       }
+     ],
+     "maps": [
+      "A Rift in Time"
      ]
     },
     {
@@ -360,6 +389,9 @@
        "name": "Flynn",
        "note": "Tangled"
       }
+     ],
+     "maps": [
+      "The Storybook Vale"
      ]
     },
     {
@@ -385,6 +417,9 @@
        "name": "Tigger",
        "note": "Winnie the Pooh"
       }
+     ],
+     "maps": [
+      "Wishblossom Ranch"
      ]
     },
     {
@@ -405,6 +440,9 @@
        "name": "Winnie the Pooh",
        "note": "Winnie the Pooh"
       }
+     ],
+     "maps": [
+      "Honeyglow Woods"
      ]
     },
     {
@@ -435,6 +473,9 @@
        "name": "Captain Jack Sparrow",
        "note": "Pirates of the Caribbean"
       }
+     ],
+     "maps": [
+      "The Keepsake Sea"
      ]
     }
    ]
@@ -695,22 +736,34 @@
       {
        "id": "blue-baby-dragon",
        "name": "Blue Baby Dragon",
-       "note": "The Wild Woods · Tue, Wed, Thu, Fri"
+       "note": "The Wild Woods · Tue, Wed, Thu, Fri",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "green-baby-dragon",
        "name": "Green Baby Dragon",
-       "note": "The Fallen Fortress · Mon, Tue, Wed, Thu, Sun"
+       "note": "The Fallen Fortress · Mon, Tue, Wed, Thu, Sun",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "purple-baby-dragon",
        "name": "Purple Baby Dragon",
-       "note": "The Beanstalk Marshes · Every day"
+       "note": "The Beanstalk Marshes · Every day",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "red-baby-dragon",
        "name": "Red Baby Dragon",
-       "note": "Teapot Falls · Mon, Sat, Sun"
+       "note": "Teapot Falls · Mon, Sat, Sun",
+       "maps": [
+        "The Storybook Vale"
+       ]
       }
      ]
     },
@@ -720,22 +773,34 @@
       {
        "id": "brown-owl",
        "name": "Brown Owl",
-       "note": "The Library of Lore · Mon, Tue, Wed, Thu, Fri"
+       "note": "The Library of Lore · Mon, Tue, Wed, Thu, Fri",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "dark-owl",
        "name": "Dark Owl",
-       "note": "The Library of Lore · Sat, Sun"
+       "note": "The Library of Lore · Sat, Sun",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "white-owl",
        "name": "White Owl",
-       "note": "The Bind · Every day"
+       "note": "The Bind · Every day",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "purple-owl",
        "name": "Purple Owl",
-       "note": "The Bind · Every day"
+       "note": "The Bind · Every day",
+       "maps": [
+        "The Storybook Vale"
+       ]
       }
      ]
     },
@@ -745,22 +810,34 @@
       {
        "id": "blue-pegasus",
        "name": "Blue Pegasus",
-       "note": "The Fiery Plains · Mon, Tue, Wed"
+       "note": "The Fiery Plains · Mon, Tue, Wed",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "peach-pegasus",
        "name": "Peach Pegasus",
-       "note": "Mount Olympus · Every day"
+       "note": "Mount Olympus · Every day",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "pink-pegasus",
        "name": "Pink Pegasus",
-       "note": "The Elysian Fields · Thu, Fri, Sat, Sun"
+       "note": "The Elysian Fields · Thu, Fri, Sat, Sun",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "yellow-pegasus",
        "name": "Yellow Pegasus",
-       "note": "The Statue's Shadow · Tue, Wed, Thu, Fri, Sat, Sun"
+       "note": "The Statue's Shadow · Tue, Wed, Thu, Fri, Sat, Sun",
+       "maps": [
+        "The Storybook Vale"
+       ]
       }
      ]
     },
@@ -770,27 +847,42 @@
       {
        "id": "black-and-white-capybara",
        "name": "Black and White Capybara",
-       "note": "The Promenade · Tue, Thu, Fri, Sat, Sun"
+       "note": "The Promenade · Tue, Thu, Fri, Sat, Sun",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "blue-striped-capybara",
        "name": "Blue Striped Capybara",
-       "note": "The Grove · Mon, Tue, Wed, Thu, Sat"
+       "note": "The Grove · Mon, Tue, Wed, Thu, Sat",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "classic-capybara",
        "name": "Classic Capybara",
-       "note": "The Grasslands · Every day"
+       "note": "The Grasslands · Every day",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "gray-spotted-capybara",
        "name": "Gray Spotted Capybara",
-       "note": "The Lagoon · Mon, Tue, Wed, Fri, Sun"
+       "note": "The Lagoon · Mon, Tue, Wed, Fri, Sun",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "red-and-white-striped-capybara",
        "name": "Red and White Striped Capybara",
-       "note": "The Lagoon · Sat, Sun"
+       "note": "The Lagoon · Sat, Sun",
+       "maps": [
+        "A Rift in Time"
+       ]
       }
      ]
     },
@@ -800,27 +892,42 @@
       {
        "id": "blue-and-red-striped-cobra",
        "name": "Blue and Red Striped Cobra",
-       "note": "The Wastes · Mon, Tue, Thu, Sat, Sun"
+       "note": "The Wastes · Mon, Tue, Thu, Sat, Sun",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "classic-cobra",
        "name": "Classic Cobra",
-       "note": "The Plains · Every day"
+       "note": "The Plains · Every day",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "green-and-white-striped-cobra",
        "name": "Green and White Striped Cobra",
-       "note": "The Borderlands · Thu"
+       "note": "The Borderlands · Thu",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "pink-spotted-cobra",
        "name": "Pink Spotted Cobra",
-       "note": "The Oasis · Mon, Wed, Thu, Fri, Sun"
+       "note": "The Oasis · Mon, Wed, Thu, Fri, Sun",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "yellow-and-purple-striped-cobra",
        "name": "Yellow and Purple Striped Cobra",
-       "note": "The Borderlands · Tue, Wed, Thu, Sat, Sun"
+       "note": "The Borderlands · Tue, Wed, Thu, Sat, Sun",
+       "maps": [
+        "A Rift in Time"
+       ]
       }
      ]
     },
@@ -830,27 +937,42 @@
       {
        "id": "beige-monkey",
        "name": "Beige Monkey",
-       "note": "The Ruins · Mon, Wed, Thu, Fri, Sun"
+       "note": "The Ruins · Mon, Wed, Thu, Fri, Sun",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "black-and-brown-monkey",
        "name": "Black and Brown Monkey",
-       "note": "The Courtyard · Tue, Wed, Thu, Sat, Sun"
+       "note": "The Courtyard · Tue, Wed, Thu, Sat, Sun",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "black-and-gray-monkey",
        "name": "Black and Gray Monkey",
-       "note": "The Ruins · Tue"
+       "note": "The Ruins · Tue",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "classic-monkey",
        "name": "Classic Monkey",
-       "note": "The Docks · Every day"
+       "note": "The Docks · Every day",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "red-and-beige-monkey",
        "name": "Red and Beige Monkey",
-       "note": "The Overlook · Mon, Tue, Wed, Fri, Sat, Sun"
+       "note": "The Overlook · Mon, Tue, Wed, Fri, Sat, Sun",
+       "maps": [
+        "A Rift in Time"
+       ]
       }
      ]
     }
@@ -872,7 +994,10 @@
       {
        "id": "balloon-fish",
        "name": "Balloon Fish",
-       "note": "Sundae Shores, Pixie Flats, Hunny Falls, Hundred-Acre Fields"
+       "note": "Sundae Shores, Pixie Flats, Hunny Falls, Hundred-Acre Fields",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "bass",
@@ -887,7 +1012,10 @@
       {
        "id": "brilliant-blue-starfish",
        "name": "Brilliant Blue Starfish",
-       "note": "The Oasis · Golden Ripples at night (from 6 PM to 5 AM)"
+       "note": "The Oasis · Golden Ripples at night (from 6 PM to 5 AM)",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "carp",
@@ -912,12 +1040,18 @@
       {
        "id": "dunebopper",
        "name": "Dunebopper",
-       "note": "The Oasis · Blue Ripples"
+       "note": "The Oasis · Blue Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "electric-eel",
        "name": "Electric Eel",
-       "note": "The Grasslands, The Promenade · Golden Ripples"
+       "note": "The Grasslands, The Promenade · Golden Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "festive-anglerfish",
@@ -947,7 +1081,10 @@
       {
        "id": "flying-fish",
        "name": "Flying Fish",
-       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "fugu",
@@ -957,7 +1094,10 @@
       {
        "id": "goose-feathers",
        "name": "Goose Feathers",
-       "note": "Sundae Shores, Pixie Flats, Hunny Falls, Hundred-Acre Fields"
+       "note": "Sundae Shores, Pixie Flats, Hunny Falls, Hundred-Acre Fields",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "here-and-there-fish",
@@ -972,17 +1112,26 @@
       {
        "id": "hippocampus",
        "name": "Hippocampus",
-       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "honey-coral",
        "name": "Honey Coral",
-       "note": "Sundae Shores, Pixie Flats, Hunny Falls, Hundred-Acre Fields"
+       "note": "Sundae Shores, Pixie Flats, Hunny Falls, Hundred-Acre Fields",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "jellied-fish",
        "name": "Jellied Fish",
-       "note": "Runway River, Paisley Park, Modish Marsh, Haute Plateau"
+       "note": "Runway River, Paisley Park, Modish Marsh, Haute Plateau",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "kingfish",
@@ -992,12 +1141,18 @@
       {
        "id": "koi",
        "name": "Koi",
-       "note": "The Bind · Beyond the Ripples, White Ripples"
+       "note": "The Bind · Beyond the Ripples, White Ripples",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "lamprey",
        "name": "Lamprey",
-       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "lancetfish",
@@ -1012,27 +1167,42 @@
       {
        "id": "measuring-tape-snail",
        "name": "Measuring-Tape Snail",
-       "note": "Runway River, Paisley Park, Modish Marsh, Haute Plateau"
+       "note": "Runway River, Paisley Park, Modish Marsh, Haute Plateau",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "mountain-whitefish",
        "name": "Mountain Whitefish",
-       "note": "Wishblossom Ranch, Ranch Highlands, Silver Summit, Delver Dale, Wishing Way"
+       "note": "Wishblossom Ranch, Ranch Highlands, Silver Summit, Delver Dale, Wishing Way",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "mussel",
        "name": "Mussel",
-       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "octopus",
        "name": "Octopus",
-       "note": "The Docks, The Overlook · Blue Ripple"
+       "note": "The Docks, The Overlook · Blue Ripple",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "old-braided-rope",
        "name": "Old Braided Rope",
-       "note": "Wishblossom Ranch, Ranch Highlands, Silver Summit, Delver Dale, Wishing Way"
+       "note": "Wishblossom Ranch, Ranch Highlands, Silver Summit, Delver Dale, Wishing Way",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "perch",
@@ -1047,22 +1217,34 @@
       {
        "id": "piranha",
        "name": "Piranha",
-       "note": "The Lagoon · Golden Ripples"
+       "note": "The Lagoon · Golden Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "pirarucu",
        "name": "Pirarucu",
-       "note": "The Grasslands, The Promenade, The Grove, The Lagoon · Blue Ripples"
+       "note": "The Grasslands, The Promenade, The Grove, The Lagoon · Blue Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "pretty-pink-starfish",
        "name": "Pretty Pink Starfish",
-       "note": "The Oasis · Golden Ripples"
+       "note": "The Oasis · Golden Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "prisma-shrimp",
        "name": "Prisma Shrimp",
-       "note": "The Grove · Golden Ripples"
+       "note": "The Grove · Golden Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "rainbow-trout",
@@ -1072,12 +1254,18 @@
       {
        "id": "red-alpine-bass",
        "name": "Red Alpine Bass",
-       "note": "Wishblossom Ranch, Ranch Highlands, Silver Summit, Delver Dale, Wishing Way"
+       "note": "Wishblossom Ranch, Ranch Highlands, Silver Summit, Delver Dale, Wishing Way",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "robot-fish",
        "name": "Robot Fish",
-       "note": "The Docks, The Overlook · Golden Ripples"
+       "note": "The Docks, The Overlook · Golden Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "salmon",
@@ -1087,32 +1275,50 @@
       {
        "id": "sand-fish",
        "name": "Sand Fish",
-       "note": "The Plains, The Wasted, The Borderlands · White Ripples"
+       "note": "The Plains, The Wasted, The Borderlands · White Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sand-worm",
        "name": "Sand Worm",
-       "note": "The Plains, The Wasted, The Borderlands · Golden Ripples"
+       "note": "The Plains, The Wasted, The Borderlands · Golden Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "satin-finned-betta",
        "name": "Satin-Finned Betta",
-       "note": "Runway River, Paisley Park, Modish Marsh, Haute Plateau"
+       "note": "Runway River, Paisley Park, Modish Marsh, Haute Plateau",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "scorpion",
        "name": "Scorpion",
-       "note": "The Plains, The Wasted, The Borderlands · Blue Ripples"
+       "note": "The Plains, The Wasted, The Borderlands · Blue Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sea-snail",
        "name": "Sea Snail",
-       "note": "The Docks, The Overlook · Blue Ripples"
+       "note": "The Docks, The Overlook · Blue Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sea-wolf",
        "name": "Sea Wolf",
-       "note": "The Bind · White Ripples, Blue Ripples"
+       "note": "The Bind · White Ripples, Blue Ripples",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "seaweed",
@@ -1122,7 +1328,10 @@
       {
        "id": "shad",
        "name": "Shad",
-       "note": "The Docks, The Overlook · White Ripples"
+       "note": "The Docks, The Overlook · White Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "shrimp",
@@ -1132,7 +1341,10 @@
       {
        "id": "skeleton-fish",
        "name": "Skeleton Fish",
-       "note": "The Plains, The Wasted, The Borderlands · Blue Ripples"
+       "note": "The Plains, The Wasted, The Borderlands · Blue Ripples",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sole",
@@ -1142,7 +1354,10 @@
       {
        "id": "sorcerer-hat-hermit-crab",
        "name": "Sorcerer Hat Hermit Crab",
-       "note": "The Bind · Golden Ripples"
+       "note": "The Bind · Golden Ripples",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "squid",
@@ -1152,7 +1367,10 @@
       {
        "id": "stygian-mudskipper",
        "name": "Stygian Mudskipper",
-       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "swordfish",
@@ -1162,7 +1380,10 @@
       {
        "id": "tigger-fish",
        "name": "Tigger Fish",
-       "note": "Sundae Shores, Pixie Flats, Hunny Falls, Hundred-Acre Fields"
+       "note": "Sundae Shores, Pixie Flats, Hunny Falls, Hundred-Acre Fields",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "tilapia",
@@ -1187,7 +1408,10 @@
       {
        "id": "wire-coat-hanger",
        "name": "Wire Coat Hanger",
-       "note": "Runway River, Paisley Park, Modish Marsh, Haute Plateau"
+       "note": "Runway River, Paisley Park, Modish Marsh, Haute Plateau",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       }
      ]
     }
@@ -1204,7 +1428,10 @@
       {
        "id": "amber",
        "name": "Amber",
-       "note": "Digging · The Grasslands, The Promenade, The Grove, The Lagoon"
+       "note": "Digging · The Grasslands, The Promenade, The Grove, The Lagoon",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "blue-button",
@@ -1214,12 +1441,18 @@
       {
        "id": "bones",
        "name": "Bones",
-       "note": "Digging · The Plains, The Wastes, The Oasis, The Borderlands"
+       "note": "Digging · The Plains, The Wastes, The Oasis, The Borderlands",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "broken-weapon",
        "name": "Broken Weapon",
-       "note": "Digging · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+       "note": "Digging · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "clay",
@@ -1229,12 +1462,18 @@
       {
        "id": "common-club-rush",
        "name": "Common Club Rush",
-       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "copper",
        "name": "Copper",
-       "note": "Everywhere on Eternity Isle"
+       "note": "Everywhere on Eternity Isle",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "cotton",
@@ -1264,7 +1503,10 @@
       {
        "id": "fairy-bubbles",
        "name": "Fairy Bubbles",
-       "note": "Digging · The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+       "note": "Digging · The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "festive-wrapping-paper",
@@ -1274,7 +1516,10 @@
       {
        "id": "gravel",
        "name": "Gravel",
-       "note": "Digging · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+       "note": "Digging · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "green-button",
@@ -1294,17 +1539,26 @@
       {
        "id": "marble",
        "name": "Marble",
-       "note": "Mining · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+       "note": "Mining · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "moss",
        "name": "Moss",
-       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes, The Bind"
+       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes, The Bind",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "mud",
        "name": "Mud",
-       "note": "Digging · The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes, The Bind"
+       "note": "Digging · The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes, The Bind",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "night-shard",
@@ -1314,12 +1568,18 @@
       {
        "id": "oasis-glass",
        "name": "Oasis Glass",
-       "note": "The Plains, The Wastes, The Oasis, The Borderlands"
+       "note": "The Plains, The Wastes, The Oasis, The Borderlands",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "pearl",
        "name": "Pearl",
-       "note": "Digging · The Docks, The Courtyard, The Overlook, The Ruins"
+       "note": "Digging · The Docks, The Courtyard, The Overlook, The Ruins",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "pebbles",
@@ -1329,12 +1589,18 @@
       {
        "id": "petrified-wood",
        "name": "Petrified Wood",
-       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes, The Library of Lore, The Bind"
+       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes, The Library of Lore, The Bind",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "pine-cone",
        "name": "Pine Cone",
-       "note": "Foraging · The Bind"
+       "note": "Foraging · The Bind",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "pixel-shard",
@@ -1344,7 +1610,10 @@
       {
        "id": "posidonia",
        "name": "Posidonia",
-       "note": "Fishing · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+       "note": "Fishing · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "purple-button",
@@ -1354,7 +1623,10 @@
       {
        "id": "quartz",
        "name": "Quartz",
-       "note": "The Docks, The Courtyard, The Overlook, The Ruins"
+       "note": "The Docks, The Courtyard, The Overlook, The Ruins",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "rainbow-rose-bouquet",
@@ -1384,7 +1656,10 @@
       {
        "id": "sea-monster-tooth",
        "name": "Sea Monster Tooth",
-       "note": "Fishing · The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+       "note": "Fishing · The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "snowball",
@@ -1414,17 +1689,26 @@
       {
        "id": "tin",
        "name": "Tin",
-       "note": "Mining · The Plains, The Wastes, The Oasis, The Borderlands"
+       "note": "Mining · The Plains, The Wastes, The Oasis, The Borderlands",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "tropical-wood",
        "name": "Tropical Wood",
-       "note": "Foraging · The Grasslands, The Promenade, The Grove, The Lagoon"
+       "note": "Foraging · The Grasslands, The Promenade, The Grove, The Lagoon",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "volcanic-rock",
        "name": "Volcanic Rock",
-       "note": "Digging · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus, The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+       "note": "Digging · The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus, The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "wrought-iron",
@@ -1434,7 +1718,10 @@
       {
        "id": "zinc",
        "name": "Zinc",
-       "note": "The Grasslands, The Promenade, The Grove, The Lagoon"
+       "note": "The Grasslands, The Promenade, The Grove, The Lagoon",
+       "maps": [
+        "A Rift in Time"
+       ]
       }
      ]
     },
@@ -1444,12 +1731,18 @@
       {
        "id": "beige-tale-cone-flower",
        "name": "Beige Tale Cone Flower",
-       "note": "The Bind"
+       "note": "The Bind",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "black-glass-like-flowers",
        "name": "Black Glass-Like Flowers",
-       "note": "The Plains, The Wastes"
+       "note": "The Plains, The Wastes",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "black-passion-lily",
@@ -1464,7 +1757,10 @@
       {
        "id": "blue-glass-like-flowers",
        "name": "Blue Glass-Like Flowers",
-       "note": "The Plains, The Wastes"
+       "note": "The Plains, The Wastes",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "blue-hydrangea",
@@ -1474,7 +1770,10 @@
       {
        "id": "blue-luminescent-flower",
        "name": "Blue Luminescent Flower",
-       "note": "The Overlook, The Ruins"
+       "note": "The Overlook, The Ruins",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "blue-marsh-milkweed",
@@ -1494,12 +1793,18 @@
       {
        "id": "blue-tale-cone-flower",
        "name": "Blue Tale Cone Flower",
-       "note": "The Bind"
+       "note": "The Bind",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "crimson-eternal-poppies",
        "name": "Crimson Eternal Poppies",
-       "note": "The Elysian Fields, Mount Olympus"
+       "note": "The Elysian Fields, Mount Olympus",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "dandelion",
@@ -1509,32 +1814,50 @@
       {
        "id": "dusty-violet-rose",
        "name": "Dusty Violet Rose",
-       "note": "The Wild Woods, The Beanstalk Marshes"
+       "note": "The Wild Woods, The Beanstalk Marshes",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "fuchsia-eternal-poppies",
        "name": "Fuchsia Eternal Poppies",
-       "note": "The Fiery Plains, Mount Olympus"
+       "note": "The Fiery Plains, Mount Olympus",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "goldenrod-eternal-poppies",
        "name": "Goldenrod Eternal Poppies",
-       "note": "The Fiery Plains, The Statue's Shadow"
+       "note": "The Fiery Plains, The Statue's Shadow",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "green-fly-trap",
        "name": "Green Fly Trap",
-       "note": "The Grasslands, The Promenade"
+       "note": "The Grasslands, The Promenade",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "green-glass-like-flowers",
        "name": "Green Glass-Like Flowers",
-       "note": "The Plains, The Wastes"
+       "note": "The Plains, The Wastes",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "green-luminescent-flower",
        "name": "Green Luminescent Flower",
-       "note": "The Overlook, The Ruins"
+       "note": "The Overlook, The Ruins",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "green-passion-lily",
@@ -1549,7 +1872,10 @@
       {
        "id": "olive-green-tale-cone-flower",
        "name": "Olive Green Tale Cone Flower",
-       "note": "The Bind"
+       "note": "The Bind",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "orange-red-marsh-milkweed",
@@ -1559,12 +1885,18 @@
       {
        "id": "orange-bird-of-paradise",
        "name": "Orange Bird of Paradise",
-       "note": "The Docks, The Courtyars"
+       "note": "The Docks, The Courtyars",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "orange-glass-like-flowers",
        "name": "Orange Glass-Like Flowers",
-       "note": "The Plains, The Wastes"
+       "note": "The Plains, The Wastes",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "orange-houseleek",
@@ -1584,7 +1916,10 @@
       {
        "id": "orange-pitcher-plant",
        "name": "Orange Pitcher Plant",
-       "note": "The Grove, The Lagoon"
+       "note": "The Grove, The Lagoon",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "orange-star-lily",
@@ -1599,7 +1934,10 @@
       {
        "id": "pink-cactus-flower",
        "name": "Pink Cactus Flower",
-       "note": "The Oasis, The Borderlands"
+       "note": "The Oasis, The Borderlands",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "pink-houseleek",
@@ -1614,12 +1952,18 @@
       {
        "id": "pink-luminescent-flower",
        "name": "Pink Luminescent Flower",
-       "note": "The Overlook, The Ruins"
+       "note": "The Overlook, The Ruins",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "pink-rose",
        "name": "Pink Rose",
-       "note": "Teapot Falls, The Beanstalk Marshes"
+       "note": "Teapot Falls, The Beanstalk Marshes",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "purple-bell-flower",
@@ -1629,7 +1973,10 @@
       {
        "id": "purple-cactus-flower",
        "name": "Purple Cactus Flower",
-       "note": "The Oasis, The Borderlands"
+       "note": "The Oasis, The Borderlands",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "purple-falling-penstemon",
@@ -1639,7 +1986,10 @@
       {
        "id": "purple-fly-trap",
        "name": "Purple Fly Trap",
-       "note": "The Grasslands, The Promenade"
+       "note": "The Grasslands, The Promenade",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "purple-hydrangea",
@@ -1684,7 +2034,10 @@
       {
        "id": "red-luminescent-flower",
        "name": "Red Luminescent Flower",
-       "note": "The Overlook, The Ruins"
+       "note": "The Overlook, The Ruins",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "red-nasturtium",
@@ -1699,7 +2052,10 @@
       {
        "id": "red-pitcher-plant",
        "name": "Red Pitcher Plant",
-       "note": "The Grove, The Lagoon"
+       "note": "The Grove, The Lagoon",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "red-rose",
@@ -1709,7 +2065,10 @@
       {
        "id": "slate-gray-rose",
        "name": "Slate Gray Rose",
-       "note": "Teapot Falls, The Fallen Fortress"
+       "note": "Teapot Falls, The Fallen Fortress",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "sunflower",
@@ -1719,7 +2078,10 @@
       {
        "id": "teal-eternal-poppies",
        "name": "Teal Eternal Poppies",
-       "note": "The Elysian Fields, The Statue's Shadow"
+       "note": "The Elysian Fields, The Statue's Shadow",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "white-pink-falling-penstemon",
@@ -1739,12 +2101,18 @@
       {
        "id": "white-bird-of-paradise",
        "name": "White Bird of Paradise",
-       "note": "The Docks, The Courtyard"
+       "note": "The Docks, The Courtyard",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "white-cactus-flower",
        "name": "White Cactus Flower",
-       "note": "The Oasis, The Borderlands"
+       "note": "The Oasis, The Borderlands",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "white-daisy",
@@ -1769,12 +2137,18 @@
       {
        "id": "white-rose",
        "name": "White Rose",
-       "note": "The Wild Woods, The Fallen Fortress"
+       "note": "The Wild Woods, The Fallen Fortress",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "yellow-bird-of-paradise",
        "name": "Yellow Bird of Paradise",
-       "note": "The Docks, The Courtyard"
+       "note": "The Docks, The Courtyard",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "yellow-bromeliad",
@@ -1784,7 +2158,10 @@
       {
        "id": "yellow-cactus-flower",
        "name": "Yellow Cactus Flower",
-       "note": "The Oasis, The Borderlands"
+       "note": "The Oasis, The Borderlands",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "yellow-daisy",
@@ -1799,12 +2176,199 @@
       {
        "id": "yellow-pitcher-plant",
        "name": "Yellow Pitcher Plant",
-       "note": "The Grove, The Lagoon"
+       "note": "The Grove, The Lagoon",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "yellow-tale-cone-flowers",
        "name": "Yellow Tale Cone Flowers",
-       "note": "The Bind"
+       "note": "The Bind",
+       "maps": [
+        "The Storybook Vale"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Wishblossom Mountains",
+     "items": [
+      {
+       "id": "antique-clothes-iron",
+       "name": "Antique Clothes Iron",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "beady-soil",
+       "name": "Beady Soil",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "black-silk-flower",
+       "name": "Black Silk Flower",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "blue-lily-of-the-valley",
+       "name": "Blue Lily of the Valley",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "copter-seeds",
+       "name": "Copter Seeds",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "giant-acorns",
+       "name": "Giant Acorns",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "grassy-ore",
+       "name": "Grassy Ore",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "green-silk-flower",
+       "name": "Green Silk Flower",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "pink-crocus",
+       "name": "Pink Crocus",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "pink-lily-of-the-valley",
+       "name": "Pink Lily of the Valley",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "pixie-dust",
+       "name": "Pixie Dust",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "purple-crocus",
+       "name": "Purple Crocus",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "purple-lily-of-the-valley",
+       "name": "Purple Lily of the Valley",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "reclaimed-barn-wood",
+       "name": "Reclaimed Barn Wood",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "red-silk-flower",
+       "name": "Red Silk Flower",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "rusty-hinge",
+       "name": "Rusty Hinge",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "sequin-strands",
+       "name": "Sequin Strands",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "silver-ore",
+       "name": "Silver Ore",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "silver-silk-flower",
+       "name": "Silver Silk Flower",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "white-crocus",
+       "name": "White Crocus",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "yellow-crocus",
+       "name": "Yellow Crocus",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "yellow-lily-of-the-valley",
+       "name": "Yellow Lily of the Valley",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       }
      ]
     }
@@ -1826,17 +2390,26 @@
       {
        "id": "bamboo",
        "name": "Bamboo",
-       "note": "Foraging"
+       "note": "Foraging",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "beans",
        "name": "Beans",
-       "note": "Foraging"
+       "note": "Foraging",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "beetroot",
        "name": "Beetroot",
-       "note": ""
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "bell-pepper",
@@ -1846,17 +2419,26 @@
       {
        "id": "broccoli",
        "name": "Broccoli",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "brussels-sprout",
        "name": "Brussels Sprout",
-       "note": "Foraging"
+       "note": "Foraging",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "cabbage",
        "name": "Cabbage",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "carrot",
@@ -1866,12 +2448,18 @@
       {
        "id": "cauliflower",
        "name": "Cauliflower",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "celery",
        "name": "Celery",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "chili-pepper",
@@ -1891,12 +2479,18 @@
       {
        "id": "flute-root",
        "name": "Flute Root",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "green-beans",
        "name": "Green Beans",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "leek",
@@ -1921,7 +2515,10 @@
       {
        "id": "porcini-mushrooms",
        "name": "Porcini Mushrooms",
-       "note": "Foraging"
+       "note": "Foraging",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "potato",
@@ -1936,27 +2533,42 @@
       {
        "id": "radicchio",
        "name": "Radicchio",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "radish",
        "name": "Radish",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "ring-squash",
        "name": "Ring Squash",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "ruby-lentils",
        "name": "Ruby Lentils",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "scarlet-kale",
        "name": "Scarlet Kale",
-       "note": ""
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "spinach",
@@ -1971,12 +2583,18 @@
       {
        "id": "turnip",
        "name": "Turnip",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "yam",
        "name": "Yam",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "zucchini",
@@ -1991,7 +2609,10 @@
       {
        "id": "almonds",
        "name": "Almonds",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "apple",
@@ -2011,17 +2632,26 @@
       {
        "id": "bonsai-star-fruit",
        "name": "Bonsai Star Fruit",
-       "note": ""
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "cactoberries",
        "name": "Cactoberries",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "cape-gooseberry",
        "name": "Cape Gooseberry",
-       "note": "Foraging"
+       "note": "Foraging",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "cherry",
@@ -2046,22 +2676,34 @@
       {
        "id": "cosmic-figs",
        "name": "Cosmic Figs",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "dark-chocolate-coffee-beans",
        "name": "Dark Chocolate Coffee Beans",
-       "note": ""
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "dates",
        "name": "Dates",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "dreamango",
        "name": "Dreamango",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "dreamlight-fruit",
@@ -2071,7 +2713,10 @@
       {
        "id": "golden-apple",
        "name": "Golden Apple",
-       "note": ""
+       "note": "",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "gooseberry",
@@ -2081,12 +2726,18 @@
       {
        "id": "grapes",
        "name": "Grapes",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "honeydew-melon",
        "name": "Honeydew Melon",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "lemon",
@@ -2096,32 +2747,50 @@
       {
        "id": "lollipop-fruit",
        "name": "Lollipop Fruit",
-       "note": ""
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "melon",
        "name": "Melon",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "nestling-pear",
        "name": "Nestling Pear",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "persimmon",
        "name": "Persimmon",
-       "note": "Foraging"
+       "note": "Foraging",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "pincushion-peach",
        "name": "Pincushion Peach",
-       "note": ""
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "pineapple",
        "name": "Pineapple",
-       "note": "Gardening, The Grassland"
+       "note": "Gardening, The Grassland",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "raspberry",
@@ -2131,32 +2800,50 @@
       {
        "id": "red-currants",
        "name": "Red Currants",
-       "note": ""
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "rhubarb",
        "name": "Rhubarb",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "sea-grapes",
        "name": "Sea Grapes",
-       "note": "Fishing"
+       "note": "Fishing",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "sour-berries",
        "name": "Sour Berries",
-       "note": "Foraging"
+       "note": "Foraging",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "spiral-strawberries",
        "name": "Spiral Strawberries",
-       "note": ""
+       "note": "",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "strawberry",
        "name": "Strawberry",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       }
      ]
     },
@@ -2166,42 +2853,66 @@
       {
        "id": "chia-seeds",
        "name": "Chia Seeds",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "flyleaf-feta",
        "name": "Flyleaf Feta",
-       "note": "The Bind"
+       "note": "The Bind",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "olives",
        "name": "Olives",
-       "note": ""
+       "note": "",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "plain-yogurt",
        "name": "Plain Yogurt",
-       "note": ""
+       "note": "",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "pork",
        "name": "Pork",
-       "note": "Gaston's Stall"
+       "note": "Gaston's Stall",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "poultry",
        "name": "Poultry",
-       "note": "Gaston's Stall"
+       "note": "Gaston's Stall",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "shovel-bird-eggs",
        "name": "Shovel Bird Eggs",
-       "note": "The Bind"
+       "note": "The Bind",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "venison",
        "name": "Venison",
-       "note": "Gaston's Stall"
+       "note": "Gaston's Stall",
+       "maps": [
+        "A Rift in Time"
+       ]
       }
      ]
     },
@@ -2211,7 +2922,10 @@
       {
        "id": "barley",
        "name": "Barley",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "canola",
@@ -2226,27 +2940,42 @@
       {
        "id": "elysian-grain",
        "name": "Elysian Grain",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "faerie-rye",
        "name": "Faerie Rye",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "fairy-kamut",
        "name": "Fairy Kamut",
-       "note": ""
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "oats",
        "name": "Oats",
-       "note": "Gardening"
+       "note": "Gardening",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "pearly-barley",
        "name": "Pearly Barley",
-       "note": ""
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "rice",
@@ -2311,12 +3040,18 @@
       {
        "id": "agave",
        "name": "Agave",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "ambrosia",
        "name": "Ambrosia",
-       "note": ""
+       "note": "",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "basil",
@@ -2326,12 +3061,18 @@
       {
        "id": "black-pepper",
        "name": "Black Pepper",
-       "note": ""
+       "note": "",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "button-mushroom",
        "name": "Button Mushroom",
-       "note": ""
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "chrysanthemum-tea-leaves",
@@ -2341,22 +3082,34 @@
       {
        "id": "cinnamon",
        "name": "Cinnamon",
-       "note": "Foraging"
+       "note": "Foraging",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "cumin",
        "name": "Cumin",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "dill",
        "name": "Dill",
-       "note": ""
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "fairy-sprinkles",
        "name": "Fairy Sprinkles",
-       "note": ""
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "garlic",
@@ -2376,12 +3129,18 @@
       {
        "id": "lightning-spice",
        "name": "Lightning Spice",
-       "note": "Foraging"
+       "note": "Foraging",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "majestea",
        "name": "Majestea",
-       "note": "Foraging"
+       "note": "Foraging",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "mint",
@@ -2396,7 +3155,10 @@
       {
        "id": "nutmeg",
        "name": "Nutmeg",
-       "note": ""
+       "note": "",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "oolong-tea-leaves",
@@ -2411,17 +3173,26 @@
       {
        "id": "paprika",
        "name": "Paprika",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "salt-crystal",
        "name": "Salt Crystal",
-       "note": "Fishing"
+       "note": "Fishing",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "trumpet-snail",
        "name": "Trumpet Snail",
-       "note": "Foraging"
+       "note": "Foraging",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "vanilla",
@@ -2463,12 +3234,18 @@
       {
        "id": "alpine-fishcakes",
        "name": "Alpine Fishcakes",
-       "note": "Red Alpine Bass, Dill"
+       "note": "Red Alpine Bass, Dill",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "ambrosia-smoothie",
        "name": "Ambrosia Smoothie",
-       "note": "Ambrosia, Plain Yogurt"
+       "note": "Ambrosia, Plain Yogurt",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "arendellian-pickled-herring",
@@ -2478,27 +3255,42 @@
       {
        "id": "arepas-con-queso",
        "name": "Arepas Con Queso",
-       "note": "Corn, Cheese, Agave"
+       "note": "Corn, Cheese, Agave",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "baked-feta-olives",
        "name": "Baked Feta & Olives",
-       "note": "Flyleaf Feta, Olives"
+       "note": "Flyleaf Feta, Olives",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "baozi",
        "name": "Baozi",
-       "note": "Pork, Wheat, Soya, Spices & Herbs"
+       "note": "Pork, Wheat, Soya, Spices & Herbs",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "barbecued-brilliant-blue-starfish",
        "name": "Barbecued Brilliant Blue Starfish",
-       "note": "Brilliant Blue Starfish, Mint"
+       "note": "Brilliant Blue Starfish, Mint",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "barbecued-pretty-pink-starfish",
        "name": "Barbecued Pretty Pink Starfish",
-       "note": "Pretty Pink Starfish, Paprika"
+       "note": "Pretty Pink Starfish, Paprika",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "bell-pepper-puffs",
@@ -2508,7 +3300,10 @@
       {
        "id": "bulgur-salad",
        "name": "Bulgur Salad",
-       "note": "Wheat, Cucumber, Tomato, Mint, Spices & Herbs"
+       "note": "Wheat, Cucumber, Tomato, Mint, Spices & Herbs",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "bu-uelos",
@@ -2518,12 +3313,18 @@
       {
        "id": "buttermilk-borscht",
        "name": "Buttermilk Borscht",
-       "note": "Beetroot, Dill, Milk, Egg"
+       "note": "Beetroot, Dill, Milk, Egg",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "cape-gooseberry-smoothie",
        "name": "Cape Gooseberry Smoothie",
-       "note": "Cape Gooseberry, Plain Yogurt"
+       "note": "Cape Gooseberry, Plain Yogurt",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "cheese-platter",
@@ -2543,7 +3344,10 @@
       {
        "id": "clam-juice",
        "name": "Clam Juice",
-       "note": "Clam, Tomato"
+       "note": "Clam, Tomato",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "coffee",
@@ -2553,17 +3357,26 @@
       {
        "id": "coleslaw",
        "name": "Coleslaw",
-       "note": "Cabbage, Carrot"
+       "note": "Cabbage, Carrot",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "conch-ceviche",
        "name": "Conch Ceviche",
-       "note": "Sea Snail, Onion, Tomato, Lemon"
+       "note": "Sea Snail, Onion, Tomato, Lemon",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "crab-melts",
        "name": "Crab Melts",
-       "note": "Crab, Cheese"
+       "note": "Crab, Cheese",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "crackers",
@@ -2588,7 +3401,10 @@
       {
        "id": "dumplings",
        "name": "Dumplings",
-       "note": "Wheat, Soya, Protein, Vegetables"
+       "note": "Wheat, Soya, Protein, Vegetables",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "eggplant-puffs",
@@ -2598,17 +3414,26 @@
       {
        "id": "faerie-rye-crackers",
        "name": "Faerie Rye Crackers",
-       "note": "Faerie Rye"
+       "note": "Faerie Rye",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "falafel",
        "name": "Falafel",
-       "note": "Beans, Cumin, Garlic"
+       "note": "Beans, Cumin, Garlic",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "fizzy-nectar-soda",
        "name": "Fizzy Nectar Soda",
-       "note": "Bonsai Star Fruit, Slush Ice"
+       "note": "Bonsai Star Fruit, Slush Ice",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "french-fries",
@@ -2623,12 +3448,18 @@
       {
        "id": "golden-apple-smoothie",
        "name": "Golden Apple Smoothie",
-       "note": "Golden Apple, Plain Yogurt"
+       "note": "Golden Apple, Plain Yogurt",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "greek-potatoes",
        "name": "Greek Potatoes",
-       "note": "Potato, Salt Crystal, Garlic, Fruit, Spices & Herbs"
+       "note": "Potato, Salt Crystal, Garlic, Fruit, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "green-salad",
@@ -2653,7 +3484,10 @@
       {
        "id": "honeydew-smoothie",
        "name": "Honeydew Smoothie",
-       "note": "Honeydew Melon, Plain Yogurt"
+       "note": "Honeydew Melon, Plain Yogurt",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "jasmine-tea",
@@ -2673,7 +3507,10 @@
       {
        "id": "lightning-bolt",
        "name": "Lightning Bolt",
-       "note": "Stygian Mudskipper, Lamprey, Lightning Spice, Lightning Spice, Sweets"
+       "note": "Stygian Mudskipper, Lamprey, Lightning Spice, Lightning Spice, Sweets",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "mocha",
@@ -2683,7 +3520,10 @@
       {
        "id": "nuts-bolts",
        "name": "Nuts & Bolts",
-       "note": "Robot Fish, Almonds"
+       "note": "Robot Fish, Almonds",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "okra-soup",
@@ -2693,7 +3533,10 @@
       {
        "id": "olympian-tapenade",
        "name": "Olympian Tapenade",
-       "note": "Elysian Grain, Olives, Honeydew Melon, Spices & Herbs"
+       "note": "Elysian Grain, Olives, Honeydew Melon, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "onion-puffs",
@@ -2718,7 +3561,10 @@
       {
        "id": "persimmon-smoothie",
        "name": "Persimmon Smoothie",
-       "note": "Persimmon, Plain Yogurt"
+       "note": "Persimmon, Plain Yogurt",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "pickled-herring",
@@ -2758,12 +3604,18 @@
       {
        "id": "radicchio-slaw",
        "name": "Radicchio Slaw",
-       "note": "Radicchio, Green Beans, Cauliflower, Radish"
+       "note": "Radicchio, Green Beans, Cauliflower, Radish",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "roasted-almonds",
        "name": "Roasted Almonds",
-       "note": "Almonds, Agave"
+       "note": "Almonds, Agave",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "roasted-asparagus",
@@ -2773,22 +3625,34 @@
       {
        "id": "rosehip-honey-tea",
        "name": "Rosehip Honey Tea",
-       "note": "Honey Coral"
+       "note": "Honey Coral",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "royal-ice-tea",
        "name": "Royal Ice Tea",
-       "note": "Slush Ice, Majestea"
+       "note": "Slush Ice, Majestea",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "royal-latte",
        "name": "Royal Latte",
-       "note": "Milk, Majestea"
+       "note": "Milk, Majestea",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "royal-tea",
        "name": "Royal Tea",
-       "note": "Majestea"
+       "note": "Majestea",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "salad",
@@ -2798,7 +3662,10 @@
       {
        "id": "sand-worm-carpaccio-plate",
        "name": "Sand Worm Carpaccio Plate",
-       "note": "Sand Worm, Melon"
+       "note": "Sand Worm, Melon",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "saut-ed-mushrooms",
@@ -2808,12 +3675,18 @@
       {
        "id": "saut-ed-porcini",
        "name": "Sautéed Porcini",
-       "note": "Porcini Mushrooms, Garlic"
+       "note": "Porcini Mushrooms, Garlic",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "scarlet-bouquet-salad",
        "name": "Scarlet Bouquet Salad",
-       "note": "Scarlet Kale"
+       "note": "Scarlet Kale",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "seafood-appetizer",
@@ -2833,17 +3706,26 @@
       {
        "id": "shad-ceviche",
        "name": "Shad Ceviche",
-       "note": "Shad, Onion, Tomato, Lemon"
+       "note": "Shad, Onion, Tomato, Lemon",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "simple-chia-pudding",
        "name": "Simple Chia Pudding",
-       "note": "Chia Seeds"
+       "note": "Chia Seeds",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "smoked-fish-charcuterie-spread",
        "name": "Smoked Fish Charcuterie Spread",
-       "note": "Mountain Whitefish, Tuna, Wheat, Fish"
+       "note": "Mountain Whitefish, Tuna, Wheat, Fish",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "souffl",
@@ -2853,17 +3735,26 @@
       {
        "id": "sparkling-ambrosia",
        "name": "Sparkling Ambrosia",
-       "note": "Lightning Spice, Ambrosia"
+       "note": "Lightning Spice, Ambrosia",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "spicy-scorpion-skewer",
        "name": "Spicy Scorpion Skewer",
-       "note": "Scorpion, Paprika"
+       "note": "Scorpion, Paprika",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "spiral-strawberry-smoothie",
        "name": "Spiral Strawberry Smoothie",
-       "note": "Spiral Strawberries, Plain Yogurt"
+       "note": "Spiral Strawberries, Plain Yogurt",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "sweet-herring",
@@ -2873,7 +3764,10 @@
       {
        "id": "takoyaki-stick",
        "name": "Takoyaki Stick",
-       "note": "Octopus, Seaweed, Egg, Soya"
+       "note": "Octopus, Seaweed, Egg, Soya",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "tea-sandwiches",
@@ -2883,12 +3777,18 @@
       {
        "id": "thousand-needles",
        "name": "Thousand Needles",
-       "note": "Brilliant Blue Starfish, Pretty Pink Starfish, Cactoberries"
+       "note": "Brilliant Blue Starfish, Pretty Pink Starfish, Cactoberries",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "tomato-basil-soup",
        "name": "Tomato Basil Soup",
-       "note": "Tomato, Basil"
+       "note": "Tomato, Basil",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "tomato-soup",
@@ -2898,7 +3798,10 @@
       {
        "id": "tzatziki",
        "name": "Tzatziki",
-       "note": "Cucumber, Plain Yogurt, Garlic"
+       "note": "Cucumber, Plain Yogurt, Garlic",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "vegetable-soup",
@@ -2923,22 +3826,34 @@
       {
        "id": "101-teeny-tiny-dalmatian-cupcakes",
        "name": "101 Teeny Tiny Dalmatian Cupcakes",
-       "note": "Dark Chocolate Coffee Beans, Wheat, Egg, Sugarcane"
+       "note": "Dark Chocolate Coffee Beans, Wheat, Egg, Sugarcane",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "a-very-unusual-tea-time",
        "name": "A Very Unusual Tea Time",
-       "note": "Plain Yogurt, Spiral Strawberries, Sour Berries, Salt Crystal"
+       "note": "Plain Yogurt, Spiral Strawberries, Sour Berries, Salt Crystal",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "afternoon-tea-set",
        "name": "Afternoon Tea Set",
-       "note": "Dark Chocolate Coffee Beans, Pearly Barley, Pincushion Peach, Vegetables"
+       "note": "Dark Chocolate Coffee Beans, Pearly Barley, Pincushion Peach, Vegetables",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "ajiaco",
        "name": "Ajiaco",
-       "note": "Poultry, Corn, Potato"
+       "note": "Poultry, Corn, Potato",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "apple-cider-glazed-salmon",
@@ -2948,22 +3863,34 @@
       {
        "id": "aquatic-escargot",
        "name": "Aquatic Escargot",
-       "note": "Trumpet Snail, Salt Crystal, Garlic"
+       "note": "Trumpet Snail, Salt Crystal, Garlic",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "arcane-garlic-crab",
        "name": "Arcane Garlic Crab",
-       "note": "Sorcerer Hat Hermit Crab, Salt Crystal, Garlic, Spices & Herbs"
+       "note": "Sorcerer Hat Hermit Crab, Salt Crystal, Garlic, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "argossian-pizza",
        "name": "Argossian Pizza",
-       "note": "Elysian Grain, Onion, Flyleaf Feta, Olives, Vegetables"
+       "note": "Elysian Grain, Onion, Flyleaf Feta, Olives, Vegetables",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "baked-beans",
        "name": "Baked Beans",
-       "note": "Pork, Beans"
+       "note": "Pork, Beans",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "baked-carp",
@@ -2973,12 +3900,18 @@
       {
        "id": "baked-whitefish-and-roasted-beets",
        "name": "Baked Whitefish and Roasted Beets",
-       "note": "Beetroot, Mountain Whitefish"
+       "note": "Beetroot, Mountain Whitefish",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "barley-salad",
        "name": "Barley Salad",
-       "note": "Barley, Cauliflower, Radish, Spices & Herbs"
+       "note": "Barley, Cauliflower, Radish, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "basil-omelet",
@@ -2988,27 +3921,42 @@
       {
        "id": "beet-iful-spaetzle",
        "name": "Beet-iful Spaetzle",
-       "note": "Beetroot, Egg, Wheat"
+       "note": "Beetroot, Egg, Wheat",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "best-fish-forever",
        "name": "Best Fish Forever",
-       "note": "Robot Fish, Sea Snail, Celery, Cumin"
+       "note": "Robot Fish, Sea Snail, Celery, Cumin",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "biryani",
        "name": "Biryani",
-       "note": "Poultry, Rice, Cinnamon, Cumin, Mint"
+       "note": "Poultry, Rice, Cinnamon, Cumin, Mint",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "blend-of-the-bayou",
        "name": "Blend of the Bayou",
-       "note": "Prisma Shrimp, Rice, Celery, Butter, Spices & Herbs"
+       "note": "Prisma Shrimp, Rice, Celery, Butter, Spices & Herbs",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "bony-osso-buco",
        "name": "Bony Osso Buco",
-       "note": "Skeleton Fish, Celery, Vegetables, Grapes"
+       "note": "Skeleton Fish, Celery, Vegetables, Grapes",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "bouillabaisse",
@@ -3018,52 +3966,82 @@
       {
        "id": "braised-abalone",
        "name": "Braised Abalone",
-       "note": "Oyster, Sea Snail, Mushroom, Garlic"
+       "note": "Oyster, Sea Snail, Mushroom, Garlic",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "braised-bamboo-shoots",
        "name": "Braised Bamboo Shoots",
-       "note": "Bamboo, Canola, Soya, Ginger"
+       "note": "Bamboo, Canola, Soya, Ginger",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "brandade-de-morue",
        "name": "Brandade de Morue",
-       "note": "Cod, Potato, Milk, Lemon, Garlic"
+       "note": "Cod, Potato, Milk, Lemon, Garlic",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "bread-bowl-pumpkin-soup",
        "name": "Bread Bowl Pumpkin Soup",
-       "note": "Tigger Fish, Fairy Kamut, Milk, Pumpkin"
+       "note": "Tigger Fish, Fairy Kamut, Milk, Pumpkin",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "burrito",
        "name": "Burrito",
-       "note": "Protein, Wheat, Beans, Cumin"
+       "note": "Protein, Wheat, Beans, Cumin",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "butter-chicken",
        "name": "Butter Chicken",
-       "note": "Poultry, Tomato, Butter, Lemon, Cumin"
+       "note": "Poultry, Tomato, Butter, Lemon, Cumin",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "button-stew",
        "name": "Button Stew",
-       "note": "Button Mushroom, Carrot"
+       "note": "Button Mushroom, Carrot",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "cacio-e-pepe",
        "name": "Cacio e Pepe",
-       "note": "Elysian Grain, Flyleaf Feta, Black Pepper"
+       "note": "Elysian Grain, Flyleaf Feta, Black Pepper",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "cape-gooseberry-chia-pancakes",
        "name": "Cape Gooseberry Chia Pancakes",
-       "note": "Cape Gooseberry, Chia Seeds, Shovel Bird Eggs, Wheat"
+       "note": "Cape Gooseberry, Chia Seeds, Shovel Bird Eggs, Wheat",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "caprese-salad",
        "name": "Caprese Salad",
-       "note": "Flyleaf Feta, Olives, Salt Crystal, Vegetables, Spices & Herbs"
+       "note": "Flyleaf Feta, Olives, Salt Crystal, Vegetables, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "carp-salad",
@@ -3073,12 +4051,18 @@
       {
        "id": "cauliflower-steak",
        "name": "Cauliflower Steak",
-       "note": "Cauliflower"
+       "note": "Cauliflower",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "cheeseburger",
        "name": "Cheeseburger",
-       "note": "Venison, Wheat, Cheese, Vegetables"
+       "note": "Venison, Wheat, Cheese, Vegetables",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "cheesy-crispy-baked-cod",
@@ -3088,22 +4072,34 @@
       {
        "id": "chia-pudding",
        "name": "Chia Pudding",
-       "note": "Chia Seeds, Rhubarb, Cinnamon, Sweets"
+       "note": "Chia Seeds, Rhubarb, Cinnamon, Sweets",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "chia-seed-bread",
        "name": "Chia Seed Bread",
-       "note": "Chia Seeds, Wheat, Shovel Bird Eggs"
+       "note": "Chia Seeds, Wheat, Shovel Bird Eggs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "chicken-souvlaki",
        "name": "Chicken Souvlaki",
-       "note": "Poultry, Lemon, Mint, Paprika"
+       "note": "Poultry, Lemon, Mint, Paprika",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "chimera-skewer",
        "name": "Chimera Skewer",
-       "note": "Hippocampus, Trumpet Snail, Flying Fish, Brussels Sprout, Fish"
+       "note": "Hippocampus, Trumpet Snail, Flying Fish, Brussels Sprout, Fish",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "chowder",
@@ -3113,27 +4109,42 @@
       {
        "id": "classic-frankfurter",
        "name": "Classic Frankfurter",
-       "note": "Venison, Poultry, Pork, Wheat"
+       "note": "Venison, Poultry, Pork, Wheat",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "classic-mac-cheese",
        "name": "Classic Mac & Cheese",
-       "note": "Wheat, Cheese"
+       "note": "Wheat, Cheese",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "club-sandwich",
        "name": "Club Sandwich",
-       "note": "Pork, Poultry, Wheat, Tomato"
+       "note": "Pork, Poultry, Wheat, Tomato",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "coq-en-barbouille",
        "name": "Coq en Barbouille",
-       "note": "Poultry, Onion, Grapes, Vegetables"
+       "note": "Poultry, Onion, Grapes, Vegetables",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "cream-cheese-bagel",
        "name": "Cream Cheese Bagel",
-       "note": "Wheat, Cheese, Sweets"
+       "note": "Wheat, Cheese, Sweets",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "creamy-garlic-scallops",
@@ -3143,7 +4154,10 @@
       {
        "id": "crimson-burger",
        "name": "Crimson Burger",
-       "note": "Wheat, Ruby Lentils, Vegetables"
+       "note": "Wheat, Ruby Lentils, Vegetables",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "crispy-baked-cod",
@@ -3153,27 +4167,42 @@
       {
        "id": "dragon-roll-maki",
        "name": "Dragon Roll Maki",
-       "note": "Electric Eel, Rice, Seaweed, Vegetables"
+       "note": "Electric Eel, Rice, Seaweed, Vegetables",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "electric-radicchio-persimmon-salad",
        "name": "Electric Radicchio & Persimmon Salad",
-       "note": "Radicchio, Persimmon, Lightning Spice"
+       "note": "Radicchio, Persimmon, Lightning Spice",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "eton-mess",
        "name": "Eton Mess",
-       "note": "Red Currants, Pincushion Peach, Egg"
+       "note": "Red Currants, Pincushion Peach, Egg",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "fabulous-fajitas",
        "name": "Fabulous Fajitas",
-       "note": "Poultry, Wheat, Cumin, Vegetables, Vegetables"
+       "note": "Poultry, Wheat, Cumin, Vegetables, Vegetables",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "felted-breakfast-spread",
        "name": "Felted Breakfast Spread",
-       "note": "Button Mushroom, Egg, Satin-Finned Betta"
+       "note": "Button Mushroom, Egg, Satin-Finned Betta",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "fish-creole",
@@ -3228,17 +4257,26 @@
       {
        "id": "fishy-pineapple-jelly",
        "name": "Fishy Pineapple Jelly",
-       "note": "Jellied Fish, Measuring-Tape Snail, Crab, Scarlet Kale, Fish"
+       "note": "Jellied Fish, Measuring-Tape Snail, Crab, Scarlet Kale, Fish",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "flying-fish-quenelles",
        "name": "Flying Fish Quenelles",
-       "note": "Flying Fish, Porcini Mushrooms, Flyleaf Feta, Vegetables, Protein"
+       "note": "Flying Fish, Porcini Mushrooms, Flyleaf Feta, Vegetables, Protein",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "friendly-bento",
        "name": "Friendly Bento",
-       "note": "Tigger Fish, Scarlet Kale, Honey Coral, Vegetables"
+       "note": "Tigger Fish, Scarlet Kale, Honey Coral, Vegetables",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "fugu-sushi",
@@ -3248,7 +4286,10 @@
       {
        "id": "garlic-steam-mussels",
        "name": "Garlic Steam Mussels",
-       "note": "Mussel, Onion, Garlic"
+       "note": "Mussel, Onion, Garlic",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "ghostly-fish-steak",
@@ -3258,12 +4299,18 @@
       {
        "id": "good-ol-fashioned-burger",
        "name": "Good Ol' Fashioned Burger",
-       "note": "Venison, Wheat, Lettuce"
+       "note": "Venison, Wheat, Lettuce",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "grecian-baked-fish",
        "name": "Grecian Baked Fish",
-       "note": "Stygian Mudskipper, Elysian Grain, Olives, Ambrosia, Salt Crystal"
+       "note": "Stygian Mudskipper, Elysian Grain, Olives, Ambrosia, Salt Crystal",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "greek-pizza",
@@ -3273,12 +4320,18 @@
       {
        "id": "greek-salad",
        "name": "Greek Salad",
-       "note": "Cucumber, Radish, Olives, Flyleaf Feta, Vegetables"
+       "note": "Cucumber, Radish, Olives, Flyleaf Feta, Vegetables",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "green-bean-casserole",
        "name": "Green Bean Casserole",
-       "note": "Green Beans, Porcini Mushrooms, Onion"
+       "note": "Green Beans, Porcini Mushrooms, Onion",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "grilled-fish",
@@ -3293,7 +4346,10 @@
       {
        "id": "grilled-koi-gyro",
        "name": "Grilled Koi Gyro",
-       "note": "Koi, Wheat, Cucumber, Olives, Spices & Herbs"
+       "note": "Koi, Wheat, Cucumber, Olives, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "gumbo",
@@ -3303,12 +4359,18 @@
       {
        "id": "hamburger-steak",
        "name": "Hamburger Steak",
-       "note": "Venison, Potato, Beans, Vegetables"
+       "note": "Venison, Potato, Beans, Vegetables",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "hawaiian-pizza",
        "name": "Hawaiian Pizza",
-       "note": "Pork, Wheat, Tomato, Cheese, Pineapple"
+       "note": "Pork, Wheat, Tomato, Cheese, Pineapple",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "hearty-salad",
@@ -3318,27 +4380,42 @@
       {
        "id": "hermit-crab-pasta",
        "name": "Hermit Crab Pasta",
-       "note": "Sorcerer Hat Hermit Crab, Wheat, Spices & Herbs"
+       "note": "Sorcerer Hat Hermit Crab, Wheat, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "hippocampus-cepelinai-dumplings",
        "name": "Hippocampus Cepelinai Dumplings",
-       "note": "Hippocampus, Potato, Spiral Strawberries, Onion, Black Pepper"
+       "note": "Hippocampus, Potato, Spiral Strawberries, Onion, Black Pepper",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "honey-pancakes",
        "name": "Honey Pancakes",
-       "note": "Honey Coral, Wheat, Egg"
+       "note": "Honey Coral, Wheat, Egg",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "honey-glazed-carrots",
        "name": "Honey-Glazed Carrots",
-       "note": "Carrot, Honey Coral, Dill"
+       "note": "Carrot, Honey Coral, Dill",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "horace-s-ham-sandwich",
        "name": "Horace's Ham Sandwich",
-       "note": "Pearly Barley, Cheese, Vegetables"
+       "note": "Pearly Barley, Cheese, Vegetables",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "hors-d-oeuvres",
@@ -3348,22 +4425,34 @@
       {
        "id": "jellied-fish-terrine",
        "name": "Jellied Fish Terrine",
-       "note": "Jellied Fish"
+       "note": "Jellied Fish",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "jellied-salad",
        "name": "Jellied Salad",
-       "note": "Jellied Fish, Scarlet Kale"
+       "note": "Jellied Fish, Scarlet Kale",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "jerk-chicken",
        "name": "Jerk Chicken",
-       "note": "Poultry, Onion, Garlic, Spices & Herbs"
+       "note": "Poultry, Onion, Garlic, Spices & Herbs",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "kanine-krunchies-cereal",
        "name": "Kanine Krunchies Cereal",
-       "note": "Pearly Barley, Pincushion Peach"
+       "note": "Pearly Barley, Pincushion Peach",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "kappa-maki",
@@ -3373,7 +4462,10 @@
       {
        "id": "koi-sashimi",
        "name": "Koi Sashimi",
-       "note": "Koi"
+       "note": "Koi",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "kronk-s-spinach-puffs",
@@ -3383,7 +4475,10 @@
       {
        "id": "lamprey-sashimi",
        "name": "Lamprey Sashimi",
-       "note": "Lamprey"
+       "note": "Lamprey",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "lancetfish-paella",
@@ -3393,7 +4488,10 @@
       {
        "id": "latkes",
        "name": "Latkes",
-       "note": "Potato, Onion, Canola, Egg"
+       "note": "Potato, Onion, Canola, Egg",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "leek-soup",
@@ -3413,32 +4511,50 @@
       {
        "id": "loaded-breakfast-yogurt",
        "name": "Loaded Breakfast Yogurt",
-       "note": "Plain Yogurt, Oats, Spiral Strawberries, Ambrosia"
+       "note": "Plain Yogurt, Oats, Spiral Strawberries, Ambrosia",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "loaded-golden-apple-porridge",
        "name": "Loaded Golden Apple Porridge",
-       "note": "Golden Apple, Oats, Oats, Ambrosia"
+       "note": "Golden Apple, Oats, Oats, Ambrosia",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "loaded-honeydew-porridge",
        "name": "Loaded Honeydew Porridge",
-       "note": "Honeydew Melon, Oats, Oats, Ambrosia"
+       "note": "Honeydew Melon, Oats, Oats, Ambrosia",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "loaded-persimmon-porridge",
        "name": "Loaded Persimmon Porridge",
-       "note": "Persimmon, Oats, Oats, Ambrosia"
+       "note": "Persimmon, Oats, Oats, Ambrosia",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "loaded-rhubarb-porridge",
        "name": "Loaded Rhubarb Porridge",
-       "note": "Rhubarb, Oats, Oats, Ambrosia"
+       "note": "Rhubarb, Oats, Oats, Ambrosia",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "loaded-sea-grape-porridge",
        "name": "Loaded Sea Grape Porridge",
-       "note": "Sea Grapes, Oats, Oats, Ambrosia"
+       "note": "Sea Grapes, Oats, Oats, Ambrosia",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "lobster-roll",
@@ -3448,12 +4564,18 @@
       {
        "id": "lo-fries",
        "name": "Lo-Fries",
-       "note": "Flute Root, Yam, Canola"
+       "note": "Flute Root, Yam, Canola",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "lupine-cullen-skink",
        "name": "Lupine Cullen Skink",
-       "note": "Sea Wolf, Onion, Potato, Plain Yogurt"
+       "note": "Sea Wolf, Onion, Potato, Plain Yogurt",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "maguro-sushi",
@@ -3478,12 +4600,18 @@
       {
        "id": "meat-pie",
        "name": "Meat Pie",
-       "note": "Protein, Butter, Wheat"
+       "note": "Protein, Butter, Wheat",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "meaty-taco",
        "name": "Meaty Taco",
-       "note": "Venison, Chili Pepper, Corn, Cumin, Vegetables"
+       "note": "Venison, Chili Pepper, Corn, Cumin, Vegetables",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "mediterranean-salad",
@@ -3493,12 +4621,18 @@
       {
        "id": "milky-way-stew",
        "name": "Milky Way Stew",
-       "note": "Rainbow Trout, Turnip, Milk, Cosmic Figs"
+       "note": "Rainbow Trout, Turnip, Milk, Cosmic Figs",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "moqueca-de-pirarucu",
        "name": "Moqueca de Pirarucu",
-       "note": "Pirarucu, Coconut, Vegetables, Vegetables"
+       "note": "Pirarucu, Coconut, Vegetables, Vegetables",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "mushroom-pizza",
@@ -3513,22 +4647,34 @@
       {
        "id": "mussel-risotto",
        "name": "Mussel Risotto",
-       "note": "Mussel, Onion, Olives, Garlic, Spices & Herbs"
+       "note": "Mussel, Onion, Olives, Garlic, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "nachos",
        "name": "Nachos",
-       "note": "Corn, Chili Pepper, Cheese"
+       "note": "Corn, Chili Pepper, Cheese",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "oatmeal",
        "name": "Oatmeal",
-       "note": "Oats"
+       "note": "Oats",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "olive-plate",
        "name": "Olive Plate",
-       "note": "Olives"
+       "note": "Olives",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "omelet",
@@ -3558,7 +4704,10 @@
       {
        "id": "pasta-with-herbs",
        "name": "Pasta with Herbs",
-       "note": "Wheat, Butter, Spices & Herbs"
+       "note": "Wheat, Butter, Spices & Herbs",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "peanut-butter-sandwich",
@@ -3568,22 +4717,34 @@
       {
        "id": "persimmon-chia-pancakes",
        "name": "Persimmon Chia Pancakes",
-       "note": "Persimmon, Wheat, Chia Seeds, Shovel Bird Eggs"
+       "note": "Persimmon, Wheat, Chia Seeds, Shovel Bird Eggs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "pesto-with-linguine",
        "name": "Pesto with Linguine",
-       "note": "Wheat, Butter, Garlic, Oregano"
+       "note": "Wheat, Butter, Garlic, Oregano",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "piquant-piranha-soup",
        "name": "Piquant Piranha Soup",
-       "note": "Piranha, Bamboo, Chili Pepper"
+       "note": "Piranha, Bamboo, Chili Pepper",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "pixie-pizza",
        "name": "Pixie Pizza",
-       "note": "Fairy Kamut, Fairy Sprinkles, Button Mushroom, Cheese, Tomato"
+       "note": "Fairy Kamut, Fairy Sprinkles, Button Mushroom, Cheese, Tomato",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "pizza",
@@ -3598,32 +4759,50 @@
       {
        "id": "poutine",
        "name": "Poutine",
-       "note": "Potato, Cheese, Canola"
+       "note": "Potato, Cheese, Canola",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "pulled-pork",
        "name": "Pulled Pork",
-       "note": "Pork, Onion, Tomato, Oregano"
+       "note": "Pork, Onion, Tomato, Oregano",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "pupusas-revueltas",
        "name": "Pupusas Revueltas",
-       "note": "Poultry, Corn, Beans"
+       "note": "Poultry, Corn, Beans",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "radicchio-stuffed-porcini",
        "name": "Radicchio-Stuffed Porcini",
-       "note": "Radicchio, Porcini Mushrooms, Black Pepper"
+       "note": "Radicchio, Porcini Mushrooms, Black Pepper",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "rainbouillabaisse",
        "name": "Rainbouillabaisse",
-       "note": "Prisma Shrimp, Rainbow Trout, Tomato, Vegetables, Seafood"
+       "note": "Prisma Shrimp, Rainbow Trout, Tomato, Vegetables, Seafood",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "ramen",
        "name": "Ramen",
-       "note": "Pork, Wheat, Egg"
+       "note": "Pork, Wheat, Egg",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "ranch-salad",
@@ -3638,37 +4817,58 @@
       {
        "id": "rhapsody-roll",
        "name": "Rhapsody Roll",
-       "note": "Rice, Flute Root, Seaweed, Vegetables"
+       "note": "Rice, Flute Root, Seaweed, Vegetables",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "roast",
        "name": "Roast",
-       "note": "Protein"
+       "note": "Protein",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "roasted-barley-veggies",
        "name": "Roasted Barley & Veggies",
-       "note": "Barley, Brussels Sprout, Onion, Flyleaf Feta, Vegetables"
+       "note": "Barley, Brussels Sprout, Onion, Flyleaf Feta, Vegetables",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "roasted-brussel-sprouts",
        "name": "Roasted Brussel Sprouts",
-       "note": "Brussels Sprout, Garlic"
+       "note": "Brussels Sprout, Garlic",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "roasted-green-beans",
        "name": "Roasted Green Beans",
-       "note": "Green Beans, Garlic"
+       "note": "Green Beans, Garlic",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "royal-burger",
        "name": "Royal Burger",
-       "note": "Pork, Venison, Wheat, Cheese, Vegetables"
+       "note": "Pork, Venison, Wheat, Cheese, Vegetables",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "ruby-masoor-dal",
        "name": "Ruby Masoor Dal",
-       "note": "Chili Pepper, Ruby Lentils, Tomato"
+       "note": "Chili Pepper, Ruby Lentils, Tomato",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sake-maki",
@@ -3683,47 +4883,74 @@
       {
        "id": "salt-baked-sea-wolf",
        "name": "Salt-Baked Sea Wolf",
-       "note": "Sea Wolf, Salt Crystal"
+       "note": "Sea Wolf, Salt Crystal",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "salt-pickled-cauliflower",
        "name": "Salt-Pickled Cauliflower",
-       "note": "Cauliflower, Salt Crystal, Spices & Herbs"
+       "note": "Cauliflower, Salt Crystal, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "salt-pickled-garlic",
        "name": "Salt-Pickled Garlic",
-       "note": "Garlic, Salt Crystal, Spices & Herbs"
+       "note": "Garlic, Salt Crystal, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "salt-pickled-green-beans",
        "name": "Salt-Pickled Green Beans",
-       "note": "Green Beans, Salt Crystal, Spices & Herbs"
+       "note": "Green Beans, Salt Crystal, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "salt-pickled-radicchio",
        "name": "Salt-Pickled Radicchio",
-       "note": "Radicchio, Salt Crystal, Spices & Herbs"
+       "note": "Radicchio, Salt Crystal, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "salt-pickled-radish",
        "name": "Salt-Pickled Radish",
-       "note": "Radish, Salt Crystal, Spices & Herbs"
+       "note": "Radish, Salt Crystal, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "salt-pickled-sea-grapes",
        "name": "Salt-Pickled Sea Grapes",
-       "note": "Sea Grapes, Salt Crystal, Spices & Herbs"
+       "note": "Sea Grapes, Salt Crystal, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "sand-stew",
        "name": "Sand Stew",
-       "note": "Dunebopper, Sand Fish, Sand Worm, Vegetables, Spices & Herbs"
+       "note": "Dunebopper, Sand Fish, Sand Worm, Vegetables, Spices & Herbs",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sausage-and-sauerkraut-platter",
        "name": "Sausage and Sauerkraut Platter",
-       "note": "Pork, Cabbage, Potato"
+       "note": "Pork, Cabbage, Potato",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "savory-fish",
@@ -3733,17 +4960,26 @@
       {
        "id": "scarlet-kale-and-cheese-pinwheels",
        "name": "Scarlet Kale and Cheese Pinwheels",
-       "note": "Scarlet Kale, Cheese, Wheat"
+       "note": "Scarlet Kale, Cheese, Wheat",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "schnitzel",
        "name": "Schnitzel",
-       "note": "Poultry, Wheat, Canola"
+       "note": "Poultry, Wheat, Canola",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "scottish-porridge",
        "name": "Scottish Porridge",
-       "note": "Oats, Fruit"
+       "note": "Oats, Fruit",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "scrambled-egg",
@@ -3753,7 +4989,10 @@
       {
        "id": "sea-grape-chia-pancakes",
        "name": "Sea Grape Chia Pancakes",
-       "note": "Sea Grapes, Chia Seeds, Shovel Bird Eggs, Wheat"
+       "note": "Sea Grapes, Chia Seeds, Shovel Bird Eggs, Wheat",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "seafood-boil",
@@ -3788,27 +5027,42 @@
       {
        "id": "seaweed-salad",
        "name": "Seaweed Salad",
-       "note": "Sea Grapes, Radish, Black Pepper, Vegetables"
+       "note": "Sea Grapes, Radish, Black Pepper, Vegetables",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "sesame-seed-bagel",
        "name": "Sesame Seed Bagel",
-       "note": "Wheat, Sweets"
+       "note": "Wheat, Sweets",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "shawarma",
        "name": "Shawarma",
-       "note": "Venison, Rice, Lemon, Cinnamon, Garlic"
+       "note": "Venison, Rice, Lemon, Cinnamon, Garlic",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "shish-taouk",
        "name": "Shish Taouk",
-       "note": "Poultry, Rice, Lemon, Garlic, Oregano"
+       "note": "Poultry, Rice, Lemon, Garlic, Oregano",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "shovel-bird-eggs-benedict",
        "name": "Shovel Bird Eggs Benedict",
-       "note": "Shovel Bird Eggs, Elysian Grain, Spiral Strawberries, Salt Crystal"
+       "note": "Shovel Bird Eggs, Elysian Grain, Spiral Strawberries, Salt Crystal",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "simple-fried-perch",
@@ -3823,7 +5077,10 @@
       {
        "id": "soda-bread-feta",
        "name": "Soda Bread & Feta",
-       "note": "Wheat, Flyleaf Feta, Salt Crystal"
+       "note": "Wheat, Flyleaf Feta, Salt Crystal",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "sole-meuni-re",
@@ -3838,7 +5095,10 @@
       {
        "id": "spanakopita",
        "name": "Spanakopita",
-       "note": "Spinach, Onion, Flyleaf Feta, Garlic, Spices & Herbs"
+       "note": "Spinach, Onion, Flyleaf Feta, Garlic, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "spicy-baked-bream",
@@ -3848,27 +5108,42 @@
       {
        "id": "spiral-strawberry-chia-pancakes",
        "name": "Spiral Strawberry Chia Pancakes",
-       "note": "Spiral Strawberries, Chia Seeds, Wheat, Shovel Bird Eggs"
+       "note": "Spiral Strawberries, Chia Seeds, Wheat, Shovel Bird Eggs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "sprout-stuffed-porcini",
        "name": "Sprout-Stuffed Porcini",
-       "note": "Brussels Sprout, Porcini Mushrooms, Black Pepper"
+       "note": "Brussels Sprout, Porcini Mushrooms, Black Pepper",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "squash-stuffed-porcini",
        "name": "Squash-Stuffed Porcini",
-       "note": "Ring Squash, Porcini Mushrooms, Black Pepper"
+       "note": "Ring Squash, Porcini Mushrooms, Black Pepper",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "squid-sashimi",
        "name": "Squid Sashimi",
-       "note": "Squid"
+       "note": "Squid",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "stargazy-pie",
        "name": "Stargazy Pie",
-       "note": "Measuring-Tape Snail, Satin-Finned Betta, Red Alpine Bass, Wheat"
+       "note": "Measuring-Tape Snail, Satin-Finned Betta, Red Alpine Bass, Wheat",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "steamed-fugu",
@@ -3878,12 +5153,18 @@
       {
        "id": "steamed-mussels",
        "name": "Steamed Mussels",
-       "note": "Mussel"
+       "note": "Mussel",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "stuffed-ring-squash",
        "name": "Stuffed Ring Squash",
-       "note": "Ring Squash, Garlic, Ambrosia"
+       "note": "Ring Squash, Garlic, Ambrosia",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "sushi",
@@ -3898,7 +5179,10 @@
       {
        "id": "sweet-and-sour-stir-fry",
        "name": "Sweet and Sour Stir-Fry",
-       "note": "Poultry, Broccoli, Canola, Dreamango, Pineapple"
+       "note": "Poultry, Broccoli, Canola, Dreamango, Pineapple",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sweet-udon",
@@ -3913,7 +5197,10 @@
       {
        "id": "tandoori-chicken",
        "name": "Tandoori Chicken",
-       "note": "Poultry, Chili Pepper, Cumin, Paprika"
+       "note": "Poultry, Chili Pepper, Cumin, Paprika",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "tasty-salad",
@@ -3938,12 +5225,18 @@
       {
        "id": "tofu",
        "name": "Tofu",
-       "note": "Soya"
+       "note": "Soya",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "tourti-re",
        "name": "Tourtière",
-       "note": "Venison, Wheat, Potato, Vegetables"
+       "note": "Venison, Wheat, Potato, Vegetables",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "tuna-burger",
@@ -3953,17 +5246,26 @@
       {
        "id": "tuna-sashimi",
        "name": "Tuna Sashimi",
-       "note": "Tuna"
+       "note": "Tuna",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "turkey-leg",
        "name": "Turkey Leg",
-       "note": "Poultry, Cumin, Paprika, Agave"
+       "note": "Poultry, Cumin, Paprika, Agave",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "turnip-tartiflette",
        "name": "Turnip Tartiflette",
-       "note": "Pork, Turnip, Cheese"
+       "note": "Pork, Turnip, Cheese",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "vegetarian-pizza",
@@ -3983,7 +5285,10 @@
       {
        "id": "vegetarian-turnip-tartiflette",
        "name": "Vegetarian Turnip Tartiflette",
-       "note": "Mushroom, Turnip, Soya"
+       "note": "Mushroom, Turnip, Soya",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "veggie-casserole",
@@ -4008,7 +5313,10 @@
       {
        "id": "vintage-peach-trifle",
        "name": "Vintage Peach Trifle",
-       "note": "Pincushion Peach, Pearly Barley, Milk, Sugarcane, Fruit"
+       "note": "Pincushion Peach, Pearly Barley, Milk, Sugarcane, Fruit",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "walleye-en-papillote",
@@ -4033,7 +5341,10 @@
       {
        "id": "yakisoba",
        "name": "Yakisoba",
-       "note": "Pork, Wheat, Cabbage"
+       "note": "Pork, Wheat, Cabbage",
+       "maps": [
+        "A Rift in Time"
+       ]
       }
      ]
     },
@@ -4048,7 +5359,10 @@
       {
        "id": "aphrodite-s-delight",
        "name": "Aphrodite's Delight",
-       "note": "Golden Apple, Ambrosia"
+       "note": "Golden Apple, Ambrosia",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "apple-pie",
@@ -4058,7 +5372,10 @@
       {
        "id": "apple-sauce",
        "name": "Apple Sauce",
-       "note": "Apple, Cinnamon"
+       "note": "Apple, Cinnamon",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "apple-sorbet",
@@ -4088,22 +5405,34 @@
       {
        "id": "basil-berry-salad",
        "name": "Basil Berry Salad",
-       "note": "Blueberry, Strawberry, Basil"
+       "note": "Blueberry, Strawberry, Basil",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "beauty-and-the-beets-napoleon",
        "name": "Beauty and the Beets Napoleon",
-       "note": "Red Currants, Beetroot, Butter, Egg, Milk"
+       "note": "Red Currants, Beetroot, Butter, Egg, Milk",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "beet-brownie-stack",
        "name": "Beet Brownie Stack",
-       "note": "Beetroot, Egg, Sweets"
+       "note": "Beetroot, Egg, Sweets",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "beet-sugar-sculpture",
        "name": "Beet Sugar Sculpture",
-       "note": "Beetroot, Sugarcane"
+       "note": "Beetroot, Sugarcane",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "beignets",
@@ -4143,12 +5472,18 @@
       {
        "id": "cannoli",
        "name": "Cannoli",
-       "note": "Wheat, Cheese, Egg, Vanilla"
+       "note": "Wheat, Cheese, Egg, Vanilla",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "cape-gooseberry-sour-fondue",
        "name": "Cape Gooseberry Sour Fondue",
-       "note": "Cape Gooseberry, Sour Berries"
+       "note": "Cape Gooseberry, Sour Berries",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "caramel-apples",
@@ -4158,7 +5493,10 @@
       {
        "id": "caramel-macarons",
        "name": "Caramel Macarons",
-       "note": "Almonds, Agave, Egg"
+       "note": "Almonds, Agave, Egg",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "carrot-cake",
@@ -4168,7 +5506,10 @@
       {
        "id": "charlotte-cake",
        "name": "Charlotte Cake",
-       "note": "Strawberry, Agave, Wheat"
+       "note": "Strawberry, Agave, Wheat",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "cheesecake",
@@ -4198,7 +5539,10 @@
       {
        "id": "chocolate-macarons",
        "name": "Chocolate Macarons",
-       "note": "Cocoa Bean, Almonds, Egg"
+       "note": "Cocoa Bean, Almonds, Egg",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "chocolate-waffles",
@@ -4208,17 +5552,26 @@
       {
        "id": "cinnamon-cake",
        "name": "Cinnamon Cake",
-       "note": "Cinnamon, Plain Yogurt, Shovel Bird Eggs, Wheat"
+       "note": "Cinnamon, Plain Yogurt, Shovel Bird Eggs, Wheat",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "cinnamon-cookies",
        "name": "Cinnamon Cookies",
-       "note": "Cinnamon, Plain Yogurt, Wheat, Sweets"
+       "note": "Cinnamon, Plain Yogurt, Wheat, Sweets",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "cinnamon-donut",
        "name": "Cinnamon Donut",
-       "note": "Cinnamon, Wheat, Egg, Sweets"
+       "note": "Cinnamon, Wheat, Egg, Sweets",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "coconut-boba-tea",
@@ -4238,7 +5591,10 @@
       {
        "id": "cotton-candy",
        "name": "Cotton Candy",
-       "note": "Agave, Sugarcane"
+       "note": "Agave, Sugarcane",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "crepe",
@@ -4253,12 +5609,18 @@
       {
        "id": "cupcakes",
        "name": "Cupcakes",
-       "note": "Cherry, Agave, Wheat, Egg"
+       "note": "Cherry, Agave, Wheat, Egg",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "danish",
        "name": "Danish",
-       "note": "Wheat, Butter, Fruit, Fruit"
+       "note": "Wheat, Butter, Fruit, Fruit",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "dream-ice-cream",
@@ -4268,32 +5630,50 @@
       {
        "id": "dreamango-boba-tea",
        "name": "Dreamango Boba Tea",
-       "note": "Dreamango, Milk, Sugarcane"
+       "note": "Dreamango, Milk, Sugarcane",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "fairy-boot-cake",
        "name": "Fairy Boot Cake",
-       "note": "Fairy Kamut, Honey Coral, Dark Chocolate Coffee Beans, Egg, Butter"
+       "note": "Fairy Kamut, Honey Coral, Dark Chocolate Coffee Beans, Egg, Butter",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "fairy-bread",
        "name": "Fairy Bread",
-       "note": "Fairy Kamut, Fairy Sprinkles"
+       "note": "Fairy Kamut, Fairy Sprinkles",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "fairy-wands",
        "name": "Fairy Wands",
-       "note": "Bonsai Star Fruit, Lollipop Fruit, Fruit"
+       "note": "Bonsai Star Fruit, Lollipop Fruit, Fruit",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "french-macarons",
        "name": "French Macarons",
-       "note": "Almonds, Egg"
+       "note": "Almonds, Egg",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "fruit-milkshake",
        "name": "Fruit Milkshake",
-       "note": "Slush Ice, Milk, Fruit"
+       "note": "Slush Ice, Milk, Fruit",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "fruit-pie",
@@ -4328,12 +5708,18 @@
       {
        "id": "glazed-donut",
        "name": "Glazed Donut",
-       "note": "Wheat, Egg, Sweets"
+       "note": "Wheat, Egg, Sweets",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "golden-apple-pie",
        "name": "Golden Apple Pie",
-       "note": "Golden Apple, Wheat, Shovel Bird Eggs"
+       "note": "Golden Apple, Wheat, Shovel Bird Eggs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "gooseberry-boba-tea",
@@ -4343,7 +5729,10 @@
       {
        "id": "gourmet-grubs",
        "name": "Gourmet Grubs",
-       "note": "Sea Snail, Sand Worm, Scorpion"
+       "note": "Sea Snail, Sand Worm, Scorpion",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "gray-stuff",
@@ -4358,7 +5747,10 @@
       {
        "id": "honeydew-sour-fondue",
        "name": "Honeydew Sour Fondue",
-       "note": "Honeydew Melon, Sour Berries"
+       "note": "Honeydew Melon, Sour Berries",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "hot-cocoa",
@@ -4373,7 +5765,10 @@
       {
        "id": "jam-macarons",
        "name": "Jam Macarons",
-       "note": "Almonds, Egg, Fruit"
+       "note": "Almonds, Egg, Fruit",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "jam-waffles",
@@ -4383,12 +5778,18 @@
       {
        "id": "kanelbulle",
        "name": "Kanelbulle",
-       "note": "Wheat, Butter, Cinnamon, Egg"
+       "note": "Wheat, Butter, Cinnamon, Egg",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "kouign-amann",
        "name": "Kouign-Amann",
-       "note": "Wheat, Agave, Butter, Butter"
+       "note": "Wheat, Agave, Butter, Butter",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "lemon-sorbet",
@@ -4398,27 +5799,42 @@
       {
        "id": "lightning-cake",
        "name": "Lightning Cake",
-       "note": "Lightning Spice, Wheat, Plain Yogurt, Shovel Bird Eggs"
+       "note": "Lightning Spice, Wheat, Plain Yogurt, Shovel Bird Eggs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "lightning-cookies",
        "name": "Lightning Cookies",
-       "note": "Lightning Spice, Wheat, Plain Yogurt, Sweets"
+       "note": "Lightning Spice, Wheat, Plain Yogurt, Sweets",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "maamouls",
        "name": "Maamouls",
-       "note": "Wheat, Almonds, Dates"
+       "note": "Wheat, Almonds, Dates",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "makrout",
        "name": "Makrout",
-       "note": "Wheat, Canola, Dates, Cinnamon"
+       "note": "Wheat, Canola, Dates, Cinnamon",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "melon-boba-tea",
        "name": "Melon Boba Tea",
-       "note": "Melon, Milk, Sugarcane"
+       "note": "Melon, Milk, Sugarcane",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "meringue-pie",
@@ -4433,7 +5849,10 @@
       {
        "id": "merryweather-s-gingersnaps",
        "name": "Merryweather's Gingersnaps",
-       "note": "Faerie Rye, Shovel Bird Eggs, Nutmeg, Ginger, Sour Berries"
+       "note": "Faerie Rye, Shovel Bird Eggs, Nutmeg, Ginger, Sour Berries",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "minnie-cupcake",
@@ -4468,27 +5887,42 @@
       {
        "id": "mooncake",
        "name": "Mooncake",
-       "note": "Wheat, Canola, Agave, Beans"
+       "note": "Wheat, Canola, Agave, Beans",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "nestling-crepe",
        "name": "Nestling Crepe",
-       "note": "Nestling Pear, Milk, Wheat, Egg"
+       "note": "Nestling Pear, Milk, Wheat, Egg",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "nutmeg-cake",
        "name": "Nutmeg Cake",
-       "note": "Nutmeg, Wheat, Plain Yogurt, Shovel Bird Eggs"
+       "note": "Nutmeg, Wheat, Plain Yogurt, Shovel Bird Eggs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "nutmeg-cookies",
        "name": "Nutmeg Cookies",
-       "note": "Nutmeg, Wheat, Plain Yogurt, Sweets"
+       "note": "Nutmeg, Wheat, Plain Yogurt, Sweets",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "past-is-de-nata",
        "name": "Pastéis de Nata",
-       "note": "Corn, Egg, Milk, Vanilla"
+       "note": "Corn, Egg, Milk, Vanilla",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "pastry-cream-and-fruits",
@@ -4508,27 +5942,42 @@
       {
        "id": "pear-upside-down-cake",
        "name": "Pear Upside-Down Cake",
-       "note": "Nestling Pear, Wheat, Egg"
+       "note": "Nestling Pear, Wheat, Egg",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "persimmon-pie",
        "name": "Persimmon Pie",
-       "note": "Persimmon, Shovel Bird Eggs, Wheat"
+       "note": "Persimmon, Shovel Bird Eggs, Wheat",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "persimmon-sour-fondue",
        "name": "Persimmon Sour Fondue",
-       "note": "Sour Berries, Persimmon"
+       "note": "Sour Berries, Persimmon",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "pineapple-soft-serve",
        "name": "Pineapple Soft Serve",
-       "note": "Pineapple, Slush Ice"
+       "note": "Pineapple, Slush Ice",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "pixie-ice-cream-dome-cake",
        "name": "Pixie Ice Cream Dome Cake",
-       "note": "Fairy Kamut, Fairy Sprinkles, Red Currants, Slush Ice"
+       "note": "Fairy Kamut, Fairy Sprinkles, Red Currants, Slush Ice",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "plain-snow-cones",
@@ -4538,7 +5987,10 @@
       {
        "id": "popcorn",
        "name": "Popcorn",
-       "note": "Corn, Canola"
+       "note": "Corn, Canola",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "princess-aurora-raspberry-cupcake",
@@ -4553,17 +6005,26 @@
       {
        "id": "raspberry-jam-sandwich",
        "name": "Raspberry Jam Sandwich",
-       "note": "Raspberry, Wheat"
+       "note": "Raspberry, Wheat",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "red-currant-linzer-cookies",
        "name": "Red Currant Linzer Cookies",
-       "note": "Red Currants, Butter, Wheat, Sugarcane"
+       "note": "Red Currants, Butter, Wheat, Sugarcane",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "red-currant-valley-cakes",
        "name": "Red Currant Valley Cakes",
-       "note": "Red Currants, Milk, Egg"
+       "note": "Red Currants, Milk, Egg",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "red-fruit-sorbet",
@@ -4573,12 +6034,18 @@
       {
        "id": "red-velvet",
        "name": "Red Velvet",
-       "note": "Wheat, Cheese, Egg, Cocoa Bean, Vanilla"
+       "note": "Wheat, Cheese, Egg, Cocoa Bean, Vanilla",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "rice-pudding",
        "name": "Rice Pudding",
-       "note": "Rice, Vanilla, Oats"
+       "note": "Rice, Vanilla, Oats",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "roasted-marshmallows",
@@ -4608,12 +6075,18 @@
       {
        "id": "sour-berry-dessert",
        "name": "Sour Berry Dessert",
-       "note": "Ambrosia, Sour Berries"
+       "note": "Ambrosia, Sour Berries",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "sour-berry-pie",
        "name": "Sour Berry Pie",
-       "note": "Sour Berries, Wheat, Shovel Bird Eggs"
+       "note": "Sour Berries, Wheat, Shovel Bird Eggs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "sour-snow-cones",
@@ -4628,27 +6101,42 @@
       {
        "id": "spicy-macarons",
        "name": "Spicy Macarons",
-       "note": "Chili Pepper, Almonds, Egg"
+       "note": "Chili Pepper, Almonds, Egg",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "spicy-yogurt",
        "name": "Spicy Yogurt",
-       "note": "Plain Yogurt, Spices & Herbs"
+       "note": "Plain Yogurt, Spices & Herbs",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "spiky-berry-pie",
        "name": "Spiky Berry Pie",
-       "note": "Wheat, Butter, Strawberry, Cactoberries, Spices & Herbs"
+       "note": "Wheat, Butter, Strawberry, Cactoberries, Spices & Herbs",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "spiral-strawberry-pie",
        "name": "Spiral Strawberry Pie",
-       "note": "Spiral Strawberries, Shovel Bird Eggs, Wheat"
+       "note": "Spiral Strawberries, Shovel Bird Eggs, Wheat",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "spiral-strawberry-sour-fondue",
        "name": "Spiral Strawberry Sour Fondue",
-       "note": "Spiral Strawberries, Sour Berries"
+       "note": "Spiral Strawberries, Sour Berries",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "spring-chocolate",
@@ -4668,7 +6156,10 @@
       {
        "id": "stellar-milkshake",
        "name": "Stellar Milkshake",
-       "note": "Cosmic Figs, Milk, Slush Ice"
+       "note": "Cosmic Figs, Milk, Slush Ice",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "stitch-cupcake",
@@ -4678,47 +6169,74 @@
       {
        "id": "strawberry-pie",
        "name": "Strawberry Pie",
-       "note": "Strawberry, Wheat, Butter"
+       "note": "Strawberry, Wheat, Butter",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "strawberry-rhubarb-pie",
        "name": "Strawberry Rhubarb Pie",
-       "note": "Plain Yogurt, Spiral Strawberries, Rhubarb, Wheat"
+       "note": "Plain Yogurt, Spiral Strawberries, Rhubarb, Wheat",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "strawberry-shortcake",
        "name": "Strawberry Shortcake",
-       "note": "Strawberry, Wheat, Egg"
+       "note": "Strawberry, Wheat, Egg",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "stuffed-dates",
        "name": "Stuffed Dates",
-       "note": "Almonds, Dates"
+       "note": "Almonds, Dates",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sugar-free-banana-muffin",
        "name": "Sugar-Free Banana Muffin",
-       "note": "Wheat, Banana"
+       "note": "Wheat, Banana",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sugar-free-blueberry-muffin",
        "name": "Sugar-Free Blueberry Muffin",
-       "note": "Wheat, Blueberry"
+       "note": "Wheat, Blueberry",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sugar-free-fruit-explosion-muffin",
        "name": "Sugar-Free Fruit Explosion Muffin",
-       "note": "Wheat, Agave, Fruit, Fruit"
+       "note": "Wheat, Agave, Fruit, Fruit",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sugar-free-fruit-muffin",
        "name": "Sugar-Free Fruit Muffin",
-       "note": "Wheat, Fruit"
+       "note": "Wheat, Fruit",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sweet-popcorn",
        "name": "Sweet Popcorn",
-       "note": "Corn, Canola, Agave"
+       "note": "Corn, Canola, Agave",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "sweet-slush",
@@ -4728,17 +6246,26 @@
       {
        "id": "sweet-tofu",
        "name": "Sweet Tofu",
-       "note": "Soya, Fruit"
+       "note": "Soya, Fruit",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "taiyaki",
        "name": "Taiyaki",
-       "note": "Sand Fish, Beans"
+       "note": "Sand Fish, Beans",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "tigger-tails",
        "name": "Tigger Tails",
-       "note": "Lollipop Fruit, Fairy Sprinkles"
+       "note": "Lollipop Fruit, Fairy Sprinkles",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       },
       {
        "id": "tropical-pop",
@@ -4748,7 +6275,10 @@
       {
        "id": "underworld-cake",
        "name": "Underworld Cake",
-       "note": "Plain Yogurt, Faerie Rye, Shovel Bird Eggs, Nutmeg, Ambrosia"
+       "note": "Plain Yogurt, Faerie Rye, Shovel Bird Eggs, Nutmeg, Ambrosia",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "vanilla-ice-cream",
@@ -4758,12 +6288,18 @@
       {
        "id": "vanilla-macarons",
        "name": "Vanilla Macarons",
-       "note": "Almonds, Egg, Vanilla"
+       "note": "Almonds, Egg, Vanilla",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "vanilla-yogurt",
        "name": "Vanilla Yogurt",
-       "note": "Plain Yogurt, Vanilla"
+       "note": "Plain Yogurt, Vanilla",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "waffles",
@@ -4791,6 +6327,107 @@
        "note": "Wheat, Cocoa Bean, Vanilla, Cherry"
       }
      ]
+    },
+    {
+     "name": "Honeyglow Woods",
+     "items": [
+      {
+       "id": "blustery-day-soup",
+       "name": "Blustery Day Soup",
+       "note": "",
+       "maps": [
+        "Honeyglow Woods"
+       ]
+      },
+      {
+       "id": "brunchfast",
+       "name": "Brunchfast",
+       "note": "",
+       "maps": [
+        "Honeyglow Woods"
+       ]
+      },
+      {
+       "id": "foresty-quiche",
+       "name": "Foresty Quiche",
+       "note": "",
+       "maps": [
+        "Honeyglow Woods"
+       ]
+      },
+      {
+       "id": "honey-glazed-plush-fish",
+       "name": "Honey-Glazed Plush Fish",
+       "note": "",
+       "maps": [
+        "Honeyglow Woods"
+       ]
+      },
+      {
+       "id": "honey-macarons",
+       "name": "Honey Macarons",
+       "note": "",
+       "maps": [
+        "Honeyglow Woods"
+       ]
+      },
+      {
+       "id": "honey-triffle",
+       "name": "Honey Triffle",
+       "note": "",
+       "maps": [
+        "Honeyglow Woods"
+       ]
+      },
+      {
+       "id": "honeycrunch-bar",
+       "name": "Honeycrunch Bar",
+       "note": "",
+       "maps": [
+        "Honeyglow Woods"
+       ]
+      },
+      {
+       "id": "pooh-s-birthday-cake",
+       "name": "Pooh's Birthday Cake",
+       "note": "",
+       "maps": [
+        "Honeyglow Woods"
+       ]
+      },
+      {
+       "id": "rabbit-s-garden-pie",
+       "name": "Rabbit's Garden Pie",
+       "note": "",
+       "maps": [
+        "Honeyglow Woods"
+       ]
+      },
+      {
+       "id": "sweet-acorn-porridge",
+       "name": "Sweet Acorn Porridge",
+       "note": "",
+       "maps": [
+        "Honeyglow Woods"
+       ]
+      },
+      {
+       "id": "toasted-picnic-sandwich",
+       "name": "Toasted Picnic Sandwich",
+       "note": "",
+       "maps": [
+        "Honeyglow Woods"
+       ]
+      },
+      {
+       "id": "warm-milk-honey",
+       "name": "Warm Milk & Honey",
+       "note": "",
+       "maps": [
+        "Honeyglow Woods"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -4805,12 +6442,18 @@
       {
        "id": "alexandrite",
        "name": "Alexandrite",
-       "note": "The Wastes, The Oasis"
+       "note": "The Wastes, The Oasis",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "shiny-alexandrite",
        "name": "Shiny Alexandrite",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "amethyst",
@@ -4835,22 +6478,34 @@
       {
        "id": "blue-zircon",
        "name": "Blue Zircon",
-       "note": "The Lagoon"
+       "note": "The Lagoon",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "shiny-blue-zircon",
        "name": "Shiny Blue Zircon",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "bumblestone",
        "name": "Bumblestone",
-       "note": "The Borderlands"
+       "note": "The Borderlands",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "shiny-bumblestone",
        "name": "Shiny Bumblestone",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "citrine",
@@ -4885,12 +6540,18 @@
       {
        "id": "evergem",
        "name": "Evergem",
-       "note": "The Ruins"
+       "note": "The Ruins",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "shiny-evergem",
        "name": "Shiny Evergem",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "garnet",
@@ -4905,22 +6566,34 @@
       {
        "id": "jade",
        "name": "Jade",
-       "note": "The Courtyard, The Overlook"
+       "note": "The Courtyard, The Overlook",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "shiny-jade",
        "name": "Shiny Jade",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "magma",
        "name": "Magma",
-       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus"
+       "note": "The Elysian Fields, The Fiery Plains, The Statue's Shadow, Mount Olympus",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "shiny-magma",
        "name": "Shiny Magma",
-       "note": ""
+       "note": "",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "onyx",
@@ -4930,12 +6603,18 @@
       {
        "id": "opal",
        "name": "Opal",
-       "note": "Thi Bind"
+       "note": "Thi Bind",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "shiny-opal",
        "name": "Shiny Opal",
-       "note": ""
+       "note": "",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "peridot",
@@ -4950,12 +6629,18 @@
       {
        "id": "pure-ice",
        "name": "Pure Ice",
-       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "shiny-pure-ice",
        "name": "Shiny Pure Ice",
-       "note": ""
+       "note": "",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "ruby",
@@ -4980,22 +6665,34 @@
       {
        "id": "spinel",
        "name": "Spinel",
-       "note": "The Promenade, The Grove"
+       "note": "The Promenade, The Grove",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "shiny-spinel",
        "name": "Shiny Spinel",
-       "note": ""
+       "note": "",
+       "maps": [
+        "A Rift in Time"
+       ]
       },
       {
        "id": "star-sapphire",
        "name": "Star Sapphire",
-       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes"
+       "note": "The Wild Woods, Teapot Falls, The Fallen Fortress, The Beanstalk Marshes",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "shiny-star-sapphire",
        "name": "Shiny Star Sapphire",
-       "note": ""
+       "note": "",
+       "maps": [
+        "The Storybook Vale"
+       ]
       },
       {
        "id": "topaz",
@@ -5021,6 +6718,59 @@
        "id": "vitalys-crystal",
        "name": "Vitalys Crystal",
        "note": "Vitalys Mines"
+      }
+     ]
+    },
+    {
+     "name": "Wishblossom Mountains",
+     "items": [
+      {
+       "id": "honeycomb-stone",
+       "name": "Honeycomb Stone",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "jasper",
+       "name": "Jasper",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "pyrite",
+       "name": "Pyrite",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "shiny-honeycomb-stone",
+       "name": "Shiny Honeycomb Stone",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "shiny-jasper",
+       "name": "Shiny Jasper",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
+      },
+      {
+       "id": "shiny-pyrite",
+       "name": "Shiny Pyrite",
+       "note": "",
+       "maps": [
+        "Wishblossom Ranch"
+       ]
       }
      ]
     }
