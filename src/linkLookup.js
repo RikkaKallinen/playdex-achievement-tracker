@@ -15,10 +15,11 @@ export function wikiSearchUrl(title) {
     return firstResult(plainTitle(title) + " game wiki");
 }
 
-// IGN's own search for the game. Jumping to the first result could land on another game's guide (Planet Zoo's went
-// wrong), and IGN doesn't let Playdex check which guides it has
-export function ignGuideUrl(title) {
-    return "https://www.ign.com/search?q=" + encodeURIComponent(plainTitle(title));
+// The game's page on IGN, named after the game: "Planet Zoo 2" is ign.com/games/planet-zoo-2, with its guides,
+// reviews and news. Jumping to a search's first result could land on another game (Planet Zoo's went wrong)
+export function ignUrl(title) {
+    const slug = plainTitle(title).toLowerCase().replace(/&/g, "and").replace(/['’.]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    return "https://www.ign.com/games/" + slug;
 }
 
 // Adds https:// when it was left off ("stardewvalleywiki.com/Museum"). Returns null for anything that isn't a web link

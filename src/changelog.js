@@ -3,6 +3,13 @@
 // Notes are written for players: one short sentence per change.
 export const changelog = [
     {
+        version: "1.7",
+        date: "2026-12-29",
+        notes: [
+            "The IGN link goes straight to the game's IGN page, with its guides, reviews and news."
+        ]
+    },
+    {
         version: "1.6",
         date: "2026-12-29",
         notes: [
