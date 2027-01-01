@@ -3,6 +3,13 @@
 // Notes are written for players: one short sentence per change.
 export const changelog = [
     {
+        version: "1.10",
+        date: "2027-01-01",
+        notes: [
+            "Game cards and the session card no longer flicker when your mouse sits near their bottom edge or corner."
+        ]
+    },
+    {
         version: "1.9",
         date: "2026-12-29",
         notes: [
